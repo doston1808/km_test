@@ -1,0 +1,1570 @@
+[
+  {
+    "savol": "Graflarni rasm ko'rinishida tasvirlashda nimalarga e'tibor berish lozim?",
+    "A": "Uchlari nuqtalar bilan, qirralari esa chiziqlar bilan bog'liqliklarni ko'rsatishi.",
+    "B": "Nuqtalarning aniq joylashuvi va ular orasidagi masofalarning bir xil bo'lishi.",
+    "C": "Chiziqlarning rangi va qalinligi ularning ahamiyatini aniq aks ettirishi.",
+    "D": "Har bir nuqtaning belgilanishi va chiziqlarning to'g'ri burchak ostida kesishishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Graf qirralari yo'nalishiga ko'ra qanday ikki asosiy turga bo'linadi?",
+    "A": "Bir tomonlama yo'nalgan qirra va ikki tomonlama yo'nalgan qirra.",
+    "B": "Kichik qirralar va katta qirralar deb farqlanadigan alohida qirralar.",
+    "C": "Chegaralangan qirralar va chegaralanmagan qirralar to'plami umumiy.",
+    "D": "Bog'langan qirralar va bog'lanmagan qirralar tizimining o'zaro aloqasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday sharoitlarda graf \"oddiy graf\" deb ataladi?",
+    "A": "Agar grafda sirtmoqlar va karrali qirralar mavjud bo'lmasa, bunday graf.",
+    "B": "Agar grafning barcha uchlari bir-biri bilan bevosita bog'langan bo'lsa, bu graf.",
+    "C": "Agar graf faqat bir turdagi qirralardan tashkil topgan bo'lsa, shunday graf.",
+    "D": "Agar grafda har bir uchning darajasi bir xil bo'lsa, bu ham shunday graf.",
+    "javob": "A"
+  },
+  {
+    "savol": "Orientirli graf (yo'naltirilgan graf) qanday ta'riflanadi?",
+    "A": "Uchlarning ixtiyoriy to'plami X va yoylar (tartiblangan juftliklar) to'plami A dan iborat juftlik.",
+    "B": "Uchlarning to'plami V va og'irliklarga ega qirralar to'plami E dan iborat tizim.",
+    "C": "Har bir qirrasi ikki tomonlama bo'lgan va sirtmoqqa ega bo'lmagan bir graf.",
+    "D": "Faqatgina bir yo'nalishli bog'lanishlarga ega bo'lgan va izolyatsiyalangan uchlari yo'q graf.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Eyler grafi\" deb qanday grafga aytiladi?",
+    "A": "Grafning barcha qirralarini o'zida mujassam qilgan Eyler sikliga ega graf.",
+    "B": "Har bir uchi boshqa uch bilan faqat bir qirra orqali bog'langan graf.",
+    "C": "Faqatgina bitta markaziy tugundan tarqaladigan yo'naltirilgan qirralarga ega graf.",
+    "D": "Har qanday nuqtadan boshlab barcha qirralardan o'tib yana shu nuqtaga qaytish imkonini beruvchi graf.",
+    "javob": "A"
+  },
+  {
+    "savol": "Graflar nazariyasida \"ajratilgan uch\" (isolated vertex) nimani anglatadi?",
+    "A": "Hech qanday qirraga insident bo'lmagan, boshqa uchlar bilan bog'lanmagan uch.",
+    "B": "Faqat bitta qirraga insident bo'lgan va boshqa uchlardan ajralib turadigan uch.",
+    "C": "Grafning chetida joylashgan va faqat bitta yo'nalishda qirralarga ega bo'lgan uch.",
+    "D": "Graflar diagrammasida alohida rang bilan belgilangan, o'ziga xos xususiyatli uch.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻplamni tashkil etuvchi ob'yektlar matematikada qanday nom bilan ataladi?",
+    "A": "Toʻplamning asosiy tarkibiy qismlari sifatida elementlar deb nomlanadi va belgilanadi.",
+    "B": "Ular toʻplamning xarakteristik xossalarini ifodalovchi abstrakt atributlar hisoblanadi.",
+    "C": "Maxsus xossalarga ega boʻlgan va toʻplamni shakllantiruvchi umumiy ob'yektlar.",
+    "D": "Toʻplamning chegaralarini belgilovchi va uni boshqa toʻplamlardan ajratuvchi jismlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "0 ≤ x < 7 tengsizligini qanoatlantiruvchi butun sonlar toʻplami uchun xarakteristik xossa orqali ifoda qanday boʻladi?",
+    "A": "A={ x | x ∈ Z, 0 ≤ x < 7 }, bu belgilangan oraliqdagi butun sonlarni aniq ta'riflaydi.",
+    "B": "A={ x : x ∈ R, 0 ≤ x ≤ 7 }, bu faqat butun sonlarni emas, balki 7 gacha boʻlgan barcha haqiqiy sonlarni ham oʻz ichiga oladi.",
+    "C": "A={ x shundayki x butun son, va x > 0 }, bu yuqori chegarani shartini aniq koʻrsatmaydi.",
+    "D": "A={ x natural son va 7 dan kichik }, bu 0 ning kiritilishini qamrab olmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik toʻplamlar kontekstida \"chekli toʻplam\" qanday ta'riflanadi?",
+    "A": "Elementlari soni chegaralangan, ya'ni ma'lum bir sondan iborat toʻplamdir.",
+    "B": "Elementlari soni cheksiz koʻp boʻlgan, ya'ni chegaralanmagan toʻplamdir.",
+    "C": "Faqat natural sonlardan tashkil topgan, boshqa turdagi elementlari boʻlmagan toʻplamdir.",
+    "D": "Faqat bir xil turdagi ob'yektlarni oʻz ichiga olgan, turli ob'yektlarni kiritmagan toʻplamdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A juft natural sonlar toʻplami boʻlsa, quyidagi ifodalardan qaysi biri toʻgʻri?",
+    "A": "2 ∈ A, chunki 2 juft natural son hisoblanadi va shuning uchun A toʻplamiga kiradi.",
+    "B": "5 ∈ A, chunki 5 toq natural son boʻlib, juft sonlar toʻplamiga tegishli boʻlmaydi.",
+    "C": "628 ∉ A, chunki 628 juft natural sondir, shuning uchun A toʻplamiga tegishli.",
+    "D": "729 ∈ A, chunki 729 toq natural son boʻlib, juft sonlar toʻplamiga kirishi mumkin emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "{1, 2, 3, 4, ...} barcha natural sonlar toʻplami qaysi turdagi toʻplam hisoblanadi?",
+    "A": "Cheksiz toʻplam, chunki uning elementlari soni hech qanday yuqori chegara bilan chegaralanmagan.",
+    "B": "Chekli toʻplam, chunki uning elementlari natural sonlar qatorida tartibga solingan va sanaladi.",
+    "C": "Boʻsh toʻplam, chunki natural sonlar oʻz-oʻzidan toʻplamni hosil qilmaydi va hech narsani oʻz ichiga olmaydi.",
+    "D": "Yagona toʻplam, chunki uning barcha elementlari bir xil matematik xususiyatga egadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Koordinata toʻgʻri chizigʻida \"3 dan kichik sonlar\" toʻplami qaysi oraliqni ifodalaydi?",
+    "A": "(-∞; 3) oraliqni, ya'ni uchdan kichik barcha haqiqiy sonlarni bildiradi.",
+    "B": "(3; +∞) oraliqni, ya'ni uchdan katta barcha haqiqiy sonlarni oʻz ichiga oladi.",
+    "C": "(-∞; 3] oraliqni, ya'ni uchdan kichik yoki unga teng barcha sonlarni ifodalaydi.",
+    "D": "[3; +∞) oraliqni, ya'ni uchdan katta yoki unga teng barcha sonlarni oʻz ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A va B toʻplamlarning umumiy elementlaridangina tuzilgan C toʻplami qanday nomlanadi va qanday belgilanadi?",
+    "A": "Ular A va B toʻplamlarning kesishmasi (koʻpaytmasi) deb ataladi va C = A ∩ B kabi belgilanadi.",
+    "B": "Ular A va B toʻplamlarning birlashmasi (yigʻindisi) deb ataladi va C = A ∪ B kabi belgilanadi.",
+    "C": "Ular A va B toʻplamlarning ayirmasi deb ataladi va C = A \\ B kabi belgilanadi.",
+    "D": "Ular A va B toʻplamlar orasidagi simmetrik ayirma deb ataladi va C = A △ B kabi belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻplamlarning kesishma amali uchun assotsiativlik xossasini ifodalovchi toʻgʻri tenglikni toping.",
+    "A": "A ∩ (B ∩ C) = (A ∩ B) ∩ C tengligi kesishma amali uchun assotsiativlik xossasidir.",
+    "B": "A ∪ (B ∪ C) = (A ∪ B) ∪ C tengligi kesishma amali uchun assotsiativlik xossasidir.",
+    "C": "A ∩ B = B ∩ A tengligi kesishma amali uchun assotsiativlik xossasidir.",
+    "D": "A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) tengligi kesishma amali uchun assotsiativlik xossasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A toʻplamning oʻzi va boʻsh toʻplam (Ø) shu A toʻplamning qism to'plamlari deb hisoblansa, ular qanday nomlanadi?",
+    "A": "A toʻplamning oʻzi va Ø toʻplam har doim A toʻplamning xosmas qism to'plamlari deyiladi, bu ta'rif qat'iy matematik qoida hisoblanadi.",
+    "B": "A toʻplamning oʻzi va Ø toʻplam har doim A toʻplamning xos qism to'plamlari deyiladi, bu holatda boshqa qoidalar nazarda tutilmaydi.",
+    "C": "A toʻplamning oʻzi va Ø toʻplam har doim A toʻplamning universal to'plamlari deyiladi, bu holatda umumiy qoidalar cheklanadi.",
+    "D": "A toʻplamning oʻzi va Ø toʻplam har doim A toʻplamning teng to'plamlari deyiladi, bu ta'rif to'plamlar tengligini bildirmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'plamlar qachon 'teng to'plamlar' deb ataladi?",
+    "A": "Agar ular bir xil elementlardan tashkil topgan bo'lsa, elementlar tartibi bilan farqlanishi mumkin, ammo elementlarning o'zi bir xil bo'ladi.",
+    "B": "Agar ularning barcha elementlari bir-biriga mos keladigan bo'lsa, elementlar tartibi qat'iy bir xil bo'lishi shart, hech qanday farq bo'lmasligi kerak.",
+    "C": "Agar ularning elementlari soni teng bo'lsa va har bir element boshqa to'plamda ham mavjud bo'lsa, tartibi ahamiyatsizdir.",
+    "D": "Agar ular orasida birorta ham umumiy element topilmasa va ularning shakli bir xil bo'lsa, ularni o'zaro teng to'plamlar deb hisoblash mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "A va B to'plamlarning 'birlashmasi' (yig'indisi) deb nimaga aytiladi?",
+    "A": "A va B to'plamlarning hech bo'lmaganda biriga tegishli bo'lgan elementlardan tuzilgan C to'plamga aytiladi, u C = A ∪ B kabi belgilanadi.",
+    "B": "A va B to'plamlarining faqatgina o'zaro umumiy bo'lgan elementlaridan iborat bo'lgan yangi bir to'plamga, qolganlari esa tashlab yuboriladi.",
+    "C": "A to'plamga tegishli bo'lgan, ammo B to'plamga tegishli bo'lmagan elementlar majmuasidan tashkil topgan maxsus to'plamga.",
+    "D": "A to'plamning barcha elementlari va B to'plamning barcha elementlari olinib, umumiy elementlar bir marta takrorlanmasdan sanaladigan to'plamga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A = {x | 4 < x ≤ 14, x ∈ N} va B = {x | 10 < x < 19, x ∈ N} bo'lsa, A ∩ B ni toping.",
+    "A": "A ∩ B = {x | 11 ≤ x ≤ 14, x ∈ N}",
+    "B": "A ∩ B = {x | 10 < x ≤ 14, x ∈ N}",
+    "C": "A ∩ B = {x | 4 < x < 19, x ∈ N}",
+    "D": "A ∩ B = {x | 5 ≤ x ≤ 18, x ∈ N}",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A = {a; b; c; d;} va B = {a; b; s; d; e; f} to'plamlar berilgan bo'lsa, A ∪ B ni toping.",
+    "A": "A ∪ B = {a, b, c, d, s, e, f}",
+    "B": "A ∪ B = {a, b, d}",
+    "C": "A ∪ B = {a, b, c, d, e, f}",
+    "D": "A ∪ B = {c, s, e, f}",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A={2; 3; 4; 5} va B={a; b; c} boʻlsa, A×B dekart koʻpaytmasi qaysi javobda toʻgʻri koʻrsatilgan?",
+    "A": "A×B={(2; a), (2; b), (2; c), (3; a), (3; b), (3; c), (4; a), (4; b), (4; c), (5; a), (5; b), (5; c)}.",
+    "B": "A×B={(a; 2), (b; 2), (c; 2), (a; 3), (b; 3), (c; 3), (a; 4), (b; 4), (c; 4), (a; 5), (b; 5), (c; 5)}.",
+    "C": "A×B={(2;3;4;5;a;b;c)} kabi barcha elementlarning yagona bir toʻplami, tartib muhim emasdir.",
+    "D": "A×B={{2,a}, {2,b}, {2,c}, {3,a}, {3,b}, {3,c}, {4,a}, {4,b}, {4,c}, {5,a}, {5,b}, {5,c}}.",
+    "javob": "A"
+  },
+  {
+    "savol": "A={n | n∈ℕ, n<5} va B={n | n∈ℕ, n>7} toʻplamlar birlashmasi A∪B uchun qaysi jumla toʻgʻri?",
+    "A": "A∪B = {1, 2, 3, 4, 8, 9, 10, ...} boʻladi; 4∈A∪B iborasi toʻgʻri.",
+    "B": "A∪B = {1, 2, 3, 4} boʻladi; –3∈A∪B iborasi toʻgʻri, chunki musbat natural sonlar ham kiradi.",
+    "C": "A∪B = {8, 9, 10, ...} boʻladi; 6∈A∪B iborasi toʻgʻri, chunki 6 soni ikkala toʻplamga ham tegishli.",
+    "D": "A∪B = ℕ boʻladi; 7∈A∪B iborasi toʻgʻri, chunki 7 soni ham A ga, ham B ga kiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A={2;4;6;8;...;40} va B={1;3;5;7;...;37} boʻlsa, A∪B da nechta element mavjud?",
+    "A": "A∪B da jami 39 ta element mavjud, chunki A da 20 ta va B da 19 ta element bor, umumiy element yoʻq.",
+    "B": "A∪B da jami 20 ta element mavjud, chunki A dagi elementlar soni B dagi elementlar sonidan koʻpdir.",
+    "C": "A∪B da jami 59 ta element mavjud, chunki biz A va B dagi barcha elementlarni shunchaki qoʻshamiz.",
+    "D": "A∪B da jami 40 ta element mavjud, chunki bu toʻplamlar 1 dan 40 gacha barcha natural sonlarni oʻz ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "P – bir xonali natural sonlar toʻplami, S – barcha juft natural sonlar toʻplami boʻlsa, K=P∩S ga qaysi sonlar kiradi?",
+    "A": "K = {2; 4; 6; 8} sonlari P∩S kesishma toʻplamiga kiritilishi toʻgʻri hisoblanadi.",
+    "B": "K = {1; 3; 5; 7; 9} sonlari P∩S kesishma toʻplamiga kiritilishi notoʻgʻri hisoblanadi.",
+    "C": "K = {1; 2; 3; 4; 5; 6; 7; 8; 9} sonlari P va S ning birlashmasini ifodalaydi.",
+    "D": "K = { } boʻsh toʻplam, chunki bir xonali juft sonlar mavjud emas deb hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A={1; 3; 5}, B={3; 6; 9} boʻlsa, A∪B toʻplami qaysi elementlardan iborat?",
+    "A": "A∪B = {1; 3; 5; 6; 9} elementlari A va B toʻplamlarining birlashmasini tashkil etadi.",
+    "B": "A∪B = {3} elementlari A va B toʻplamlarining kesishmasini tashkil etadi.",
+    "C": "A∪B = {1; 5; 6; 9} elementlari A va B toʻplamlarining birlashmasini toʻliq aks ettirmaydi.",
+    "D": "A∪B = { } boʻsh toʻplam, chunki ularda hech qanday umumiy elementlar yoʻq deb hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A={a, b, c, d}, B={1, 2, 3}, C={ {x, y}, z } toʻplamlarida nechtadan element mavjud?",
+    "A": "A da 4 ta, B da 3 ta, C da 2 ta element mavjuddir, chunki {x,y} bitta element hisoblanadi.",
+    "B": "A da 4 ta, B da 3 ta, C da 3 ta element mavjuddir, chunki {x,y} ikkita alohida element hisoblanadi.",
+    "C": "A da 4 ta, B da 3 ta, C da 4 ta element mavjuddir, bu elementlarni notoʻgʻri hisoblash natijasidir.",
+    "D": "A da 3 ta, B da 2 ta, C da 1 ta element mavjuddir, bu toʻplam elementlari sonini kamaytiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A={2;4;6;...;40} va B={1;3;5;...;37} toʻplamlari berilgan boʻlsa, A∪B ning elementlari sonini aniqlang.",
+    "A": "A∪B ning elementlari soni 20 (juft) + 19 (toq) = 39 ga teng, chunki kesishma yoʻq.",
+    "B": "A∪B ning elementlari soni 40 + 37 = 77 ga teng, chunki har ikki toʻplam elementlari qoʻshiladi.",
+    "C": "A∪B ning elementlari soni 40 ÷ 2 + 37 ÷ 2 = 20 + 18.5 = 38 ga teng emas, chunki sonlar butun boʻlishi kerak.",
+    "D": "A∪B ning elementlari soni 20 + 18 = 38 ga teng, chunki 37 toq son va undan 19 ta bor.",
+    "javob": "A"
+  },
+  {
+    "savol": "Binar moslikning elementlari qanday shakllanadi?",
+    "A": "Berilgan to'plamlarning bir-biriga mos kelgan elementlari juftligidan tashkil topadi.",
+    "B": "Faqat birinchi to'plam elementlarining o'z-o'zidan iborat bo'lgan yagona guruhidir.",
+    "C": "Ikkinchi to'plamning barcha elementlarining umumiy yig'indisini ifodalaydi.",
+    "D": "Barcha to'plamlar orasidan ajratilgan yagona, mutlaq elementni o'z ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Y toʻplami moslikda qanday rol oʻynaydi va uning moslikda qatnashgan elementlari qanday nomga ega?",
+    "A": "Y moslikning ikkinchi toʻplami hisoblanadi, qatnashgan elementlari esa moslikning qiymatlar to'plami deb ataladi.",
+    "B": "Y moslikning birinchi toʻplami boʻlib, uning ishtirok etuvchi elementlari aniqlanish sohasi vazifasini bajaradi.",
+    "C": "Y faqatgina yordamchi toʻplamdir, qatnashgan elementlari esa hech qanday maxsus nomga ega emas.",
+    "D": "Y moslikning umumiy toʻplami sanaladi, uning tarkibi har doim barcha mumkin bo'lgan qiymatlarni oʻz ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teng quvvatli toʻplamlar haqida boshqacha aytganda, ularni qanday holatda aniqlash mumkin?",
+    "A": "Agar ular orasida har bir elementni bir va yagona elementga moslab chiqadigan biyektiv akslantirish mavjud boʻlsa.",
+    "B": "Agar bir toʻplam ikkinchisining ustki toʻplami boʻlib, ularda kamida bitta umumiy element mavjud boʻlsa.",
+    "C": "Agar bir toʻplamning elementlari soni ikkinchi toʻplamning elementlari sonidan ancha koʻp boʻlsa.",
+    "D": "Agar toʻplamlar orasida umumiy elementlar boʻlmasa va ularning sonlari bir-biriga bog'liq boʻlmasa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teng quvvatli toʻplamlar tushunchasi elementlar soni bir xil boʻlishidan tashqari qanday muhimroq tamoyilni oʻz ichiga oladi?",
+    "A": "Ikkita toʻplam orasida biyektiv akslantirish mavjud boʻlishi shartini anglatadi, bu cheksiz toʻplamlar uchun ham amal qiladi.",
+    "B": "Faqatgina chekli toʻplamlar uchun elementlarning soni aynan bir xil boʻlishi zarurligini ifodalovchi qoidadir.",
+    "C": "Toʻplamlarning elementlari bir xil turdagi boʻlishi va ularning tartibi saqlanishi kerak degan majburiyatni yuklaydi.",
+    "D": "Bir toʻplam ikkinchisining ustki toʻplami boʻlganida, ularning elementlari soni avtomatik ravishda teng boʻlishini anglatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Suryektiv (har bir element uchun mos keluvchi boshqa to'plamda element mavjud) akslantirishning xususiyati qanday?",
+    "A": "B toʻplamining har bir elementi A toʻplamidagi aniq bitta element bilan bog'langan bo'ladi, ya'ni B ning barcha elementlari qoplanadi.",
+    "B": "Har bir A toʻplamining elementi B toʻplamidagi faqat bitta elementga mos keladi, boshqa elementlarga bog'lanish mavjud emas.",
+    "C": "Barcha elementlarning akslantirilishi har doim turli xil natija berishi kerak bo'lgan vaziyat, bir xil natija qabul qilinmaydi.",
+    "D": "Akslantirish natijasida ikkala to'plamning elementlar soni o'zgarishsiz qolishi qat'iy shart qilib belgilangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "A = {1, 2, 3} va B = {a, b, c} toʻplamlari orasidagi akslantirish 1→a, 2→b, 3→c qanday turdagi akslantirishni ifodalaydi?",
+    "A": "Bu akslantirish injektiv ham, suryektiv ham boʻlgani uchun, yakuniy natijada u biyektiv akslantirish hisoblanadi.",
+    "B": "Bu akslantirish faqatgina injektivdir, chunki A toʻplamining har bir elementi B dagi oʻziga xos tarzda yagonadir.",
+    "C": "Bu akslantirish faqatgina suryektivdir, chunki B toʻplamining har bir elementi A dan kelgan bitta element bilan bogʻlangan va toʻliq qoplanadi.",
+    "D": "Bu akslantirish na injektiv, na suryektivdir, chunki elementlar orasidagi bog'liqliklar ikki tomonlama toʻliq emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tekislikdagi parallellik munosabatining simmetriklik xossasi nimani bildiradi?",
+    "A": "Simmetriklik shuni bildiradi: agar a || b munosabati oʻrinli boʻlsa, u holda b || a munosabati ham albatta oʻrinli boʻladi.",
+    "B": "Simmetriklik shuni bildiradi: ixtiyoriy a toʻgʻri chiziq uchun a || a munosabati har doim bajarilishi shartdir.",
+    "C": "Simmetriklik shuni bildiradi: agar a || b va b || c munosabatlari oʻrinli boʻlsa, a || c munosabati ham oʻrinli boʻlishidir.",
+    "D": "Simmetriklik shuni bildiradi: ikkita toʻgʻri chiziqning parallelligi ularning kesishmasligi bilan belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Haqiqiy sonlar oʻqi R da xRy ⇔ x-y∈Z munosabati qanday xususiyatga ega boʻlishi tufayli ekvivalentlik munosabatidir?",
+    "A": "Refleksiv (x-x=0∈Z), simmetrik (agar x-y∈Z boʻlsa, y-x∈Z), tranzitiv (agar x-y∈Z va y-z∈Z boʻlsa, x-z∈Z).",
+    "B": "Faqat refleksiv (x-x=0∈Z) boʻlishi kifoya qiladi, boshqa xususiyatlar shart emas.",
+    "C": "Faqat simmetrik (agar x-y∈Z boʻlsa, y-x∈Z) boʻlishi munosabatni ekvivalentlikka olib keladi.",
+    "D": "Faqat tranzitiv (agar x-y∈Z va y-z∈Z boʻlsa, x-z∈Z) boʻlishi munosabatning asosiy shartidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "R munosabatning simmetrik bo'lishi qaysi shartni ifodalaydi, ya'ni agar x element y element bilan munosabatda bo'lsa, nima sodir bo'ladi?",
+    "A": "Agar xRy sharti o'rinli bo'lsa, u holda yRx sharti ham o'rinli bo'lishi kerak.",
+    "B": "Har bir x element o'zi bilan munosabatda bo'lishi shartligi bu simmetriklik xususiyatidir.",
+    "C": "Agar x, y bilan munosabatda bo'lsa, x o'z-o'zidan y bilan bog'liq emasligini anglatadi.",
+    "D": "Agar x, y bilan munosabatda bo'lsa, va y, z bilan munosabatda bo'lsa, x ham z bilan munosabatda bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Z butun sonlar toʻplamida aRb ⇔ m | (a - b) munosabatida, agar m=7 boʻlsa, [1] ekvivalentlik sinfiga qaysi sonlar kiradi?",
+    "A": "[1] = {..., -13, -6, 1, 8, 15, ...} kabi 7 ga bo'linganda qoldiq 1 bo'lgan sonlar kiradi.",
+    "B": "[1] = {..., -14, -7, 0, 7, 14, ...} kabi 7 ga bo'linganda qoldiq 0 bo'lgan sonlar kiradi.",
+    "C": "[1] = {..., -12, -5, 2, 9, 16, ...} kabi 7 ga bo'linganda qoldiq 2 bo'lgan sonlar kiradi.",
+    "D": "[1] = {..., -11, -4, 3, 10, 14, ...} kabi 7 ga bo'linganda qoldiq 3 bo'lgan sonlar kiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tekislikdagi to'g'ri chiziqlar orasidagi parallellik munosabatining tranzitivlik xossasi qanday ifodalanadi?",
+    "A": "Agar a||b va b||c boʻlsa, u holda a||c sharti ham bajariladi.",
+    "B": "Har qanday to'g'ri chiziq o'ziga parallel bo'lishi tranzitivlik xossasidir.",
+    "C": "Agar a||b boʻlsa, u holda b||a sharti ham bajarilishi tranzitivlikni bildiradi.",
+    "D": "Har qanday ikkita chiziq bir-biriga hech qachon parallel bo'lmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Haqiqiy sonlar oʻqi Rda xRy ⇔ x-y ∈ Z munosabati berilgan. π (pi) soniga mos keladigan ekvivalentlik sinfi qanday elementlarni o'z ichiga oladi?",
+    "A": "π ga mos sinf {..., π-2, π-1, π, π+1, π+2, ...} ko'rinishidagi sonlarni o'z ichiga oladi.",
+    "B": "π ga mos sinf faqat π ning butun sonli bo'linmalarini o'z ichiga oladigan to'plamdir.",
+    "C": "π ga mos sinf faqat ratsional sonlarni o'z ichiga olib, π ning o'zi kirmaydi.",
+    "D": "π ga mos sinf faqat π ning kvadrat ildiziga teng bo'lgan barcha musbat sonlarni o'z ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Haqiqiy sonlar oʻqi Rda xRy ⇔ x-y∈Z kabi aniqlangan munosabat ekvivalentlik munosabatimi?",
+    "A": "Ha, u refleksiv (x-x=0∈Z), simmetrik (agar x-y∈Z boʻlsa, y-x∈Z), va tranzitiv (agar x-y∈Z, y-z∈Z boʻlsa, x-z∈Z) boʻlgani uchun.",
+    "B": "Yoʻq, chunki u refleksivlik xususiyatini qondirmaydi, ya'ni har doim x-x∈Z boʻlavermaydi bu holatda.",
+    "C": "Yoʻq, chunki u simmetriklik xususiyatini qondirmaydi, ya'ni x-y∈Z boʻlsa ham, y-x∈Z boʻlmasligi mumkin.",
+    "D": "Yoʻq, chunki u tranzitivlik xususiyatini qondirmaydi, ya'ni x-y∈Z va y-z∈Z boʻlsa ham, x-z∈Z boʻlmasligi mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kombinatorika asosan qaysi obyektlar bilan ishlashga va ularning sonini topishga qaratilgan?",
+    "A": "Chekli to'plamlar, ularning qism to'plamlari va elementlaridan tuzilgan kortejlar sonini o'rganishga.",
+    "B": "Nolga yaqinlashuvchi ketma-ketliklar, cheksiz qatorlar va ularning yaqinlashuvchanlik xossalarini.",
+    "C": "Differensial tenglamalarning yechimlarini va ularning barqarorligini tahlil qilishga qaratilgan.",
+    "D": "Geometrik figuralarning yuzasini, hajmini hamda uzunliklarini hisoblashning umumiy usullariga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chekli to'plamlarning dekart ko'paytmasi elementlari sonini topishga imkon beradigan qoida qanday nomlanadi?",
+    "A": "Bu qoida kombinatorikada \"Ko'paytma qoidasi\" deb ataladi.",
+    "B": "Bu qoida kombinatorikada \"Yig'indi qoidasi\" deb ataladi.",
+    "C": "Bu qoida kombinatorikada \"Ayrish qoidasi\" deb ataladi.",
+    "D": "Bu qoida kombinatorikada \"Bo'lish qoidasi\" deb ataladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kombinatorika matematikaning qaysi sohasini oʻrganadi va uning asosiy maqsadi nimadan iborat?",
+    "A": "Elementlarning turli kombinatsiyalari va ularning sonini topish masalalarini oʻrganadi.",
+    "B": "Geometrik figuralarning xususiyatlari hamda ular orasidagi munosabatlarni tahlil qiladi.",
+    "C": "Differensial tenglamalarni yechish usullarini va ularning tatbiqlarini tadqiq etadi.",
+    "D": "Sonlar nazariyasidagi murakkab masalalarni va ularning fundamental qoidalarini tekshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kombinatorika fanining XVII-XIX asrlardagi mustaqil fan sifatida rivojlanishiga qaysi olimlar katta hissa qo'shganlar?",
+    "A": "B.Paskal, P.Ferma, G.Leybnits, Y.Bernulli va L.Eyler kabi taniqli matematiklar hissa qo'shgan.",
+    "B": "I.Nyuton, A.Eynshteyn, M.Plank, N.Bor hamda J.Maksvell bu fanga asos solganlar.",
+    "C": "R.Dekart, G.Galiley, I.Kepler, N.Kopernik singari buyuk faylasuflar va astronomlar qatnashgan.",
+    "D": "P.Laplas, A.Puankare, D.Gilbert, B.Riman kabi yetakchi matematiklar bu fanni yanada rivojlantirganlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "50 talabadan 20 tasi nemis tilini (B), 15 tasi ingliz tilini (C) oʻrganadi. Ikkala tilni biluvchilar soni (n(B∩C)) va hech boʻlmaganda 1 ta tilni biluvchilar soni (n(B∪C)) uchun qanday oraliqlar to'g'ri?",
+    "A": "Ikkala tilni biluvchilar soni 0 ≤ n(B∩C) ≤ 15, hech bo'lmaganda 1 tilni biluvchilar soni 20 ≤ n(B∪C) ≤ 35.",
+    "B": "Ikkala tilni biluvchilar soni 15 ≤ n(B∩C) ≤ 20, hech bo'lmaganda 1 tilni biluvchilar soni 30 ≤ n(B∪C) ≤ 50.",
+    "C": "Ikkala tilni biluvchilar soni 0 ≤ n(B∩C) ≤ 20, hech bo'lmaganda 1 tilni biluvchilar soni 15 ≤ n(B∪C) ≤ 35.",
+    "D": "Ikkala tilni biluvchilar soni 0 ≤ n(B∩C) ≤ 35, hech bo'lmaganda 1 tilni biluvchilar soni 20 ≤ n(B∪C) ≤ 50.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A va B chekli to'plamlar berilgan bo'lsa, ularning dekart ko'paytmasi elementlari soni n(A×B) qaysi formula bilan ifodalanadi?",
+    "A": "n(A×B) = n(A) ⋅ n(B) formulasi bilan ifodalanadi, bu qoidaning asosiy matematik shaklidir.",
+    "B": "n(A×B) = n(A) + n(B) formulasi bilan ifodalanadi, bu yig'indi qoidasining oddiy holidir.",
+    "C": "n(A×B) = n(A) / n(B) formulasi bilan ifodalanadi, bu to'plamlar orasidagi nisbatni ko'rsatadi.",
+    "D": "n(A×B) = n(A) – n(B) formulasi bilan ifodalanadi, bu to'plamlarning ayirmasini hisoblash uchun qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kombinatorikada oʻrinlashtirish va oʻrin almashtirish tushunchalari asosan nimani oʻrganadi?",
+    "A": "Buyumlarni turli tartibda joylashtirishni va tanlashning turli usullarini.",
+    "B": "Geometrik figuralarning shakllarini va ularning oʻzaro bogʻliqliklarini.",
+    "C": "Statistik ma'lumotlarni tahlil qilish usullarini va interpretatsiya yoʻllarini.",
+    "D": "Algoritmik jarayonlarning samaradorligini va ularning murakkabligini.",
+    "javob": "A"
+  },
+  {
+    "savol": "A, B, C harflarini barcha joylar boʻyicha oʻrin almashtirishlar soni nechta boʻladi?",
+    "A": "6 ta.",
+    "B": "9 ta.",
+    "C": "3 ta.",
+    "D": "12 ta.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kombinatorikada \"Oʻrinlashtirish\" (Arrangement/Permutation) va \"Kombinatsiya\" (Combination/Selection) oʻrtasidagi asosiy farq nimada?",
+    "A": "Oʻrinlashtirishda tartib muhim boʻlsa, kombinatsiyada tartib ahamiyatga ega emas.",
+    "B": "Kombinatsiyada elementlar takrorlanishi mumkin, oʻrinlashtirishda esa mumkin emas.",
+    "C": "Oʻrinlashtirishda barcha elementlar ishlatiladi, kombinatsiyada esa faqat bir qismi.",
+    "D": "Kombinatsiya har doim oʻrinlashtirishdan koʻproq natija beradi, qoidaga koʻra.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kombinatorikada \"Takrorlanadigan\" tushunchasi elementlar tanlanishi yoki joylashtirilishiga qanday taʼsir qiladi?",
+    "A": "Bir xil elementni bir necha marta tanlash yoki joylashtirish imkoniyatini yaratadi.",
+    "B": "Har bir element faqat bir marta ishlatilishi shartini qat'iy belgilab qoʻyadi.",
+    "C": "Tanlovning tartibi muhim emasligini taʼkidlaydi, elementlar oʻrni oʻzgarmas.",
+    "D": "Elementlarning tartibli joylashuvini kafolatlaydi, har bir bosqich mustaqil emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Takrorlanmaydigan Oʻrinlashtirish (Permutatsiya) tushunchasining asosiy xususiyati qaysi?",
+    "A": "Buyumlar oʻzaro farqli holda joylashtiriladi va har bir buyum faqat bir marta ishlatiladi.",
+    "B": "Buyumlar bir xil boʻlishi mumkin va ularni takroran joylashtirishga ruxsat beriladi har doim.",
+    "C": "Faqatgina maʼlum bir guruh buyumlarni tanlash nazarda tutiladi, tartibning ahamiyati yoʻq.",
+    "D": "Joylashtirishda elementlarning oʻzgarishi muhim emas, faqat ularning umumiy miqdori.",
+    "javob": "A"
+  },
+  {
+    "savol": "Takrorlanadigan Oʻrinlashtirish (Takrorli Kombinatsiya) tushunchasi nimani anglatadi?",
+    "A": "Bir xil elementlarni bir necha marta tanlash mumkin boʻlgan vaziyatlar tushuniladi.",
+    "B": "Elementlarning joylashish tartibi muhim boʻlgan va har biri faqat bir marta ishlatilgan tanlashlar.",
+    "C": "Faqatgina farqli elementlarni tartibsiz tanlash, bunda takrorlanishga yoʻl qoʻyilmaydi.",
+    "D": "Natijaning tartibi doim ahamiyatli hisoblanib, elementlar bir marta tanlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Takrorlanmaydigan kombinatsiyalar sonini topish uchun umumiy formula qaysi?",
+    "A": "Cᵏₘ = m! / ((m-k)!k!) formulasi kombinatsiyalar uchun aniq ifodadir.",
+    "B": "Pᵏₘ = m! / (m-k)! formulasi oʻrin almashtirishlar uchun qoʻllaniladi.",
+    "C": "m! / k! formulasi elementlarning qisman tanlanishini ifodalovchi notoʻgʻri usul.",
+    "D": "mᵏ formulasi takrorlanishga ruxsat etilgan tanlashlarni bildiruvchi yondashuv.",
+    "javob": "A"
+  },
+  {
+    "savol": "5 elementli toʻplamdan 3 elementni tanlashdagi C³₅ = 10 natijasi nimani ifodalaydi?",
+    "A": "5 ta elementdan 3 tasini tartibga solmasdan, takrorlamasdan tanlash usullari sonini.",
+    "B": "5 ta elementdan 3 tasini tartibga solib, takrorlamasdan tanlash usullari sonini.",
+    "C": "3 ta elementning oʻzaro tartiblanishining umumiy mumkin boʻlgan sonini.",
+    "D": "5 ta elementning 3 guruhga boʻlinishi natijasida hosil boʻlgan guruhlar sonini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Takrorlanmaydigan gruppalashlar (yoki kombinatsiyalar) tushunchasi matematikada nimani anglatadi?",
+    "A": "Bu biror toʻplamdan elementlarni tartibsiz holda tanlash usullari sonini ifodalovchi matematik tushunchadir.",
+    "B": "Bu biror toʻplamdan elementlarni ma'lum bir tartibda tanlash usullari sonini ifodalovchi matematik tushunchadir.",
+    "C": "Bu biror toʻplam elementlarini takrorlash imkoniyati bilan tanlash usullari sonini anglatuvchi tushunchadir.",
+    "D": "Bu biror toʻplamning barcha elementlarini qayta joylashtirish usullari sonini ko'rsatuvchi matematik iboradir.",
+    "javob": "A"
+  },
+  {
+    "savol": "5 ta elementli to'plamdan 3 ta elementni tanlashning nechta usuli mavjud?",
+    "A": "10 xil usuli mavjud bo'lib, C³₅ = 5! / ((5-3)!3!) formulasi to'g'ri qo'llaniladi.",
+    "B": "60 xil usuli mavjud bo'lib, P³₅ = 5! / (5-3)! formulasi noto'g'ri ishlatilgan.",
+    "C": "15 xil usuli mavjud bo'lib, C²₆ = 6! / ((6-2)!2!) formulasi xato keltirilgan.",
+    "D": "35 xil usuli mavjud bo'lib, C⁴₇ = 7! / ((7-4)!4!) formulasi noto'g'ri ko'rsatilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "7 ta elementdan 4 ta elementni tanlashning nechta xil usuli bor?",
+    "A": "35 xil usuli mavjud bo'lib, C⁴₇ = 7! / ((7-4)!4!) formulasi to'g'ri qo'llaniladi.",
+    "B": "210 xil usuli mavjud bo'lib, P⁴₇ = 7! / (7-4)! formulasi noto'g'ri ishlatilgan.",
+    "C": "15 xil usuli mavjud bo'lib, C²₆ = 6! / ((6-2)!2!) formulasi xato keltirilgan.",
+    "D": "10 xil usuli mavjud bo'lib, C³₅ = 5! / ((5-3)!3!) formulasi noto'g'ri ko'rsatilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar tanlangan elementlarning tartibi ahamiyatga ega bo'lmasa, ma'lum bir to'plamdan elementlarni tanlashda qaysi kombinatorik tushuncha qo'llaniladi?",
+    "A": "Takrorlanmaydigan gruppalashlar (kombinatsiyalar) tushunchasi qo'llaniladi.",
+    "B": "Takrorlanadigan o'rin almashtirishlar tushunchasi qo'llaniladi.",
+    "C": "Takrorlanmaydigan o'rin almashtirishlar tushunchasi qo'llaniladi.",
+    "D": "Takrorlanadigan kombinatsiyalar tushunchasi qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday xossa \"muhim xossa\" deb hisoblanadi, ya'ni obyektni mazkur sinfga kiritishda zarur ahamiyatga ega boʻladi?",
+    "A": "Faqat shu obyektga tegishli boʻlgan va obyektni mazkur sinfga kiritishda zarur ahamiyatga ega xossa.",
+    "B": "Obyektning oʻziga xosligi va boshqa obyektlardan ajratib turadigan, lekin uncha zarur bo'lmagan xossa.",
+    "C": "Kuzatish orqali aniqlanadigan va barcha turdosh obyektlarda uchraydigan, umumiy xarakteristika.",
+    "D": "Obyektning tashqi koʻrinishiga ta'sir qiladigan, ammo ichki mohiyatiga daxlsiz boʻlgan har qanday belgi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Abstrakt tushunchalar qanday hosil boʻladi va ularning mohiyati nimada aks etadi?",
+    "A": "Abstrakt tushunchalar insoniyat toʻplagan katta tajribani umumlashtirish natijasida hosil boʻladi.",
+    "B": "Abstrakt tushunchalar mavjud obyektlarni shaxsan kuzatish va ularni aniq nomlash orqali paydo boʻladi.",
+    "C": "Abstrakt tushunchalar intuitiv fikrlash va subyektiv his-tuygʻularni aks ettirish orqali vujudga keladi.",
+    "D": "Abstrakt tushunchalar faqatgina matematik formulalarni tahlil qilish orqali yaratiladigan gʻoyalardir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Har qanday tushuncha oʻzida nimalarni qamrab oladi, ya'ni qanday asosiy elementlarga ega boʻladi?",
+    "A": "Har qanday tushuncha nom, mazmun va hajmga ega boʻladi.",
+    "B": "Har qanday tushuncha obyekt, belgi va munosabatga ega boʻladi.",
+    "C": "Har qanday tushuncha formula, qoida va qonuniyatga ega boʻladi.",
+    "D": "Har qanday tushuncha misol, taqqoslash va tasvirlashga ega boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tushunchaning \"mazmuni\" nima orqali shakllanadi va nimani anglatadi?",
+    "A": "Obyektning barcha muhim xossalari toʻplami tushunchaning mazmunini tashkil qiladi.",
+    "B": "Tushuncha qamrab oladigan barcha obyektlarning umumiy toʻplami tushunchaning mazmunidir.",
+    "C": "Tushunchaning til orqali ifodalanish usuli va unga berilgan nom tushuncha mazmunidir.",
+    "D": "Tushuncha bilan bogʻliq boʻlgan barcha matematik amallar va ularning natijalari mazmundir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tushunchalarni ta'riflashning asosiy maqsadi va usuli nima?",
+    "A": "Ularni umumiyroq tushuncha orqali tushuntirish va ajratib turuvchi xossani koʻrsatish.",
+    "B": "Ularning tarixiy kelib chiqishini va etimologik ma'nosini chuqur oʻrganishdan iborat.",
+    "C": "Ularning subyektiv ahamiyatini va shaxsiy tajribaga asoslangan izohini berish.",
+    "D": "Ularning faqatgina amaliy qoʻllanilishini misollar orqali koʻrsatishdan iboratdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "«M — sinfdagi barcha oʻquvchilar to'plami» jumlasi qaysi ta'rif turiga kiradi va nimani aniqlaydi?",
+    "A": "Nominal ta'rif, chunki u M belgisi nimani anglatishini nomlash orqali aniqlaydi.",
+    "B": "Oshkor ta'rif, chunki u sinfdagi oʻquvchilarning umumiy xossalarini tushuntiradi.",
+    "C": "Doiraviy ta'rif, chunki u oʻzini oʻzi izohlashga harakat qiladi va yangi ma'no bermaydi.",
+    "D": "Jins va tur orqali ta'riflash, chunki u oʻquvchilarni umumiy guruhga ajratib turuvchi belgi beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ta'rifning \"ortiqcha, boshqa xossalardan keltirib chiqarish mumkin boʻlgan belgilarni keraksiz ravishda kiritmasligi\" talabi nimani talab qiladi?",
+    "A": "Ta'rifda zaruriy minimum xossalar berilishi va ortiqcha, boshqa belgilarni kiritmaslik zarur.",
+    "B": "Ta'rif har doim iloji boricha keng va toʻliq boʻlishi, barcha mumkin bo'lgan xususiyatlarni qamrab olishi.",
+    "C": "Ta'rifda faqat umumiy xossalar koʻrsatilishi, xususiy xossalar esa butunlay e'tibordan chetda qolishi.",
+    "D": "Ta'rif subyektiv fikrlarni o'z ichiga olmasligi va faqat obyektiv haqiqatlarga asoslanishi kerakligini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oʻzbek tilidagi gaplar toʻplami, ularning ma'no-tushunchalariga koʻra necha asosiy sinfga ajratiladi?",
+    "A": "Oʻzbek tilidagi gaplar toʻplami uchta asosiy sinfga, ya'ni darak, soʻroq va his-hayajon gaplarga ajratiladi.",
+    "B": "Oʻzbek tilidagi gaplar toʻplami ikkita asosiy sinfga, ya'ni darak va soʻroq gaplarga ajratilishi mumkin.",
+    "C": "Oʻzbek tilidagi gaplar toʻplami toʻrtta asosiy sinfga, ya'ni darak, soʻroq, buyruq va undov gaplarga ajratiladi.",
+    "D": "Oʻzbek tilidagi gaplar toʻplami faqat bitta asosiy sinfga, ya'ni tasdiqlovchi gaplar toʻplamiga ajratiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mantiqda \"mulohaza\" tushunchasi nimani anglatadi va uning asosiy xususiyati nimalardan iborat?",
+    "A": "Mulohaza deganda rost yoki yolgʻonligini bir qiymatli aniqlash mumkin boʻlgan darak gaplar tushuniladi.",
+    "B": "Mulohaza deganda har qanday soʻroq gap yoki his-hayajon gaplar tushuniladi, ularning ma'nosi aniqdir.",
+    "C": "Mulohaza deganda tarkibida oʻzgaruvchi ishtirok etgan darak gaplar tushuniladi, qiymati aniq emas.",
+    "D": "Mulohaza deganda rost yoki yolgʻonligini aniqlash mumkin boʻlmagan darak gaplar majmuasi tushuniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi gaplardan qaysi biri mantiqiy nuqtai nazardan mulohaza boʻla olmaydi?",
+    "A": "“Men bugun mehmonga bormoqchiman” ifodasi aniq mulohaza boʻla olmaydi.",
+    "B": "“3 soni 15 sonining boʻluvchisi” ifodasi aniq mulohaza boʻla olmaydi.",
+    "C": "“2 — tub son” ifodasi aniq mulohaza boʻla olmaydi.",
+    "D": "“London shahri Germaniyaning poytaxti” ifodasi aniq mulohaza boʻla olmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mulohazalar konyunksiyasining rostlik sharti qanday belgilanadi?",
+    "A": "Konyunksiya faqat barcha mulohazalar toʻgʻri boʻlgandagina toʻgʻri hisoblanadi (rost qiymati 1).",
+    "B": "Konyunksiya faqat bitta mulohaza toʻgʻri boʻlganda ham toʻgʻri hisoblanadi (rost qiymati 1).",
+    "C": "Konyunksiya faqat ikkala mulohaza notoʻgʻri boʻlgandagina notoʻgʻri hisoblanadi (rost qiymati 0).",
+    "D": "Konyunksiya mulohazalardan kamida bittasi yolgʻon boʻlganda doimo rost hisoblanadi (rost qiymati 1).",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan A: “Bugun quyoshli” va B: “Bugun iliq” mulohazalarining konyunksiyasini aniqlang.",
+    "A": "Ushbu mulohazalarning konyunksiyasi: “Bugun quyoshli va bugun iliq” deb ifodalanadi.",
+    "B": "Ushbu mulohazalarning konyunksiyasi: “Bugun quyoshli yoki bugun iliq” deb ifodalanadi.",
+    "C": "Ushbu mulohazalarning konyunksiyasi: “Bugun quyoshli emas” deb ifodalanadi.",
+    "D": "Ushbu mulohazalarning konyunksiyasi: “Agar bugun quyoshli boʻlsa, iliqdir” deb ifodalanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mantiqda \"implikatsiya\" tushunchasi qanday ta'riflanadi va uning belgisi nima?",
+    "A": "Implikatsiya \"Agar A boʻlsa, B boʻladi\" koʻrinishidagi mulohaza boʻlib, A ⇒ B belgisi bilan belgilanadi.",
+    "B": "Implikatsiya \"A va B\" koʻrinishidagi mulohaza boʻlib, A Λ B belgisi bilan belgilanadi.",
+    "C": "Implikatsiya \"A yoki B\" koʻrinishidagi mulohaza boʻlib, A ∨ B belgisi bilan belgilanadi.",
+    "D": "Implikatsiya \"A faqat va faqat B boʻlsa\" koʻrinishidagi mulohaza boʻlib, A ⇔ B belgisi bilan belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekvivalensiya (A ⇔ B) qachon rost (1) qiymatni oladi?",
+    "A": "Ekvivalensiya A va B mulohazalarning qiymatlari bir xil boʻlgandagina rost qiymatni oladi.",
+    "B": "Ekvivalensiya A rost va B yolgʻon boʻlgandagina rost qiymatni oladi.",
+    "C": "Ekvivalensiya A va B mulohazalarning qiymatlari har xil boʻlganda rost qiymatni oladi.",
+    "D": "Ekvivalensiya faqat B rost boʻlgandagina rost qiymatni oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Predikatning aniqlanish sohasi deganda nimani tushunasiz, matnga asoslanib to'g'ri javobni tanlang?",
+    "A": "Predikat tarkibiga kirgan oʻzgaruvchi qabul qilishi mumkin bo'lgan barcha qiymatlar to'plamidir.",
+    "B": "Predikatni har doim rost qiymatga aylantiruvchi oʻzgaruvchi qiymatlari majmuasini ifodalaydi.",
+    "C": "Predikatning mantiqiy inkorini to'g'ri aniqlash uchun ishlatiladigan universal sonlar diapazoni.",
+    "D": "Faqat bir oʻrinli predikatlar uchun mavjud bo'lgan va cheksiz elementlarni o'z ichiga oluvchi to'plam.",
+    "javob": "A"
+  },
+  {
+    "savol": "A(x) va B(x) predikatlar dizyunksiyasi (A(x) ∨ B(x)) ning to'g'ri ta'rifini ko'rsating.",
+    "A": "Ikkala A(x) va B(x) predikatlari ham yolg'on boʻlganda yolg'on, qolgan barcha hollarda rost boʻladigan predikatdir.",
+    "B": "Ikkala A(x) va B(x) predikatlari ham rost boʻlganda rost, qolgan hollarda esa yolg'on boʻladigan predikatdir.",
+    "C": "Faqat A(x) rost boʻlganda rost, B(x) ning qiymatiga mutlaqo bog'liq bo'lmagan mantiqiy ifoda.",
+    "D": "Faqat B(x) yolg'on boʻlganda rost, A(x) ning qiymati inobatga olinmaydigan mantiqiy bog'liqlikdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "A(x) ning rostlik to'plami TA va B(x) ning rostlik to'plami TB bo'lsa, A(x) ⇒ B(x) implikatsiyasining rostlik to'plami (T) qanday ifodalanadi?",
+    "A": "T = TĀ ∪ TB, ya'ni A(x) inkorining rostlik to'plami va B(x) ning rostlik to'plami birlashmasi.",
+    "B": "T = TA ∩ TB, ya'ni ikkala predikatning rostlik to'plamlarining kesishmasi hisoblanadi.",
+    "C": "T = TA ∪ TB, ya'ni ikkala predikatning rostlik to'plamlarining birlashmasi sifatida aniqlanadi.",
+    "D": "T = TA \\ TĀ, ya'ni A(x) rostlik to'plamidan uning inkorini olib tashlash natijasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "A(x) ⇒ B(x) ko'rinishidagi implikatsiyada A(x) va B(x) predikatlari qanday shartlar deb ataladi?",
+    "A": "A(x) – B(x) uchun yetarli shart, B(x) – A(x) uchun esa zaruriy shart hisoblanadi.",
+    "B": "A(x) – B(x) uchun zaruriy shart, B(x) – A(x) uchun esa yetarli shart deb nomlanadi.",
+    "C": "Ikkala A(x) va B(x) predikatlari ham bir-biri uchun faqat zaruriy shartlar bo'lib xizmat qiladi.",
+    "D": "Ikkala A(x) va B(x) predikatlari ham bir-biri uchun faqat yetarli shartlar deb belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A(x) ning rostlik to'plami TA va B(x) ning rostlik to'plami TB bo'lsa, ularning ekvivalensiyasi T=A(x) ⇔ B(x) ning rostlik to'plami qanday ifodalanadi?",
+    "A": "T = (TA ∩ TB) ∪ (TĀ ∩ TВ), ya'ni ikkala rost yoki ikkala yolg'on bo'lgan hollarning birlashmasi.",
+    "B": "T = TĀ ∪ TB, ya'ni A(x) inkorining rostlik to'plami va B(x) ning rostlik to'plami birlashmasi.",
+    "C": "T = TA ∪ TB, ya'ni ikkala predikatning rostlik to'plamlarining oddiy birlashmasi hisoblanadi.",
+    "D": "T = TA ∩ TB, ya'ni ikkala predikatning rostlik to'plamlarining kesishmasidan iborat yagona to'plam.",
+    "javob": "A"
+  },
+  {
+    "savol": "Predikatlar tarkibiga kirgan oʻzgaruvchilar soniga ko'ra ular qanday turlarga bo'linadi?",
+    "A": "Ular bir o'rinli, ikki o'rinli va undan yuqori oʻrinli predikatlarga ajratiladi.",
+    "B": "Ular faqatgina bir o'rinli yoki ikki o'rinli predikatlar shaklida namoyon bo'ladi.",
+    "C": "Ular oʻzgaruvchilarning turiga qarab raqamli va matnli predikatlarga bo'linadi.",
+    "D": "Ular rostlik qiymatiga ko'ra rost va yolg'on predikatlarga tasniflanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar \"barcha\" yoki \"ba'zilari\" kabi soʻzlar berilgan jumladan olib tashlansa, u qanday holatga keladi?",
+    "A": "Rost yoki yolg'onligi haqida fikr yuritib boʻlmaydigan ifodaga aylanadi.",
+    "B": "Har doim rost boʻlib qoladigan mantiqiy mulohazaga aylanadi.",
+    "C": "Asosiy ma'nosi butunlay oʻzgarib ketadigan tasdiqqa aylanadi.",
+    "D": "Subyekt va predikat orasidagi bogʻliqlikni yoʻqotmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiylik kvantori qanday soʻzlar orqali ifodalanadi, matn boʻyicha?",
+    "A": "\"Har bir\", \"hamma\", \"barcha\", \"istalgan\" kabi soʻzlar orqali.",
+    "B": "\"Bor\", \"mavjud\", \"topiladi\" kabi soʻzlar orqali.",
+    "C": "\"Lekin\", \"ammo\", \"yoki\" kabi bogʻlovchilar orqali.",
+    "D": "\"Agar\", \"unda\", \"faqat\" kabi shartli soʻzlar orqali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A(x): \"x son tub son\" predikati berilgan boʻlsa (x ∈ N), \"Barcha x sonlar tub son\" mulohazasining rostlik qiymati qanday?",
+    "A": "Bu mulohaza yolg'on, chunki barcha natural sonlar tub emasdir.",
+    "B": "Bu mulohaza rost, chunki har qanday x tub son boʻlishi mumkin.",
+    "C": "Bu mulohaza aniqlanmagan, chunki x ning qiymati berilmagan.",
+    "D": "Bu mulohaza har doim rost, chunki natural sonlar cheksizdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mavjudlik kvantori (∃) qatnashgan mulohazaning rostligini isbotlash uchun qanday yoʻl tutilishi kerak?",
+    "A": "Mulohazaning rostligini isbotlash uchun faqat 1 ta misol keltirish kifoya.",
+    "B": "Oʻzgaruvchining barcha qiymatlarida predikat rost ekanligini isbotlash shart.",
+    "C": "Qandaydir istisno holatlarning mavjud emasligini koʻrsatish kerak boʻladi.",
+    "D": "Mulohazaning inkorini qabul qilib, uning zidligini keltirish lozim.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvantorlar qatnashgan mulohaza inkorini yasashning ikkinchi usuli qaysi qadamlardan iborat?",
+    "A": "Kvantorni almashtirish va predikatni uning inkori bilan almashtirishdan.",
+    "B": "Faqat mulohazaning oxiriga \"emas\" soʻzini qoʻshishdan iborat.",
+    "C": "Predikatni tasdiqlash va kvantorni oʻzgarishsiz qoldirishdan.",
+    "D": "Mulohazaning barcha qismlarini butunlay boshqasiga almashtirishdan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiylik kvantori qatnashgan mulohaza ¬ (∀x ∈ X)P(x) ning inkori qanday formula orqali ifodalanadi?",
+    "A": "¬ (∀x ∈ X)P(x) = (∃x ∈ X)¬P(x) formulasi bilan ifodalanadi.",
+    "B": "¬ (∀x ∈ X)P(x) = (∀x ∈ X)¬P(x) formulasi bilan ifodalanadi.",
+    "C": "¬ (∀x ∈ X)P(x) = (∃x ∈ X)P(x) formulasi bilan ifodalanadi.",
+    "D": "¬ (∀x ∈ X)P(x) = (∀x ∈ X)P(x) formulasi bilan ifodalanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"3 ga karrali sonlarning ba'zilari 9 ga karrali\" (II. (∃x ∈ X)P(x)) mulohazasining inkori qanday ta'riflanadi?",
+    "A": "3 ga karrali sonlarning barchasi 9 ga karrali emas deb ta'riflanadi.",
+    "B": "3 ga karrali sonlarning hech biri 9 ga karrali emas deb ta'riflanadi.",
+    "C": "Barcha 9 ga karrali sonlar 3 ga karrali emas deb ta'riflanadi.",
+    "D": "3 ga karrali sonlarning ba'zilari 9 ga karrali boʻladi deb ta'riflanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematikada qanday matematik tasdiqlar teorema deb ataladi, ularning rostligi mantiqiy isbot bilan asoslanadi?",
+    "A": "Isbotlashni talab qiladigan, tushunchalarning muhim xossalarini asoslovchi tasdiqlar teorema deyiladi.",
+    "B": "Oldindan maʼlum boʻlgan faktlarni shubhasiz qabul qiluvchi, asoslovchi tasdiqlar teorema deyiladi.",
+    "C": "Tajribaga asoslangan va koʻrgazmali tasdiqlar yordamida dalillanadigan mulohazalar teorema deyiladi.",
+    "D": "Mantiqiy ziddiyatlarsiz, ammo isbotlanishi shart boʻlmagan asosiy tamoyillar teorema deyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teoremaning shart qismi nimani ifodalaydi va uning simvolik ifodasi qanday koʻrinishda boʻladi?",
+    "A": "Shart qismi obyekt bajarishi lozim boʻlgan xossani bildiradi, simvolik ifodasi esa A(x) hisoblanadi.",
+    "B": "Shart qismi obyektlar toʻplamini belgilaydi, simvolik ifodasi odatda X∈X kabi koʻrsatiladi.",
+    "C": "Shart qismi shartdan kelib chiqadigan natijani koʻrsatadi, simvolik ifodasi B(x) bilan belgilanadi.",
+    "D": "Shart qismi teoremaning asosiy xulosasini taʼminlaydi, uning simvolik ifodasi koʻp hollarda turlichadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teoremaning xulosa qismi nimani anglatadi va uning simvolik ifodasi qanday ifodalanadi?",
+    "A": "Xulosa qismi shartdan kelib chiqadigan xossani bildiradi, simvolik ifodasi esa B(x) deb olinadi.",
+    "B": "Xulosa qismi qaralayotgan obyektlar toʻplamini belgilaydi, simvolik ifodasi odatda X∈X hisoblanadi.",
+    "C": "Xulosa qismi obyektga qoʻyilgan talabni aks ettiradi, simvolik ifodasi esa A(x) bilan beriladi.",
+    "D": "Xulosa qismi teoremaning umumiy tuzilishini tushuntiradi, uning simvolik ifodasi turli shaklda boʻlishi mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "A(x)⇒B(x) implikatsiyada B(x) xulosasi A(x) sharti uchun qanday shart hisoblanadi?",
+    "A": "B(x) xulosasi A(x) uchun zaruriy shart hisoblanadi, yaʼni B(x) bajarilmasdan A(x) ham bajarilmaydi.",
+    "B": "B(x) xulosasi A(x) uchun yetarli shart hisoblanadi, yaʼni B(x) bajarilishi A(x) bajarilishini kafolatlaydi.",
+    "C": "B(x) xulosasi A(x) uchun ham zaruriy, ham yetarli shart hisoblanadi, ular oʻzaro ekvivalentdir.",
+    "D": "B(x) xulosasi A(x) uchun mustaqil shart hisoblanadi, ular orasida hech qanday bogʻliqlik yoʻqdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan (∀x∈X)(A(x)⇒B(x)) teoremasining qarama-qarshi teoremasi qanday simvolik koʻrinishda boʻladi?",
+    "A": "Qarama-qarshi teorema (∀x∈X)(¬A(x)⇒¬B(x)) koʻrinishida boʻlib, shart va xulosa inkorga almashtiriladi.",
+    "B": "Qarama-qarshi teorema (∀x∈X)(B(x)⇒A(x)) koʻrinishida boʻlib, shart va xulosa oʻrin almashadi.",
+    "C": "Qarama-qarshi teorema (∀x∈X)(¬B(x)⇒¬A(x)) koʻrinishida boʻlib, bu asliga mantiqan teng kuchlidir.",
+    "D": "Qarama-qarshi teorema (∀x∈X)(A(x)⇔B(x)) koʻrinishida boʻlib, zaruriy va yetarli shartni aks ettiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan (∀x∈X)(A(x)⇒B(x)) teoremasiga kontrapozitiv teorema qanday simvolik koʻrinishda boʻladi?",
+    "A": "Kontrapozitiv teorema (∀x∈X)(¬B(x)⇒¬A(x)) koʻrinishida boʻlib, asl teoremaga mantiqan teng kuchlidir.",
+    "B": "Kontrapozitiv teorema (∀x∈X)(¬A(x)⇒¬B(x)) koʻrinishida boʻlib, bu qarama-qarshi teoremadir.",
+    "C": "Kontrapozitiv teorema (∀x∈X)(B(x)⇒A(x)) koʻrinishida boʻlib, bu teskari teoremaga mos keladi.",
+    "D": "Kontrapozitiv teorema (∀x∈X)(A(x)⇒B(x)) koʻrinishida boʻlib, bu asl teoremaning aynan oʻzidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "«Agar natural son 5 ga karrali boʻlsa, uning oxirgi raqami 0 yoki 5 boʻladi» teoremasining teskarisini tuzing va rostligini baholang.",
+    "A": "Teskari teorema: «Agar natural sonning oxirgi raqami 0 yoki 5 boʻlsa, u 5 ga karrali boʻladi». Bu tasdiq rost.",
+    "B": "Teskari teorema: «Agar natural son 5 ga karrali boʻlmasa, uning oxirgi raqami 0 yoki 5 emas». Bu tasdiq rost.",
+    "C": "Teskari teorema: «Agar natural sonning oxirgi raqami 0 yoki 5 boʻlmasa, u 5 ga karrali boʻladi». Bu tasdiq notoʻgʻri.",
+    "D": "Teskari teorema: «Agar natural son 5 ga karrali boʻlmasa, uning oxirgi raqami 0 yoki 5 boʻladi». Bu tasdiq notoʻgʻri.",
+    "javob": "A"
+  },
+  {
+    "savol": "Natural sonlar (N) toʻplamida qaysi amallar doimo algebraik operatsiya hisoblanadi, chunki ularning natijasi ham natural son boʻladi?",
+    "A": "Qo'shish va ko'paytirish amallarining natijasi",
+    "B": "Ayirish va bo'lish amallarining natijasi",
+    "C": "Faqat qo'shish amali natijasi natural son",
+    "D": "Faqat bo'lish amali natijasi natural son",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima uchun natural sonlar (N) toʻplamida ayirish amali har doim ham algebraik operatsiya boʻla olmaydi?",
+    "A": "Chunki ayirish natijasida ba'zida manfiy butun son hosil boʻlishi mumkin.",
+    "B": "Chunki ayirish natijasida ba'zida kasr sonlar hosil boʻlishi mumkin.",
+    "C": "Chunki ayirish amali kommutativlik xossasiga boʻysunmaydi.",
+    "D": "Chunki ayirish amali assotsiativlik xossasiga boʻysunmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A toʻplamidan olingan ixtiyoriy a,b,c elementlar uchun a*(b*c)=(a*b)*c tenglik bajarilsa, * algebraik operatsiyasi qaysi xossaga ega deyiladi?",
+    "A": "Assotsiativlik xossasiga ega boʻlgan operatsiya.",
+    "B": "Kommutativlik xossasiga ega boʻlgan operatsiya.",
+    "C": "Distributivlik xossasiga ega boʻlgan operatsiya.",
+    "D": "Qisqaruvchanlik xossasiga ega boʻlgan operatsiya.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻplamlarning kesishmasi va birlashmasi amallari algebraik operatsiyaning qaysi muhim xossasiga boʻysinadi?",
+    "A": "Assotsiativlik xossasiga boʻysinadigan amallardir.",
+    "B": "Distributivlik xossasiga boʻysinadigan amallardir.",
+    "C": "Qisqaruvchanlik xossasiga boʻysinadigan amallardir.",
+    "D": "Neytrallik xossasiga boʻysinadigan amallardir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ayirish va boʻlish amallari sonlarning oʻrnini almashtirishga (kommutativlikka) nima sababdan ruxsat bermaydi?",
+    "A": "Chunki ular kommutativlik xossasiga boʻysinmaydi.",
+    "B": "Chunki ular assotsiativlik xossasiga boʻysinmaydi.",
+    "C": "Chunki ular distributivlik xossasiga boʻysinmaydi.",
+    "D": "Chunki ular qisqaruvchanlik xossasiga boʻysinmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Butun sonlar (Z) toʻplamida koʻpaytirish amali uchun qisqaruvchanlik xossasi (ax=ay ⇒ x=y) nima sababdan har doim bajarilmaydi?",
+    "A": "Chunki a=0 boʻlgan holda 0x=0y tengligidan x=y kelib chiqmaydi.",
+    "B": "Chunki natural sonlar toʻplamida ham bu xossa bajarilmaydi.",
+    "C": "Chunki koʻpaytirish amali butun sonlarda algebraik operatsiya emas.",
+    "D": "Chunki faqat manfiy sonlar uchun bu tenglik to'g'ri emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar a element A toʻplamga tegishli boʻlmasa, u qanday yozuv bilan ifodalanadi?",
+    "A": "a ∉ A koʻrinishida yozuv bilan ifodalanadi.",
+    "B": "a ⊆ A koʻrinishida yozuv bilan ifodalanadi.",
+    "C": "a ⊂ A koʻrinishida yozuv bilan ifodalanadi.",
+    "D": "a ≅ A koʻrinishida yozuv bilan ifodalanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "2-ta'rifga koʻra, toʻplamning elementlari soniga nima deyiladi?",
+    "A": "Toʻplamning quvvati deyiladi va n(A) kabi belgilanadi.",
+    "B": "Toʻplamning vazni deyiladi va m(A) kabi belgilanadi.",
+    "C": "Toʻplamning hajmi deyiladi va V(A) kabi belgilanadi.",
+    "D": "Toʻplamning kengligi deyiladi va K(A) kabi belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi misollardan qaysi biri chekli toʻplamga kiradi?",
+    "A": "{2, 4, 6, 8, 10} - bu 5 ta juft sonlardan iborat toʻplamdir.",
+    "B": "Barcha natural sonlar toʻplami cheksiz toʻplam hisoblanadi.",
+    "C": "Barcha butun sonlar toʻplami cheksiz toʻplam hisoblanadi.",
+    "D": "Barcha haqiqiy sonlar toʻplami cheksiz toʻplam hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi misollardan qaysi biri cheksiz toʻplamga kiradi?",
+    "A": "Barcha butun sonlar toʻplami cheksiz toʻplam hisoblanadi.",
+    "B": "{A, B, C, D} - bu 4 ta harflardan iborat toʻplamdir.",
+    "C": "Bir sinfdagi oʻquvchilar soni chekli toʻplam boʻladi.",
+    "D": "{qizil, yashil, koʻk} - bu 3 ta rangdan iborat toʻplamdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematika fanida 'toʻplam' tushunchasi nimani anglatadi va qanday izohlanadi?",
+    "A": "Muayyan xossaga ega boʻlgan predmetlar yigʻindisini birgalikda oʻrganishni ifodalaydi.",
+    "B": "Faqatgina aniq sonlardan tashkil topgan obyektlar majmuini bildiradi.",
+    "C": "Tasodifiy tanlangan, hech qanday umumiy xossasiz elementlar toʻplamidir.",
+    "D": "Matematik amallarni bajarish uchun maxsus yaratilgan sonlar ketma-ketligidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilarning qaysi biri chekli toʻplamga toʻgʻri misol boʻla oladi?",
+    "A": "Sinfdagi oʻquvchilar soni, masalan, 25 ta oʻquvchidan iborat toʻplam hisoblanadi.",
+    "B": "Barcha natural sonlar toʻplami, ya'ni {1, 2, 3, 4, ...} koʻrinishidagi toʻplam boʻladi.",
+    "C": "Barcha butun sonlar toʻplami, ya'ni {..., -2, -1, 0, 1, 2, ...} koʻrinishidagi toʻplamdir.",
+    "D": "Barcha haqiqiy sonlar toʻplami, butun, kasr, irratsional sonlarni oʻz ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A={27; 32; 36; 54; 232; 108; 324} toʻplamidan 4 ga boʻlinadigan sonlarni oʻz ichiga olgan qism toʻplamni aniqlang.",
+    "A": "{32, 36, 232, 108, 324}, chunki bu sonlarning har biri 4 ga qoldiqsiz boʻlinadi.",
+    "B": "{27, 54, 108}, chunki bu sonlar 4 ga boʻlinish qoidalarini toʻliq qanoatlantiradi.",
+    "C": "{32, 232, 324}, chunki bu uchta son boshqalardan farqli oʻlaroq 4 ga boʻlinish xossasiga ega.",
+    "D": "{27, 36, 54, 108}, chunki bu sonlarning yigʻindisi 4 ga boʻlinadi, ammo alohida emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir xil elementlardan tashkil topgan toʻplamlar qanday nomlanadi va ularning farqlanishiga nima sabab boʻlishi mumkin?",
+    "A": "Bir xil elementlardan tuzilgan toʻplamlar teng toʻplamlar deyiladi, faqatgina elementlarning tartibi bilan farqlanishi mumkin.",
+    "B": "Har xil elementlardan tuzilgan toʻplamlar teng toʻplamlar deyiladi, faqatgina elementlarning tartibi bilan farqlanishi mumkin emas.",
+    "C": "Boshqa-boshqa elementlardan tuzilgan toʻplamlar teng toʻplamlar deyiladi, shuningdek elementlarning tartibi bilan farqlanadi.",
+    "D": "Bir xil elementlardan tuzilgan toʻplamlar universal toʻplamlar deyiladi, faqat elementlar miqdori bilan farqlanishi mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "B toʻplamning har bir elementi A toʻplamga tegishli boʻlsa, B toʻplamni A toʻplamning nima deb atash mumkin va u qanday belgilanadi?",
+    "A": "B toʻplamni A toʻplamning toʻplam osti deb atash mumkin va BCA yoki A⊃B kabi belgilanadi.",
+    "B": "B toʻplamni A toʻplamining birlashmasi deb atash mumkin va A∪B kabi belgilanadi.",
+    "C": "B toʻplamni A toʻplamining kesishmasi deb atash mumkin va A∩B kabi belgilanadi.",
+    "D": "B toʻplamni A toʻplamining toʻldiruvchisi deb atash mumkin va A' kabi belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻplamlar kesishmasini belgilar yordamida ifodalashning toʻgʻri shakli qaysi?",
+    "A": "Toʻplamlar kesishmasi A∩B={x|x∈A va x∈B} koʻrinishda yoziladi, buni toʻgʻri deb bilamiz.",
+    "B": "Toʻplamlar kesishmasi A∩B={x|x∈A yoki x∈B} koʻrinishda yoziladi, bu esa birlashma uchun.",
+    "C": "Toʻplamlar kesishmasi A∩B={x|x∈A va x∉B} koʻrinishda yoziladi, bu ayirma uchun.",
+    "D": "Toʻplamlar kesishmasi A∩B={x|x∉A va x∈B} koʻrinishda yoziladi, bu notoʻgʻri ifodalash.",
+    "javob": "A"
+  },
+  {
+    "savol": "B toʻplamning har bir elementi A toʻplamga tegishli boʻlganda, B qanday nomlanadi?",
+    "A": "B toʻplam A toʻplamning qism toʻplami deyiladi.",
+    "B": "B toʻplam A toʻplamining super toʻplami deyiladi.",
+    "C": "B toʻplam A toʻplamining umumiy elementi boʻladi.",
+    "D": "B toʻplam A toʻplamining oʻziga xos farqi boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki toʻplam A va B ning kesishmasi qanday belgi bilan ifodalanadi?",
+    "A": "A va B toʻplamlari kesishmasi A∩B koʻrinishida belgilanadi.",
+    "B": "A va B toʻplamlari kesishmasi A∪B koʻrinishida belgilanadi.",
+    "C": "A va B toʻplamlari kesishmasi A\\B koʻrinishida belgilanadi.",
+    "D": "A va B toʻplamlari kesishmasi A∆B koʻrinishida belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A va B toʻplamlarning hech boʻlmaganda biriga tegishli elementlardan tuzilgan toʻplam qanday ataladi?",
+    "A": "Bu toʻplam A va B ning birlashmasi (yigʻindisi) deb ataladi.",
+    "B": "Bu toʻplam A va B ning kesishmasi (koʻpaytmasi) deb ataladi.",
+    "C": "Bu toʻplam A va B ning ayirmasi (farqi) deb ataladi.",
+    "D": "Bu toʻplam A va B ning simmetrik farqi deb ataladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A – 18 ning barcha natural boʻluvchilari toʻplami, B – 24 ning hamma natural boʻluvchilari toʻplami boʻlsa, A∩B toʻplam elementlarini koʻrsating.",
+    "A": "A∩B={1; 2; 3; 6} boʻlib, bu sonlar ikkala toʻplamga ham tegishli.",
+    "B": "A∩B={1; 2; 3; 4; 6; 8; 9; 12} boʻlib, ularning umumiy boʻluvchilari.",
+    "C": "A∩B={1; 2; 3; 6; 18; 24} boʻlib, ularning umumiy boʻluvchilari.",
+    "D": "A∩B={1; 2; 3; 4; 6; 9; 12; 18} boʻlib, barcha boʻluvchilarning kesishmasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "P={1;2;3;4;5;6;7;8;9} toʻplami berilgan A={1,3,5}, B={2,4,6,8}, C={7,9} sinflariga ajratilgan boʻlsa, bu toʻplamlarga nisbatan qanday ajratish usuli qoʻllanilgan?",
+    "A": "P toʻplami toq va juft sonlarga ajratilgan, oxirgi sinf esa qolgan toqlarni oʻz ichiga olgan.",
+    "B": "P toʻplami faqat toq sonlarga ajratilgan boʻlib, juft sonlar e'tiborga olinmagan.",
+    "C": "P toʻplami faqat juft sonlarga ajratilgan boʻlib, toq sonlar e'tiborga olinmagan.",
+    "D": "P toʻplami tasodifiy ravishda uchta alohida guruhga boʻlib tashlangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A={x/x=8k, k∈Z} va B={x/x=8l-4, l∈Z} boʻlsa, A∪B toʻplamini toping.",
+    "A": "A∪B = {x | x = 4m, m ∈ Z}, yaʼni 4 ga karrali butun sonlar toʻplami boʻladi.",
+    "B": "A∪B = {x | x = 8m, m ∈ Z}, yaʼni 8 ga karrali butun sonlar toʻplami boʻladi.",
+    "C": "A∪B = {x | x = 16m, m ∈ Z}, yaʼni 16 ga karrali butun sonlar toʻplamidir.",
+    "D": "A∪B = {x | x = 2m, m ∈ Z}, yaʼni juft butun sonlar toʻplami boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻplamlarni sinflarga ajratishning birinchi sharti qanday ifodalanadi?",
+    "A": "A₁, A₂, ..., Aₙ qism toʻplamlar jufti-jufti bilan oʻzaro kesishmasligi, ya'ni Aᵢ∩Aⱼ=Ø.",
+    "B": "A₁, A₂, ..., Aₙ qism toʻplamlarning barchasi bitta umumiy elementga ega boʻlishi.",
+    "C": "A₁, A₂, ..., Aₙ qism toʻplamlarning barchasining birlashmasi A toʻplamini berishi.",
+    "D": "A₁, A₂, ..., Aₙ qism toʻplamlar toʻplam elementlari soni boʻyicha teng boʻlishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchburchaklar toʻplamini sinflarga ajratishning toʻgʻri usullaridan biri qaysi variantda keltirilgan?",
+    "A": "Oʻtkir burchakli, toʻgʻri burchakli va oʻtmas burchakli uchburchaklar sinflari.",
+    "B": "Teng yonli, teng tomonli va turli tomonli uchburchaklar sinflari.",
+    "C": "Katta, oʻrta va kichik uchburchaklar sinflari oʻlchamlariga koʻra.",
+    "D": "Yashil, qizil va koʻk rangdagi uchburchaklar sinflari rangiga koʻra.",
+    "javob": "A"
+  },
+  {
+    "savol": "Natural sonlar toʻplamini sinflarga ajratishning boshqa bir usuli qaysi xossaga asoslangan?",
+    "A": "Tub sonlar va murakkab sonlar sinflariga ajratish, birlik son alohida koʻriladi.",
+    "B": "Beshga karrali sonlar va beshga karrali boʻlmagan sonlar sinflariga ajratish.",
+    "C": "Kvadrat sonlar va kvadrat boʻlmagan sonlar sinflariga ajratish imkoniyatlari.",
+    "D": "Oʻnlik kasrli sonlar va butun sonlar sinflariga ajratish, natural sonlar butun.",
+    "javob": "A"
+  },
+  {
+    "savol": "[1; 5] va [3; 7] kesmalarining kesishmasi qanday koʻrinishga ega boʻladi?",
+    "A": "[3; 5], chunki bu ikki kesmaning umumiy qismi shu oraliqni tashkil etadi.",
+    "B": "[1; 7], chunki bu ikki kesmaning birlashmasi eng katta oraliqni beradi.",
+    "C": "[1; 3], chunki bu kesmalarning boshlangʻich qismlarining kesishmasidir.",
+    "D": "[5; 7], chunki bu kesmalarning yakuniy qismlarining kesishmasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "9-ta'rifga koʻra, \"akslantirish\" deganda qanday turdagi moslik tushuniladi?",
+    "A": "Hamma yerda aniqlangan funksional moslik \"akslantirish\" deb ataladi, bu uning umumiy nomi.",
+    "B": "Bu faqat birinchi toʻplamning har bir elementi ikkinchi toʻplamning bir elementi bilan bog'langan holatidir.",
+    "C": "Akslantirish faqat syur'ektiv va in'ektiv boʻlganda yuzaga keladi, bu alohida shartdir.",
+    "D": "Moslikning grafigi X·Y dekart koʻpaytmasiga ustma-ust tushsa, uni \"akslantirish\" deb nomlash mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "11-ta'rifga koʻra, qanday holatda X va Y toʻplamlar \"teng quvvatli\" deyiladi?",
+    "A": "Agar X va Y toʻplamlar orasida oʻzaro bir qiymatli moslik oʻrnatilgan boʻlsa, bu to'plamlar \"teng quvvatli\" deyiladi.",
+    "B": "Agar X toʻplam Y toʻplamning qism toʻplami boʻlsa va aksincha, bu teng quvvatlilikni anglatadi.",
+    "C": "Agar X va Y toʻplamlar orasida binar moslik mavjud boʻlib, u ham toʻla, ham boʻsh boʻlsa.",
+    "D": "Agar X toʻplamdagi elementlar soni Y toʻplamdagi elementlar sonidan koʻproq boʻlsa, bu shartdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "f: A→B moslikda A toʻplami qanday nomlanadi?",
+    "A": "A toʻplami moslikning birinchi toʻplami va aniqlanish sohasi deb ataladi.",
+    "B": "A toʻplami moslikning ikkinchi toʻplami va qiymatlar to'plami deb ataladi.",
+    "C": "A toʻplami moslikning grafigini tashkil etuvchi elementlar yig'indisi hisoblanadi.",
+    "D": "A toʻplami moslikning teskari funksiyasi uchun qiymatlar sohasi vazifasini bajaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "xRy moslikda (x,y) juftligi qanday ma'noni anglatadi?",
+    "A": "x∈X, y∈Y va x ning y ga mosligini ifodalovchi bir juft element hisoblanadi.",
+    "B": "x va y elementlarining dekart koʻpaytmasidagi tasodifiy tartiblangan elementlardir.",
+    "C": "X va Y toʻplamlarining umumiy kesishish nuqtalarini ko'rsatuvchi koordinatalardir.",
+    "D": "Faqatgina x va y elementlari orasidagi matematik amallarning natijasini aks ettiruvchi yig'indidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan moslikda \"aniqlanish sohasi\" deganda nimani tushunasiz?",
+    "A": "X toʻplamning moslikda ishtirok etuvchi barcha elementlari toʻplami aniqlanish sohasi deyiladi.",
+    "B": "Y toʻplamning moslikda ishtirok etuvchi barcha elementlari toʻplami aniqlanish sohasi deyiladi.",
+    "C": "Moslikning ikkinchi toʻplami boʻlgan Y ning barcha elementlari yigʻindisi aniqlanish sohasidir.",
+    "D": "X va Y toʻplamlarining umumiy elementlaridan tashkil topgan qism toʻplamdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "X va Y toʻplamlari orasidagi moslik qachon \"boʻsh moslik\" deb ataladi?",
+    "A": "Agar moslik grafigi Gf boʻsh toʻplamga (Gf=Ø) teng boʻlsa, u boʻsh moslik deyiladi.",
+    "B": "Agar moslikning aniqlanish sohasi X toʻplamga teng boʻlsa, lekin qiymatlar to'plami boʻsh boʻlsa.",
+    "C": "Agar X va Y toʻplamlarida umuman elementlar mavjud boʻlmasa, bu boʻsh moslikdir.",
+    "D": "Agar moslik hech qanday funksional xususiyatlarga ega boʻlmasa, u boʻsh moslik hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qachon moslik \"funksional moslik\" deb ataladi?",
+    "A": "Agar birinchi toʻplamning har bir elementiga ikkinchi toʻplamning bittadan ortiq bo'lmagan elementi mos kelsa.",
+    "B": "Agar ikkinchi toʻplamning har bir elementiga birinchi toʻplamning bittadan ortiq bo'lmagan elementi mos kelsa.",
+    "C": "Agar moslikning aniqlanish sohasi va qiymatlar to'plami bir xil boʻlsa, u funksional moslikdir.",
+    "D": "Agar moslikning grafigi toʻliq X×Y dekart koʻpaytmasini tashkil etsa, bu funksional moslikdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "X toʻplam elementlari orasidagi R munosabatning Dekart koʻpaytmasi bilan aloqasini aniqlang.",
+    "A": "R munosabat X×X Dekart koʻpaytmasining qism to'plami bilan aniqlanadi.",
+    "B": "R munosabat har doim X×X Dekart koʻpaytmasining oʻziga teng boʻladi.",
+    "C": "R munosabat X toʻplamning elementlari yigʻindisi orqali ifodalanadi.",
+    "D": "R munosabat X toʻplamning elementlarining sonidan iboratdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "X={4;5;6} toʻplamida «katta» munosabatini ifodalovchi juftliklar toʻplamini belgilang.",
+    "A": "«Katta» munosabati uchun {(5;4), (6;4), (6;5)} juftliklar toʻplamiga ega boʻlamiz.",
+    "B": "«Katta» munosabati uchun {(4;5), (5;6)} juftliklar toʻplami toʻgʻri hisoblanadi.",
+    "C": "«Katta» munosabati uchun {(4;4), (5;5), (6;6)} juftliklar toʻplami aniqlanadi.",
+    "D": "«Katta» munosabati uchun {(4;6), (5;4), (6;5)} juftliklar toʻplami ishlatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "X={3;4;5;6;7;8;9} toʻplamida P:«x>y» munosabati uchun quyidagi juftliklardan qaysi biri toʻgʻri?",
+    "A": "{(4;3), (5;3), (5;4), (6;3), (6;4), (6;5)} juftliklar munosabatga kiradi.",
+    "B": "{(3;4), (4;5), (5;6), (7;8), (8;9)} juftliklar munosabatga kiradi.",
+    "C": "{(3;3), (4;4), (5;5), (6;6), (7;7), (8;8), (9;9)} juftliklar munosabatga kiradi.",
+    "D": "{(3;5), (4;6), (5;7), (6;8), (7;9)} juftliklar munosabatga kiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Antirefleksiv munosabat grafida qanday oʻziga xoslik mavjud boʻladi?",
+    "A": "Grafda birorta ham element uchun halqa (loop) mavjud boʻlmaydi.",
+    "B": "Grafdagi barcha strelkalar har doim ham ikki tomonlama yoʻnalishda boʻladi.",
+    "C": "Grafda ba'zi elementlar oʻz-oʻziga bogʻlangan, ammo bu umumiy xususiyat emas.",
+    "D": "Har bir element boshqa element bilan faqat bitta yoʻnalishda bogʻlangan boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar X toʻplamda berilgan R munosabat uchun xRy va yRz ekanligidan xRz ekanligi kelib chiqsa, u holda R munosabat qanday ataladi?",
+    "A": "Bunday munosabat tranzitiv munosabat deyiladi.",
+    "B": "Bunday munosabat refleksiv munosabat deb ataladi, ammo bu shartni qanoatlantirmaydi.",
+    "C": "Bunday munosabat simmetrik munosabat deb nomlanadi, lekin bu ta'rifga zid.",
+    "D": "Bunday munosabat asimmetrik munosabat deb hisoblanadi, bu esa mantiqiy emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Asimmetrik munosabatning grafigi qanday xususiyatlarga ega boʻladi?",
+    "A": "Grafda birorta ham halqa va qaytuvchi strelkalar bo'lmaydi.",
+    "B": "Grafdagi har bir element oʻzini oʻrab turuvchi halqa bilan bogʻlangan boʻladi.",
+    "C": "Grafdagi har bir yoʻnaltirilgan strelka uchun unga teskari strelka ham mavjud.",
+    "D": "Grafdagi strelkalar faqat bir tomonlama yoʻnalishda, hech qanday teskari bogʻlanishsiz.",
+    "javob": "A"
+  },
+  {
+    "savol": "R munosabati X toʻplamda qachon antisimmetrik deb ataladi?",
+    "A": "Agar xRy va yRx shartlar faqat x=y boʻlgan holda bajarilsa.",
+    "B": "Agar xRy munosabati bajarilganda yRx munosabati ham albatta bajarilsa.",
+    "C": "Agar xRy munosabati bajarilsa, yRx munosabati esa hech qachon bajarilmasa.",
+    "D": "Agar xRy va yRz munosabatlari bajarilganda xRz munosabati ham bajarilsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "40 talabadan 35 tasi matematika, 37 tasi rus tili imtihonini topshirgan. Agar 2 tasi ikkala fandan oʻtgan boʻlsa, nechta talaba qarzdor?",
+    "A": "Jami (40 - 35) + (40 - 37) - 2 = 5 + 3 - 2 = 6 nafar talaba qarzdor hisoblanadi.",
+    "B": "Jami 40 - ( (40-35) + (40-37) - 2 ) = 40 - (5+3-2) = 40 - 6 = 34 nafar talaba.",
+    "C": "Jami 40 - (35 + 37 - 2) = 40 - 70 = -30 nafar talaba boʻlishi mumkin emasdir.",
+    "D": "Jami 40 - (35 - 2) - (37 - 2) = 40 - 33 - 35 = -28 nafar talaba boʻlishi mumkin emasdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A = {a₁, a₂, ..., aₙ} va B = {b₁, b₂, ..., bₘ} boʻlsa, A×B dekart koʻpaytmasining elementlari soni qanday topiladi?",
+    "A": "n(A×B) = n(A) ⋅ n(B) formulasi bilan topiladi.",
+    "B": "n(A×B) = n(A) + n(B) formulasi bilan topiladi.",
+    "C": "n(A×B) = n(A) / n(B) formulasi bilan topiladi.",
+    "D": "n(A×B) = n(A) - n(B) formulasi bilan topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Savatda 8 ta olma va 10 ta nok boʻlsa, 1 ta mevani tanlashning nechta usuli bor?",
+    "A": "8 + 10 = 18 usul bilan 1 ta mevani tanlash mumkin.",
+    "B": "8 ⋅ 10 = 80 usul bilan 1 ta mevani tanlash mumkin.",
+    "C": "10 - 8 = 2 usul bilan 1 ta mevani tanlash mumkin.",
+    "D": "8 / 10 = 0.8 usul bilan 1 ta mevani tanlash mumkin emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar biror hodisaning sodir bo'lishi uchun bir nechta usullar mavjud bo'lsa va ularning har biri mustaqil yoki bir-biridan farqli bo'lsa, umumiy imkoniyatlar soni qanday topiladi?",
+    "A": "Umumiy imkoniyatlar soni ushbu usullar sonining yig'indisiga teng bo'ladi.",
+    "B": "Umumiy imkoniyatlar soni ushbu usullar sonining ko'paytmasiga teng bo'ladi.",
+    "C": "Umumiy imkoniyatlar soni eng ko'p usullar sonining kvadrati bilan belgilanadi.",
+    "D": "Umumiy imkoniyatlar soni eng kam usullar sonining o'rtacha qiymati bilan topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "50 talabadan 20 tasi nemis tilini, 15 tasi ingliz tilini oʻrganadi. Ikkala tilni biluvchi va hech bo'lmaganda 1 ta tilni biluvchi talabalar soni qanday topiladi?",
+    "A": "Ikkala tilni biluvchilar soni n(B∩C) va hech bo'lmaganda 1 tilni biluvchilar soni n(B∪C) bilan ifodalanadi.",
+    "B": "Hech bo'lmaganda 1 tilni biluvchilar soni n(B∩C), ikkala tilni biluvchilar soni esa n(B∪C) bilan ifodalanadi.",
+    "C": "Faqat nemis tilini biluvchilar soni n(B∩C) va faqat ingliz tilini biluvchilar n(B∪C) dir.",
+    "D": "Umumiy talabalar soni n(A) va til o'rganuvchilar n(B) yoki n(C) deb belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Libos tanlash misolida 4 xil koʻylak va 3 xil shim mavjud boʻlsa, faqat koʻylak YOKI shim tanlash imkoniyatlari qanday hisoblanadi?",
+    "A": "Jami imkoniyatlar soni 4 + 3 = 7 ta boʻladi, chunki bitta kiyim turini tanlaymiz.",
+    "B": "Jami imkoniyatlar soni 4 × 3 = 12 ta boʻladi, chunki siz ham koʻylak, ham shim tanlashingiz mumkin.",
+    "C": "Faqat koʻylak tanlash uchun 4 ta imkoniyat, faqat shim tanlash uchun 3 ta imkoniyat bor deb.",
+    "D": "Jami imkoniyatlar soni 4 + 3 + 1 = 8 ta boʻladi, tanlovga yana bitta qoʻshimcha kiyim kiritilsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kombinatorika fanining mustaqil fan sifatida yuzaga kelishi qaysi asrlarga toʻgʻri keladi?",
+    "A": "XVII-XIX asrlarda mustaqil fan sifatida yuzaga kelgan va faol rivojlangan.",
+    "B": "Qadimgi Yunoniston davrida falsafaning bir qismi sifatida dastlab shakllangan.",
+    "C": "Oʻrta asrlarda alkimyo va astrologiya bilan birga rivojlangan soha hisoblanadi.",
+    "D": "XX asrda kompyuter fanlari va informatikaning paydo boʻlishi bilan ajralib chiqqan.",
+    "javob": "A"
+  },
+  {
+    "savol": "A, B, C harflaridan 2 tasini takrorlanmaydigan tarzda joylashtirishda jami nechta mumkin boʻlgan kombinatsiya hosil qilinadi?",
+    "A": "Harflar farqli tartibda joylashtiriladi va ular jami 6 ta alohida va noyob kombinatsiyani tashkil etadi.",
+    "B": "Harflar takrorlanishiga ruxsat berilgan holda joylashtiriladi va ular jami 9 ta farqli kombinatsiyani beradi.",
+    "C": "Harflarni barchasini birdaniga joylashtirish talab etiladi va bu holatda 3 ta turli xil kombinatsiya mavjud.",
+    "D": "Harflarning joylashish tartibi muhim emas deb hisoblanadi va shu sababli faqat 3 ta kombinatsiya olinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Takrorlanadigan oʻrin almashtirish (Takrorli Permutatsiya) tushunchasi asosan nimani hisoblashga qaratilgan?",
+    "A": "Baʼzi elementlar bir xil boʻlgan vaziyatlarda umumiy oʻrin almashtirishlar sonini hisoblashni anglatadi.",
+    "B": "Har bir element faqat bir marta ishlatiladigan va tartibi muhim boʻlmagan guruhlar sonini aniqlash.",
+    "C": "Elementlarni takrorlashga ruxsat berilmaydigan holatlarda, ularning barcha mumkin boʻlgan tartiblarini topish.",
+    "D": "Turli xil elementlar orasidan maʼlum bir qismini tanlash va ularning joylashish tartibini eʼtiborsiz qoldirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "n ta elementdan k ta elementni takrorlanmaydigan oʻrinlashtirish (kombinatsiya) uchun qaysi formula ishlatiladi?",
+    "A": "C(n, k) = n! / (k!(n-k)!) formulasi, chunki tartibsiz tanlashni ifodalaydi.",
+    "B": "P(n, k) = n! / (n-k)! formulasi, chunki bu tartibli oʻrinlashtirishlar uchun ishlatiladi.",
+    "C": "nᵏ formulasi, chunki bu takrorlanishga ruxsat berilgan oʻrinlashtirishni bildiradi.",
+    "D": "n! formulasi, chunki bu barcha elementlarning oʻrin almashtirishlari uchun qoʻllanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir sinfda 10 ta talaba bor. Ulardan 4 tasini tanlash (tartib ahamiyatga ega emas) usullari sonini hisoblang.",
+    "A": "210 ta, chunki C(10, 4) = 10! / (4!(10-4)!) = 10×9×8×7 / (4×3×2×1) = 210 ga tengdir.",
+    "B": "5040 ta, chunki P(10, 4) = 10! / (10-4)! = 10×9×8×7 = 5040 ga teng boʻladi shu holda.",
+    "C": "10000 ta, chunki har bir tanlov mustaqil boʻlib, 10⁴ = 10000 ga teng boʻladi.",
+    "D": "24 ta, chunki 4 ta talabani joylashtirish usullari 4! = 24 ga teng boʻladi bu yerda.",
+    "javob": "A"
+  },
+  {
+    "savol": "n turdagi elementlardan k tasini tanlash (takrorlashga ruxsat berilgan) kombinatsiyalar soni uchun qaysi formula ishlatiladi?",
+    "A": "C(n+k-1, k) formulasi, chunki bu takrorlanadigan kombinatsiyalarni hisoblaydi.",
+    "B": "n! / (k!(n-k)!) formulasi, chunki bu takrorlanmaydigan kombinatsiyalar uchundir.",
+    "C": "P(n, k) = n! / (n-k)! formulasi, chunki bu tartibli oʻrinlashtirishlar uchun ishlatiladi.",
+    "D": "nᵏ formulasi, chunki bu takrorlanadigan oʻrinlashtirishlar sonini beradi aniqroq.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kombinatorikada tanlash yoki joylashtirishda 'takrorlanadigan' va 'takrorlanmaydigan' nima sababdan farqlanadi?",
+    "A": "Bir elementni bir necha marta ishlatish mumkinligi yoki mumkin emasligiga qarab farqlanadi.",
+    "B": "Tanlangan elementlarning jami soni oʻzgarganligi yoki oʻzgarmaganligiga bogʻliqdir.",
+    "C": "Tartibning muhimligi yoki muhim emasligi bu ikki tushunchani belgilab beradi aslida.",
+    "D": "Formulaning murakkabligi yoki oddiyligi bilan aniqlanadi, boshqa farq yoʻqdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Takrorlanmaydigan kombinatsiyalar sonini topish uchun qaysi asosiy formula qo'llaniladi?",
+    "A": "Cᵏₘ = m! / ((m-k)!k!) formulasi ushbu hisob-kitoblar uchun asos bo'ladi.",
+    "B": "Pᵏₘ = m! / (m-k)! formulasi o'rinlashtirishlar uchun ishlatiladi.",
+    "C": "Aᵏₘ = mᵏ formulasi elementlarning takrorlanishi mumkin bo'lgan holatlar uchun.",
+    "D": "(m-k)! / m!k! formulasi odatda noto'g'ri hisoblashlarga olib keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "9 ta elementdan 5 ta elementni tanlash natijasi qanday bo'ladi?",
+    "A": "126 xil usul, bu C⁵₉ = 9! / ((9-5)!5!) formulasi yordamida hisoblanadi.",
+    "B": "210 xil usul, bu C⁴₁₀ = 10! / ((10-4)!4!) formulasi yordamida hisoblanadi.",
+    "C": "56 xil usul, bu C³₈ = 8! / ((8-3)!3!) formulasi yordamida hisoblanadi.",
+    "D": "35 xil usul, bu C⁴₇ = 7! / ((7-4)!4!) formulasi yordamida hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "10 ta elementdan 4 ta elementni tanlash natijasi qanday bo'ladi?",
+    "A": "210 xil usul, bu C⁴₁₀ = 10! / ((10-4)!4!) formulasi yordamida hisoblanadi.",
+    "B": "126 xil usul, bu C⁵₉ = 9! / ((9-5)!5!) formulasi yordamida hisoblanadi.",
+    "C": "56 xil usul, bu C³₈ = 8! / ((8-3)!3!) formulasi yordamida hisoblanadi.",
+    "D": "35 xil usul, bu C⁴₇ = 7! / ((7-4)!4!) formulasi yordamida hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kombinatsiya formulasida \"k\" harfi nimani ifodalaydi?",
+    "A": "Tanlanadigan elementlar sonini, yaʼni guruhdagi aniq miqdorni.",
+    "B": "Umumiy elementlar sonini, yaʼni tanlash mumkin boʻlgan jami sonni.",
+    "C": "Faktorial belgisini, yaʼni ketma-ket koʻpaytma amalni bildiradi.",
+    "D": "Qolgan elementlar sonini, yaʼni tanlashdan keyingi qoldiqlarni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar ⁿCₖ formulasida n = 5 va k = 2 boʻlsa, natija qanday boʻladi?",
+    "A": "Natija 10 ga teng boʻladi, yaʼni ⁵C₂ = 5! / (3!2!) = 10.",
+    "B": "Natija 20 ga teng boʻladi, yaʼni ⁵C₂ = 5! / (3!) = 20.",
+    "C": "Natija 60 ga teng boʻladi, yaʼni ⁵C₂ = 5! / (2!) = 60.",
+    "D": "Natija 1 ga teng boʻladi, yaʼni ⁵C₂ = 5! / (5!0!) = 1.",
+    "javob": "A"
+  },
+  {
+    "savol": "{a; b; c} toʻplamini tartiblaganda (a; b; c) dan tashqari yana qaysi kortejlar hosil boʻladi?",
+    "A": "(a; c; b), (b; a; c), (b; c; a), (c; a; b), (c; b; a) kabi kortejlar.",
+    "B": "(a; a; b), (b; b; c), (c; c; a) kabi takrorlanuvchi kortejlar hosil boʻladi.",
+    "C": "Faqat (a; b; c) ning oʻzi, boshqa tartiblashlar mavjud emas deb hisoblanadi.",
+    "D": "(a; b), (b; c), (c; a) kabi ikki elementli kortejlar hosil boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar 5 ta elementli to'plamdan 3 ta elementni tanlash kerak bo'lsa, nechta xil usul mavjud?",
+    "A": "10 xil usul mavjud bo'lib, C³₅ = 5! / ((5−3)!3!) hisoblanadi.",
+    "B": "20 xil usul mavjud bo'lib, C³₅ = 5! / ((5−2)!2!) hisoblanadi.",
+    "C": "15 xil usul mavjud bo'lib, C³₅ = 5! / ((5−4)!4!) hisoblanadi.",
+    "D": "6 xil usul mavjud bo'lib, C³₅ = 5! / ((5−1)!1!) hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matn bo'yicha, tushuncha ta'rifida aniq ma'lumot berilishi uchun u qanday shaklda bo'lishi kerak?",
+    "A": "Ta'rifda qisqa va ixcham shaklda ta'riflanayotgan tushuncha haqida aniq ma'lumot berilishi kerak.",
+    "B": "Ta'rif juda keng va murakkab jumlalar orqali yozilishi, ilmiy tilning barcha imkoniyatlaridan foydalanishi.",
+    "C": "Ta'rif har doim ilmiy adabiyotlardan to'g'ridan-to'g'ri ko'chirilgan bo'lishi va o'zgartirilmasligi.",
+    "D": "Ta'rif subyektiv fikrlarni o'z ichiga olmasligi va faqat statistik ma'lumotlarga asoslanishi kerak.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qachon biror obyekt haqida \"tushuncha bor\" deyiladi?",
+    "A": "Agar biror obyektning barcha muhim xossalari to'plangan bo'lsa, bu obyekt haqida tushuncha bor deyiladi.",
+    "B": "Agar obyektning nomi va uni ifodalovchi belgilari aniq ma'lum bo'lsa, bu obyekt haqida tushuncha bor.",
+    "C": "Agar obyektning faqatgina tashqi ko'rinishi va o'lchamlari aniqlangan bo'lsa, bu obyekt haqida tushuncha mavjuddir.",
+    "D": "Agar obyekt bir nechta umumiy tushunchalar guruhiga kiritilgan bo'lsa, u haqida tushuncha mavjuddir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik mantiqqa ko'ra, obyektning mavjudligiga ta'sir qilmaydigan xossalar qanday nomlanadi?",
+    "A": "Obyektning mavjudligiga ta'sir qilmaydigan xossalar muhim bo'lmagan xossalar deb sanaladi.",
+    "B": "Ushbu obyektlarning ahamiyatsiz jihatlarini aks ettiruvchi ikkinchi darajali xususiyatlar deb nomlanadi.",
+    "C": "Ular obyektning asosiy mohiyatini belgilamaydigan, ammo uni to'ldiruvchi qo'shimcha xossalardir.",
+    "D": "Bu xossalar obyektlar orasidagi farqlarni ta'minlovchi, ammo ularning shakli o'zgaruvchan belgilaridir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qachonki biror obyekt haqida tushuncha mavjud deb hisoblanadi?",
+    "A": "Agar biror obyektning barcha muhim xossalari to'plangan bo'lsa, bu obyekt haqida tushuncha bor deyiladi.",
+    "B": "Qachonki obyektning barcha tasviriy xususiyatlari aniq ifodalangan bo'lsa, u haqida tushuncha mavjuddir.",
+    "C": "Qachonki obyektni o'xshash obyektlar sinfiga ajratish mumkin bo'lsa, bu holatda tushuncha paydo bo'ladi.",
+    "D": "Qachonki obyektning muhim bo'lmagan xossalarini to'plash natijasida unga umumiy nom berilgan bo'lsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Biror jismni geometrik shakl sifatida qarayotganimizda, bizni uning qaysi jihatlari qiziqtiradi?",
+    "A": "Bizni uning shakli va o'lchamlari qiziqtiradi, nimadan yasalgani, rangi, og'irligi ahamiyat kasb etmaydi.",
+    "B": "Bizni uning material tarkibi va fizik xossalari qiziqtiradi, uning shakli va rangi muhim emasdir.",
+    "C": "Bizni uning estetik qiymati va real dunyodagi qo'llanilishi qiziqtiradi, lekin o'lchamlari emas.",
+    "D": "Bizni uning atrof-muhit bilan o'zaro ta'siri qiziqtiradi, lekin uning aniq geometrik parametrlaridir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tushunchaning mazmuni deb nimaga aytiladi?",
+    "A": "Obyektning barcha muhim xossalari to'plami tushunchaning mazmunini tashkil qiladi.",
+    "B": "Obyektning faqatgina tasniflanadigan va uning mohiyatini aks ettiradigan xossalarining yig'indisidir.",
+    "C": "Obyektning umumiy g'oyasini ifodalovchi barcha nomlar va belgilarining birikmasidir.",
+    "D": "Obyektga xos bo'lgan, ammo uning mavjudligiga ta'sir qilmaydigan xususiyatlar to'plamidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday xossa 'xarakteristik xossa' deb ataladi?",
+    "A": "Bu xossa ob'yektlarning ma'lum sinfiga xos bo'lib, boshqa ob'yektlarga xos emas.",
+    "B": "Bu xossa barcha obyektlarning umumiy xususiyati bo'lib, ularning bir-biriga o'xshashligini bildiradi.",
+    "C": "Bu xossa obyektning mavjudligiga ta'sir qilmaydigan, shuningdek, uni farqlovchi ikkilamchi belgisidir.",
+    "D": "Bu xossa har qanday ob'yektning yashash muddatini belgilovchi va uning kelajagini aniqlovchi xossadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mantiqiy diz'yunksiya (A∨B) qachon to'g'ri (rost) deb hisoblanadi?",
+    "A": "Kamida bitta mulohaza to'g'ri (rost) bo'lganda ham to'g'ri hisoblanadi.",
+    "B": "Faqatgina tarkibidagi barcha mulohazalar to'g'ri (rost) bo'lganda to'g'ri.",
+    "C": "Faqat ikkala mulohaza ham noto'g'ri (yolg'on) bo'lganda to'g'ri bo'ladi.",
+    "D": "Har doim noto'g'ri (yolg'on) hisoblanadi, chunki bu mantiqiy paradoksdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Implikatsiya (A⇒B) tushunchasi qanday mulohazani ifodalaydi?",
+    "A": "\"Agar A bo'lsa, B bo'ladi\" shaklidagi shartli mulohazani ifodalaydi.",
+    "B": "\"A va B\" deb o'qiladigan, mulohazalarni birlashtiruvchi mulohazani ifodalaydi.",
+    "C": "\"A yoki B\" deb o'qiladigan, mulohazalarni tanlashni ifodalaydi.",
+    "D": "\"A faqat va faqat B bo'lsa\" deb o'qiladigan, tenglikni ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi jumlalardan qaysi biri mantiqiy mulohaza bo'la olmaydi?",
+    "A": "Siz qaysi oliygohda o'qiysiz, chunki u savol shaklidagi jumladir.",
+    "B": "Bugun yomg'ir yog'moqda, bu ob-havo haqidagi tasdiqdir.",
+    "C": "Quyosh Yer atrofida aylanadi, bu astronomik jihatdan yolg'on mulohazadir.",
+    "D": "20 soni 5 ga bo'linadi, bu matematik jihatdan rost mulohazadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "A: \"Bugun quyoshli.\" B: \"Bugun iliq.\" Bu mulohazalarning kon'yunksiyasi qanday ifodalanadi?",
+    "A": "Bugun quyoshli va bugun iliq.",
+    "B": "Bugun quyoshli yoki bugun iliq.",
+    "C": "Agar bugun quyoshli bo'lsa, bugun iliq.",
+    "D": "Bugun quyoshli emas va bugun iliq emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mantiqiy ekvivalensiyani (Agar va faqat agar...) ifodalash uchun ishlatiladigan ⇔ belgi nimani anglatadi?",
+    "A": "Ikkita mulohazaning o'zaro teng qiymatga ega ekanligini ko'rsatadi.",
+    "B": "Bir mulohazaning ikkinchisidan kelib chiqishini ifodalaydi.",
+    "C": "Ikkita mulohazaning birgalikda to'g'ri ekanligini bildiradi.",
+    "D": "Ikkita mulohazadan kamida bittasi to'g'ri ekanligini anglatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "De Morgan qonunlariga ko'ra, ¬(p ∧ q) mulohazasi quyidagilardan qaysi biriga mantiqan tengdir?",
+    "A": "¬p ∨ ¬q (p ning inkori yoki q ning inkori) ifodasiga aynan tengdir.",
+    "B": "¬p ∧ ¬q (p ning inkori va q ning inkori) qonundan farqli ifodadir.",
+    "C": "p ∨ q (p yoki q) bu De Morgan qonunini buzadi, u notog'ri.",
+    "D": "p ∧ ¬q (p va q ning inkori) qonuniyatlarga mos kelmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "X={1; 2; 3; 4; 5; 6; 7; 8; 9; 10} da A(x): «x 4 ga boʻlinadi» va B(x): «x juft son» predikatlari berilgan. T(A⇒B) ni toping.",
+    "A": "T(A⇒B)=X={1; 2; 3; 4; 5; 6; 7; 8; 9; 10} boʻlib, barcha elementlarda rostdir.",
+    "B": "T(A⇒B)={4; 8} boʻladi, chunki bu sonlar 4 ga boʻlinadi va juftdir.",
+    "C": "T(A⇒B)={1; 3; 5; 7; 9} boʻlib, bu faqat toq sonlar toʻplamidir.",
+    "D": "T(A⇒B)={2; 4; 6; 8; 10} boʻladi, bu faqat juft sonlar toʻplamiga tengdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Predikat taʼrifiga koʻra, oʻzgaruvchi qatnashgan darak gap qaysi shartni qanoatlantirganda rost yoki yolgʻon mulohazaga aylanadi?",
+    "A": "Oʻzgaruvchi oʻrniga maʼlum bir aniq qiymat qo'yilgandagina mulohazaga aylanadi.",
+    "B": "Har doim oʻzgaruvchisiz, doimiy ravishda rost mulohaza boʻlib hisoblanishi zarur.",
+    "C": "Faqat bir oʻzgaruvchi bilan ifodalanganda, yaʼni uning qiymati aniq boʻlganda.",
+    "D": "Barcha mumkin boʻlgan oʻzgaruvchi qiymatlari uchun doim yolgʻon boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A(x) predikatining inkori ¬A(x) qanday aniqlanadi?",
+    "A": "Agar A(x) rost boʻlganda ¬A(x) yolgʻon, A(x) yolgʻon boʻlganda ¬A(x) rost boʻladi.",
+    "B": "Agar A(x) rost boʻlsa, ¬A(x) ham doim rost, aksincha yolgʻon boʻlsa yolgʻon boʻladi.",
+    "C": "¬A(x) faqat A(x) predikati ikki oʻrinli boʻlganda aniqlanadigan murakkab holat.",
+    "D": "¬A(x) predikatining rostlik toʻplami T(A) ning X ga nisbatan toʻldiruvchisiga teng emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "X={x∈N | x≤15} toʻplamda A(x): «x<10» va B(x): «x juft son» predikatlari berilgan. T(A∧B) ni toping.",
+    "A": "T(A∧B) = {2; 4; 6; 8}.",
+    "B": "T(A∧B) = {1; 2; 3; 4; 5; 6; 7; 8; 9}.",
+    "C": "T(A∧B) = {2; 4; 6; 8; 10; 12; 14}.",
+    "D": "T(A∧B) = {1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 12; 14}.",
+    "javob": "A"
+  },
+  {
+    "savol": "A(x) va B(x) predikatlarining dizyunksiyasi A(x)∨B(x) qanday aniqlanadi?",
+    "A": "A(x) va B(x) ning har ikkalasi yolgʻon boʻlgandagina yolgʻon, qolgan hollarda rost boʻladi.",
+    "B": "A(x) va B(x) ning har ikkalasi rost boʻlgandagina rost, qolgan hollarda yolgʻondir.",
+    "C": "Faqat A(x) rost boʻlganda rost, aks holda esa B(x) ning qiymatiga bogʻliqdir.",
+    "D": "Bu har doim rost boʻladigan predikatdir, chunki u ikki mulohazani birlashtiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A(x) predikatining rostlik toʻplami T(A) boʻlsa, ¬A(x) ning rostlik toʻplami T(¬A) qanday ifodalanadi?",
+    "A": "T(¬A) = X \\ T(A), yaʼni T(A) ning X ga nisbatan toʻldiruvchisidan iborat boʻladi.",
+    "B": "T(¬A) = T(A), chunki predikatning inkori uning asl rostlik qiymatini oʻzgartirmaydi.",
+    "C": "T(¬A) = X ∪ T(A), chunki universal toʻplam va rostlik toʻplami birlashtiriladi.",
+    "D": "T(¬A) = X ∩ T(A), chunki kesishma faqat umumiy elementlarni oʻz ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A(x) ning rostlik toʻplami T(A) va B(x) ning rostlik toʻplami T(B) boʻlsa, A(x) ∨ B(x) ning rostlik toʻplami T(A ∨ B) qanday ifodalanadi?",
+    "A": "T(A ∨ B) = T(A) ∪ T(B), yaʼni ikkita rostlik toʻplamining birlashmasidan iboratdir.",
+    "B": "T(A ∨ B) = T(A) ∩ T(B), yaʼni ikkita rostlik toʻplamining kesishmasidan iboratdir.",
+    "C": "T(A ∨ B) = X \\ (T(A) ∪ T(B)), yaʼni birlashmaning universal toʻplamga nisbatan toʻldiruvchisi.",
+    "D": "T(A ∨ B) = X \\ T(A), yaʼni T(A) ning universal toʻplamga nisbatan toʻldiruvchisidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiylik kvantori matematik mantiqda qaysi belgi bilan ifodalanadi va unga mos so'zlar qaysilar?",
+    "A": "U \"∀\" belgisi bilan belgilanadi va \"har bir\", \"hamma\", \"barcha\" soʻzlari bilan ifodalanadi.",
+    "B": "U \"∃\" belgisi bilan belgilanadi va \"kamida bir\", \"bir nechta\", \"gohida\" soʻzlari bilan ifodalanadi.",
+    "C": "U \"∈\" belgisi bilan belgilanadi va \"tegishli\", \"a'zo\", \"qismi\" soʻzlari bilan ifodalanadi.",
+    "D": "U \"⇒\" belgisi bilan belgilanadi va \"agar...bo'lsa\", \"shartli\", \"natijada\" soʻzlari bilan ifodalanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvantorlar qatnashgan mulohaza inkorini yasashning ikkinchi usuli qanday qadamlardan iborat?",
+    "A": "Kvantor turini almashtirish va predikatni uning inkori bilan almashtirish talab qilinadi.",
+    "B": "Faqatgina predikatni o'z holida qoldirib, kvantorning o'zini butunlay o'zgartirishdan iborat.",
+    "C": "Jumlada hech qanday o'zgarish qilmasdan, faqatgina uning ohangini o'zgartirishni bildiradi.",
+    "D": "Kvantorning turini o'zgartirmasdan, faqat predikatning rostlik qiymatini o'zgartirish zarur.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mantiqda «barcha» va «ba'zi» kabi soʻzlar nima deb ataladi?",
+    "A": "Kvantorlar deb ataluvchi maxsus mantiqiy operatorlardir.",
+    "B": "Predikatlar deb nomlanuvchi tasdiqlovchi iboralardir.",
+    "C": "Mulohazalar deb ataluvchi rost yoki yolg'on fikrlardir.",
+    "D": "Operatorlar deb nomlanuvchi matematik amallar belgilaridir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvantorlar, ularning asosiy turlari boʻyicha qanday ikki guruhga ajratiladi?",
+    "A": "Umumiylik kvantori va mavjudlik kvantori turlariga bo'linadi.",
+    "B": "To'g'ri kvantorlar va yolg'on kvantorlar deb ajratiladi.",
+    "C": "Subyektiv kvantorlar va obyektiv kvantorlar deb farqlanadi.",
+    "D": "Ijobiy kvantorlar va salbiy kvantorlar deb turkumlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mavjudlik kvantori ishtirokidagi mulohazaning inkorini ifodalovchi formula qanday?",
+    "A": "¬ (∃x ∈ X)P(x) = (∀x ∈ X)¬P(x) formula bilan ifodalanadi.",
+    "B": "¬ (∃x ∈ X)P(x) = (∃x ∈ X)¬P(x) formula bilan ifodalanadi.",
+    "C": "¬ (∀x ∈ X)P(x) = (∃x ∈ X)¬P(x) formula bilan ifodalanadi.",
+    "D": "¬ (∀x ∈ X)P(x) = (∀x ∈ X)P(x) formula bilan ifodalanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvantorlar yordamida hosil qilingan mulohazalarning to'g'ri yoki noto'g'ri ekanligini belgilash uchun predikatlardan nimani olib tashlash mumkin emas?",
+    "A": "«Barcha» va «ba'zilari» so'zlarini olib tashlash jumlalarning rostlik yoki yolg'onligini aniqlash imkonini bermaydi.",
+    "B": "Sonli qiymatlarni va ularning tartibini olib tashlash mulohazaning mantiqiy tuzilishini o'zgartiradi.",
+    "C": "Predikatning sifatlovchi qismini yoki uning asosiy fe'lini olib tashlash jumlani ma'nosiz qiladi.",
+    "D": "Jumladagi barcha unli harflarni olib tashlash, lekin undosh harflarni saqlab qolish imkonsizdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Modus Ponens mantiqiy qoidasi qaysi argument shaklini ifodalaydi?",
+    "A": "A⇒B, A; demak, B.",
+    "B": "A⇒B, ¬B; demak, ¬A.",
+    "C": "A⇒B, B; demak, A.",
+    "D": "A⇒B, ¬A; demak, ¬B.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi mulohazaning to'g'riligini baholang: \"Agar son 4 ga karrali boʻlsa, u juft. 18 juft. Demak, 18 soni 4 ga karrali.\"",
+    "A": "Mulohaza noto'g'ri, chunki u xulosani tasdiqlash xatosiga asoslangan.",
+    "B": "Mulohaza to'g'ri, chunki keltirilgan asoslardan mantiqiy xulosa kelib chiqadi.",
+    "C": "Mulohaza to'g'ri, bu Modus Tollens qoidasining asosli qo'llanilishi.",
+    "D": "Mulohaza noto'g'ri, chunki \"Agar son 4 ga karrali bo'lsa, u juft\" sharti yolg'on.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teorema tuzilishida ajratiladigan uchta asosiy qismni toʻgʻri koʻrsating.",
+    "A": "Tushuntirish qismi (X∈X), Shart (A(x)), va Xulosa (B(x)).",
+    "B": "Ta'rif, Aksioma, va Isbot bosqichlari.",
+    "C": "Kirish, Asosiy fikr, va Yakuniy xulosa.",
+    "D": "Gipoteza, Tasdiq, va Inkor.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan (∀x∈X)(A(x)⇒B(x)) teoremasiga nisbatan Qarama-qarshi teorema qanday shaklda boʻladi?",
+    "A": "Shart ham, xulosa ham inkoriga almashtiriladi: (∀x∈X)(¬A(x)⇒¬B(x)).",
+    "B": "Shart va xulosaning oʻrni almashtiriladi: (∀x∈X)(B(x)⇒A(x)).",
+    "C": "Faqat shart inkor qilinadi, xulosa oʻzgarishsiz qoladi: (∀x∈X)(¬A(x)⇒B(x)).",
+    "D": "Faqat xulosa inkor qilinadi, shart oʻzgarishsiz qoladi: (∀x∈X)(A(x)⇒¬B(x)).",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik isbotning asosiy mohiyati nima?",
+    "A": "Teoremaning sharti bajarilgan har bir holatda uning xulosasi ham bajarilishini mantiqiy qoidalar asosida koʻrsatish.",
+    "B": "Tajriba yoki koʻrgazmali tasdiqlash orqali matematik gʻoyalarning haqiqatligini isbotlash va namoyish etish.",
+    "C": "Avvaldan maʼlum boʻlgan ta'riflar va aksiomalarni shartsiz qabul qilish asosida mulohazalar tuzish.",
+    "D": "Faqatgina mavjud teoremalarni qayta shakllantirish va ulardan yangi gʻoyalarni hosil qilish usuli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻgʻri muhokamaning klassik koʻrinishlaridan biri boʻlgan modus ponens qoidasi qanday ifodalanadi?",
+    "A": "A⇒B, A; demak, B – bu shart tasdiqlanganda xulosa ham tasdiqlanishini anglatadi.",
+    "B": "A⇒B, ¬B; demak, ¬A – bu xulosa inkor qilinganda shart ham inkor qilinishini bildiradi.",
+    "C": "A⇒B, B; demak, A – bu xulosa tasdiqlanganda shart ham tasdiqlanishi kabi notoʻgʻri xulosa.",
+    "D": "A⇒B, ¬A; demak, ¬B – bu shart inkor qilinganda xulosa ham inkor qilinishi kabi xatodir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematikada sonlar va boshqa ob'yektlar ustida bajariladigan amallarga umumiy nom nima?",
+    "A": "Sonlar va matematik ob'yektlar ustida bajariladigan amallar algebraik operatsiya deb yuritiladi.",
+    "B": "Bu amallar faqat arifmetik hisob-kitoblar doirasida cheklanib, ularni algebraik amallar deyishadi.",
+    "C": "Amallar faqat sonlarga qo'llaniladi va ular \"raqamli operatsiyalar\" sifatida tanilgan bo'ladi.",
+    "D": "Ushbu amallar faqat geometrik shakllarga tegishli bo'lib, ular \"geometrik transformatsiyalar\" deb nomlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Natural sonlar toʻplamida ayirish amali nima uchun algebraik operatsiya bo'la olmaydi?",
+    "A": "Ixtiyoriy ikkita natural sonning ayirmasi hamma vaqt natural sonlar toʻplamida topilmaydi.",
+    "B": "Ayirish amali natural sonlar toʻplamida kommutativlik xossasiga bo'ysunmaydi va natija o'zgaradi.",
+    "C": "Ayirish amali faqat musbat sonlar bilan cheklangan bo'lib, natural sonlar toʻplamiga mos kelmaydi.",
+    "D": "Chunki ayirish amali har doim musbat natural son natijasini bermasdan, ba'zida manfiy son hosil qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Butun sonlar toʻplami Z da qaysi amal algebraik operatsiya bo'la olmaydi va nima sababdan?",
+    "A": "Bo'lish amali ba'zi hollarda kasr son chiqargani uchun algebraik operatsiya bo'la olmaydi.",
+    "B": "Qo'shish amali butun sonlar toʻplamida neytral elementga ega emasligi tufayli bo'lmaydi.",
+    "C": "Ayirish amali butun sonlar toʻplamida assotsiativlik xossasiga ega emasligi uchun bo'lmaydi.",
+    "D": "Ko'paytirish amali butun sonlar toʻplamida kommutativlikni buzgani uchun bo'lmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Natural sonlar to'plamida qaysi amallar kommutativlik xossasiga boʻysinmaydi?",
+    "A": "Ayirish va bo'lish amallari oʻrin almashtirish xossasiga boʻysinmaydi.",
+    "B": "Qo'shish va ko'paytirish amallari oʻrin almashtirish xossasiga boʻysinmaydi.",
+    "C": "Faqat bo'lish amali oʻrin almashtirish xossasini qanoatlantirmaydi.",
+    "D": "Barcha to'plamlarda faqat qo'shish kommutativ, qolganlari esa yoʻqdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Butun sonlar toʻplami Z da a=0 boʻlgan holda 0+x=0+y tengligi nimaga olib keladi?",
+    "A": "Bu tenglikdan x=y munosabati kelib chiqadi, qisqaruvchanlik saqlanadi.",
+    "B": "Bu tenglik x≠y natijasini beradi, chunki nol bilan qoʻshish oʻziga xos.",
+    "C": "Bu tenglik qisqaruvchanlik xossasini buzadi va natija aniqlanmaydi.",
+    "D": "Bu tenglik faqat musbat sonlar uchun x=y natijasini kafolatlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Algebraik operatsiyalarning asosiy xossalari qaysilar?",
+    "A": "Kommutativlik, assotsiativlik, distributivlik, qisqaruvchanlik kabi xossalari mavjud.",
+    "B": "Faqatgina neytral elementning mavjudligi va teskarilanuvchanlik xossalari.",
+    "C": "Asosan qisqaruvchanlik va yutuvchi elementning mavjudligi bilan cheklanadi.",
+    "D": "Faqatgina bir-biriga bogʻliq boʻlmagan elementlarning mavjudligi xossalari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan X toʻplamda aniqlangan algebraik operatsiyada (x,y)→z akslantirishdagi \"z\" nimani anglatadi?",
+    "A": "\"z\" operatsiyaning natijasini, ya'ni (x,y) juftligiga mos qoʻyilgan uchinchi elementni bildiradi.",
+    "B": "\"z\" operatsiyaning birinchi komponenti boʻlib, u jarayonning boshlanish nuqtasini koʻrsatadi.",
+    "C": "\"z\" toʻplamning barcha elementlari orasida eng kichik qiymatga ega boʻlgan elementni ifodalaydi.",
+    "D": "\"z\" operatsiya uchun kiritilgan maxsus neytral element boʻlib, u natijaga taʼsir qilmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Graflar nazariyasining paydo bo'lishiga qaysi matematikning Kyonigsberg ko'priklari masalasini yechishi asos bo'lgan?",
+    "A": "L. Eylerning Kyonigsberg ko'priklari muammosini yechimi nazariy asos bo'lgan.",
+    "B": "G. Kirxgofning elektr zanjirlari bo'yicha olib borgan chuqur tadqiqotlari ta'sir etgan.",
+    "C": "A. Kelli tomonidan integral sxemalarni loyihalashtirish ishlari natijasidir.",
+    "D": "D. Kyoningning \"Graf\" iborasini kiritishiga bevosita bog'liqdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Eyler sikli\"ning asosiy xususiyati qanday?",
+    "A": "Grafdagi barcha qirralarni oʻz ichiga olgan, bir uchdan boshlanib yana oʻsha uchga qaytib keladigan yopiq marshrut.",
+    "B": "Har bir uchni faqat bir marta bosib oʻtadigan, grafdagi barcha uchlarni birlashtiruvchi eng qisqa yoʻl.",
+    "C": "Grafning hech qanday qirrasini takrorlamay, barcha uchlarni bir marta ziyorat qiladigan ochiq yoʻl.",
+    "D": "Bir uchdan ikkinchi uchga boradigan, lekin grafning barcha qirralarini qamrab olmaydigan eng uzun zanjir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Graf qachon graflar nazariyasida bog'langan graf deb ataladi?",
+    "A": "Agar grafning har qanday uchini birlashtiruvchi marshrut mavjud bo'lsa, bunday graf bog'langan graf deb ataladi.",
+    "B": "Agar grafda hech qanday ajratilgan uchlar bo'lmasa, u holda graf avtomatik ravishda bog'langan deb hisoblanadi.",
+    "C": "Graf faqat bitta yopiq sikldan iborat bo'lsa, u holda uni bog'langan graf sifatida ta'riflash mumkin.",
+    "D": "Agar grafning barcha qirralari bir-biriga bevosita bog'langan bo'lsa, bunday grafni bog'langan deb ataymiz.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'zbekiston aeroportlari va samolyot parvozlari misolida (V,U) juftligi qanday graf sifatida qaralishi mumkin?",
+    "A": "Ushbu misolda (V,U) juftligi graf deb qaralishi mumkin, bunda V aeroportlar, U esa parvoz hodisalari yoylaridir.",
+    "B": "Bu juftlik asosan chiziqli tizim sifatida tahlil qilinadi, bunda V nuqtalar, U esa ularni bog'lovchi yo'nalishlardir.",
+    "C": "(V,U) juftligi faqatgina aeroportlar o'rtasidagi masofalarni ko'rsatuvchi matritsa sifatida qaraladi.",
+    "D": "Ushbu misol to'plamlar nazariyasining bir qismi bo'lib, graf nazariyasiga to'g'ridan-to'g'ri tegishli emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Graf qaysi holatda \"multigraf\" deb tasniflanadi?",
+    "A": "Agar bir xil uchlar juftligini bir nechta qirralar bog'lasa yoki unda sirtmoqlar bo'lsa.",
+    "B": "Agar uning barcha qirralari yo'naltirilgan bo'lib, ierarxik tuzilmani hosil qilsa.",
+    "C": "Agar uning faqat bitta bog'langan komponenti bo'lsa va ajratilgan uchlari bo'lmasa.",
+    "D": "Agar uning uchlari panjara yoki to'r kabi o'ziga xos geometrik shaklda joylashgan bo'lsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysilari graf nazariyasining inson faoliyatidagi qo'llanilish sohalari sifatida qayd etilgan?",
+    "A": "Boshqotirmalarni hal qilish, integral sxemalarni loyihalashtirish va kompyuter dasturlari.",
+    "B": "Ob-havo sharoitini bashorat qilish va astronomik hodisalarni oldindan aytish.",
+    "C": "Yangi badiiy uslublarni rivojlantirish va musiqiy kompozitsiyalarni yaratish.",
+    "D": "Geologik shakllarni tahlil qilish va okean oqimlarini simulyatsiya qilish.",
+    "javob": "A"
+  }
+]
