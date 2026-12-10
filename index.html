@@ -443,7 +443,7 @@
                     <h1 class="font-extrabold text-sm md:text-base truncate" style="color:var(--text);">Testlar</h1>
                     <p id="sub-title" class="text-[8px] md:text-[10px] uppercase font-bold tracking-tighter"
                         style="color:var(--text-muted);">
-                        Ta'lim darajasini tanlang
+                        O'quv yilini tanlang
                     </p>
                 </div>
             </div>
@@ -467,8 +467,27 @@
             </div>
         </header>
 
+        <!-- Academic Year Screen -->
+        <div id="year-screen" class="animate-fade-up screen">
+            <div class="rounded-3xl p-5 md:p-8 relative overflow-hidden"
+                style="background:var(--card-solid);border:1px solid var(--border);box-shadow:var(--shadow-lg);">
+                <div class="absolute top-0 left-0 w-full h-1" style="background:var(--primary);"></div>
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center"
+                        style="background:var(--primary-glow);">
+                        <i class="icon-calendar" style="font-size:20px;color:var(--primary);"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-lg md:text-xl font-extrabold" style="color:var(--text);">O'quv yili</h2>
+                        <p class="text-xs" style="color:var(--text-muted);">Kerakli o'quv yilini tanlang</p>
+                    </div>
+                </div>
+                <div class="space-y-3" id="year-buttons"></div>
+            </div>
+        </div>
+
         <!-- Degree Screen -->
-        <div id="degree-screen" class="animate-fade-up screen">
+        <div id="degree-screen" class="hidden screen">
             <div class="rounded-3xl p-5 md:p-8 relative overflow-hidden"
                 style="background:var(--card-solid);border:1px solid var(--border);box-shadow:var(--shadow-lg);">
                 <div class="absolute top-0 left-0 w-full h-1" style="background:var(--primary);"></div>
@@ -483,6 +502,12 @@
                     </div>
                 </div>
                 <div class="space-y-3" id="degree-buttons"></div>
+                <button onclick="goBackToYear()"
+                    class="mt-5 w-full py-3.5 rounded-xl text-center transition-all active:scale-95 text-sm font-bold flex items-center justify-center gap-2"
+                    style="background:var(--bg);color:var(--text-sec);border:1px solid var(--border);">
+                    <i class="icon-arrow-left" style="font-size:16px;"></i>
+                    Orqaga qaytish
+                </button>
             </div>
         </div>
 
@@ -723,44 +748,56 @@
             return String(str).replace(/[`‘’ʻ]/g, "'");
         }
 
+        // O'quv yillari: key — ekranda ko'rinadigan nom, folder — test fayllari joylashgan papka
+        const academicYears = [
+            { key: "2026-2027 o'quv yili", folder: "2026-2027", desc: "Joriy o'quv yili", icon: "icon-calendar" },
+            { key: "2025-2026 o'quv yili", folder: "2025-2026", desc: "O'tgan o'quv yili testlari", icon: "icon-calendar" }
+        ];
+
         const curriculumData = {
-            "Bakalavriat": {
-                "KM-TMJ": { "1-semestr": ["Oliy matematika", "Fizika", "Mutaxasislikga kirish", "Dinshunoslik", "Тexnik tizimlarda AKT"], "2-semestr": ["Oliy matematika", "O`zbek (rus) tili", "Xoirjiy til", "O'zbekistonning eng yangi tarixi", "Kimyo", "Temir yo'l texnologik mashinalari va jihozlari", "Fizika"] },
-                "KM-IQ": { "1-semestr": ["Iqtisodiy ta'limotlar tarixi", "Ingliz tili", "O'zbekistonning eng yangi tarixi", "Amaliy matematika", "Iqtisodiyotda AKT", "Iqtisodiyot nazariyasi"], "2-semestr": ["Jismoniy madaniyat va sport", "Iqtisodiyot nazariyasi", "Akademik ko`nikmalar va kasbiy kompetentlik", "О`zbek (rus) tili", "Dinshunoslik", "Xorijiy til", "Amaliy matematika"] },
-                "KM-MP(log)": { "1-semestr": ["Falsafa", "Mediasavodxonlik va axborot madaniyati", "Umumiy Psixologiya", "Maxsus pedagogikaning klinik asoslari", "Mutaxassislikka kirish", "O'zbekistonning eng yangi tarixi"], "2-semestr": ["Umumiy psixologiya", "Maxsus pedagogikaning klinik asoslari", "Odam anatomiyasi va fiziologiyasi", "O`zbek tilining sohada qo`llanilishi", "Nutqning ontogenezda rivojlanishi", "Amaliy o`zbek rus tili"] },
-                "KM-NGT": { "1-semestr": ["Oliy matematika", "Kimyo", "O'zbekistonning eng yangi tarixi", "Fizika", "Ingliz tili", "Rus tili"], "2-semestr": ["Dinshunoslik", "Texnik tizimlarda axborot texnologiyalari", "Organik kimyo", "Oliy matematika", "Xorijiy til", "Fizika", "Kimyo"] },
-                "DAV-25": { "1-semestr": ["Odam anatomiyasi", "Tibbiy biologiya", "Lotin tili va tibbiy terminologiya", "Tibbiy kimyo", "Tibbiyot kasbiga kirish"], "2-semestr": ["Tibbiyotda xorijiy til", "Odam anatomiyasi", "Gistologiya, sitologiya, embriologiya", "Lotin tili va tibbiy terminalogiya", "O`zbek tilining sohada qo`llanilishi", "Tibbiy kimyo", "Tibbiy va biologik fizika", "Tibbiyotda axborot texnologiyalari"] },
-                "STOM-25": { "1-semestr": ["Lotin tili va tibbiy terminologiya", "Odam anatomiyasi", "O'zbek (rus) tili", "Preklinik restovrasion stomatologiya", "Stomatologiyaga kirish", "Tibbbiy va biologik fizika", "Tibbiy biologiya", "Tibbiyotda axborot texnologiyalari", "Tibbiyotda xorijiy til"], "2-semestr": [] },
-                "STOM-24": { "3-semestr": ["Dinshunoslik", "Gigiyena. Tibbiy ekologiya", "Gistologiya, sitologiya va embriologiya", "Klinik restavratsion stomatologiya", "Odam anatomiyasi", "Ortopedik stomatologiya propedeftikasi", "YuJS Fiziologiyasi", "Valeologiya"], "4-semestr": ["Patalogik anatomiya", "Klinik anatomiya", "Klinik restavratsion stomatologiya", "Tish qattiq to`qima kasalliklari", "Mikrobiologiya, virusologiya, immunologiya", "Jamoat salomatligi va sog`liqni saqlashni tashkil etish", "Patologik fiziologiya", "Biologik kimyo"] },
-                "DAV-24": { "3-semestr": ["Bioetika", "Biokimyo", "Gistologiya, sitologiya va embriologiya", "Mikrobiologiya, immunologiya, virusologiya", "Normal fiziologiya", "Odam anatomiyasi", "Psixologiya"], "4-semestr": ["Klinik anatomiya (OXTA)", "Bolalar kasalliklari propedevtikasi", "Dinshunoslik", "Mikrobiologiya, virusologiya, immunologiya", "Patologik fiziologiya", "Ichki kasalliklar propedevtikasi", "Biokimyo", "Normal fiziologiya"] },
-                "OHI-25": { "1-semestr": ["Odam anatomiyasi", "Tibbiy Biologiya", "O'zbek (rus) tili", "Tibbiy kimyo", "Tibbiyotda axborot texnologiyalari", "Lotin tili va tibbiy terminologiya", "O'zbek tilini sohada qo'llash", "Hamshiralik ishi", "Pedagogika va psixologiya Kasbiy psixologiya", "Tibbiy va biologik fizika"], "2-semestr": ["Anatomiya", "Fiziologiya", "O`zbekistonning eng yangi tarixi", "Hamshiralik ishi", "Mikrobiologiya, virusologiya, immunologiya", "Dinshunoslik", "Xoirjiy til", "Biokimyo"] },
-                "FARM-25": { "1-semestr": [], "2-semestr": ["Mutaxasislikka kirish", "Tibbiyotda xorijiy til", "Fiziologiya odam anatomiyasi asoslari"] },
-                "KM-MAT": { "1-semestr": [], "2-semestr": ["Dasturlash asoslari", "Analitik geometriya", "Algebra", "Xorijiy til", "Matematik analiz", "Matematikada xalqaro baholash tizimlari"] },
-                "KM-JM": { "1-semestr": ["Falsafa"], "2-semestr": ["Umumiy psixologiya", "Mediasavodxonlik va axborot", "Amaliy o`zbek (rus) tili"] },
-                "KM-ATT": { "1-semestr": [], "2-semestr": ["Dasturlash", "Hisob", "Fizika", "Falsafa", "Ma`lumotlar tuzilmasi va algoritmlar", "Xorijiy til", "Dinshunoslik"] },
-                "KM-BIO": { "1-semestr": ["Botanika", "O'zbekistonning eng yangi tarixi", "Oliy matematika", "Sitologiya, gistologiya", "Umumiy kimyo va fizika", "Umumiy psixologiya"], "2-semestr": ["Falsafa", "Odam anatomiyasi", "Rus tili", "Sitologiya gistologiya va embrologiya", "Umumiy kimyo va fizika", "Botanika"] },
-                "KM-MT": { "1-semestr": ["Bolalar psixologiyasi va psixodiagnostikasi", "Bolalarni sahnalashtirish va ijodiy faoliyatga o'rgatish", "Rivojlantiruvchi markazlarni tashkil qilish texnologiyasi", "Mediasavodxonlik va axborot madaniyat", "Ilk va maktabgacha yoshdagi bolalar pedagogikasi", "Bolalarning ijtimoiy moslashuvi"], "2-semestr": ["Falsafa", "Bolalarni sahnalashtirish va ijodiy faoliyatga o`rgatish", "Ilk va maktabgacha yoshdagi bolalar pedagogikasi", "Boshlang`ich matematika kursi nazariyasi", "Amaliy o`zbek (rus) tili", "Bolalar psixologiyasi va psixodiagnostikasi", "O`zbekistonning eng yangi tarixi"] },
-                "KM-BT": { "1-semestr": ["Amaliy rus tili", "Boshlang'ich matematika kursi nazariyasi", "Mediasavodxonlik", "O`zbek tilining sohada qo'llanilishi", "O'zbekistonning eng yangi tarixi", "Ona tili", "Umumiy psixologiya"], "2-semestr": ["Falsafa", "Boshlang`ich ta`lim pedagogikasi", "Boshlang`ich matematika kursi nazariyasi", "Ona tili", "Umumiy psixologiya"] },
-                "KM-KDS": { "1-semestr": ["Amaliy rus tili", "Fizika", "Oliy matematika", "O'zbekiston eng yangi tarixi", "Xorijiy til"], "2-semestr": ["Falsafa", "Oliy matematika", "Geodeziya", "Kadastr Ishlarini Bajarishda Kompyuter Grafikasi", "Xorijiy til", "Dinshunoslik"] },
-                "KM-PS": { "1-semestr": ["Mutaxasislikga kirish", "Oliy matematika", "O'zbekistonning eng yangi tarixi", "Umumiy psixologiya", "Xorijiy til"], "2-semestr": ["Falsafa", "Umumiy psixologiya", "Eksperimental psixologiya", "Rivojlanish psixologiyasi va differensial psixologiya", "Raqamli va axborot texnologiyalari", "О`zbek (rus) tili"] },
-                "KM-Siyosatshunoslik": { "1-semestr": ["Konstitutsiyaviy huquq", "O'zbekistonning eng yangi tarixi", "Siyosatshunoslikka kirish", "Siyosiy ta`limotlar tarixi", "Xorijiy til"], "2-semestr": ["Siyosiy madaniyat, mafkura va antrpologiya", "Siyosatshunoslikka kirish", "Siyosiy ta'limotlar tarixi", "O`zbek (rus) tili", "Falsafa", "Kratologiya"] },
-                "KM-Tarix": { "1-semestr": ["Arxeologiya", "Jahon tarixi", "O'zbekiston tarixi", "Tarixiy geografiya", "Umumiy psixologiya", "Xorijiy til"], "2-semestr": ["Allomalarining ilmiy merosi", "Jahon tarixi", "O'zbekiston tarixi", "Etnologiya", "Falsafa", "O`zbek (rus) tili"] },
-                "KM-EM": { "1-semestr": ["Dinshunoslik", "Fizika", "Oliy matematika", "Yo'nalishga kirish", "Тexnik tizimlarda AKT"], "2-semestr": ["O'zbekistonning eng yangi tarixi", "Issiqlik texnikasi va gidroenergetika", "Xorijiy til", "O`zbek (rus) tili", "Oliy matematika", "Fizika", "Kimyo"] },
-                "KM-MMT": { "1-semestr": ["Akademik ko'nikmalar va kasbiy kompetentlik", "Amaliy matematika", "Iqtisodiyot nazariyasi", "Iqtisodiyotda AKT", "O'zbekistonning eng yangi tarixi", "Xorijiy til"], "2-semestr": ["Jismoniy madaniyat va sport", "Xorijiy til", "Amaliy matematika", "Iqtisodiyot nazariyasi", "Dinshunoslik", "О`zbek (rus) tili", "Falsafa"] },
+            "2026-2027 o'quv yili": {
+                "Bakalavriat": {},
+                "Magistratura": {}
             },
-            "Magistratura": {
-                "MM-IQ": { "1-semestr": ["Maxsus fanlar o'qitish metodikasi", "Ekonometrika", "Ilmiy tadqiqot metodologiyasi", "Mikroiqtisodiyot"], "2-semestr": ["Biznesni tadqiq etish", "Ishlab chiqarishni tashkil etish", "Makroiqtisodiyot 2", "Pedagogik texnologiyalar va pedagogik mahorat"] },
-                "MM-FKF": { "1-semestr": [], "2-semestr": ["Dorivor o'simliklar mahsulotlarining biologik faol tahlili", "Dorivor o'simliklar xomashyosi sifatini nazorat qilish", "Farmatsevtik tahlil II"] },
-                "MM-UZB": { "1-semestr": ["Ilmiy tadqiqot metodologiyasi", "Mumtoz tarixiy poetika", "Oliy filologik ta'limning nazariy asoslari"], "2-semestr": ["Amaliy tilshunoslik", "O`zbek tilini mutaxassislik tili sifatida o`qitish metodikasi", "Ta'limda innovatsion yondashuvlar"] },
-                "MM-MAT": { "1-semestr": ["Ilmiy tadqiqot metodologiyasi", "O'lchovlar va integrallar nazariyasi", "Maxsus fanlarni o'qitish metodikasi", "Banax fazolarida operatorlar nazariyasi"], "2-semestr": ["Kompakt operatorlar", "Analitik funksiyalarning chegaraviy masalalari", "Matematik fizikaning zamonaviy usullari"] },
-                "MM-TAT": { "1-semestr": [], "2-semestr": ["Algoritmlarni loyihalash va tahlili qilish", "Innovatsiya va loyihalarni boshqarish", "Neyrapedagogika"] },
-                "MM-XT": { "1-semestr": [], "2-semestr": ["Ilmiy tadqiqot metodologiyasi", "Kasbga yo'naltirilgan ingliz tili", "Zamonaviy lingvistika"] },
-                "MM-RUS": { "1-semestr": ["Maxsus fanlarni o'qitish metodikasi"], "2-semestr": ["Ilmiy tadqiqot metodologiyasi", "Kognitiv lingvistika", "Zamonaviy adabiy jarayon nazariyasi va amaliyoti"] },
-                "MM-TARIX": { "1-semestr": [], "2-semestr": ["O'zbekistonda yer suv munosabatlari", "Qadimgi sharq tarixshunosligi va manbashunosligi", "XX asrda Yevroosiyoda siyosiy jarayonlar tarixi va zamonaviy tendensiyalar"] },
-                "MM-BT": { "1-semestr": [], "2-semestr": ["Boshlang'ich sinfda ona tili va o'qish savodxonligini o'qitishda innovatsion texnologiyalar", "Boshlang'ich ta'lim fanlar nazariyasi", "Yangi O'zbekiston taraqqiyot strategiyasi"] },
-                "MM-JM": { "1-semestr": [], "2-semestr": ["Sport bayramlari", "Tanlangan sport turlari nazariyasi va uslubiyoti sport o'yinlari", "Yangi O'zbekiston taraqqiyot strategiyasi"] },
-                "MM-Ped": { "1-semestr": [], "2-semestr": ["Ilmiy tadqiqot metodologiyasi", "Pedagogik diagnostika", "Tanqidiy pedagogika"] },
-                "MM-PS": { "1-semestr": ["Zamonaviy psixologiyada miqdor va sifat tadqiqot metodlari", "Psixologik testlashtirish", "Maxsus fanlarni o'qitish metodikasi", "Ilmiy tadqiqot metodologiyasi"], "2-semestr": ["Boshqaruv va sotsial psixologiya", "Kognitiv psixologiya", "Shaxs psixologiyasi va kouching"] }
+            "2025-2026 o'quv yili": {
+                "Bakalavriat": {
+                    "KM-TMJ": { "1-semestr": ["Oliy matematika", "Fizika", "Mutaxasislikga kirish", "Dinshunoslik", "Тexnik tizimlarda AKT"], "2-semestr": ["Oliy matematika", "O`zbek (rus) tili", "Xoirjiy til", "O'zbekistonning eng yangi tarixi", "Kimyo", "Temir yo'l texnologik mashinalari va jihozlari", "Fizika"] },
+                    "KM-IQ": { "1-semestr": ["Iqtisodiy ta'limotlar tarixi", "Ingliz tili", "O'zbekistonning eng yangi tarixi", "Amaliy matematika", "Iqtisodiyotda AKT", "Iqtisodiyot nazariyasi"], "2-semestr": ["Jismoniy madaniyat va sport", "Iqtisodiyot nazariyasi", "Akademik ko`nikmalar va kasbiy kompetentlik", "О`zbek (rus) tili", "Dinshunoslik", "Xorijiy til", "Amaliy matematika"] },
+                    "KM-MP(log)": { "1-semestr": ["Falsafa", "Mediasavodxonlik va axborot madaniyati", "Umumiy Psixologiya", "Maxsus pedagogikaning klinik asoslari", "Mutaxassislikka kirish", "O'zbekistonning eng yangi tarixi"], "2-semestr": ["Umumiy psixologiya", "Maxsus pedagogikaning klinik asoslari", "Odam anatomiyasi va fiziologiyasi", "O`zbek tilining sohada qo`llanilishi", "Nutqning ontogenezda rivojlanishi", "Amaliy o`zbek rus tili"] },
+                    "KM-NGT": { "1-semestr": ["Oliy matematika", "Kimyo", "O'zbekistonning eng yangi tarixi", "Fizika", "Ingliz tili", "Rus tili"], "2-semestr": ["Dinshunoslik", "Texnik tizimlarda axborot texnologiyalari", "Organik kimyo", "Oliy matematika", "Xorijiy til", "Fizika", "Kimyo"] },
+                    "DAV-25": { "1-semestr": ["Odam anatomiyasi", "Tibbiy biologiya", "Lotin tili va tibbiy terminologiya", "Tibbiy kimyo", "Tibbiyot kasbiga kirish"], "2-semestr": ["Tibbiyotda xorijiy til", "Odam anatomiyasi", "Gistologiya, sitologiya, embriologiya", "Lotin tili va tibbiy terminalogiya", "O`zbek tilining sohada qo`llanilishi", "Tibbiy kimyo", "Tibbiy va biologik fizika", "Tibbiyotda axborot texnologiyalari"] },
+                    "STOM-25": { "1-semestr": ["Lotin tili va tibbiy terminologiya", "Odam anatomiyasi", "O'zbek (rus) tili", "Preklinik restovrasion stomatologiya", "Stomatologiyaga kirish", "Tibbbiy va biologik fizika", "Tibbiy biologiya", "Tibbiyotda axborot texnologiyalari", "Tibbiyotda xorijiy til"], "2-semestr": [] },
+                    "STOM-24": { "3-semestr": ["Dinshunoslik", "Gigiyena. Tibbiy ekologiya", "Gistologiya, sitologiya va embriologiya", "Klinik restavratsion stomatologiya", "Odam anatomiyasi", "Ortopedik stomatologiya propedeftikasi", "YuJS Fiziologiyasi", "Valeologiya"], "4-semestr": ["Patalogik anatomiya", "Klinik anatomiya", "Klinik restavratsion stomatologiya", "Tish qattiq to`qima kasalliklari", "Mikrobiologiya, virusologiya, immunologiya", "Jamoat salomatligi va sog`liqni saqlashni tashkil etish", "Patologik fiziologiya", "Biologik kimyo"] },
+                    "DAV-24": { "3-semestr": ["Bioetika", "Biokimyo", "Gistologiya, sitologiya va embriologiya", "Mikrobiologiya, immunologiya, virusologiya", "Normal fiziologiya", "Odam anatomiyasi", "Psixologiya"], "4-semestr": ["Klinik anatomiya (OXTA)", "Bolalar kasalliklari propedevtikasi", "Dinshunoslik", "Mikrobiologiya, virusologiya, immunologiya", "Patologik fiziologiya", "Ichki kasalliklar propedevtikasi", "Biokimyo", "Normal fiziologiya"] },
+                    "OHI-25": { "1-semestr": ["Odam anatomiyasi", "Tibbiy Biologiya", "O'zbek (rus) tili", "Tibbiy kimyo", "Tibbiyotda axborot texnologiyalari", "Lotin tili va tibbiy terminologiya", "O'zbek tilini sohada qo'llash", "Hamshiralik ishi", "Pedagogika va psixologiya Kasbiy psixologiya", "Tibbiy va biologik fizika"], "2-semestr": ["Anatomiya", "Fiziologiya", "O`zbekistonning eng yangi tarixi", "Hamshiralik ishi", "Mikrobiologiya, virusologiya, immunologiya", "Dinshunoslik", "Xoirjiy til", "Biokimyo"] },
+                    "FARM-25": { "1-semestr": [], "2-semestr": ["Mutaxasislikka kirish", "Tibbiyotda xorijiy til", "Fiziologiya odam anatomiyasi asoslari"] },
+                    "KM-MAT": { "1-semestr": [], "2-semestr": ["Dasturlash asoslari", "Analitik geometriya", "Algebra", "Xorijiy til", "Matematik analiz", "Matematikada xalqaro baholash tizimlari"] },
+                    "KM-JM": { "1-semestr": ["Falsafa"], "2-semestr": ["Umumiy psixologiya", "Mediasavodxonlik va axborot", "Amaliy o`zbek (rus) tili"] },
+                    "KM-ATT": { "1-semestr": [], "2-semestr": ["Dasturlash", "Hisob", "Fizika", "Falsafa", "Ma`lumotlar tuzilmasi va algoritmlar", "Xorijiy til", "Dinshunoslik"] },
+                    "KM-BIO": { "1-semestr": ["Botanika", "O'zbekistonning eng yangi tarixi", "Oliy matematika", "Sitologiya, gistologiya", "Umumiy kimyo va fizika", "Umumiy psixologiya"], "2-semestr": ["Falsafa", "Odam anatomiyasi", "Rus tili", "Sitologiya gistologiya va embrologiya", "Umumiy kimyo va fizika", "Botanika"] },
+                    "KM-MT": { "1-semestr": ["Bolalar psixologiyasi va psixodiagnostikasi", "Bolalarni sahnalashtirish va ijodiy faoliyatga o'rgatish", "Rivojlantiruvchi markazlarni tashkil qilish texnologiyasi", "Mediasavodxonlik va axborot madaniyat", "Ilk va maktabgacha yoshdagi bolalar pedagogikasi", "Bolalarning ijtimoiy moslashuvi"], "2-semestr": ["Falsafa", "Bolalarni sahnalashtirish va ijodiy faoliyatga o`rgatish", "Ilk va maktabgacha yoshdagi bolalar pedagogikasi", "Boshlang`ich matematika kursi nazariyasi", "Amaliy o`zbek (rus) tili", "Bolalar psixologiyasi va psixodiagnostikasi", "O`zbekistonning eng yangi tarixi"] },
+                    "KM-BT": { "1-semestr": ["Amaliy rus tili", "Boshlang'ich matematika kursi nazariyasi", "Mediasavodxonlik", "O`zbek tilining sohada qo'llanilishi", "O'zbekistonning eng yangi tarixi", "Ona tili", "Umumiy psixologiya"], "2-semestr": ["Falsafa", "Boshlang`ich ta`lim pedagogikasi", "Boshlang`ich matematika kursi nazariyasi", "Ona tili", "Umumiy psixologiya"] },
+                    "KM-KDS": { "1-semestr": ["Amaliy rus tili", "Fizika", "Oliy matematika", "O'zbekiston eng yangi tarixi", "Xorijiy til"], "2-semestr": ["Falsafa", "Oliy matematika", "Geodeziya", "Kadastr Ishlarini Bajarishda Kompyuter Grafikasi", "Xorijiy til", "Dinshunoslik"] },
+                    "KM-PS": { "1-semestr": ["Mutaxasislikga kirish", "Oliy matematika", "O'zbekistonning eng yangi tarixi", "Umumiy psixologiya", "Xorijiy til"], "2-semestr": ["Falsafa", "Umumiy psixologiya", "Eksperimental psixologiya", "Rivojlanish psixologiyasi va differensial psixologiya", "Raqamli va axborot texnologiyalari", "О`zbek (rus) tili"] },
+                    "KM-Siyosatshunoslik": { "1-semestr": ["Konstitutsiyaviy huquq", "O'zbekistonning eng yangi tarixi", "Siyosatshunoslikka kirish", "Siyosiy ta`limotlar tarixi", "Xorijiy til"], "2-semestr": ["Siyosiy madaniyat, mafkura va antrpologiya", "Siyosatshunoslikka kirish", "Siyosiy ta'limotlar tarixi", "O`zbek (rus) tili", "Falsafa", "Kratologiya"] },
+                    "KM-Tarix": { "1-semestr": ["Arxeologiya", "Jahon tarixi", "O'zbekiston tarixi", "Tarixiy geografiya", "Umumiy psixologiya", "Xorijiy til"], "2-semestr": ["Allomalarining ilmiy merosi", "Jahon tarixi", "O'zbekiston tarixi", "Etnologiya", "Falsafa", "O`zbek (rus) tili"] },
+                    "KM-EM": { "1-semestr": ["Dinshunoslik", "Fizika", "Oliy matematika", "Yo'nalishga kirish", "Тexnik tizimlarda AKT"], "2-semestr": ["O'zbekistonning eng yangi tarixi", "Issiqlik texnikasi va gidroenergetika", "Xorijiy til", "O`zbek (rus) tili", "Oliy matematika", "Fizika", "Kimyo"] },
+                    "KM-MMT": { "1-semestr": ["Akademik ko'nikmalar va kasbiy kompetentlik", "Amaliy matematika", "Iqtisodiyot nazariyasi", "Iqtisodiyotda AKT", "O'zbekistonning eng yangi tarixi", "Xorijiy til"], "2-semestr": ["Jismoniy madaniyat va sport", "Xorijiy til", "Amaliy matematika", "Iqtisodiyot nazariyasi", "Dinshunoslik", "О`zbek (rus) tili", "Falsafa"] },
+                },
+                "Magistratura": {
+                    "MM-IQ": { "1-semestr": ["Maxsus fanlar o'qitish metodikasi", "Ekonometrika", "Ilmiy tadqiqot metodologiyasi", "Mikroiqtisodiyot"], "2-semestr": ["Biznesni tadqiq etish", "Ishlab chiqarishni tashkil etish", "Makroiqtisodiyot 2", "Pedagogik texnologiyalar va pedagogik mahorat"] },
+                    "MM-FKF": { "1-semestr": [], "2-semestr": ["Dorivor o'simliklar mahsulotlarining biologik faol tahlili", "Dorivor o'simliklar xomashyosi sifatini nazorat qilish", "Farmatsevtik tahlil II"] },
+                    "MM-UZB": { "1-semestr": ["Ilmiy tadqiqot metodologiyasi", "Mumtoz tarixiy poetika", "Oliy filologik ta'limning nazariy asoslari"], "2-semestr": ["Amaliy tilshunoslik", "O`zbek tilini mutaxassislik tili sifatida o`qitish metodikasi", "Ta'limda innovatsion yondashuvlar"] },
+                    "MM-MAT": { "1-semestr": ["Ilmiy tadqiqot metodologiyasi", "O'lchovlar va integrallar nazariyasi", "Maxsus fanlarni o'qitish metodikasi", "Banax fazolarida operatorlar nazariyasi"], "2-semestr": ["Kompakt operatorlar", "Analitik funksiyalarning chegaraviy masalalari", "Matematik fizikaning zamonaviy usullari"] },
+                    "MM-TAT": { "1-semestr": [], "2-semestr": ["Algoritmlarni loyihalash va tahlili qilish", "Innovatsiya va loyihalarni boshqarish", "Neyrapedagogika"] },
+                    "MM-XT": { "1-semestr": [], "2-semestr": ["Ilmiy tadqiqot metodologiyasi", "Kasbga yo'naltirilgan ingliz tili", "Zamonaviy lingvistika"] },
+                    "MM-RUS": { "1-semestr": ["Maxsus fanlarni o'qitish metodikasi"], "2-semestr": ["Ilmiy tadqiqot metodologiyasi", "Kognitiv lingvistika", "Zamonaviy adabiy jarayon nazariyasi va amaliyoti"] },
+                    "MM-TARIX": { "1-semestr": [], "2-semestr": ["O'zbekistonda yer suv munosabatlari", "Qadimgi sharq tarixshunosligi va manbashunosligi", "XX asrda Yevroosiyoda siyosiy jarayonlar tarixi va zamonaviy tendensiyalar"] },
+                    "MM-BT": { "1-semestr": [], "2-semestr": ["Boshlang'ich sinfda ona tili va o'qish savodxonligini o'qitishda innovatsion texnologiyalar", "Boshlang'ich ta'lim fanlar nazariyasi", "Yangi O'zbekiston taraqqiyot strategiyasi"] },
+                    "MM-JM": { "1-semestr": [], "2-semestr": ["Sport bayramlari", "Tanlangan sport turlari nazariyasi va uslubiyoti sport o'yinlari", "Yangi O'zbekiston taraqqiyot strategiyasi"] },
+                    "MM-Ped": { "1-semestr": [], "2-semestr": ["Ilmiy tadqiqot metodologiyasi", "Pedagogik diagnostika", "Tanqidiy pedagogika"] },
+                    "MM-PS": { "1-semestr": ["Zamonaviy psixologiyada miqdor va sifat tadqiqot metodlari", "Psixologik testlashtirish", "Maxsus fanlarni o'qitish metodikasi", "Ilmiy tadqiqot metodologiyasi"], "2-semestr": ["Boshqaruv va sotsial psixologiya", "Kognitiv psixologiya", "Shaxs psixologiyasi va kouching"] }
+                }
             }
         };
 
@@ -790,6 +827,7 @@
         let quizQuestions = [];
         let currentIndex = 0;
         let userAnswers = [];
+        let currentYear = '';
         let currentDegree = '';
         let currentDirection = '';
         let currentSemester = '';
@@ -812,7 +850,7 @@
         document.addEventListener('DOMContentLoaded', () => {
             if (isDark) document.documentElement.classList.add('dark');
             updateThemeIcon();
-            renderDegreeButtons();
+            renderYearButtons();
             setupKeyboardNav();
             setupSwipeGesture();
         });
@@ -901,7 +939,7 @@
         }
 
         function hideAllScreens() {
-            ['degree-screen', 'directions-screen', 'semesters-screen', 'subjects-screen', 'mode-screen',
+            ['year-screen', 'degree-screen', 'directions-screen', 'semesters-screen', 'subjects-screen', 'mode-screen',
                 'variant-selection-screen', 'quiz-screen', 'result-screen'
             ].forEach(id => {
                 document.getElementById(id).classList.add('hidden');
@@ -955,6 +993,45 @@
             return btn;
         }
 
+        function getYearData() {
+            return curriculumData[currentYear] || {};
+        }
+
+        function getYearFolder() {
+            const y = academicYears.find(a => a.key === currentYear);
+            return y ? y.folder : '';
+        }
+
+        function renderYearButtons() {
+            const container = document.getElementById('year-buttons');
+            container.innerHTML = '';
+            academicYears.forEach((y, i) => {
+                let subCount = 0;
+                Object.values(curriculumData[y.key] || {}).forEach(deg => {
+                    Object.values(deg).forEach(dir => {
+                        Object.values(dir).forEach(sem => { subCount += sem.length; });
+                    });
+                });
+                const subtitle = subCount > 0 ? `${y.desc} | ${subCount} ta fandan test mavjud` : y.desc;
+                container.appendChild(createMenuCard(fixUzbekChars(y.key), subtitle, y.icon, () => selectYear(y.key), i));
+            });
+        }
+
+        function selectYear(year) {
+            currentYear = year;
+            showScreen('degree-screen');
+            updateHeader(true, goBackToYear, fixUzbekChars(year).toUpperCase());
+            renderDegreeButtons();
+        }
+
+        function goBackToYear() {
+            showScreen('year-screen');
+            updateHeader(false, null, "O'quv yilini tanlang");
+            currentYear = '';
+            currentDegree = '';
+            currentDirection = '';
+        }
+
         function renderDegreeButtons() {
             const container = document.getElementById('degree-buttons');
             container.innerHTML = '';
@@ -971,10 +1048,11 @@
         function selectDegree(degree) {
             currentDegree = degree;
             showScreen('directions-screen');
-            updateHeader(true, goBackToDegree, fixUzbekChars(degree).toUpperCase());
+            updateHeader(true, goBackToDegree, `${fixUzbekChars(currentYear)} | ${fixUzbekChars(degree)}`.toUpperCase());
             const dirList = document.getElementById('direction-list');
             dirList.innerHTML = '';
-            const directions = curriculumData[degree] ? Object.keys(curriculumData[degree]) : [];
+            const yearData = getYearData();
+            const directions = yearData[degree] ? Object.keys(yearData[degree]) : [];
             if (directions.length === 0) {
                 dirList.innerHTML =
                     `<p class="text-center text-sm py-4" style="color:var(--text-muted);">Yo'nalishlar topilmadi</p>`;
@@ -982,8 +1060,8 @@
             }
             directions.forEach((dir, i) => {
                 let subCount = 0;
-                if (curriculumData[degree][dir]) {
-                    Object.values(curriculumData[degree][dir]).forEach(sem => { subCount += sem.length; });
+                if (yearData[degree][dir]) {
+                    Object.values(yearData[degree][dir]).forEach(sem => { subCount += sem.length; });
                 }
                 dirList.appendChild(createMenuCard(fixUzbekChars(dir),
                     `Yo'nalishga kirish | ${subCount} ta fandan test mavjud`, 'icon-map-pin', () => selectDirection(dir),
@@ -993,7 +1071,7 @@
 
         function goBackToDegree() {
             showScreen('degree-screen');
-            updateHeader(false, null, "Ta'lim darajasini tanlang");
+            updateHeader(true, goBackToYear, fixUzbekChars(currentYear).toUpperCase());
             currentDegree = '';
             currentDirection = '';
         }
@@ -1004,15 +1082,16 @@
             updateHeader(true, goBackToDirections, fixUzbekChars(dir).toUpperCase());
             const semList = document.getElementById('semester-list');
             semList.innerHTML = '';
-            const semesters = curriculumData[currentDegree] && curriculumData[currentDegree][dir] ?
-                Object.keys(curriculumData[currentDegree][dir]) : [];
+            const yearData = getYearData();
+            const semesters = yearData[currentDegree] && yearData[currentDegree][dir] ?
+                Object.keys(yearData[currentDegree][dir]) : [];
             if (semesters.length === 0) {
                 semList.innerHTML =
                     `<p class="text-center text-sm py-4" style="color:var(--text-muted);">Semestrlar topilmadi</p>`;
                 return;
             }
             semesters.forEach((sem, i) => {
-                const subCount = (curriculumData[currentDegree][dir][sem] || []).length;
+                const subCount = (yearData[currentDegree][dir][sem] || []).length;
                 semList.appendChild(createMenuCard(fixUzbekChars(sem).toUpperCase(),
                     `${subCount} ta fandan test mavjud`, 'icon-calendar', () => selectSemester(sem), i));
             });
@@ -1020,7 +1099,7 @@
 
         function goBackToDirections() {
             showScreen('directions-screen');
-            updateHeader(true, goBackToDegree, fixUzbekChars(currentDegree).toUpperCase());
+            updateHeader(true, goBackToDegree, `${fixUzbekChars(currentYear)} | ${fixUzbekChars(currentDegree)}`.toUpperCase());
             currentDirection = '';
             currentSemester = '';
         }
@@ -1032,8 +1111,9 @@
                 `${fixUzbekChars(currentDirection)} | ${fixUzbekChars(sem)}`.toUpperCase());
             const subjectsList = document.getElementById('subject-list');
             subjectsList.innerHTML = '';
-            const subjects = (curriculumData[currentDegree] && curriculumData[currentDegree][currentDirection] &&
-                curriculumData[currentDegree][currentDirection][sem]) || [];
+            const yearData = getYearData();
+            const subjects = (yearData[currentDegree] && yearData[currentDegree][currentDirection] &&
+                yearData[currentDegree][currentDirection][sem]) || [];
             if (subjects.length === 0) {
                 subjectsList.innerHTML =
                     `<p class="text-center text-sm py-4" style="color:var(--text-muted);">Ushbu semestr uchun fanlar hozircha kiritilmagan.</p>`;
@@ -1140,6 +1220,8 @@
         }
 
         async function fetchSubjectData(dir, sem, subj) {
+            const yearFolder = getYearFolder();
+            const prefix = yearFolder ? `./${encodeURIComponent(yearFolder)}` : '.';
             const encodedDir = dir.split(' ').join('%20');
             const encodedSem = sem.split(' ').join('%20');
             const vars = [
@@ -1154,8 +1236,8 @@
             for (let variant of uniqueVars) {
                 const encodedSubj = variant.split(' ').join('%20');
                 const urlsToTry = [
-                    `./${encodedDir}/${encodedSem}/${encodedSubj}.json`,
-                    `./${encodedDir}/${encodedSubj}.json`
+                    `${prefix}/${encodedDir}/${encodedSem}/${encodedSubj}.json`,
+                    `${prefix}/${encodedDir}/${encodedSubj}.json`
                 ];
                 for (let url of urlsToTry) {
                     try {
@@ -1579,7 +1661,8 @@
             document.getElementById('stat-wrong').innerText = wrongTotal + unanswered;
             if (quizMode === 'exam') { const timeSpent = TIME_LIMIT - remainingSeconds;
                 document.getElementById('stat-time').innerText = formatTime(timeSpent); } else { document.getElementById('stat-time').innerText = '-'; }
-            const storageKey = `best_${currentDegree}_${currentDirection}_${currentSemester}_${currentSubject}`;
+            const yearPart = getYearFolder() === '2025-2026' ? '' : `${getYearFolder()}_`;
+            const storageKey = `best_${yearPart}${currentDegree}_${currentDirection}_${currentSemester}_${currentSubject}`;
             const bestScore = parseInt(localStorage.getItem(storageKey) || '0');
             document.getElementById('best-score-box').classList.remove('hidden');
             document.getElementById('best-score-val').innerText = bestScore + '%';
@@ -1614,9 +1697,10 @@
         function goHome() {
             clearTimeout(autoAdvanceTimeout);
             stopTimer();
-            showScreen('degree-screen');
-            updateHeader(false, null, "Ta'lim darajasini tanlang");
+            showScreen('year-screen');
+            updateHeader(false, null, "O'quv yilini tanlang");
             document.getElementById('subject-list').classList.remove('hidden');
+            currentYear = '';
             currentDegree = '';
             currentDirection = '';
             currentSemester = '';
