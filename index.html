@@ -486,67 +486,23 @@
             </div>
         </div>
 
-        <!-- Degree Screen -->
-        <div id="degree-screen" class="hidden screen">
+        <!-- Generic Navigation Screen (daraja, ta'lim shakli, kurs, yo'nalish, semestr) -->
+        <div id="nav-screen" class="hidden screen">
             <div class="rounded-3xl p-5 md:p-8 relative overflow-hidden"
                 style="background:var(--card-solid);border:1px solid var(--border);box-shadow:var(--shadow-lg);">
                 <div class="absolute top-0 left-0 w-full h-1" style="background:var(--primary);"></div>
                 <div class="flex items-center gap-3 mb-6">
                     <div class="w-10 h-10 rounded-xl flex items-center justify-center"
                         style="background:var(--primary-glow);">
-                        <i class="icon-graduation-cap" style="font-size:20px;color:var(--primary);"></i>
+                        <i id="nav-icon" class="icon-compass" style="font-size:20px;color:var(--primary);"></i>
                     </div>
                     <div>
-                        <h2 class="text-lg md:text-xl font-extrabold" style="color:var(--text);">Ta'lim darajasi</h2>
-                        <p class="text-xs" style="color:var(--text-muted);">O'qish bosqichini tanlang</p>
+                        <h2 id="nav-title" class="text-lg md:text-xl font-extrabold" style="color:var(--text);"></h2>
+                        <p id="nav-desc" class="text-xs" style="color:var(--text-muted);"></p>
                     </div>
                 </div>
-                <div class="space-y-3" id="degree-buttons"></div>
-                <button onclick="goBackToYear()"
-                    class="mt-5 w-full py-3.5 rounded-xl text-center transition-all active:scale-95 text-sm font-bold flex items-center justify-center gap-2"
-                    style="background:var(--bg);color:var(--text-sec);border:1px solid var(--border);">
-                    <i class="icon-arrow-left" style="font-size:16px;"></i>
-                    Orqaga qaytish
-                </button>
-            </div>
-        </div>
-
-        <!-- Directions Screen -->
-        <div id="directions-screen" class="hidden screen">
-            <div class="rounded-3xl p-5 md:p-8 relative overflow-hidden"
-                style="background:var(--card-solid);border:1px solid var(--border);box-shadow:var(--shadow-lg);">
-                <div class="absolute top-0 left-0 w-full h-1" style="background:var(--primary);"></div>
-                <div class="flex items-center gap-3 mb-6">
-                    <div class="w-10 h-10 rounded-xl flex items-center justify-center"
-                        style="background:var(--primary-glow);">
-                        <i class="icon-compass" style="font-size:20px;color:var(--primary);"></i>
-                    </div>
-                    <div>
-                        <h2 class="text-lg md:text-xl font-extrabold" style="color:var(--text);">Yo'nalishlar</h2>
-                        <p class="text-xs" style="color:var(--text-muted);">Mos yo'nalishni tanlang</p>
-                    </div>
-                </div>
-                <div id="direction-list" class="space-y-3"></div>
-            </div>
-        </div>
-
-        <!-- Semesters Screen -->
-        <div id="semesters-screen" class="hidden screen">
-            <div class="rounded-3xl p-5 md:p-8 relative overflow-hidden"
-                style="background:var(--card-solid);border:1px solid var(--border);box-shadow:var(--shadow-lg);">
-                <div class="absolute top-0 left-0 w-full h-1" style="background:var(--primary);"></div>
-                <div class="flex items-center gap-3 mb-6">
-                    <div class="w-10 h-10 rounded-xl flex items-center justify-center"
-                        style="background:var(--primary-glow);">
-                        <i class="icon-calendar" style="font-size:20px;color:var(--primary);"></i>
-                    </div>
-                    <div>
-                        <h2 class="text-lg md:text-xl font-extrabold" style="color:var(--text);">Semestr</h2>
-                        <p class="text-xs" style="color:var(--text-muted);">Tegishli semestrni tanlang</p>
-                    </div>
-                </div>
-                <div id="semester-list" class="space-y-3"></div>
-                <button onclick="goBackToDirections()"
+                <div id="nav-list" class="space-y-3"></div>
+                <button onclick="navBack()"
                     class="mt-5 w-full py-3.5 rounded-xl text-center transition-all active:scale-95 text-sm font-bold flex items-center justify-center gap-2"
                     style="background:var(--bg);color:var(--text-sec);border:1px solid var(--border);">
                     <i class="icon-arrow-left" style="font-size:16px;"></i>
@@ -571,7 +527,7 @@
                     </div>
                 </div>
                 <div id="subject-list" class="space-y-3"></div>
-                <button onclick="goBackToSemesters()"
+                <button onclick="navBack()"
                     class="mt-5 w-full py-3.5 rounded-xl text-center transition-all active:scale-95 text-sm font-bold flex items-center justify-center gap-2"
                     style="background:var(--bg);color:var(--text-sec);border:1px solid var(--border);">
                     <i class="icon-arrow-left" style="font-size:16px;"></i>
@@ -750,14 +706,46 @@
 
         // O'quv yillari: key — ekranda ko'rinadigan nom, folder — test fayllari joylashgan papka
         const academicYears = [
-            { key: "2026-2027 o'quv yili", folder: "2026-2027", desc: "Joriy o'quv yili", icon: "icon-calendar" },
-            { key: "2025-2026 o'quv yili", folder: "2025-2026", desc: "O'tgan o'quv yili testlari", icon: "icon-calendar" }
+            // levels — har bir daraja uchun ekran sarlavhasi (o'quv yilidan keyingi bosqichlar)
+            // skip — fayl yo'lida tashlab ketiladigan dastlabki bosqichlar soni
+            {
+                key: "2026-2027 o'quv yili", folder: "2026-2027", desc: "Joriy o'quv yili", icon: "icon-calendar", skip: 0,
+                levels: {
+                    "Bakalavriat": ["Ta'lim darajasi", "Ta'lim shakli", "Kurs", "Yo'nalishlar", "Semestr"],
+                    "Magistratura": ["Ta'lim darajasi", "Kurs", "Yo'nalishlar", "Semestr"]
+                }
+            },
+            {
+                key: "2025-2026 o'quv yili", folder: "2025-2026", desc: "O'tgan o'quv yili testlari", icon: "icon-calendar", skip: 1,
+                levels: {
+                    "*": ["Ta'lim darajasi", "Yo'nalishlar", "Semestr"]
+                }
+            }
         ];
+
+        const levelInfo = {
+            "Ta'lim darajasi": { desc: "O'qish bosqichini tanlang", icon: "icon-graduation-cap", item: "icon-graduation-cap" },
+            "Ta'lim shakli": { desc: "Ta'lim shaklini tanlang", icon: "icon-layers", item: "icon-layers" },
+            "Kurs": { desc: "Kursni tanlang", icon: "icon-users", item: "icon-users" },
+            "Yo'nalishlar": { desc: "Mos yo'nalishni tanlang", icon: "icon-compass", item: "icon-map-pin" },
+            "Semestr": { desc: "Tegishli semestrni tanlang", icon: "icon-calendar", item: "icon-calendar" }
+        };
+
+        const itemDescriptions = {
+            "Bakalavriat": "Bakalavr yo'nalishlari",
+            "Magistratura": "Magistratura mutaxassisliklari"
+        };
 
         const curriculumData = {
             "2026-2027 o'quv yili": {
-                "Bakalavriat": {},
-                "Magistratura": {}
+                "Bakalavriat": {
+                    "KM": { "1-kurs": {}, "2-kurs": {}, "3-kurs": {} },
+                    "Kunduzgi": { "1-kurs": {}, "2-kurs": {}, "3-kurs": {} }
+                },
+                "Magistratura": {
+                    "1-kurs": {},
+                    "2-kurs": {}
+                }
             },
             "2025-2026 o'quv yili": {
                 "Bakalavriat": {
@@ -828,6 +816,7 @@
         let currentIndex = 0;
         let userAnswers = [];
         let currentYear = '';
+        let navPath = []; // o'quv yilidan keyingi tanlangan bosqichlar
         let currentDegree = '';
         let currentDirection = '';
         let currentSemester = '';
@@ -939,7 +928,7 @@
         }
 
         function hideAllScreens() {
-            ['year-screen', 'degree-screen', 'directions-screen', 'semesters-screen', 'subjects-screen', 'mode-screen',
+            ['year-screen', 'nav-screen', 'subjects-screen', 'mode-screen',
                 'variant-selection-screen', 'quiz-screen', 'result-screen'
             ].forEach(id => {
                 document.getElementById(id).classList.add('hidden');
@@ -993,25 +982,54 @@
             return btn;
         }
 
-        function getYearData() {
-            return curriculumData[currentYear] || {};
+        function getYearConfig() {
+            return academicYears.find(a => a.key === currentYear) || null;
         }
 
         function getYearFolder() {
-            const y = academicYears.find(a => a.key === currentYear);
+            const y = getYearConfig();
             return y ? y.folder : '';
+        }
+
+        function getNode(path) {
+            let node = curriculumData[currentYear];
+            for (const k of path) {
+                if (!node || Array.isArray(node)) return null;
+                node = node[k];
+            }
+            return node;
+        }
+
+        function countSubjects(node) {
+            if (!node) return 0;
+            if (Array.isArray(node)) return node.length;
+            return Object.values(node).reduce((sum, child) => sum + countSubjects(child), 0);
+        }
+
+        function getLevelName(depth) {
+            const y = getYearConfig();
+            if (!y) return '';
+            const list = (navPath[0] && y.levels[navPath[0]]) || y.levels['*'] || [];
+            if (depth === 0) return list[0] || "Ta'lim darajasi";
+            return list[depth] || '';
+        }
+
+        function syncLegacyState() {
+            currentDegree = navPath[0] || '';
+            currentSemester = navPath.length >= 2 ? navPath[navPath.length - 1] : '';
+            currentDirection = navPath.length >= 2 ? navPath[navPath.length - 2] : '';
+        }
+
+        function navSubtitle() {
+            const parts = [currentYear, ...navPath].map(fixUzbekChars);
+            return parts.slice(-3).join(' | ').toUpperCase();
         }
 
         function renderYearButtons() {
             const container = document.getElementById('year-buttons');
             container.innerHTML = '';
             academicYears.forEach((y, i) => {
-                let subCount = 0;
-                Object.values(curriculumData[y.key] || {}).forEach(deg => {
-                    Object.values(deg).forEach(dir => {
-                        Object.values(dir).forEach(sem => { subCount += sem.length; });
-                    });
-                });
+                const subCount = countSubjects(curriculumData[y.key]);
                 const subtitle = subCount > 0 ? `${y.desc} | ${subCount} ta fandan test mavjud` : y.desc;
                 container.appendChild(createMenuCard(fixUzbekChars(y.key), subtitle, y.icon, () => selectYear(y.key), i));
             });
@@ -1019,101 +1037,67 @@
 
         function selectYear(year) {
             currentYear = year;
-            showScreen('degree-screen');
-            updateHeader(true, goBackToYear, fixUzbekChars(year).toUpperCase());
-            renderDegreeButtons();
+            navPath = [];
+            renderNav();
         }
 
         function goBackToYear() {
             showScreen('year-screen');
             updateHeader(false, null, "O'quv yilini tanlang");
             currentYear = '';
-            currentDegree = '';
-            currentDirection = '';
+            navPath = [];
+            syncLegacyState();
         }
 
-        function renderDegreeButtons() {
-            const container = document.getElementById('degree-buttons');
-            container.innerHTML = '';
-            const degrees = [
-                { name: "Bakalavriat", desc: "Bakalavr yo'nalishlari", icon: "icon-graduation-cap" },
-                { name: "Magistratura", desc: "Magistratura mutaxassisliklari", icon: "icon-award" }
-            ];
-            degrees.forEach((d, i) => {
-                container.appendChild(createMenuCard(fixUzbekChars(d.name), d.desc, d.icon, () => selectDegree(d.name),
-                    i));
-            });
+        function navSelect(key) {
+            navPath.push(key);
+            renderNav();
         }
 
-        function selectDegree(degree) {
-            currentDegree = degree;
-            showScreen('directions-screen');
-            updateHeader(true, goBackToDegree, `${fixUzbekChars(currentYear)} | ${fixUzbekChars(degree)}`.toUpperCase());
-            const dirList = document.getElementById('direction-list');
-            dirList.innerHTML = '';
-            const yearData = getYearData();
-            const directions = yearData[degree] ? Object.keys(yearData[degree]) : [];
-            if (directions.length === 0) {
-                dirList.innerHTML =
-                    `<p class="text-center text-sm py-4" style="color:var(--text-muted);">Yo'nalishlar topilmadi</p>`;
+        function navBack() {
+            if (navPath.length === 0) { goBackToYear(); return; }
+            navPath.pop();
+            renderNav();
+        }
+
+        function renderNav() {
+            syncLegacyState();
+            currentSubject = '';
+            const node = getNode(navPath);
+            if (Array.isArray(node)) { renderSubjects(node); return; }
+
+            const levelName = getLevelName(navPath.length);
+            const info = levelInfo[levelName] || { desc: "Kerakli bo'limni tanlang", icon: "icon-folder", item: "icon-folder" };
+            showScreen('nav-screen');
+            updateHeader(true, navBack, navSubtitle());
+            document.getElementById('nav-title').innerText = levelName || "Bo'limlar";
+            document.getElementById('nav-desc').innerText = info.desc;
+            const iconEl = document.getElementById('nav-icon');
+            iconEl.className = info.icon;
+            iconEl.style.fontSize = '20px';
+
+            const list = document.getElementById('nav-list');
+            list.innerHTML = '';
+            const keys = node ? Object.keys(node) : [];
+            if (keys.length === 0) {
+                list.innerHTML =
+                    `<p class="text-center text-sm py-4" style="color:var(--text-muted);">Ma'lumotlar hozircha kiritilmagan</p>`;
                 return;
             }
-            directions.forEach((dir, i) => {
-                let subCount = 0;
-                if (yearData[degree][dir]) {
-                    Object.values(yearData[degree][dir]).forEach(sem => { subCount += sem.length; });
-                }
-                dirList.appendChild(createMenuCard(fixUzbekChars(dir),
-                    `Yo'nalishga kirish | ${subCount} ta fandan test mavjud`, 'icon-map-pin', () => selectDirection(dir),
-                    i));
+            keys.forEach((k, i) => {
+                const cnt = countSubjects(node[k]);
+                const base = itemDescriptions[k] || '';
+                const countText = cnt > 0 ? `${cnt} ta fandan test mavjud` : "Hozircha test kiritilmagan";
+                const subtitle = base ? `${base} | ${countText}` : countText;
+                list.appendChild(createMenuCard(fixUzbekChars(k), subtitle, info.item, () => navSelect(k), i));
             });
         }
 
-        function goBackToDegree() {
-            showScreen('degree-screen');
-            updateHeader(true, goBackToYear, fixUzbekChars(currentYear).toUpperCase());
-            currentDegree = '';
-            currentDirection = '';
-        }
-
-        function selectDirection(dir) {
-            currentDirection = dir;
-            showScreen('semesters-screen');
-            updateHeader(true, goBackToDirections, fixUzbekChars(dir).toUpperCase());
-            const semList = document.getElementById('semester-list');
-            semList.innerHTML = '';
-            const yearData = getYearData();
-            const semesters = yearData[currentDegree] && yearData[currentDegree][dir] ?
-                Object.keys(yearData[currentDegree][dir]) : [];
-            if (semesters.length === 0) {
-                semList.innerHTML =
-                    `<p class="text-center text-sm py-4" style="color:var(--text-muted);">Semestrlar topilmadi</p>`;
-                return;
-            }
-            semesters.forEach((sem, i) => {
-                const subCount = (yearData[currentDegree][dir][sem] || []).length;
-                semList.appendChild(createMenuCard(fixUzbekChars(sem).toUpperCase(),
-                    `${subCount} ta fandan test mavjud`, 'icon-calendar', () => selectSemester(sem), i));
-            });
-        }
-
-        function goBackToDirections() {
-            showScreen('directions-screen');
-            updateHeader(true, goBackToDegree, `${fixUzbekChars(currentYear)} | ${fixUzbekChars(currentDegree)}`.toUpperCase());
-            currentDirection = '';
-            currentSemester = '';
-        }
-
-        function selectSemester(sem) {
-            currentSemester = sem;
+        function renderSubjects(subjects) {
             showScreen('subjects-screen');
-            updateHeader(true, goBackToSemesters,
-                `${fixUzbekChars(currentDirection)} | ${fixUzbekChars(sem)}`.toUpperCase());
+            updateHeader(true, navBack, navSubtitle());
             const subjectsList = document.getElementById('subject-list');
             subjectsList.innerHTML = '';
-            const yearData = getYearData();
-            const subjects = (yearData[currentDegree] && yearData[currentDegree][currentDirection] &&
-                yearData[currentDegree][currentDirection][sem]) || [];
             if (subjects.length === 0) {
                 subjectsList.innerHTML =
                     `<p class="text-center text-sm py-4" style="color:var(--text-muted);">Ushbu semestr uchun fanlar hozircha kiritilmagan.</p>`;
@@ -1126,11 +1110,9 @@
             }
         }
 
+        // Fanlar ro'yxatidan orqaga (eski nom saqlangan)
         function goBackToSemesters() {
-            showScreen('semesters-screen');
-            updateHeader(true, goBackToDirections, fixUzbekChars(currentDirection).toUpperCase());
-            currentSemester = '';
-            currentSubject = '';
+            navBack();
         }
 
         function showModeScreen(subjectName) {
@@ -1173,8 +1155,7 @@
             clearTimeout(autoAdvanceTimeout);
             stopTimer();
             showScreen('subjects-screen');
-            updateHeader(true, goBackToSemesters,
-                `${fixUzbekChars(currentDirection)} | ${fixUzbekChars(currentSemester)}`.toUpperCase());
+            updateHeader(true, navBack, navSubtitle());
             currentSubject = '';
             quizQuestions = [];
             userAnswers = [];
@@ -1220,10 +1201,12 @@
         }
 
         async function fetchSubjectData(dir, sem, subj) {
-            const yearFolder = getYearFolder();
-            const prefix = yearFolder ? `./${encodeURIComponent(yearFolder)}` : '.';
-            const encodedDir = dir.split(' ').join('%20');
-            const encodedSem = sem.split(' ').join('%20');
+            const y = getYearConfig();
+            const segs = [];
+            if (y) segs.push(y.folder);
+            navPath.slice(y ? y.skip : 0).forEach(p => segs.push(p));
+            const leafDir = segs.slice(0, -1).map(x => x.split(' ').join('%20')).join('/');
+            const fullDir = segs.map(x => x.split(' ').join('%20')).join('/');
             const vars = [
                 subj,
                 subj.replace(/['`‘’ʻ]/g, "'"),
@@ -1236,8 +1219,8 @@
             for (let variant of uniqueVars) {
                 const encodedSubj = variant.split(' ').join('%20');
                 const urlsToTry = [
-                    `${prefix}/${encodedDir}/${encodedSem}/${encodedSubj}.json`,
-                    `${prefix}/${encodedDir}/${encodedSubj}.json`
+                    `./${fullDir}/${encodedSubj}.json`,
+                    `./${leafDir}/${encodedSubj}.json`
                 ];
                 for (let url of urlsToTry) {
                     try {
@@ -1661,8 +1644,9 @@
             document.getElementById('stat-wrong').innerText = wrongTotal + unanswered;
             if (quizMode === 'exam') { const timeSpent = TIME_LIMIT - remainingSeconds;
                 document.getElementById('stat-time').innerText = formatTime(timeSpent); } else { document.getElementById('stat-time').innerText = '-'; }
-            const yearPart = getYearFolder() === '2025-2026' ? '' : `${getYearFolder()}_`;
-            const storageKey = `best_${yearPart}${currentDegree}_${currentDirection}_${currentSemester}_${currentSubject}`;
+            const storageKey = getYearFolder() === '2025-2026'
+                ? `best_${currentDegree}_${currentDirection}_${currentSemester}_${currentSubject}`
+                : `best_${getYearFolder()}_${navPath.join('_')}_${currentSubject}`;
             const bestScore = parseInt(localStorage.getItem(storageKey) || '0');
             document.getElementById('best-score-box').classList.remove('hidden');
             document.getElementById('best-score-val').innerText = bestScore + '%';
@@ -1701,6 +1685,7 @@
             updateHeader(false, null, "O'quv yilini tanlang");
             document.getElementById('subject-list').classList.remove('hidden');
             currentYear = '';
+            navPath = [];
             currentDegree = '';
             currentDirection = '';
             currentSemester = '';
