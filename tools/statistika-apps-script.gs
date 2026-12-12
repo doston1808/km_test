@@ -1,5 +1,5 @@
 /**
- * km_test — test urinishlari statistikasi (Google Apps Script) — 4-versiya
+ * km_test — test urinishlari statistikasi (Google Apps Script) — 5-versiya
  *
  * O'rnatish / yangilash:
  *   1. Jadvalni oching → Kengaytmalar (Extensions) → Apps Script.
@@ -212,23 +212,23 @@ function hisobotniYangilash() {
     Object.values(byDay).filter(d => d.key).sort((a, b) => a.key < b.key ? 1 : -1)
       .map(d => [d.key.split('-').reverse().join('.'), d.n, d.done, d.st.size, d.dev.size, avg(d.sum, d.cnt)]));
 
-  row = table_(sh, row, "Talabalar bo'yicha",
-    ['Familiya Ism', 'Guruh', 'Urinishlar', 'Yakunlangan', 'Fanlar soni', "O'rtacha natija (%)", 'Oxirgi faollik'],
-    Object.values(byStudent).sort((a, b) => b.n - a.n)
-      .map(d => d.key.concat([d.n, d.done, d.subj.size, avg(d.sum, d.cnt), fmt(d.last)])));
+  row = table_(sh, row, "Yo'nalishlar bo'yicha",
+    ["O'quv yili", "Ta'lim shakli", 'Kurs', "Yo'nalish", 'Semestr', 'Urinishlar', 'Talabalar', 'Noyob qurilmalar'],
+    Object.values(byDir).sort((a, b) => b.n - a.n).map(d => d.key.concat([d.n, d.st.size, d.dev.size])));
 
   row = table_(sh, row, "Guruhlar bo'yicha",
     ['Guruh', 'Talabalar', 'Urinishlar', 'Yakunlangan', "O'rtacha natija (%)"],
     Object.values(byGroup).sort((a, b) => b.n - a.n)
       .map(d => d.key.concat([d.st.size, d.n, d.done, avg(d.sum, d.cnt)])));
 
-  row = table_(sh, row, "Yo'nalishlar bo'yicha",
-    ["O'quv yili", "Ta'lim shakli", 'Kurs', "Yo'nalish", 'Semestr', 'Urinishlar', 'Talabalar', 'Noyob qurilmalar'],
-    Object.values(byDir).sort((a, b) => b.n - a.n).map(d => d.key.concat([d.n, d.st.size, d.dev.size])));
-
-  table_(sh, row, "Fanlar bo'yicha",
+  row = table_(sh, row, "Fanlar bo'yicha",
     ["O'quv yili", "Ta'lim shakli", 'Kurs', "Yo'nalish", 'Semestr', 'Fan', 'Urinishlar', 'Yakunlangan', "O'rtacha natija (%)"],
     Object.values(bySubject).sort((a, b) => b.n - a.n).map(d => d.key.concat([d.n, d.done, avg(d.sum, d.cnt)])));
+
+  table_(sh, row, "Talabalar bo'yicha",
+    ['Familiya Ism', 'Guruh', 'Urinishlar', 'Yakunlangan', 'Fanlar soni', "O'rtacha natija (%)", 'Oxirgi faollik'],
+    Object.values(byStudent).sort((a, b) => b.n - a.n)
+      .map(d => d.key.concat([d.n, d.done, d.subj.size, avg(d.sum, d.cnt), fmt(d.last)])));
 
   sh.setColumnWidth(1, 330);
   sh.setColumnWidths(2, 5, 120);
