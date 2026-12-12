@@ -277,6 +277,10 @@
             box-shadow: 0 0 0 3px var(--primary-glow);
         }
 
+        #st-group::placeholder {
+            text-transform: none;
+        }
+
         .student-input.invalid {
             border-color: var(--error);
         }
@@ -530,7 +534,7 @@
                     </div>
                     <div>
                         <label for="st-group" class="block text-xs font-bold mb-1.5" style="color:var(--text-sec);">Guruh</label>
-                        <input id="st-group" type="text" maxlength="20" placeholder="Masalan: KM-BT-25"
+                        <input id="st-group" type="text" maxlength="20" placeholder="Masalan: KM101-BT-26"
                             class="student-input w-full px-4 py-3 rounded-xl text-sm font-semibold outline-none uppercase">
                     </div>
                     <p id="student-error" class="hidden text-xs font-semibold" style="color:var(--error);"></p>
@@ -1281,7 +1285,7 @@
             [ln, fn, gr].forEach(i => i.classList.remove('invalid'));
             if (!nameOk(lastName)) { errors.push("Familiyani to'g'ri kiriting"); ln.classList.add('invalid'); }
             if (!nameOk(firstName)) { errors.push("Ismni to'g'ri kiriting"); fn.classList.add('invalid'); }
-            if (!/^[A-Za-zА-Яа-яЁё0-9'\-_\/().]{2,20}$/.test(group)) { errors.push("Guruhni kiriting (masalan: KM-BT-25)"); gr.classList.add('invalid'); }
+            if (!/^[A-Za-zА-Яа-яЁё0-9'\-_\/().]{2,20}$/.test(group)) { errors.push("Guruhni kiriting (masalan: KM101-BT-26)"); gr.classList.add('invalid'); }
             const errEl = document.getElementById('student-error');
             if (errors.length) {
                 errEl.innerText = errors.join('. ') + '.';
