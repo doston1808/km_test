@@ -1211,6 +1211,7 @@
         function selectYear(year) {
             currentYear = year;
             navPath = [];
+            groupFilter = null;
             renderNav();
         }
 
@@ -1284,6 +1285,7 @@
         }
 
         function studentBack() {
+            groupFilter = null;
             navPath.pop();
             renderNav();
         }
@@ -1295,13 +1297,33 @@
             const gr = document.getElementById('st-group');
             const lastName = normalizeName(ln.value);
             const firstName = normalizeName(fn.value);
-            const group = String(gr.value || '').trim().replace(/\s+/g, '-').toUpperCase();
+            let group = String(gr.value || '').trim().replace(/\s+/g, '-').toUpperCase();
             const nameOk = v => /^[A-Za-zА-Яа-яЁёЎўҚқҒғҲҳ'`‘’ʻʼ\- ]{2,40}$/.test(v);
             const errors = [];
             [ln, fn, gr].forEach(i => i.classList.remove('invalid'));
             if (!nameOk(lastName)) { errors.push("Familiyani to'g'ri kiriting"); ln.classList.add('invalid'); }
             if (!nameOk(firstName)) { errors.push("Ismni to'g'ri kiriting"); fn.classList.add('invalid'); }
-            if (!/^[A-Za-zА-Яа-яЁё0-9'\-_\/().]{2,20}$/.test(group)) { errors.push(`Guruhni kiriting (masalan: ${groupExample()})`); gr.classList.add('invalid'); }
+            let filter = null;
+            if (studentStepDepth() > 1) {
+                // Ta'lim shakli bor bo'limlar: guruh nomidan kurs va yo'nalish aniqlanadi
+                const parsed = parseGroup(group);
+                if (!parsed) {
+                    errors.push(`Guruhni namunadagidek kiriting: ${groupExample()}`);
+                    gr.classList.add('invalid');
+                } else {
+                    group = parsed.normalized;
+                    filter = { course: parsed.course, code: parsed.code };
+                    const formNode = getNode(navPath) || {};
+                    const hasAnyDirection = Object.values(formNode).some(c => c && Object.keys(c).length);
+                    if (hasAnyDirection && !allowedCourses(formNode, filter).length) {
+                        errors.push(`${group} guruhi uchun yo'nalish topilmadi. Guruh nomini tekshiring`);
+                        gr.classList.add('invalid');
+                    }
+                }
+            } else if (!/^[A-Za-zА-Яа-яЁё0-9'\-_\/().]{2,20}$/.test(group)) {
+                errors.push(`Guruhni kiriting (masalan: ${groupExample()})`);
+                gr.classList.add('invalid');
+            }
             const errEl = document.getElementById('student-error');
             if (errors.length) {
                 errEl.innerText = errors.join('. ') + '.';
@@ -1309,8 +1331,46 @@
                 return;
             }
             student = { lastName, firstName, group };
+            groupFilter = filter;
             try { localStorage.setItem('km_student', JSON.stringify(student)); } catch (x) {}
             renderNav();
+        }
+
+        // ===== Guruh bo'yicha filtr =====
+        // KM: "KM101-BT-26" → 1-kurs, yo'nalish "KM-BT"; Kunduzgi: "101-BT-26" → 1-kurs, "BT"
+        let groupFilter = null;
+
+        function parseGroup(raw) {
+            const isKM = attemptContext().form !== 'Kunduzgi';
+            let g = String(raw || '').toUpperCase().replace(/\s+/g, '');
+            if (isKM) g = g.replace(/^KM-?(?=\d)/, 'KM');
+            const re = isKM
+                ? /^KM(\d)(\d{2})-([A-Z]+)(\([A-Z]+\))?-(\d{2})$/
+                : /^(\d)(\d{2})-([A-Z]+)(\([A-Z]+\))?-(\d{2})$/;
+            const m = g.match(re);
+            if (!m) return null;
+            return { normalized: g, course: `${m[1]}-kurs`, code: m[3] };
+        }
+
+        function directionCode(name) {
+            return String(name).toUpperCase().replace(/^(KM|K)-/, '').replace(/\s*\(.*?\)\s*/g, '').trim();
+        }
+
+        function allowedDirections(courseNode, filter) {
+            if (!courseNode || Array.isArray(courseNode)) return [];
+            return Object.keys(courseNode).filter(d => directionCode(d) === filter.code);
+        }
+
+        function allowedCourses(formNode, filter) {
+            const withDir = Object.keys(formNode || {}).filter(c => allowedDirections(formNode[c], filter).length);
+            return withDir.includes(filter.course) ? [filter.course] : withDir;
+        }
+
+        function filterKeys(levelName, node, keys) {
+            if (!groupFilter || navPath.length < studentStepDepth()) return keys;
+            if (levelName === 'Kurs') return allowedCourses(node, groupFilter);
+            if (levelName === "Yo'nalishlar") return allowedDirections(node, groupFilter);
+            return keys;
         }
 
         function renderNav() {
@@ -1331,7 +1391,7 @@
 
             const list = document.getElementById('nav-list');
             list.innerHTML = '';
-            const keys = node ? Object.keys(node) : [];
+            const keys = filterKeys(levelName, node, node ? Object.keys(node) : []);
             if (keys.length === 0) {
                 list.innerHTML =
                     `<p class="text-center text-sm py-4" style="color:var(--text-muted);">Ma'lumotlar hozircha kiritilmagan</p>`;
