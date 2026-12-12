@@ -1222,17 +1222,27 @@
             syncLegacyState();
         }
 
+        // Talaba ma'lumotlari qaysi bosqichdan keyin so'raladi:
+        // "Ta'lim shakli" bo'lsa — undan keyin, bo'lmasa — ta'lim darajasidan keyin
+        function studentStepDepth() {
+            for (let i = 1; i < 10; i++) {
+                const lvl = getLevelName(i);
+                if (!lvl) break;
+                if (lvl === "Ta'lim shakli") return i + 1;
+            }
+            return 1;
+        }
+
         function navSelect(key) {
             navPath.push(key);
-            // Ta'lim darajasi tanlangach — talaba ma'lumotlari bosqichi
-            if (navPath.length === 1) { showStudentScreen(); return; }
+            if (navPath.length === studentStepDepth()) { showStudentScreen(); return; }
             renderNav();
         }
 
         function navBack() {
             if (navPath.length === 0) { goBackToYear(); return; }
-            // Darajadan keyingi birinchi ro'yxatdan orqaga — talaba ma'lumotlariga qaytadi
-            if (navPath.length === 1) { showStudentScreen(); return; }
+            // Talaba ma'lumotlaridan keyingi birinchi ro'yxatdan orqaga — talaba ma'lumotlariga qaytadi
+            if (navPath.length === studentStepDepth()) { showStudentScreen(); return; }
             navPath.pop();
             renderNav();
         }
