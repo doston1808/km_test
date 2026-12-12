@@ -1315,10 +1315,10 @@
                 // Ta'lim shakli bor bo'limlar: guruh nomidan kurs va yo'nalish aniqlanadi
                 const parsed = parseGroup(group);
                 if (!parsed) {
-                    errors.push(`Guruhni namunadagidek kiriting: ${groupExample()}`);
+                    errors.push("Guruh xato kiritilgan");
                     gr.classList.add('invalid');
                 } else if (groupYearSuffix() && parsed.year !== groupYearSuffix()) {
-                    errors.push(`${currentYear} guruhlari "-${groupYearSuffix()}" bilan tugaydi (masalan: ${groupExample()}). Guruh nomini tekshiring`);
+                    errors.push("Guruh xato kiritilgan");
                     gr.classList.add('invalid');
                 } else {
                     group = parsed.normalized;
@@ -1326,15 +1326,15 @@
                     const formNode = getNode(navPath) || {};
                     const hasAnyDirection = Object.values(formNode).some(c => c && Object.keys(c).length);
                     if (hasAnyDirection && !allowedCourses(formNode, filter).length) {
-                        errors.push(`${group} guruhi uchun yo'nalish topilmadi. Guruh nomini tekshiring`);
+                        errors.push("Guruh xato kiritilgan");
                         gr.classList.add('invalid');
                     }
                 }
             } else if (!/^[A-Za-zА-Яа-яЁё0-9'\-_\/().]{2,20}$/.test(group)) {
-                errors.push(`Guruhni kiriting (masalan: ${groupExample()})`);
+                errors.push("Guruh xato kiritilgan");
                 gr.classList.add('invalid');
             } else if (groupYearSuffix() && !group.endsWith('-' + groupYearSuffix())) {
-                errors.push(`${currentYear} guruhlari "-${groupYearSuffix()}" bilan tugaydi (masalan: ${groupExample()}). Guruh nomini tekshiring`);
+                errors.push("Guruh xato kiritilgan");
                 gr.classList.add('invalid');
             }
             const errEl = document.getElementById('student-error');
