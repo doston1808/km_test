@@ -1269,8 +1269,15 @@
         }
 
         // Guruh namunasi ta'lim shakliga qarab: Kunduzgi — "101-BT-26", qolganlari — "KM101-BT-26"
+        // O'quv yilining guruh oxiridagi raqami: "2026-2027 o'quv yili" → "26", "2025-2026" → "25"
+        function groupYearSuffix() {
+            const m = String(currentYear).match(/^\d{2}(\d{2})-/);
+            return m ? m[1] : '';
+        }
+
         function groupExample() {
-            return attemptContext().form === 'Kunduzgi' ? '101-BT-26' : 'KM101-BT-26';
+            const yy = groupYearSuffix() || '26';
+            return attemptContext().form === 'Kunduzgi' ? `101-BT-${yy}` : `KM101-BT-${yy}`;
         }
 
         function showStudentScreen() {
@@ -1310,6 +1317,9 @@
                 if (!parsed) {
                     errors.push(`Guruhni namunadagidek kiriting: ${groupExample()}`);
                     gr.classList.add('invalid');
+                } else if (groupYearSuffix() && parsed.year !== groupYearSuffix()) {
+                    errors.push(`${currentYear} guruhlari "-${groupYearSuffix()}" bilan tugaydi (masalan: ${groupExample()}). Guruh nomini tekshiring`);
+                    gr.classList.add('invalid');
                 } else {
                     group = parsed.normalized;
                     filter = { course: parsed.course, code: parsed.code };
@@ -1322,6 +1332,9 @@
                 }
             } else if (!/^[A-Za-zА-Яа-яЁё0-9'\-_\/().]{2,20}$/.test(group)) {
                 errors.push(`Guruhni kiriting (masalan: ${groupExample()})`);
+                gr.classList.add('invalid');
+            } else if (groupYearSuffix() && !group.endsWith('-' + groupYearSuffix())) {
+                errors.push(`${currentYear} guruhlari "-${groupYearSuffix()}" bilan tugaydi (masalan: ${groupExample()}). Guruh nomini tekshiring`);
                 gr.classList.add('invalid');
             }
             const errEl = document.getElementById('student-error');
@@ -1349,7 +1362,7 @@
                 : /^(\d)(\d{2})-([A-Z]+)(\([A-Z]+\))?-(\d{2})$/;
             const m = g.match(re);
             if (!m) return null;
-            return { normalized: g, course: `${m[1]}-kurs`, code: m[3] };
+            return { normalized: g, course: `${m[1]}-kurs`, code: m[3], year: m[5] };
         }
 
         function directionCode(name) {
