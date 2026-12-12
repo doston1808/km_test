@@ -1,0 +1,1594 @@
+[
+  {
+    "savol": "Xulosaviy (analitik) statistika o'z amaliyotida qanday asosiy maqsadga xizmat qiladi?",
+    "A": "Tanlanma ma'lumotlaridan katta to'plamni baholash va prognoz qilishda foydalanadi",
+    "B": "Barcha hodisalarni jadvallar hamda grafiklar orqali vizual tasvirlashda qo'llanadi",
+    "C": "Butun bosh to'plam birliklarini yoppasiga ro'yxatga olish jarayonini boshqaradi",
+    "D": "Sifat ko'rsatkichlarini tabiiy raqamli shkalalarga to'liq o'tkazishni ta'minlaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistikada «bosh to'plam» tushunchasiga berilgan eng to'g'ri ta'rif qaysi javobda keltirilgan?",
+    "A": "O'rganishga qiziqish bildirilgan barcha eksperimental birliklarning to'liq majmuasi",
+    "B": "Umumiy to'plam birliklaridan maxsus usullar orqali saralab olingan qismining o'zi",
+    "C": "Alohida kuzatiladigan birliklarning faqatgina o'zgaruvchan sifat xususiyatlari",
+    "D": "Tadqiqot jarayonida yo'l qo'yilishi mumkin bo'lgan tasodifiy xatoliklarning miqdori",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistikada reprezentativ xatolar deganda nima tushuniladi?",
+    "A": "Tanlama va bosh to'plam ma'lumotlarining o'zaro to'g'ri kelmaslik darajasi",
+    "B": "Tadqiqotchi tomonidan hisob-kitobda yo'l qo'yilgan qo'pol matematik yanglishuv",
+    "C": "Respondentlar tomonidan anketalarda bilmasdan berilgan noaniq ma'lumotlar",
+    "D": "Asbob-uskunalarning texnik nosozligi natijasida yuzaga keladigan og'ishlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Tipik tanlash usulining mazmuni qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "Birliklar tipik belgi bo'yicha guruhlarga bo'linib, har biridan proporsional tanlanadi",
+    "B": "Barcha birliklar teng ehtimollik asosida qur'a tashlash tartibida tasodifiy saralanadi",
+    "C": "Birliklar alifbo tartibida terilib, qat'iy matematik interval orqali ajratib olinadi",
+    "D": "Bosh to'plamning butun seriyalari tanlanib, ularda yoppasiga to'liq kuzatuv o'tkaziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Takrorlanmaydigan tanlash usuli takrorlanuvchi usulga nisbatan nega aniqroq natija beradi?",
+    "A": "Bitta tanlov miqdorida kuzatish o'rganilayotgan to'plamning ko'proq birligini qamrab oladi",
+    "B": "Saralangan har bir birlik bosh to'plamga qaytarilib, qayta tanlanish imkoniyati beriladi",
+    "C": "Tadqiqot jarayonida tasodifiy xatoliklarning yuzaga kelish ehtimoli to'liq yo'qotiladi",
+    "D": "Tanlov faqatgina sifat jihatdan bir jinsli bo'lgan guruhlar doirasidagina olib boriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnga asosan ma'lumotlarni qanday uchta asosiy yo'l bilan olish mumkin?",
+    "A": "Chop etilgan manbalardan, ishlab chiqilgan eksperimentdan va kuzatish tadqiqotlardan",
+    "B": "Korxona hisobotlaridan, davlat qonun hujjatlaridan hamda xususiy arxiv materiallaridan",
+    "C": "Internet ma'lumotlaridan, chet el adabiyotlaridan hamda davriy matbuot nashrlaridan",
+    "D": "Shaxsiy kuzatuvlardan, laboratoriya sinovlaridan hamda ekspertlar baholashlaridan",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistik kuzatishning eksperimental uslubi qanday tavsiflanadi?",
+    "A": "Hodisani maxsus sharoit yaratish va tajriba o'tkazish orqali ma'lumot to'plash usulidir",
+    "B": "Statistik to'plamning barcha birliklarini istisnosiz yoppasiga qamrab olish usulidir",
+    "C": "To'plamning ma'lum qismini tanlab olib, butun to'plam haqida xulosa chiqarish usulidir",
+    "D": "Hodisalar to'g'risidagi ma'lumotlarni faqat chop etilgan rasmiy manbalardan olish usulidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Aholini ro'yxatga olish ma'lumotlarini yagona markazda qayta ishlash qaysi jamlashga misol bo'ladi?",
+    "A": "Markazlashgan statistik jamlash usuliga to'liq misol bo'ladi",
+    "B": "Markazlashmagan statistik jamlash usuliga to'liq misol bo'ladi",
+    "C": "Pog'onali hududiy statistik jamlash usuliga to'liq misol bo'ladi",
+    "D": "Tarqoq ko'p o'lchovli statistik jamlash usuliga to'liq misol bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqsimot va variatsion qatorlar qaysi guruhlash turining natijalarini ifodalaydi?",
+    "A": "To'plamning ichki tuzilishini o'rganuvchi tuzilmaviy guruhlashning",
+    "B": "Hodisalar o'rtasidagi sabab-oqibatni o'rganuvchi analitik turning",
+    "C": "Sifat jihatdan bir jinsli guruhlarni ajratuvchi tipologik turning",
+    "D": "Ko'p o'lchovli klasterlashga asoslangan kombinatsion guruhlashning",
+    "javob": "A"
+  },
+  {
+    "savol": "Tovar aylanmasi 50 dan 80 mln so'mgacha bo'lib, 6 ta teng guruhga ajratilsa, interval kattaligi qancha bo'ladi?",
+    "A": "Har bir guruh uchun interval kattaligi roppa-rosa 5 mln so'mga teng",
+    "B": "Har bir guruh uchun interval kattaligi roppa-rosa 6 mln so'mga teng",
+    "C": "Har bir guruh uchun interval kattaligi roppa-rosa 4 mln so'mga teng",
+    "D": "Har bir guruh uchun interval kattaligi roppa-rosa 3 mln so'mga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Avval tuzilgan guruhlar asosida yangi guruhlarni shakllantirish yoki yiriklashtirish qanday ataladi?",
+    "A": "Dastlabki guruhlarni qayta birlashtiruvchi ikkilamchi guruhlash",
+    "B": "Bir nechta ko'rsatkichlar majmuiga asoslangan analitik guruhlash",
+    "C": "Faqat sifat o'zgaruvchilarini tartibga soluvchi tipologik guruhlash",
+    "D": "Masofalar matritsasiga tayangan ko'p o'lchovli klasterli guruhlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistik jadvalning egasi (subyekti) deganda nima tushuniladi?",
+    "A": "Jadvalda tavsiflanayotgan va o'rganilayotgan hodisa yoki obyektlar to'plami",
+    "B": "Hodisalarni har tomonlama ifodalovchi yakuniy raqamli ko'rsatkichlar tizimi",
+    "C": "Faqatgina jadvalning yuqori qismida yoziladigan umumiy sarlavha matni",
+    "D": "Ustunlar kesishmasida hosil bo'ladigan barcha gorizontal qatorlar majmui",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistik jadvallar egasining xarakteriga ko'ra qanday turlarga bo'linadi?",
+    "A": "Oddiy jadvallar, guruhiy jadvallar hamda kombinatsion jadvallarga",
+    "B": "Taqsimot jadvallari, variatsion jadvallar va analitik jadvallarga",
+    "C": "Faqatgina sanoqli, hududiy hamda dinamik ko'rsatkichli jadvallarga",
+    "D": "Markazlashgan, markazlashmagan va aralash ko'rinishdagi jadvallarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Hodisaning umumiy tarkibi va ichki ulushlarini tasvirlashda qaysi diagramma turi eng samarali hisoblanadi?",
+    "A": "Umumiy aylanani bo'laklarga ajratuvchi sektorli (doiraviy) diagramma",
+    "B": "Reyting ko'rsatkichlarini gorizontal tasvirlovchi tasmali diagramma",
+    "C": "Hodisalarning vaqt bo'yicha dinamikasini ko'rsatuvchi chiziqli grafik",
+    "D": "Guruh chastotalarini vertikal ifodalovchi oddiy ustunli diagramma",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniqlash usuliga ko‘ra statistik ko‘rsatkichlar qanday asosiy turlarga ajratiladi?",
+    "A": "Yig‘indi (jamlanma) ko‘rsatkichlar hamda hisoblab topiladigan hosilaviy ko‘rsatkichlarga.",
+    "B": "Faqat bir xil o‘lchovdagi natural hamda maxsus hisoblanadigan shartli-natural birliklarga.",
+    "C": "Alohida makroiqtisodiy jarayonlar hamda quyi mikroiqtisodiy xarakterdagi birliklarga.",
+    "D": "Ijtimoiy o‘zgarishlarni ifodalovchi hamda tarmoq iqtisodiyotini baholovchi mezonlarga.",
+    "javob": "A"
+  },
+  {
+    "savol": "To‘plam tarkibini, ya’ni uning alohida qismlarining jami hajmda tutgan o‘rnini qaysi nisbiy miqdor tavsiflaydi?",
+    "A": "Tuzilmaviy nisbiy miqdor orqali jami hajm ichidagi muayyan qismlar ulushi aniqlanadi.",
+    "B": "Dinamika nisbiy miqdori orqali vaqt bo‘yicha yuz bergan umumiy siljishlar ko‘rsatiladi.",
+    "C": "Koordinatsiya nisbiy miqdori yordamida ikkita mustaqil qismning o‘zaro mutanosibligi.",
+    "D": "Intensivlik nisbiy miqdori vositasida hodisaning tarqalish zichligi to‘liq baholanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar besh nafar sotuvchining ish haqi 200, 250, 300, 320 va 360 ming so‘m bo‘lsa, o‘rtacha ish haqi qancha bo‘ladi?",
+    "A": "286 ming so‘mni tashkil etadi.",
+    "B": "295 ming so‘mni tashkil etadi.",
+    "C": "300 ming so‘mni tashkil etadi.",
+    "D": "278 ming so‘mni tashkil etadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday holatlarda tortilgan o‘rtacha garmonik miqdorni qo‘llash maqsadga muvofiq hisoblanadi?",
+    "A": "Variantlar va ularning ko‘paytmasi ma’lum bo‘lib, chastotalarning o‘zi noma’lum bo‘lgan taqdirda.",
+    "B": "To‘plam birliklarining takrorlanish chastotalari barcha variantlar bo‘yicha aynan teng bo‘lganda.",
+    "C": "Variatsion qatorda faqat oraliq medianasini hisoblash talab etilgan o‘ziga xos holatlarda.",
+    "D": "Barcha variantlar geometrik progressiya qonuniyatlari asosida izchil o‘zgarib borgan vaqtda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar taqsimot qatorida ikkita variant bir xil eng katta chastotaga ega bo‘lsa, bunday taqsimlanish qanday ataladi?",
+    "A": "Bimodal taqsimlanish deb ataladi.",
+    "B": "Simmetrik taqsimlanish deb yuritiladi.",
+    "C": "Asimmetrik taqsimlanish deb yuritiladi.",
+    "D": "Multivariant taqsimlanish deb ataladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Variatsion qator tarkibini ifodalovchi kvartili, detsili va protsentili tushunchalari qanday taqsimot ulushlariga mos keladi?",
+    "A": "To‘plamning chorak, o‘ndan bir va yuzdan bir qismlariga mos keluvchi miqdorlardir.",
+    "B": "To‘plamning faqat yarmi, choragi va uchdan bir qismlariga mos keluvchi ko‘rsatkichlar.",
+    "C": "Taqsimotning beshdan bir, o‘ndan bir va o‘n ikkidan bir ulushlarini ifodalovchi hadlar.",
+    "D": "Taqsimot qatorining minimal, o‘rtacha arifmetik va maksimal qiymatli nuqtalari tizimi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistik tahlilda o‘rtacha arifmetik medianadan sezilarli darajada farq qilsa, bu holat nimadan dalolat beradi?",
+    "A": "Taqsimotning bir tomonida chekka qiymatlar borligi yoki assimetriya mavjudligini ko‘rsatadi.",
+    "B": "O‘rganilayotgan to‘plamning to‘liq simmetrik va mutlaq muvozanatli ekanligini anglatadi.",
+    "C": "Hisoblangan o‘rtacha arifmetik ko‘rsatkich matematik jihatdan mutlaqo xato ekanligini.",
+    "D": "Taqsimot qatorida umuman moda qiymati mavjud emasligini hamda dispersiya yo‘qligini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tasodifiy va sistematik variatsiyalar o'zining boshqarilishi hamda namoyon bo'lishiga ko'ra qanday farqlanadi?",
+    "A": "Tasodifiy variatsiya boshqarilmaydi, sistematik variatsiya esa omillarni tahlil qilish orqali boshqariladi.",
+    "B": "Sistematik variatsiya boshqarilmaydi, tasodifiy variatsiya esa omillarni aniqlash orqali boshqariladi.",
+    "C": "Tasodifiy variatsiya faqat o'zgarmas omillar, sistematik variatsiya esa faqat ichki xatolar ta'sirida bo'ladi.",
+    "D": "Ikkala variatsiya ham to'liq boshqariladigan bo'lib, ularning namoyon bo'lishida jiddiy farq mavjud emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Variatsion kenglik (R) statistik ko'rsatkichi qanday formula va mantiq asosida aniqlanadi?",
+    "A": "Kuzatilayotgan belgining eng katta va eng kichik qiymatlari orasidagi ayirma sifatida: R = X_max − X_min.",
+    "B": "Kuzatilayotgan belgining chetki hadlarining o'rtacha arifmetik qiymati sifatida: R = (X_max + X_min) / 2.",
+    "C": "Kuzatilgan eng yuqori ko'rsatkichning eng quyi ko'rsatkichga bo'lgan nisbati sifatida: R = X_max / X_min.",
+    "D": "To'plam o'rtachasidan chetki qiymatlarning kvadratik og'ishlarining yig'indisi sifatida: R = (X_max − x̄)².",
+    "javob": "A"
+  },
+  {
+    "savol": "O'rtacha chiziqli chetlanishni hisoblashda variantlarning o'rtachadan chetlanishi nega modul bo'yicha olinadi?",
+    "A": "O'rtachadan og'ishlarning algebraik yig'indisi nolga teng bo'lib, musbat va manfiylar bir-birini qoplamasligi uchun.",
+    "B": "Barcha chetlanishlar manfiy ishoraga ega bo'lib qolishi natijasida dispersiyaning qiymati sun'iy kamaymasligi uchun.",
+    "C": "To'plamdagi chetki qiymatlarning o'rtacha ko'rsatkichga nisbatan ta'sir darajasini sun'iy ravishda oshirish uchun.",
+    "D": "Kuzatilayotgan belgining o'lchov birligini darhol foiz ko'rinishidagi nisbiy ko'rsatkichga aylantirib olish uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliy iqtisodiy talqinda o'rtacha kvadratik chetlanish nima sababdan dispersiyaga qaraganda qulayroq hisoblanadi?",
+    "A": "U dispersiyadan olingan kvadrat ildiz bo'lib, dastlabki belgining o'z o'lchov birligida ifodalanganligi sababli.",
+    "B": "U har doim noldan kichik manfiy qiymatlarni qabul qilishi va to'plam simmetriyasini to'liq ifodalashi sababli.",
+    "C": "U hisoblanganda to'plamdagi chastotalar inobatga olinmasdan, faqatgina o'rtacha qiymatga asoslanilganligi sababli.",
+    "D": "U o'lchov birligiga ega bo'lmagan mavhum koeffitsient bo'lib, iqtisodiy taqqoslashlarni soddalashtirgani sababli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dispersiyaning ikkinchi xossasiga asosan belgining barcha qiymatlari o'zgarmas A songa ko'paytirilsa yoki bo'linsa nima sodir bo'ladi?",
+    "A": "Dispersiya mos ravishda A² marta o'zgaradi, o'rtacha kvadratik chetlanish esa A marta mutanosib o'zgaradi.",
+    "B": "Dispersiya o'zgarmasdan qoladi, biroq o'rtacha kvadratik chetlanish ko'rsatkichi A² marta qisqarib ketadi.",
+    "C": "Dispersiya va o'rtacha kvadratik chetlanish ikkalasi ham teng ravishda faqatgina A marta o'zgarishga uchraydi.",
+    "D": "Dispersiya A marta o'zgaradi, o'rtacha kvadratik chetlanish esa o'zgarmas A sonining kvadrat ildiziga tenglashadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dispersiyani hisoblashni soddalashtiruvchi qisqa formulaning (tortilgan qator uchun) to'g'ri ifodasi qaysi javobda ko'rsatilgan?",
+    "A": "σ² = Σxᵢ²fᵢ / Σfᵢ − (Σxᵢfᵢ / Σfᵢ)² ko'rinishida belgilar kvadratining o'rtachasi bilan o'rtacha kvadratining ayirmasi.",
+    "B": "σ² = (Σxᵢfᵢ / Σfᵢ)² − Σxᵢ²fᵢ / Σfᵢ ko'rinishida o'rtacha kvadratidan belgilar kvadratining o'rtachasining ayirmasi.",
+    "C": "σ² = Σ(xᵢ − x̄)fᵢ / Σfᵢ ko'rinishida variantlarning arifmetik o'rtachadan oddiy chiziqli og'ishlarining nisbati.",
+    "D": "σ² = √[Σxᵢ²fᵢ / Σfᵢ] − Σxᵢfᵢ / Σfᵢ ko'rinishida kvadratik ildizdan to'plamning arifmetik o'rtachasini ayirish usuli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Muqobil belgi dispersiyasini (σ²_p) hisoblash formulasi va undagi belgilarning ma'nosi to'g'ri berilgan qatorni aniqlang.",
+    "A": "σ²_p = pq bo'lib, bunda p — belgining mavjudlik salmog'i, q esa uning mavjud emaslik salmog'ini bildiradi.",
+    "B": "σ²_p = p / q bo'lib, bunda p — umumiy to'plam soni, q esa o'rganilayotgan xususiyat chastotasini ifodalaydi.",
+    "C": "σ²_p = p² − q² bo'lib, bunda p — ijobiy hodisalar o'rtachasi, q esa salbiy hodisalar og'ishini ifodalaydi.",
+    "D": "σ²_p = √(p + q) bo'lib, bunda p va q ko'rsatkichlari mos ravishda to'plamning chetki variantlarini bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksional bog‘lanishning korrelyatsion bog‘lanishdan asosiy farqi nimada namoyon bo‘ladi?",
+    "A": "X ning har bir aniq qiymatiga Y ning qat’iy ravishda bitta aniq qiymati to‘g‘ri keladi.",
+    "B": "X ning ma’lum bitta qiymatiga Y ning bir nechta tasodifiy qiymatlari mos tushishi mumkin.",
+    "C": "X va Y belgilari o‘rtasidagi bog‘liqlik faqat bilvosita va ehtimoliy xarakterga ega bo‘ladi.",
+    "D": "X qiymati ortgan sari Y ko‘rsatkichining qaysi tomonga o‘zgarishini oldindan bilib bo‘lmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi iqtisodiy munosabatlarning qaysi biri to‘g‘ri (ijobiy) bog‘lanishga (X↑ → Y↑) misol bo‘la oladi?",
+    "A": "Boshqa sharoitlar teng bo‘lganda xaridorlar soni ko‘payishi bilan kunlik savdo tushumining ortishi.",
+    "B": "Mehnat unumdorligi oshishi hisobiga tayyor mahsulot birligiga ketgan mehnat sarfining kamayishi.",
+    "C": "Kredit foiz stavkasining keskin ko‘tarilishi oqibatida investitsion talab darajasining pasayishi.",
+    "D": "Bozordagi mahsulot taklifi haddan tashqari ko‘payganda uning sotilish bahosining tushib ketishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ranglar (o‘rinlar) bo‘yicha bog‘liqlikni aniqlashda qaysi statistik koeffitsientlar qo‘llaniladi?",
+    "A": "Kuzatuv birliklarini o‘rinlar bo‘yicha taqqoslovchi Spirmen va Kendel koeffitsientlari.",
+    "B": "Mutlaq sonli og‘ishlarni ifodalovchi variatsiya hamda o‘rtacha chiziqli tafovut usullari.",
+    "C": "Faqat ikki ko‘rsatkichning yig‘indisiga tayanuvchi Fisher va Styudent statistik mezonlari.",
+    "D": "Jadvallardagi o‘rtacha qiymatlarni taqqoslovchi Fexner va Pirsonning dispersion tahlillari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Pirsonning chiziqli korrelyatsiya koeffitsienti (r) qanday sonli oraliqda o‘zgaradi?",
+    "A": "Ko‘rsatkichning qabul qiladigan qiymatlari qat’iy ravishda −1 dan +1 gacha oraliqda yotadi.",
+    "B": "Ko‘rsatkichning qabul qiladigan qiymatlari har doim faqat 0 dan +1 gacha oraliqda bo‘ladi.",
+    "C": "Ko‘rsatkichning qabul qiladigan qiymatlari chegaralanmagan holda 0 dan cheksizgacha boradi.",
+    "D": "Ko‘rsatkichning qabul qiladigan qiymatlari doimiy ravishda −100 dan +100 gacha o‘zgaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinatsiya koeffitsienti (r²) qanday iqtisodiy-statistik ma’noni anglatadi?",
+    "A": "Natijaviy belgi variatsiyasining qancha qismi omil belgisi ta’sirida yuzaga kelganini bildiradi.",
+    "B": "O‘rganilayotgan barcha belgilarning umumiy to‘plamdagi o‘rtacha arifmetik qiymatini ko‘rsatadi.",
+    "C": "Kuzatuvdagi xatoliklar darajasi va statistik og‘ishlarning maksimal ko‘lamini ifodalaydi.",
+    "D": "Faqat tanlanma to‘plamning bosh to‘plamga nisbatan qanchalik vakillik xususiyatini belgilaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsion tahlil va regressiya tahlili o‘rtasidagi asosiy farqli jihat nimada?",
+    "A": "Korrelyatsiya bog‘lanish kuchi va yo‘nalishini, regressiya esa uning matematik shaklini ifodalaydi.",
+    "B": "Korrelyatsiya faqat sifat belgilarini, regressiya esa doimiy ravishda miqdoriy belgilarni o‘lchaydi.",
+    "C": "Korrelyatsiya faqat sababiyatni isbotlaydi, regressiya esa faqat tasodifiy farqlarni o‘rganadi.",
+    "D": "Korrelyatsiya chiziqsiz aloqalarni, regressiya esa faqat to‘g‘ri chiziqli modellarni baholaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Do‘konlar bo‘yicha reklama va tushum tahlilida r = 0,82 chiqsa, qaysi noto‘g‘ri xulosadan saqlanish zarur?",
+    "A": "Menejer savdo tushumining 82 foizi aynan reklama sarfi sababli yuzaga keldi deb xulosa qilishi.",
+    "B": "Menejer do‘konlar bo‘yicha o‘zgaruvchilar o‘rtasida yuqori ijobiy moyillik bor deb hisoblashi.",
+    "C": "Menejer reklama xarajati ko‘p bo‘lgan joyda tushum ham yuqoriroq tendensiyaga ega deb bilishi.",
+    "D": "Menejer determinatsiya koeffitsientini r² = 0,6724 (67,24%) darajasida ekanligini hisoblashi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Eng kichik kvadratlar usulida chetlanishlarning shunchaki yig‘indisi emas, aynan kvadratlari olinishiga sabab nima?",
+    "A": "Musbat va manfiy farqlarning yig‘ish paytida bir-birini bekor qilib yuborishining oldini olish uchun",
+    "B": "Regressiya koeffitsientlarining qiymatlarini faqat butun musbat sonlar ko‘rinishida ifodalash uchun",
+    "C": "Model parametrlarini aniqlashda faqat eng katta og‘ishlarni e’tibordan butunlay chetlatish uchun",
+    "D": "Nazariy qiymatlarni haqiqiy qiymatlardan doimo bir necha barobar kattaroq bo‘lishini ta’minlash uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir omilli chiziqli regressiya parametrlarini topishda foydalaniladigan normal tenglamalar tizimi qaysi javobda to‘g‘ri berilgan?",
+    "A": "ΣY = na₀ + a₁ΣX va ΣXY = a₀ΣX + a₁ΣX² tenglamalaridan iborat bo‘lgan matematik tizim orqali",
+    "B": "ΣY = a₀ + a₁ΣX va ΣXY = na₀ΣX + a₁ΣX² ko‘rinishidagi o‘zaro bog‘liq tenglamalar tizimi orqali",
+    "C": "ΣY = na₀ + a₁ΣX² va ΣXY = a₀ΣX² + a₁ΣX tenglamalari asosida qurilgan maxsus model orqali",
+    "D": "ΣY = na₁ + a₀ΣX va ΣXY = a₁ΣX + a₀ΣX² shaklida yoziladigan regressiya tenglamalari orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli regressiya modelida nuqtaviy elastiklik koeffitsienti qaysi formula bo‘yicha hisoblanadi?",
+    "A": "E = a₁ · X / Ŷ tenglamasi yordamida aniqlanadi",
+    "B": "E = a₁ · Ŷ / X tenglamasi yordamida aniqlanadi",
+    "C": "E = a₀ · X / Ŷ tenglamasi yordamida aniqlanadi",
+    "D": "E = a₁ / (X · Ŷ) tenglamasi yordamida aniqlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Barcha kuzatuvlar to‘plami bo‘yicha o‘rtacha elastiklik koeffitsienti qaysi formula orqali topiladi?",
+    "A": "Ē = a₁ · X̄ / Ȳ formulasi orqali aniqlanadi",
+    "B": "Ē = a₀ · X̄ / Ȳ formulasi orqali aniqlanadi",
+    "C": "Ē = a₁ · Ȳ / X̄ formulasi orqali aniqlanadi",
+    "D": "Ē = a₁ / (X̄ · Ȳ) formulasi orqali aniqlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot narxi 5 foizga oshganda unga bo‘lgan talab 10 foizga kamaygan bo‘lsa, elastiklik koeffitsienti nechaga teng?",
+    "A": "E = −2 ga teng bo‘lib, talab narxga nisbatan elastik holatda ekanligini ifodalaydi",
+    "B": "E = −0,5 ga teng bo‘lib, talab narxga nisbatan noelastik holatda ekanligini bildiradi",
+    "C": "E = +2 ga teng bo‘lib, o‘rganilayotgan omillar o‘rtasida to‘g‘ri aloqa mavjudligini anglatadi",
+    "D": "E = +0,5 ga teng bo‘lib, talabning narx o‘zgarishiga sust moslashuvchanligini ko‘rsatadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kuzatuvlarning o‘rtacha darajasida umumiy elastiklik koeffitsientini hisoblash qaysi ifoda orqali ifodalanadi?",
+    "A": "Ē = a₁ · X̄ / Ȳ ifodasi",
+    "B": "Ē = a₀ · Ȳ / X̄ ifodasi",
+    "C": "Ē = a₁ · Ȳ / X̄ ifodasi",
+    "D": "Ē = a₀ · X̄ / Ȳ ifodasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Reklama xarajatlari 20% oshganda sotuv hajmi 6% ga oshsa, elastiklik koeffitsienti va uning tavsifi qanday bo‘ladi?",
+    "A": "E = 0,3 bo‘lib, savdo hajmining reklamaga nisbatan noelastik ekanligini bildiradi",
+    "B": "E = 3,33 bo‘lib, savdo hajmining reklamaga nisbatan o‘ta elastik ekanligini bildiradi",
+    "C": "E = 1,2 bo‘lib, savdo hajmining reklamaga mutanosib ravishda oshganini bildiradi",
+    "D": "E = −0,3 bo‘lib, reklama va sotuv teskari yo‘nalishda o‘zgarayotganini bildiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Dinamika qatorlarida rivojlanish tendensiyalari aniq ko'rinishi uchun odatda kamida qancha vaqt zarur bo'ladi?",
+    "A": "Odatda kamida 5 yillik davrni qamrab olgan muddat talab etiladi",
+    "B": "Odatda kamida 2 oylik davrni qamrab olgan muddat talab etiladi",
+    "C": "Odatda kamida 1 yillik davrni qamrab olgan muddat talab etiladi",
+    "D": "Odatda kamida 3 oylik davrni qamrab olgan muddat talab etiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ma'lum bir aniq vaqtdagi (sanadagi) holatni ifodalovchi dinamika qatori qanday ataladi?",
+    "A": "Paytli (momentli) dinamika qatori",
+    "B": "Davriy (intervalli) dinamika qatori",
+    "C": "O'zgaruvchan dinamika qatori qatori",
+    "D": "Uzluksiz integrallashgan sonlar qatori",
+    "javob": "A"
+  },
+  {
+    "savol": "Bazisli o'zgarish sur'ati (Rb) qaysi formula yordamida aniqlanadi?",
+    "A": "Rb = (Yi / Y0) × 100",
+    "B": "Rb = (Yi / Y(i−1)) × 100",
+    "C": "Rb = (ΔYb / Y0) × 100",
+    "D": "Rb = (Yi − Y0) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Bazisli usulda mutlaq o‘zgarishni aniqlash formulasi to‘g‘ri berilgan javobni ko‘rsating.",
+    "A": "ΔYb = Yi − Y0",
+    "B": "ΔYb = Yi − Y(i−1)",
+    "C": "ΔYb = (Yi / Y0) × 100",
+    "D": "ΔYb = (Yi / Y(i−1)) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Zanjirsimon o‘zgarish sur’atini (Rz) hisoblash formulasi to‘g‘ri ko‘rsatilgan javobni tanlang.",
+    "A": "Rz = (Yi / Y(i−1)) × 100",
+    "B": "Rz = (Yi / Y0) × 100",
+    "C": "Rz = (Yi − Y(i−1)) × 100",
+    "D": "Rz = (ΔYz / Y0) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Davriy dinamika qatorlarining o‘rtacha darajasini (Ȳ) hisoblashda qaysi formula qo‘llaniladi?",
+    "A": "Ȳ = ΣY / n oddiy arifmetik formulasi",
+    "B": "Ȳ = [(1/2)Y1 + Y2 + ... + (1/2)Yn] / (n − 1) formulasi",
+    "C": "Xgeom = z√(x1 ∗ x2 ... ∗ xz) formulasi",
+    "D": "ΔȲ = (Yn − Y0) / (m − 1) ayirma formulasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Turdosh mahsulotlarning fizik hajmi o'zgarishini umumiy baholashda baho qanday vazifani bajaradi?",
+    "A": "Naturada bevosita qo'shib bo'lmaydigan turli tovarlarni yagona qiymat shakliga keltiruvchi umumiy vazn",
+    "B": "Mahsulotlarning faqat sifat parametrlarini aniqlab beruvchi maxsus ko'rsatkich sifatida qatnashadi",
+    "C": "Bozordagi tovar massasining harakatlanish tezligini ifodalaydigan mustaqil mezon vazifasini o'taydi",
+    "D": "Ishlab chiqarish hajmidan qat'i nazar tannarx darajasini belgilab beruvchi o'zgarmas doimiy birlik",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistik indekslar o'rganilayotgan iqtisodiy jarayonlar bo'yicha qaysi savolga to'g'ridan-to'g'ri javob beradi?",
+    "A": "Hodisaning o'zgarish darajasi va uning ikki holatiga tegishli miqdorlari o'rtasidagi nisbat qanday?",
+    "B": "Hodisaning hisobot davridagi umumiy mutlaq hajmi hamda uning moddiy ko'lami miqdoran qanchaga teng?",
+    "C": "To'plam birliklarining o'rganilayotgan xususiyat bo'yicha taqsimlanish chastotasi va o'rtacha qiymati?",
+    "D": "Tarkibiy qismlarning umumiy to'plamdagi ulushi qanday bo'lib, uning me'yordan og'ishi qanchani tashkil etadi?",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab iqtisodiy hodisalarning umumiy o'zgarishida ayrim omillarning roliga baho beruvchi indekslar qanday nomlanadi?",
+    "A": "Analitik indekslar",
+    "B": "Hududiy indekslar",
+    "C": "Bazisli indekslar",
+    "D": "Oddiy indekslar",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab to'plamning barcha elementlaridagi umumiy o'zgarishni umumlashtirib ifodalaydigan ko'rsatkich nima deb ataladi?",
+    "A": "Umumiy indeks",
+    "B": "Yakka indeks",
+    "C": "Oddiy indeks",
+    "D": "Xususiy indeks",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqqoslanish asosi doimiy bitta davr darajasi bilan bog'langan indekslar qatoriga nima deyiladi?",
+    "A": "Bazisli indekslar",
+    "B": "Zanjirsimon tur",
+    "C": "O'zgaruvchan tur",
+    "D": "Oraliq indekslar",
+    "javob": "A"
+  },
+  {
+    "savol": "Jami mahsulot qiymatining (tovar aylanmasining) umumiy indeksi qaysi formula bo'yicha ifodalanadi?",
+    "A": "I_pq = (Σp₁q₁) / (Σp₀q₀)",
+    "B": "I_pq = (Σp₁q₀) / (Σp₀q₁)",
+    "C": "I_pq = (Σp₀q₁) / (Σp₁q₀)",
+    "D": "I_pq = (Σp₀q₀) / (Σp₁q₁)",
+    "javob": "A"
+  },
+  {
+    "savol": "Aholi soni bir yil ichida teng intervallarda oylar boshida berilganida qaysi usul qo‘llaniladi?",
+    "A": "Ā = [(1/2)A₁ + A₂ + ... + (1/2)Aₙ] / (n − 1) o‘rtacha xronologik formulasi",
+    "B": "Ā = (A₁ + A₂ + ... + Aₙ) / n ko‘rinishidagi oddiy arifmetik hisoblash usuli",
+    "C": "Ā = [(A₁ + Aₙ) / 2] × (n − 1) ko‘rinishidagi qisqartirilgan hisoblash qoidasi",
+    "D": "Ā = [(A₁ − Aₙ) × n] / (n + 1) ko‘rinishidagi intervalli taqsimot formulasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Aholini ro‘yxatga olishda 'doimiy aholi' toifasiga qanday shaxslar kiritiladi?",
+    "A": "Ro‘yxatga olish paytida qayerda bo‘lishidan qat’i nazar shu yerda doim yashovchilar",
+    "B": "Faqat muayyan hisobga olish paytida hududda amalda hozir bo‘lgan barcha kishilar",
+    "C": "Boshqa hududlardan xizmat safari bilan vaqtincha kelgan barcha chet el fuqarolari",
+    "D": "Faqat doimiy mehnat shartnomasiga ega bo‘lib faoliyat ko‘rsatayotgan fuqarolar",
+    "javob": "A"
+  },
+  {
+    "savol": "Doimiy aholi (DA) va mavjud aholi (MA) o‘rtasidagi to‘g‘ri bog‘liqlik qaysi formulada berilgan?",
+    "A": "DA = MA + Vyo‘q − Vyash tengligi orqali toifalar o‘zaro mutanosib hisoblanadi",
+    "B": "DA = MA − Vyo‘q + Vyash tengligi orqali toifalar o‘zaro mutanosib hisoblanadi",
+    "C": "DA = MA + Vyo‘q + Vyash tengligi orqali toifalar o‘zaro mutanosib hisoblanadi",
+    "D": "DA = MA − Vyo‘q − Vyash tengligi orqali toifalar o‘zaro mutanosib hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir yoshgacha bo‘lgan bolalar o‘limi koeffitsiyentini (Kᵦₒ‘) hisoblash maxsus formulasi qaysi?",
+    "A": "Kᵦₒ‘ = (m × 1000) / ((2/3)N₁ + (1/3)N₀) qoidasi asosida hisoblab topiladi",
+    "B": "Kᵦₒ‘ = (m × 1000) / ((1/2)N₁ + (1/2)N₀) qoidasi asosida hisoblab topiladi",
+    "C": "Kᵦₒ‘ = (m × 1000) / (N₁ − N₀) qoidasi asosida mutlaq farq bilan topiladi",
+    "D": "Kᵦₒ‘ = (m × 100) / ((1/3)N₁ + (2/3)N₀) qoidasi asosida foizda hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Aholining mexanik o‘zgarish koeffitsiyenti (Kₘₒ‘) qaysi ifoda orqali ifodalanadi?",
+    "A": "Kₘₒ‘ = ((KEL − KET) × 1000) / Ā yoki muqobil ravishda Kₘₒ‘ = Kₖₑₗ − Kₖₑₜ",
+    "B": "Kₘₒ‘ = ((KEL + KET) × 1000) / Ā yoki muqobil ravishda Kₘₒ‘ = Kₖₑₗ + Kₖₑₜ",
+    "C": "Kₘₒ‘ = ((KEL − KET) × 100) / A′ yoki muqobil ravishda Kₘₒ‘ = Kₜ − Kₒ‘",
+    "D": "Kₘₒ‘ = (KEL × 1000) / (KET × Ā) yoki muqobil ravishda Kₘₒ‘ = Kₖₑₗ / Kₖₑₜ",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy faol bo‘lmagan aholi (INFA) toifasiga quyidagilardan qaysi biri kirmaydi?",
+    "A": "Ish qidirayotgan va ish taklif etilsa unga tayyor bo‘lgan ishsizlar",
+    "B": "Ishlab chiqarishdan ajralgan holda ta’lim olayotgan talabalar",
+    "C": "Mehnat faoliyati bilan band bo‘lmagan uchinchi guruh nogironlari",
+    "D": "Uy yumushlari va bolalar tarbiyasi bilan band bo‘lgan uy bekalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat bozori munosabatlarida davlat qanday asosiy vazifani bajaradi?",
+    "A": "Ish beruvchilar va yollanma ishlovchilar o‘rtasidagi vositachi subyekt",
+    "B": "Yollanma xodimlarning faqatgina moddiy xarajatlarini to‘lovchi organ",
+    "C": "Korxonalarning barcha ichki faoliyatini to‘liq boshqaruvchi tuzilma",
+    "D": "Faqat migrant xodimlarning ro‘yxatini yurituvchi yagona vakolatxona",
+    "javob": "A"
+  },
+  {
+    "savol": "Milliy hisoblar tizimining (MHT) zamonaviy iqtisodiy statistikadagi asosiy mohiyati nimadan iborat?",
+    "A": "Mamlakat iqtisodiyotidagi barcha jarayonlarni yagona mantiqiy tizimda umumlashtiruvchi metodologiyadir.",
+    "B": "Faqatgina sanoat korxonalarining yillik moliyaviy hisobotlarini qayd etishga qaratilgan amaliy vositadir.",
+    "C": "Bojxona organlari orqali o'tadigan tashqi savdo tovar aylanmasini hisobga oluvchi maxsus ko'rsatkichdir.",
+    "D": "Tijorat banklarining kreditlash hajmlarini jamlagan holda pul muomalasini nazorat qiluvchi qoidalaridir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishlab chiqarish hisobida yalpi qo'shilgan qiymat qaysi tenglik orqali aniqlanadi?",
+    "A": "Yalpi qo'shilgan qiymat = Yalpi ishlab chiqarish – Oraliq iste'mol",
+    "B": "Yalpi qo'shilgan qiymat = Yalpi ishlab chiqarish + Sof eksport hajmi",
+    "C": "Yalpi qo'shilgan qiymat = Yakuniy iste'mol – Asosiy kapital iste'moli",
+    "D": "Yalpi qo'shilgan qiymat = Yalpi jamg'arish + Mahsulotga sof soliqlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy statistikada oraliq iste'mol qiymatini hisobdan chiqarish nima uchun zarur?",
+    "A": "Ishlab chiqarish hajmini sun'iy oshiruvchi ikki marta hisoblashning oldini olish uchun xizmat qiladi.",
+    "B": "Korxonalar tomonidan to'lanadigan bilvosita soliqlarning umumiy summasini kamaytirish maqsadida.",
+    "C": "Faqat tashqi savdo operatsiyalarida tovarlarning bojxona qiymatini to'g'ri shakllantirish uchun.",
+    "D": "Davlat byudjeti mablag'larining maqsadli sarflanishini nazorat qilish va taftish etish vositasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Daromadlar usuli bo'yicha YaIMni aniqlash formulasining to'g'ri ifodasi qaysi?",
+    "A": "YaIM = Mehnat haqi + Operatsion foyda va aralash daromad + Sof soliqlar",
+    "B": "YaIM = Oraliq iste'mol + Yakuniy iste'mol + Yalpi jamg'arish – Import",
+    "C": "YaIM = Eksport – Import + Asosiy vositalar eskirishi – Oraliq xarajatlar",
+    "D": "YaIM = Sof milliy daromad + Transfert to'lovlari + Aholi jamg'armalari",
+    "javob": "A"
+  },
+  {
+    "savol": "YaIM deflyatori qanday formula orqali hisoblanadi va nimani tavsiflaydi?",
+    "A": "Deflyator = (Nominal YaIM / Real YaIM) × 100 bo'lib, narxlar darajasidagi o'zgarishni ko'rsatadi.",
+    "B": "Deflyator = (Real YaIM / Nominal YaIM) × 100 bo'lib, iqtisodiy o'sishning fizik hajmini ko'rsatadi.",
+    "C": "Deflyator = (Nominal YaIM – Real YaIM) × 100 bo'lib, oraliq mahsulot sarfining ulushini ko'rsatadi.",
+    "D": "Deflyator = (YaIM / Aholi soni) × 100 bo'lib, aholi jon boshiga daromad dinamikasini ko'rsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "MHT ko'rsatkichlarining dinamikasini tahlil qilishda 'zanjirli usul' qanday amalga oshiriladi?",
+    "A": "Har bir davr ko'rsatkichi bevosita o'zidan oldingi davr bilan solishtiriladi.",
+    "B": "Barcha davrlar faqat bitta boshlang'ich bazis davr bilan taqqoslab boriladi.",
+    "C": "Hisobot davridagi ko'rsatkichlar faqat kelgusi reja mezonlari bilan solishtiriladi.",
+    "D": "Turli mamlakatlarning ko'rsatkichlari faqat xarid qobiliyati paritetida o'lchanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Moliya-bank statistikasida mutlaq, nisbiy va o‘rtacha ko‘rsatkichlarga keltirilgan to‘g‘ri ketma-ketlikni toping.",
+    "A": "Jami kredit hajmi mutlaq, kreditning YaIMga nisbati nisbiy, bitta qarz oluvchiga to‘g‘ri keluvchi kredit o‘rtacha ko‘rsatkichdir.",
+    "B": "Kreditning YaIMga nisbati mutlaq, jami kredit hajmi nisbiy, bitta qarz oluvchiga to‘g‘ri keluvchi kredit o‘rtacha ko‘rsatkichdir.",
+    "C": "Bitta qarz oluvchiga berilgan kredit mutlaq, kreditning YaIMga nisbati o‘rtacha, jami berilgan kreditlar esa nisbiy kattalikdir.",
+    "D": "Jami kredit hajmi nisbiy, kreditlarning depozitlarga nisbati mutlaq, bitta qarz oluvchiga ajratilgan mablag‘ o‘rtacha kattalikdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda pul aylanish tezligini (V) ifodalovchi soddalashtirilgan statistik formula qaysi qatorda to‘g‘ri ko‘rsatilgan?",
+    "A": "V = YaIM / M ko‘rinishida bo‘lib, bunda nominal YaIM tegishli pul massasi agregatiga nisbatlanadi.",
+    "B": "V = M / YaIM ko‘rinishida bo‘lib, bunda pul agregati nominal yalpi ichki mahsulotga nisbatlanadi.",
+    "C": "V = YaIM × M ko‘rinishida bo‘lib, bunda yalpi ichki mahsulot pul agregatlari hajmiga ko‘paytiriladi.",
+    "D": "V = (YaIM − M) / M ko‘rinishida bo‘lib, bunda yalpi mahsulotdan pul agregati chegirib hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Muammoli kreditlar darajasini (NPL) aniqlash uchun quyidagi hisoblash tartiblaridan qaysi biri qo‘llaniladi?",
+    "A": "NPL darajasi = (Muammoli kreditlar / Jami kreditlar) × 100",
+    "B": "NPL darajasi = (Jami kreditlar / Muammoli kreditlar) × 100",
+    "C": "NPL darajasi = (Muammoli kreditlar / Bank aktivlari) × 100",
+    "D": "NPL darajasi = (Muammoli kreditlar / Bank kapitali) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat moliyasida budjet taqchilligi nisbati qanday formula yordamida baholanadi?",
+    "A": "(Budjet taqchilligi / YaIM) × 100",
+    "B": "(YaIM / Budjet taqchilligi) × 100",
+    "C": "(Budjet taqchilligi / Budjet daromadlari) × 100",
+    "D": "(Budjet taqchilligi / Davlat qarzi) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Sug‘urta statistikasida sug‘urta to‘lovlari koeffitsienti (STK) qaysi formula orqali hisoblanadi?",
+    "A": "STK = (Sug‘urta to‘lovlari / Sug‘urta mukofotlari) × 100",
+    "B": "STK = (Sug‘urta mukofotlari / Sug‘urta to‘lovlari) × 100",
+    "C": "STK = (Sug‘urta to‘lovlari / Sug‘urta shartnomalari) × 100",
+    "D": "STK = (Sug‘urta rezervlari / Sug‘urta to‘lovlari) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Inflyatsiyani hisobga olgan holda real foiz stavkasini (r) topishning aniq formulasi qaysi?",
+    "A": "r = ((1 + i) / (1 + π)) − 1",
+    "B": "r = ((1 + π) / (1 + i)) − 1",
+    "C": "r = (i − π) / (1 + i)",
+    "D": "r = ((1 + i) × (1 + π)) − 1",
+    "javob": "A"
+  },
+  {
+    "savol": "Bozor kon’yunkturasi tahlilida sotuv hajmining oylik variatsiya koeffitsienti yuqori bo‘lishi nimani bildiradi?",
+    "A": "Bozor faolligi oylar kesimida sezilarli darajadagi tebranishlarga ega ekanligini bildiradi.",
+    "B": "Bozor talabi barcha davrlarda to‘liq barqaror va o‘zgarmas holatda saqlanayotganini bildiradi.",
+    "C": "Bozorda mahsulot taklifi mutlaq taqchillik holatiga tushib qolganligini ifodalaydi.",
+    "D": "Bozor narxlarining oylar davomida qat’iy bir xil darajada ushlab turilganini bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mamlakatning tashqi savdo balansi (SB) qanday formula asosida aniqlanadi?",
+    "A": "SB = E − I (bunda E — eksport hajmi, I — import hajmi).",
+    "B": "SB = E + I (bunda E — eksport hajmi, I — import hajmi).",
+    "C": "SB = E × I (bunda E — eksport hajmi, I — import hajmi).",
+    "D": "SB = E / I (bunda E — eksport hajmi, I — import hajmi).",
+    "javob": "A"
+  },
+  {
+    "savol": "Eksport 12 mlrd dollar, import 15 mlrd dollar va YaIM 120 mlrd dollar bo‘lsa, tashqi savdo ochiqligi qanday bo‘ladi?",
+    "A": "Ochiqlik ko‘rsatkichi 22,5% ni tashkil qiladi.",
+    "B": "Ochiqlik ko‘rsatkichi 10,0% ni tashkil qiladi.",
+    "C": "Ochiqlik ko‘rsatkichi 12,5% ni tashkil qiladi.",
+    "D": "Ochiqlik ko‘rsatkichi 27,0% ni tashkil qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistikada bazisli o‘sish indeksi (Tb) qaysi formula orqali to‘g‘ri hisoblanadi?",
+    "A": "Tb = yt / y0 × 100% formulasi orqali aniqlanadi.",
+    "B": "Tb = yt / yt−1 × 100% formulasi orqali aniqlanadi.",
+    "C": "Tb = (yt − y0) / yt × 100% orqali aniqlanadi.",
+    "D": "Tb = (yt − yt−1) / y0 × 100% orqali aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Investitsiya sof oqimi (NI) shartli ravishda qanday formula yordamida ifodalanadi?",
+    "A": "NI = Inflow − Outflow (kirimdan chiqim ayiriladi).",
+    "B": "NI = Inflow + Outflow (kirimga chiqim qo‘shiladi).",
+    "C": "NI = Inflow × Outflow (kirim chiqimga ko‘paytiriladi).",
+    "D": "NI = Inflow / Outflow (kirim chiqimga bo‘linadi).",
+    "javob": "A"
+  },
+  {
+    "savol": "Eksport kvotasi (EK) ko‘rsatkichini aniqlash uchun qo‘llaniladigan standart formulani ko‘rsating.",
+    "A": "EK = E / YaIM × 100%",
+    "B": "EK = I / YaIM × 100%",
+    "C": "EK = YaIM / E × 100%",
+    "D": "EK = E / TSA × 100%",
+    "javob": "A"
+  },
+  {
+    "savol": "Eksport 12 mlrd, import 15 mlrd va YaIM 120 mlrd dollar bo‘lganda savdo ochiqligi darajasi qancha?",
+    "A": "22,5% miqdoridagi ochiqlik darajasini tashkil etadi",
+    "B": "10,0% miqdoridagi ochiqlik darajasini tashkil etadi",
+    "C": "12,5% miqdoridagi ochiqlik darajasini tashkil etadi",
+    "D": "25,0% miqdoridagi ochiqlik darajasini tashkil etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashqi savdo dinamikasida zanjirsimon o‘sish sur’ati (Tz) qaysi formula yordamida hisoblanadi?",
+    "A": "Tz = yt / yt−1 × 100% (joriy davr oldingi davrga taqqoslanadi)",
+    "B": "Tz = yt / y0 × 100% (joriy davr bazis davrga taqqoslanadi)",
+    "C": "Tz = (yt − yt−1) × 100% (darajalar ayirmasi foizda olinadi)",
+    "D": "Tz = yt−1 / yt × 100% (oldingi davr joriy davrga taqqoslanadi)",
+    "javob": "A"
+  },
+  {
+    "savol": "Soliq tushumlarining reja va amaldagi ijrosini baholovchi ijro koeffitsiyenti formulasi qaysi?",
+    "A": "K = Fakt / Reja × 100%",
+    "B": "K = Reja / Fakt × 100%",
+    "C": "K = Fakt − Reja × 100%",
+    "D": "K = Fakt × Reja / 100%",
+    "javob": "A"
+  },
+  {
+    "savol": "T = β0 + β1Y + β2P + β3E + β4N + ε ekonometrik modelida N o‘zgaruvchisi nimani anglatadi?",
+    "A": "Soliq to‘lovchilar sonining umumiy miqdorini",
+    "B": "Iqtisodiyotdagi barcha band aholining sonini",
+    "C": "Korxonalarning jami sof foydasi ko‘rsatkichini",
+    "D": "Yalpi hududiy mahsulotning natural qiymatini",
+    "javob": "A"
+  },
+  {
+    "savol": "Jami soliq tushumi 200 mlrd so‘m, foyda solig‘i 50 mlrd so‘m bo‘lsa, uning tarkibiy ulushi qancha?",
+    "A": "25% miqdorini tashkil etadi",
+    "B": "20% miqdorini tashkil etadi",
+    "C": "30% miqdorini tashkil etadi",
+    "D": "40% miqdorini tashkil etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Soliq tushumlarining konsentratsiyasini ifodalovchi Gerfindal-Xirshman indeksi (HHI) qanday aniqlanadi?",
+    "A": "HHI = Σsi²",
+    "B": "HHI = Σsi³",
+    "C": "HHI = Σ√si",
+    "D": "HHI = Σ1/s",
+    "javob": "A"
+  },
+  {
+    "savol": "Budjet taqchilligining yalpi ichki mahsulotga (YaIM) nisbati qaysi formula orqali hisoblanadi?",
+    "A": "TD = (X − D) / YaIM × 100%",
+    "B": "TD = (D − X) / YaIM × 100%",
+    "C": "TD = (X + D) / YaIM × 100%",
+    "D": "TD = YaIM / (X − D) × 100%",
+    "javob": "A"
+  },
+  {
+    "savol": "Soliq tushumlarini prognozlash modellarining aniqligi va sifati qaysi mezonlar yordamida tekshiriladi?",
+    "A": "MAE, RMSE va MAPE kabi xatolik ko‘rsatkichlari vositasida baholanadi",
+    "B": "Faqatgina CR3 hamda Herfindahl-Hirschman indekslari asosida aniqlanadi",
+    "C": "Bevosita va bilvosita soliqlar nisbatining o‘zgarish sur’ati bilan o‘lchanadi",
+    "D": "Budjet taqchilligi va davlat umumiy qarzi o‘rtasidagi farq orqali tekshiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Fiskal risklarni statistik baholashda makroiqtisodiy keskin tebranishlarning ta’sirini o‘rganish usuli qanday ataladi?",
+    "A": "Stress-test usuli orqali ta’siri baholanadi",
+    "B": "Eksponensial tekislash metodi qo‘llaniladi",
+    "C": "Harakatlanuvchi o‘rtacha qiymat hisoblanadi",
+    "D": "Klasterli diskriminant tahlili o‘tkaziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing vaqt qatorlarini prognozlashda quyidagi usullardan qaysilari keng qo‘llaniladi?",
+    "A": "Trend, harakatlanuvchi o‘rtacha, eksponensial tekislash va ARIMA",
+    "B": "Faqatgina Pearson korrelyatsiyasi, t-test va oddiy taqsimot",
+    "C": "Faqat bir omilli ANOVA, dispersiya va chastotalar tahlili",
+    "D": "Diskriminant tahlil, Likert shkalasi va kross-tabulyatsiya",
+    "javob": "A"
+  },
+  {
+    "savol": "Saytga kirgan 1 000 tashrif buyuruvchidan 50 tasi xarid amalga oshirsa, konversiya darajasi qancha bo‘ladi?",
+    "A": "CR = (50 / 1 000) × 100% formulasi bo‘yicha 5%",
+    "B": "CR = (50 / 1 000) × 100% formulasi bo‘yicha 20%",
+    "C": "CR = (1 000 / 50) × 100% formulasi bo‘yicha 2%",
+    "D": "CR = (50 / 950) × 100% formulasi bo‘yicha 5,2%",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing prognozlarida vaqt qatorlarini tahlil qilish uchun qaysi usul qo‘llaniladi?",
+    "A": "Harakatlanuvchi o‘rtacha, eksponensial tekislash va ARIMA usullari",
+    "B": "Gipotezalarni solishtiruvchi ikki tanlamali Styudent t-test usuli",
+    "C": "Faqat respondentlar fikrini guruhlovchi yashirin omilli faktor tahlili",
+    "D": "Mijozlarning sodiqligini o‘lchovchi Likert tipidagi shkalalash usuli",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing tadqiqotlarida tanlamadan tashqari xatolarga qaysi holat misol bo‘la oladi?",
+    "A": "Savolning noto‘g‘ri tuzilishi, respondent javobsizligi yoki ma’lumot kiritish xatolari.",
+    "B": "Tanlangan birliklar umumiy bosh to‘plam parametrlarini to‘liq aks ettira olmaslik holi.",
+    "C": "Tanlama hajmining belgilangan formulalar orqali nazariy jihatdan kam hisoblangan bo‘lishi.",
+    "D": "Bosh to‘plam variatsiyasining tanlama variatsiyasiga matematik jihatdan to‘g‘ri kelmasligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki miqdoriy o‘zgaruvchi orasidagi bog‘lanishni tasvirlashda qaysi grafik qo‘llanadi?",
+    "A": "Nuqtali bog‘liqlikni ifodalovchi sochilish diagrammasi (scatter plot) usuli.",
+    "B": "Ko‘rsatkichlarning vaqt bo‘yicha ketma-ket tebranishini ko‘rsatuvchi grafik.",
+    "C": "Ma’lumotlarning guruhlar bo‘yicha taqsimlanishini ko‘rsatuvchi gistogramma.",
+    "D": "Toifalarning alohida ulushlarini taqqoslashga xizmat qiluvchi ustunli grafik.",
+    "javob": "A"
+  },
+  {
+    "savol": "Variatsiya koeffitsiyenti (V) qaysi formula orqali topiladi va u nimani ifodalaydi?",
+    "A": "V = (σ / x̄) × 100% bo‘lib, o‘zgaruvchanlikni o‘rtacha qiymatga nisbatan ifodalaydi.",
+    "B": "V = (x̄ / σ) × 100% bo‘lib, o‘rtacha qiymatning dispersiyaga nisbatini ifodalaydi.",
+    "C": "V = (D / x̄) × 100% bo‘lib, dispersiyaning barcha kuzatuvlar soniga nisbatini beradi.",
+    "D": "V = (σ / D) × 100% bo‘lib, standart og‘ishning umumiy dispersiyadagi o‘rnini ko‘rsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Logistika statistikasi bilan ta’minot zanjiri statistikasi o‘rtasidagi asosiy tafovut nimada namoyon bo‘ladi?",
+    "A": "Ta’minot zanjiri statistikasi barcha ishtirokchilar oqimlarini yagona yaxlit tizim tarzida tahlil qiladi",
+    "B": "Logistika statistikasi faqatgina xalqaro darajadagi makroiqtisodiy tovar almashinuvi ko‘lamini o‘rganadi",
+    "C": "Ta’minot zanjiri statistikasi faqatgina korxona ichidagi yuklash va tushirish operatsiyalarini qamraydi",
+    "D": "Logistika statistikasi butun tarmoqlararo munosabatlarni global integratsiya nuqtayi nazaridan tekshiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ta’minot zanjiri tahlilida foydalaniladigan birlamchi statistik axborot manbalari guruhiga qaysi ma’lumotlar kiradi?",
+    "A": "Skanerlash yozuvlari, GPS treking ma’lumotlari hamda transport reyslarining bevosita operatsion qaydlari",
+    "B": "Davlat statistika qo‘mitasi tomonidan chop etiladigan yillik yig‘ma iqtisodiy va demografik to‘plamlar",
+    "C": "Buxgalteriya balansi hisoboti, soliq deklaratsiyalari hamda moliyaviy barqarorlik bo‘yicha tahlillar",
+    "D": "Bojxona to‘lovlari reyestrlari, xalqaro savdo bazalari hamda banklarning umumiy konsolidatsiyalashgan hisobi",
+    "javob": "A"
+  },
+  {
+    "savol": "Reys davomida 150 tonna yuk 300 km masofaga tashilgan bo‘lsa, transportning yuk aylanmasi qanchaga teng bo‘ladi?",
+    "A": "45 000 tonna-km ga teng bo‘ladi",
+    "B": "30 000 tonna-km ga teng bo‘ladi",
+    "C": "60 000 tonna-km ga teng bo‘ladi",
+    "D": "15 000 tonna-km ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonada sotilgan tovarlar tannarxi 1 200 mln so‘m, o‘rtacha tovar zaxirasi 300 mln so‘m bo‘lsa, zaxira aylanish koeffitsienti nechaga teng?",
+    "A": "4 martaga teng bo‘ladi",
+    "B": "2 martaga teng bo‘ladi",
+    "C": "6 martaga teng bo‘ladi",
+    "D": "8 martaga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kompaniyaning umumiy logistika xarajatlari 500 mln so‘mni, shundan transport xarajatlari 200 mln so‘mni tashkil etsa, transport xarajatlarining tarkibiy ulushi qancha?",
+    "A": "40 foizni tashkil etadi",
+    "B": "30 foizni tashkil etadi",
+    "C": "50 foizni tashkil etadi",
+    "D": "25 foizni tashkil etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Omborda 8 soatlik ish smenasida 4 nafar ishchi jami 160 ta buyurtmani yig‘gan bo‘lsa, bir ishchining bir soatdagi mehnat unumdorligi qancha bo‘ladi?",
+    "A": "5 ta buyurtma/soatga teng",
+    "B": "4 ta buyurtma/soatga teng",
+    "C": "8 ta buyurtma/soatga teng",
+    "D": "10 ta buyurtma/soatga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Jahon bankining 2025-yildagi yangilangan «LPI 2.0» tizimida asosiy e’tibor qanday ma’lumotlarga qaratilgan?",
+    "A": "Jo‘natma darajasidagi aniq operatsion va standartlashtirilgan ob’ektiv ma’lumotlarga",
+    "B": "Faqatgina davlat bojxona xizmati rahbarlarining yillik sub’ektiv ekspert baholariga",
+    "C": "Aholining logistika xizmatlaridan umumiy qoniqish darajasi bo‘yicha olingan so‘rovlarga",
+    "D": "Mamlakatdagi transport vositalarining umumiy soni va ularning eskirganlik koeffitsientiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistika fanida matematik oqimni rivojlantirishga salmoqli hissa qo'shgan olimlar guruhi qaysi?",
+    "A": "F. Galton, K. Pirson, V. Gosset va R. Fisher",
+    "B": "U. Petti, J. Graunt, G. Ahenvall va A. Ketle",
+    "C": "V. Tatishev, K. Krilov, A. Chuprov, A. Kaufman",
+    "D": "N. Soatov, E. Akramov, I. Ermatov, X. Nabiyev",
+    "javob": "A"
+  },
+  {
+    "savol": "Xulosaviy (analitik) statistikaning asosiy amaliy mohiyati nimadan iborat?",
+    "A": "Tanlanma ma'lumotlaridan foydalanib katta bosh to'plam parametrlarini baholash",
+    "B": "Hodisalarning faqat sifat jihatlarini aniqlab ularni maxsus guruhlarga bo'lish",
+    "C": "To'plangan barcha raqamlarni faqat jadval hamda grafik ko'rinishida tasvirlash",
+    "D": "O'rganilayotgan barcha obyektlarni to'liq qamragan holda ro'yxatga olishni olib borish",
+    "javob": "A"
+  },
+  {
+    "savol": "Xulosaviy statistika muammosining beshinchi muhim unsuri sifatida nima e'tirof etiladi?",
+    "A": "Ishonchlilik",
+    "B": "Bosh to'plam",
+    "C": "O'zgaruvchi",
+    "D": "Ko'rsatkich",
+    "javob": "A"
+  },
+  {
+    "savol": "Qur'a tashlash yoki maxsus jetonlar yordamida amalga oshiriladigan tanlash usuli nima deb ataladi?",
+    "A": "Tasodifiy tanlash",
+    "B": "Mexanik tanlash",
+    "C": "Seriyali tanlash",
+    "D": "Tipik tanlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Bosh to'plam birliklarini ma'lum interval bo'yicha saralab olish qaysi usulga xos?",
+    "A": "Mexanik tanlash",
+    "B": "Tasodifiy tanlash",
+    "C": "Uyali tanlash",
+    "D": "Kombinatsiyalashgan",
+    "javob": "A"
+  },
+  {
+    "savol": "Alohida birliklar emas, balki butun guruhlar tanlab olinib, yoppasiga tekshiriladigan usul qaysi?",
+    "A": "Seriyali tanlash",
+    "B": "Tasodifiy tanlash",
+    "C": "Mexanik tanlash",
+    "D": "Tipik tanlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababli takrorlanmaydigan tanlash takrorlanuvchi tanlashga nisbatan aniqroq hisoblanadi?",
+    "A": "Bitta tanlov hajmida o'rganilayotgan to'plamning ko'proq birliklarini qamrab olgani uchun",
+    "B": "Tanlangan birliklar yana qayta tekshiruvga tushish imkoniyatiga to'liq ega bo'lgani uchun",
+    "C": "Ushbu usul faqatgina kichik hajmdagi va bir jinsli bosh to'plamlarda qo'llanilgani uchun",
+    "D": "Bosh to'plamdagi tasodifiy xatoliklarni matematik jihatdan butkul istisno etgani uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistika fanida to‘plangan ma’lumotlarni umumlashtirish va tartibga solish jarayoni qanday ataladi?",
+    "A": "Statistik ma’lumotlarni jamlash (svodkalash) usuli",
+    "B": "Statistik kuzatishning dastlabki hisoboti metodi",
+    "C": "Statistik ko‘rsatkichlarni indekslash mexanizmi",
+    "D": "Statistik tahlilning korrelyatsion modeli tizimi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashkil qilinish shakliga qarab statistik jamlash qaysi turlarga ajratiladi?",
+    "A": "Markazlashgan va markazlashmagan jamlash turlariga",
+    "B": "Hududiy va idoraviy miqyosdagi jamlash turlariga",
+    "C": "Boshlang‘ich va yakuniy bosqichdagi jamlashlarga",
+    "D": "Sintetik va analitik yo‘nalishdagi jamlashlarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Ijtimoiy-iqtisodiy hodisalar o‘rtasidagi bog‘liqlik va qonuniyatlarni o‘rganishda qaysi guruhlash turi qo‘llaniladi?",
+    "A": "Analitik guruhlash metodi qo‘llaniladi",
+    "B": "Tipologik guruhlash uslubi tanlanadi",
+    "C": "Tuzilmaviy guruhlash turi ishlatiladi",
+    "D": "Xronologik guruhlash tizimi olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘rganilayotgan to‘plamning ichki tarkibiy tuzilishini aks ettiruvchi guruhlash qanday nomlanadi?",
+    "A": "Tuzilmaviy guruhlash deb nomlanadi",
+    "B": "Tipologik guruhlash deb yuritiladi",
+    "C": "Analitik guruhlash deb hisoblanadi",
+    "D": "Murakkab guruhlash deb tushuniladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘rsatkichlarning reyting tartibini gorizontal yo‘nalishda qiyoslash uchun qaysi diagramma turi eng qulay hisoblanadi?",
+    "A": "Tasmali diagramma turidan foydalaniladi",
+    "B": "Sektorli diagramma usulidan foydalaniladi",
+    "C": "Chiziqli grafik modelidan foydalaniladi",
+    "D": "Poya va barg chizmasidan foydalaniladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri aynan miqdoriy ma’lumotlarni grafik tavsiflash usullari guruhiga kiradi?",
+    "A": "Poya va barg ko‘rinishi (Stem-and-Leaf)",
+    "B": "Doiraviy pirog ko‘rinishi (Pie chart)",
+    "C": "Sifatli ko‘rsatkichlar Pareto chizmasi",
+    "D": "Atributiv toifalar uchun tasmali tasvir",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan statistik tahlilda mutlaq va nisbiy miqdorlarni birgalikda qo'llash talab etiladi?",
+    "A": "Nisbiy miqdor o'zgarish sur'atini ko'rsatsa-da, uning zamiridagi real mutlaq miqdor hajmini ochib bermaydi.",
+    "B": "Mutlaq miqdorlar faqat mikroiqtisodiyotda, nisbiy miqdorlar esa faqat makroiqtisodiyotda ishlatiladi.",
+    "C": "Nisbiy miqdorlar orqali hisoblangan o'rtachalar to'plamning haqiqiy iqtisodiy mohiyatini aks ettirmaydi.",
+    "D": "Mutlaq miqdorlar taqqoslash imkonini bermaganligi sababli barcha hisob-kitoblar faqat foizlarda yuritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nisbiy miqdorlarni to'g'ri taqqoslash uchun qaysi asosiy talab bajarilishi shart?",
+    "A": "Ko'rsatkichlarning mazmuni, o'lchov birligi va hisoblash uslubiyoti aynan bir xil bo'lishi lozim.",
+    "B": "Taqqoslanayotgan ko'rsatkichlar faqat pul o'lchov birliklarida ifodalangan bo'lishi lozim.",
+    "C": "Kuzatuv birliklari soni cheklanmagan bo'lib, taqsimot qatori doimo simmetrik bo'lishi lozim.",
+    "D": "Barcha ko'rsatkichlar faqat bitta korxona faoliyatini ifodalovchi ma'lumotlardan iborat bo'lishi lozim.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'rtacha miqdorning statistikadagi ilmiy ahamiyati va asosiy vazifasi nimada namoyon bo'ladi?",
+    "A": "Alohida farqlarni tekislab, ommaviy hodisalarga xos umumiy va tipik qonuniyatlarni aniqlashda.",
+    "B": "To'plamning eng chekka qiymatlarini topib, ularning minimum va maksimum darajalarini belgilashda.",
+    "C": "Faqat bir xil chastotali variantlarning yig'indisini aniqlash orqali mutlaq o'sish hajmini baholashda.",
+    "D": "Sifat jihatidan turlicha bo'lgan to'plamlarni umumiy nom ostida yagona tizimga birlashtirishda.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'rtacha arifmetik miqdorning asosiy matematik xususiyatlaridan biri qaysi formulada ifodalangan?",
+    "A": "Variantlarning o'rtachadan chetlanishlari yig'indisi nolga teng bo'ladi, ya'ni: Σ(x − x̄)f = 0.",
+    "B": "Variantlarning o'rtachadan chetlanishlari yig'indisi birlikka teng bo'ladi, ya'ni: Σ(x − x̄)f = 1.",
+    "C": "Variantlar kvadratlarining o'rtachadan farqi minimumga teng bo'ladi, ya'ni: Σ(x − x̄)f = min.",
+    "D": "Variantlarning chastotalar bilan ko'paytmasi doimo bir xil bo'ladi, ya'ni: Σxf = Σ(x − x̄).",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir xil masofani turli tezliklarda bosib o'tgan avtomobillarning o'rtacha tezligini aniqlashda nima uchun o'rtacha garmonik qo'llaniladi?",
+    "A": "O'rtacha tezlik umumiy bosib o'tilgan masofaning umumiy sarflangan vaqtga nisbati bilan aniqlanganligi sababli.",
+    "B": "Avtomobillarning harakat tezligi har xil bo'lganligi tufayli oddiy o'rtacha arifmetik hisoblash taqiqlangani sababli.",
+    "C": "Taqsimot qatorida chastotalar soni haddan tashqari ko'p bo'lib, o'rtacha arifmetik aniq natija bermagani sababli.",
+    "D": "Masofaning kattaligi vaqt birliklariga nisbatan kamroq o'zgaruvchanlikka ega bo'lgan omil hisoblangani sababli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Diskret variatsion qatorda ikkita variant bir xil eng katta chastotaga ega bo'lsa, bunday taqsimot qanday nomlanadi?",
+    "A": "Eng ko'p uchraydigan ikkita markaziy qiymatga ega bo'lgan bimodal taqsimlanish deb yuritiladi.",
+    "B": "To'plamning ikki chekka qismida joylashgan elementlarini ifodalovchi asimmetrik taqsimlanish.",
+    "C": "Variantlarning chastotalari bo'yicha teng taqsimlangan bir tekis ko'rinishdagi unikal taqsimlanish.",
+    "D": "To'plam ichida markaziy tendensiya mavjud bo'lmagan ko'p pog'onali garmonik taqsimlanish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Variatsion qatorni to'rtta teng qismga ajratuvchi miqdorlar nima deb yuritiladi?",
+    "A": "To'plamning chorak qismlariga mos keluvchi chegaraviy qiymatlarni ifodalovchi kvartillar.",
+    "B": "To'plamning o'ndan bir qismlariga to'g'ri keladigan miqdorlarni tavsiflovchi maxsus detsillar.",
+    "C": "To'plamning yuzdan bir ulushlariga mos keluvchi taqsimot ko'rsatkichlari — protsentillar.",
+    "D": "To'plam markazida joylashgan hamda ikki barobar chastotaga ega bo'lgan oraliq medianalar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tahlil jarayonida variatsiya ko‘rsatkichlarining kichik bo‘lishi nimani anglatadi?",
+    "A": "To‘plamning bir jinsli ekanini va o‘rtacha miqdorning tipik xarakterga egaligini",
+    "B": "To‘plam birliklarining o‘rtacha darajadan keskin tafovutga ega ekanligini",
+    "C": "Belgilar bo‘yicha tarqalishning me'yordan tashqari yuqori tebranish darajasini",
+    "D": "Hisob-kitoblar jarayonida qo‘pol matematik xatolikka yo‘l qo‘yilganligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Dispersiya ko‘rsatkichining iqtisodiy talqinida qanday noqulaylik mavjud?",
+    "A": "Belgining o‘z o‘lchov birligi kvadratida ifodalanishi tufayli talqini qiyinligi",
+    "B": "Doimo foiz ko‘rinishida olinishi sababli mutlaq qiymatlarni ifodalay olmasligi",
+    "C": "Faqatgina kichik to‘plamlarda qo‘llanilib, katta to‘plamlarga tatbiq etilmasligi",
+    "D": "Hisoblash chog‘ida o‘rtacha arifmetik miqdor qiymatidan foydalanilmasligi",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘rtacha kvadratik chetlanish dispersiyadan qanday matematik amal orqali topiladi?",
+    "A": "Dispersiya qiymatidan kvadrat ildiz chiqarish orqali aniqlanadi",
+    "B": "Dispersiya qiymatini to‘plamdagi variantlar soniga ko‘paytirish orqali",
+    "C": "Dispersiya miqdorini tortilgan arifmetik o‘rtachaga bo‘lish orqali",
+    "D": "Dispersiya qiymatining kvadratini hisoblab natijani ikkiga bo‘lish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Variatsiya koeffitsientini hisoblash formulasining to‘g‘ri ifodasini toping.",
+    "A": "V = (σ / x̄) × 100",
+    "B": "V = (x̄ / σ) × 100",
+    "C": "V = (σ² / x̄) × 100",
+    "D": "V = (d̄ / x̄) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Muqobil belgining dispersiyasi qaysi formula yordamida aniqlanadi?",
+    "A": "σ²_p = pq",
+    "B": "σ²_p = p / q",
+    "C": "σ²_p = p²q²",
+    "D": "σ²_p = p + q",
+    "javob": "A"
+  },
+  {
+    "savol": "Dispersion tahlilda guruhlararo dispersiya (δ²) nimani ifodalaydi?",
+    "A": "Guruhlash omili ta'sirida xususiy o‘rtachalarning umumiy o‘rtachadan tebranishini",
+    "B": "Har bir guruh ichida tasodifiy omillar ta'sirida yuzaga keladigan tafovutlarni",
+    "C": "To‘plamdagi barcha sharoitlar natijasida paydo bo‘lgan umumiy variatsiyani",
+    "D": "Belgining eng katta va kichik variantlari orasidagi mutlaq chiziqli oraliqni",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy-statistik tahlilda omil belgi (X) va natijaviy belgi (Y) o‘rtasidagi munosabat qanday tavsiflanadi?",
+    "A": "X natijaga ta’sir qiluvchi sababchi ko‘rsatkich, Y esa uning ta’sirida o‘zgaruvchi oqibatdir.",
+    "B": "X natijaviy ko‘rsatkich hisoblanadi, Y esa uning shakllanishiga ta’sir ko‘rsatuvchi omildir.",
+    "C": "X va Y belgilari o‘zaro hech qanday bog‘liqlikka ega bo‘lmagan erkin statistik to‘plamlardir.",
+    "D": "X faqat tasodifiy jarayonlarni ifodalaydi, Y esa qat’iy belgilangan doimiy kattalik bo‘ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Hodisalar o‘rtasidagi to‘g‘ri (ijobiy) bog‘lanish qanday holatda yuzaga keladi va qanday belgilanadi?",
+    "A": "Omil belgi X oshishi bilan natijaviy belgi Y ham oshishga moyil bo‘ladi (X↑ → Y↑).",
+    "B": "Omil belgi X oshishi natijasida natijaviy belgi Y muntazam kamayib boradi (X↑ → Y↓).",
+    "C": "Omil belgi X kamayganda natijaviy belgi Y oldingi darajasini saqlab qoladi (X↓ → Y=).",
+    "D": "Omil belgi X o‘zgarganda natijaviy belgi Y doimo o‘zaro teskari tebranadi (X↑ → Y↔).",
+    "javob": "A"
+  },
+  {
+    "savol": "Bog‘lanish shakliga ko‘ra qaysi holatda to‘g‘ri chiziqli emas, balki egri chiziqli ko‘rinishda namoyon bo‘ladi?",
+    "A": "Ishchilar ko‘payishi avval mahsulotni oshirib, quvvat cheklangach unumdorlik pasayganda.",
+    "B": "Omil belgining har bir birlik o‘zgarishi natijaviy belgini mutanosib ravishda oshirganda.",
+    "C": "Ikkala ko‘rsatkich o‘rtasida to‘liq va qat’iy funksional munosabat mavjud bo‘lgan sharoitda.",
+    "D": "O‘rganilayotgan barcha belgilar faqat o‘zaro teskari va chiziqli munosabatda bo‘lgan paytda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksional bog‘lanishning korrelyatsion bog‘lanishdan tub mohiyatli farqi nimadan iborat?",
+    "A": "X ning har bir aniq qiymatiga Y ning faqat bitta aniq qiymati qat’iy mos keladi.",
+    "B": "X ning bitta qiymatiga boshqa omillar ta’sirida Y ning turli xil qiymatlari mos keladi.",
+    "C": "X va Y belgilari o‘rtasidagi bog‘lanish zichligi faqat Cheddok shkalasida baholanadi.",
+    "D": "Hodisalar o‘rtasidagi munosabat faqat ehtimollik qonunlariga tayangan holda aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Pirsonning chiziqli korrelyatsiya koeffitsienti (r) qanday qiymatlar oralig‘ida o‘zgaradi?",
+    "A": "U doimo −1 dan +1 gacha bo‘lgan sonli oraliqdagi aniq qiymatlarni qabul qilishi mumkin.",
+    "B": "U faqat 0 dan +1 gacha bo‘lgan musbat qiymatlarni qabul qiluvchi cheklangan ko‘rsatkichdir.",
+    "C": "U −∞ dan +∞ gacha bo‘lgan ixtiyoriy miqdordagi chegaralanmagan qiymatlarni qabul qiladi.",
+    "D": "U doimo 0 dan 100 gacha bo‘lgan foiz ko‘rinishidagi musbat sonli qiymatlarda o‘lchanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli korrelyatsiya koeffitsienti (r) ning ishorasi va absolyut qiymati nimani bildiradi?",
+    "A": "Ishorasi bog‘lanish yo‘nalishini, absolyut qiymati esa uning qanchalik kuchliligini ko‘rsatadi.",
+    "B": "Ishorasi bog‘lanish kuchini, absolyut qiymati esa uning qaysi yo‘nalishda ekanligini ifodalaydi.",
+    "C": "Ishorasi omillar sonini, absolyut qiymati esa regressiya tenglamasining to‘g‘ri chiziqliligini bildiradi.",
+    "D": "Ishorasi tanlanma hajmini, absolyut qiymati esa belgilar orasidagi tasodifiy xatolikni ko‘rsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki iqtisodiy ko‘rsatkich o‘rtasida r = −0,75 natija aniqlansa, qanday to‘g‘ri ilmiy xulosa beriladi?",
+    "A": "Bog‘lanish teskari yo‘nalishda va yuqori darajada bo‘lib, X oshganda Y kamayishga moyildir.",
+    "B": "Bog‘lanish ijobiy yo‘nalishda va kuchsiz bo‘lib, X oshishi bilan Y ham muntazam oshib boradi.",
+    "C": "Belgilar o‘rtasidagi bog‘lanish to‘liq funksional bo‘lib, tasodifiy chetlanishlar kuzatilmaydi.",
+    "D": "Natijaviy belgining 75 foizi aynan ushbu omilning to‘g‘ridan-to‘g‘ri ta’sirida o‘zgargan bo‘ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ŷ = 262,4 + 0,47X tenglamasida a₁ = 0,47 koeffitsientiga berilgan to‘g‘ri iqtisodiy talqinni aniqlang.",
+    "A": "X bir birlikka oshganda Y o‘rtacha 0,47 birlikka oshish tendensiyasiga ega bo‘ladi",
+    "B": "X bir foizga oshganda Y o‘rtacha 0,47 foizga mutlaq oshish tendensiyasiga ega bo‘ladi",
+    "C": "X bir birlikka kamayganda Y ning qiymati doimiy ravishda 262,4 birlikka teng bo‘ladi",
+    "D": "X ning har qanday qiymatida Y ko‘rsatkichi doimo 0,47 birlikka kamayib boradi xolos",
+    "javob": "A"
+  },
+  {
+    "savol": "To‘g‘ri chiziqli regressiya tenglamasi asosida aniq bir nuqtadagi elastiklik qaysi formula bilan topiladi?",
+    "A": "E = a₁ · X / Ŷ ifodasi orqali hisoblanadi",
+    "B": "E = a₀ · Ŷ / X ifodasi orqali hisoblanadi",
+    "C": "E = a₁ · Ŷ / X ifodasi orqali hisoblanadi",
+    "D": "E = a₀ · X / Ŷ ifodasi orqali hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ŷ = 20 + 2X tenglamasida X = 10 bo‘lsa, nazariy Ŷ = 40 bo‘ladi. Ushbu nuqtadagi elastiklik nechaga teng?",
+    "A": "E = 0,5 ga teng bo‘ladi",
+    "B": "E = 2,0 ga teng bo‘ladi",
+    "C": "E = 1,5 ga teng bo‘ladi",
+    "D": "E = 0,2 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Elastiklik koeffitsientining absolyut qiymati |E| > 1 bo‘lsa, bog‘lanish qanday xarakterlanadi?",
+    "A": "Natijaviy belgi omil belgiga nisbatan sezgirroq va elastik hisoblanadi",
+    "B": "Natijaviy belgi omil belgiga nisbatan sekinroq, ya’ni noelastik bo‘ladi",
+    "C": "Omil va natijaviy belgi mutlaq bir xil foizda o‘zgaruvchi deb ataladi",
+    "D": "Hodisalar o‘rtasida to‘g‘ri chiziqli funksional bog‘lanish mavjud emas",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat unumdorligi 5% oshganda mahsulot tannarxi 2% kamaydi. Ushbu jarayondagi elastiklik qanday talqin qilinadi?",
+    "A": "E = −0,4; manfiy ishora teskari munosabatni, 0,4 esa noelastik javobni bildiradi",
+    "B": "E = −2,5; manfiy ishora teskari munosabatni, 2,5 esa yuqori elastiklikni bildiradi",
+    "C": "E = 0,4; musbat ishora to‘g‘ri munosabatni, 0,4 esa kuchli elastiklikni bildiradi",
+    "D": "E = −1,0; mazkur holat mehnat unumdorligi birlik elastiklikka egaligini bildiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "To‘g‘ri chiziqli regressiya modelida barcha kuzatuvlar bo‘yicha o‘rtacha elastiklik koeffitsienti qaysi formula orqali topiladi?",
+    "A": "Ē = a₁ · X̄ / Ȳ",
+    "B": "Ē = a₀ · Ȳ / X̄",
+    "C": "Ē = a₁ · Ȳ / X̄",
+    "D": "Ē = a₀ · X̄ / Ȳ",
+    "javob": "A"
+  },
+  {
+    "savol": "Yoy (arc) elastikligining boshlang‘ich qiymatga nisbatan hisoblanadigan oddiy foizli o‘zgarishdan asosiy afzalligi nimada?",
+    "A": "O‘zgarishlarni ikki davrning o‘rtacha qiymatiga nisbatan olib, yo‘nalish bo‘yicha farqni yo‘qotishida",
+    "B": "Kuzatuvlar soni kam bo‘lganda regressiya koeffitsientini avtomatik ravishda aniqlab berishida",
+    "C": "Parabolik va giperbolik modellardagi qoldiqlarni to‘liq minimallashtirib hisob-kitob qilishida",
+    "D": "Determinatsiya koeffitsientini mustaqil ravishda birga yaqinlashtirib prognozni osonlashtirishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Dinamika qatorlarining darajalari miqdor jihatdan qanday ko'rinishlarda ifodalanishi mumkin?",
+    "A": "Mutlaq, nisbiy va o'rtacha miqdorlarda ifodalanishi mumkin",
+    "B": "Faqat natural va shartli natural miqdorlarda berilishi lozim",
+    "C": "Faqat foizli va koeffitsiyentli ko'rsatkichlarda aks etadi",
+    "D": "Keltirilgan hamda standartlashtirilgan shkalalarda o'lchanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Dinamika qatorini tuzishda hadlarning metodologik birligiga qanday talab qo'yiladi?",
+    "A": "Barcha hadlar davrlar bo'yicha yagona hisoblash uslubiyoti orqali aniqlangan bo'lishi shart",
+    "B": "Barcha hadlar hisoblash jarayonida faqat natural ko'rsatkichlar orqali ifodalanishi shart",
+    "C": "Barcha hadlar har xil toifadagi obyektlar ma'lumotlarini o'zida birlashtirishi lozim bo'ladi",
+    "D": "Barcha hadlar doimiy ravishda o'zgaruvchan guruhlash chegaralariga mos ravishda tuziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Davriy (intervalli) dinamika qatorlarining hadlari qanday o'ziga xos imkoniyatga ega?",
+    "A": "Ularning hadlarini qo'shish mumkin va olingan yig'indi real iqtisodiy ma'noga ega bo'ladi",
+    "B": "Ularning hadlarini qo'shish takroriy hisoblashlarga olib kelgani uchun taqiqlanadi",
+    "C": "Ularning hadlari faqat xronologik o'rtacha formula orqali umumlashtirilishi talab etiladi",
+    "D": "Ularning hadlari faqat ma'lum bir daqiqadagi tovar zaxirasi miqdorini ko'rsatib beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Momentli dinamika qatori darajalarini to'g'ridan-to'g'ri qo'shish nima sababdan iqtisodiy mazmunga ega emas?",
+    "A": "Chunki hadlarni o'zaro qo'shganda ko'rsatkichlar takroriy qayta hisoblashlarga uchraydi",
+    "B": "Chunki hadlar turli xil o'lchov birliklarida ifodalanganligi sababli yig'indisi chiqmaydi",
+    "C": "Chunki hadlar faqat foizli koeffitsiyentlar ko'rinishida berilgan bo'lib, o'lchovsizdir",
+    "D": "Chunki hadlar o'rtasidagi vaqt oraliqlari doim bir-biriga teng bo'lmasligi kuzatiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Zanjirsimon mutlaq o‘zgarish ko‘rsatkichini hisoblash formulasini to‘g‘ri ko‘rsating.",
+    "A": "ΔYz = Yi − Y(i−1)",
+    "B": "ΔYb = Yi − Y0",
+    "C": "Rz = (Yi / Y(i−1)) × 100",
+    "D": "ΔRz = (ΔYz / Y(i−1)) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Davriy dinamika qatorining o‘rtacha darajasini hisoblashda qaysi formuladan foydalaniladi?",
+    "A": "Ȳ = ΣY / n",
+    "B": "Ȳ = [(1/2)Y1 + Y2 + ... + (1/2)Yn] / (n − 1)",
+    "C": "ΔȲ = (Yn − Y0) / (m − 1)",
+    "D": "Xgeom = z√(x1 ∗ x2 ∗ ... ∗ xz)",
+    "javob": "A"
+  },
+  {
+    "savol": "Dinamika qatorida o‘rtacha mutlaq o‘zgarish ko‘rsatkichi qaysi formula orqali hisoblanadi?",
+    "A": "ΔȲ = (Yn − Y0) / (m − 1)",
+    "B": "Ȳ = (Y1 + Yn) / 2",
+    "C": "ΔR = (R − 100) / n",
+    "D": "Rb = (Yn / Y0) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Baho umumiy indeksini hisoblash jarayonida indeks vazni (taqqoslagich) vazifasini nima bajaradi?",
+    "A": "Joriy davrda sotilgan yoki ishlab chiqarilgan mahsulotlarning miqdori",
+    "B": "O‘tgan davrda qayd etilgan mahsulot birligining o‘rtacha tannarxi",
+    "C": "Bozorlardagi sotuvchilar va iste’molchilarning umumiy son ko‘rsatkichi",
+    "D": "Shartnoma bo‘yicha topshirilishi kutilayotgan davlat buyurtmasi hajmi",
+    "javob": "A"
+  },
+  {
+    "savol": "Oloy bozoridagi tovarlar hajmi misolida Iq = 0,921 (92,1%) natijasi qanday talqin qilinadi?",
+    "A": "Sotilgan tovarlarning fizik hajmi joriy davrda o‘rtacha 7,9% ga kamaygan",
+    "B": "Bozorda mahsulotlarning umumiy bahosi o‘tgan davrga nisbatan 92,1% ga oshgan",
+    "C": "Sotuvchilarning umumiy daromadi o‘rganilayotgan yilda 7,9% ga ko‘paygan",
+    "D": "Bozordagi mahsulotlarning jami fizik hajmi joriy davrda 9,21% ga qisqargan",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistik indekslar mohiyatan qaysi asosiy savolga to'liq javob beradi?",
+    "A": "Hodisaning o'zgarish darajasi va holatlar nisbati qanday?",
+    "B": "O'rganilayotgan iqtisodiy hodisaning jami hajmi qanchaga teng?",
+    "C": "Tahlil qilinayotgan tovarlarning fizik natural miqdori qancha?",
+    "D": "Bozorga chiqarilgan mahsulotlarning o'rtacha tannarxi qanday?",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistik amaliyotda hisoblanadigan indekslar odatda qanday shaklda ifodalanadi?",
+    "A": "Turli nisbiy miqdorlar ko'rinishida",
+    "B": "Faqat mutlaq qiymatlar ko'rinishida",
+    "C": "Doimiy natural o'lchovlar shaklida",
+    "D": "Tarkibiy foiz qoldiqlari shaklida",
+    "javob": "A"
+  },
+  {
+    "savol": "To'plam birliklarini qamrab olish miqyosiga ko'ra indekslar qanday tasniflanadi?",
+    "A": "Individual va umumiy indekslar guruhiga",
+    "B": "Miqdor hamda sifat ko'rsatkichlari turiga",
+    "C": "Bazisli va zanjirsimon ko'rinish turlariga",
+    "D": "Agregat hamda o'rtacha geometrik turlarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistika nazariyasida mahsulot fizik hajmining individual indeksi qaysi formula orqali hisoblanadi?",
+    "A": "iq = q₁ / q₀ formulasi orqali",
+    "B": "ip = p₁ / p₀ formulasi orqali",
+    "C": "iz = z₁ / z₀ formulasi orqali",
+    "D": "iq = q₀ / q₁ formulasi orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Mavjud aholi (MA), doimiy aholi (DA), vaqtincha yashovchilar (Vyash) va vaqtincha yo'qlar (Vyo'q) o'rtasidagi bog'liqlikni toping:",
+    "A": "MA = DA + Vyash − Vyo‘q",
+    "B": "MA = DA − Vyash + Vyo‘q",
+    "C": "MA = DA + Vyash + Vyo‘q",
+    "D": "MA = DA − Vyash − Vyo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Aholining tabiiy o'zgarish koeffitsiyentini (Kₜₒ‘) hisoblashning muqobil ko'rinishi qaysi javobda keltirilgan?",
+    "A": "Kₜₒ‘ = Kₜ − Kₒ‘",
+    "B": "Kₜₒ‘ = Kₜ + Kₒ‘",
+    "C": "Kₜₒ‘ = Kₒ‘ − Kₜ",
+    "D": "Kₜₒ‘ = Kₜ × Kₒ‘",
+    "javob": "A"
+  },
+  {
+    "savol": "Maxsus 1 yoshgacha bolalar o'limi koeffitsiyentini (Kᵦₒ‘) hisoblash formulasini toping:",
+    "A": "Kᵦₒ‘ = (m × 1000) / ((2/3)N₁ + (1/3)N₀)",
+    "B": "Kᵦₒ‘ = (m × 1000) / ((1/3)N₁ + (2/3)N₀)",
+    "C": "Kᵦₒ‘ = (m × 1000) / ((1/2)N₁ + (1/2)N₀)",
+    "D": "Kᵦₒ‘ = (m × 1000) / ((3/4)N₁ + (1/4)N₀)",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnga binoan qaysi yosh chegarasidagi aholi mehnatga layoqatli yoshdagi aholi toifasiga kiritiladi?",
+    "A": "16–60 yoshdagi erkaklar va 16–55 yoshdagi ayollar",
+    "B": "18–60 yoshdagi erkaklar va 18–55 yoshdagi ayollar",
+    "C": "16–65 yoshdagi erkaklar va 16–60 yoshdagi ayollar",
+    "D": "18–65 yoshdagi erkaklar va 18–60 yoshdagi ayollar",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnatga layoqatli yoshdagi aholi soni (MLA) qaysi to'g'ri formula orqali hisoblanadi?",
+    "A": "MLA = E_(16–60) + X_(16–55) − Nog − Pi",
+    "B": "MLA = E_(16–60) + X_(16–55) + Nog − Pi",
+    "C": "MLA = E_(16–60) − X_(16–55) − Nog − Pi",
+    "D": "MLA = E_(16–60) + X_(16–55) − Nog + Pi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat bilan bandlar sonini (B) aniqlash uchun keltirilgan to'g'ri tenglikni tanlang:",
+    "A": "B = ITr + ITnr + MM",
+    "B": "B = ITr − ITnr + MM",
+    "C": "B = ITr + ITnr − MM",
+    "D": "B = ITr − ITnr − MM",
+    "javob": "A"
+  },
+  {
+    "savol": "Tug‘ilish koeffitsiyentini (Kₜ) hisoblash uchun qaysi formuladan foydalaniladi?",
+    "A": "Kₜ = (A_tug‘ × 1000) / Ā formulasi qo‘llaniladi",
+    "B": "Kₜ = (A_tug‘ × 1000) / A₀ formulasi qo‘llaniladi",
+    "C": "Kₜ = (A_tug‘ × 1000) / A₁ formulasi qo‘llaniladi",
+    "D": "Kₜ = (A_tug‘ × 100) / Ā formulasi qo‘llaniladi",
+    "javob": "A"
+  },
+  {
+    "savol": "MHT metodologiyasida institutsional birlik tushunchasiga qanday ilmiy ta’rif berilgan?",
+    "A": "O‘z nomidan aktivlarga egalik qiluvchi, majburiyat oluvchi va operatsiyalar o‘tkazuvchi birlik.",
+    "B": "Faqat moddiy ishlab chiqarish sohasida faoliyat olib boruvchi yuridik shaxslarning majmui.",
+    "C": "Davlat budjeti mablag‘lari hisobidan to‘liq moliyalashtiriladigan notijorat tashkilotlari.",
+    "D": "Xalqaro savdoda tovar ayirboshlash huquqiga ega bo‘lgan yirik transmilliy korporatsiyalar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababli zamonaviy MHTda ishlab chiqarish chegarasini aniq belgilash muhim hisoblanadi?",
+    "A": "Ushbu chegara YaIM va yalpi qo‘shilgan qiymat kabi makroko‘rsatkichlar hajmiga bevosita ta’sir qiladi.",
+    "B": "U barcha xo‘jalik subyektlarining to‘laydigan daromad soliqlari stavkalarini qat’iy belgilab beradi.",
+    "C": "U korxonalar o‘rtasida tuziladigan mahsulot yetkazib berish shartnomalarining muddatini aniqlaydi.",
+    "D": "U xorijiy investitsiyalarni jalb qilishda davlat kafolatlarini taqsimlash mezonlarini belgilaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yakuniy foydalanish usuli orqali YaIM miqdorini aniqlash formulasini to‘g‘ri ko‘rsating.",
+    "A": "YaIM = Yakuniy iste’mol + Yalpi jamg‘arish + Eksport – Import tengligi orqali",
+    "B": "YaIM = Oraliq iste’mol + Yalpi jamg‘arish – Eksport + Import ko‘rinishi orqali",
+    "C": "YaIM = Yakuniy iste’mol – Yalpi jamg‘arish + Eksport + Import formulasi orqali",
+    "D": "YaIM = Sof iste’mol + Asosiy kapital iste’moli – Import xarajatlari orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Sof ichki mahsulot (SIM) ko‘rsatkichini aniqlash uchun qaysi iqtisodiy amal bajariladi?",
+    "A": "Yalpi ichki mahsulot hajmidan asosiy kapital iste’moli chegirib tashlanadi",
+    "B": "Yalpi ichki mahsulotga chet eldan olingan birlamchi daromadlar qo‘shiladi",
+    "C": "Yalpi ichki mahsulot miqdoridan tovarlarga to‘langan sof soliqlar ayiriladi",
+    "D": "Yalpi ichki mahsulot umumiy summasiga oraliq iste’mol xarajatlari qo‘shiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy o‘sishni tahlil qilishda nominal YaIM ko‘rsatkichidan nima maqsadda real YaIMga o‘tiladi?",
+    "A": "Narxlar dinamikasi ta’sirini chiqarib, jismoniy hajm o‘zgarishini aniqlash",
+    "B": "Milliy valyutaning chet el valyutalariga nisbatan rasmiy kursini pasaytirish",
+    "C": "Aholining real ijtimoiy qatlamlari bo‘yicha daromad tengligini ta’minlash",
+    "D": "Xalqaro savdo tashkilotlariga taqdim etiladigan yillik hisobotlarni qisqartirish",
+    "javob": "A"
+  },
+  {
+    "savol": "MHT metodologiyasida «ishlab chiqarish chegarasi» tushunchasi nimani belgilash uchun xizmat qiladi?",
+    "A": "Qaysi faoliyat turlari ishlab chiqarish hisobiga kiritilishi va olinmasligini",
+    "B": "Xorijiy investitsiyalarning mamlakat iqtisodiyotiga kirish cheklov me’yorlarini",
+    "C": "Korxonalar tomonidan to‘lanishi kerak bo‘lgan soliqlarning yuqori chegarasini",
+    "D": "Mamlakat hududidan chetga eksport qilinadigan tovarlarning maksimal miqdorini",
+    "javob": "A"
+  },
+  {
+    "savol": "Bank tizimida muammoli kreditlar darajasini (NPL) aniqlash uchun qaysi nisbatdan foydalaniladi?",
+    "A": "NPL = Muammoli kreditlar / Jami kreditlar × 100",
+    "B": "NPL = Muammoli kreditlar / Jami depozitlar × 100",
+    "C": "NPL = Muammoli kreditlar / O'rtacha aktivlar × 100",
+    "D": "NPL = Muammoli kreditlar / Xususiy kapitali × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat budjeti taqchilligi nisbati makroiqtisodiy darajada qanday hisoblanadi?",
+    "A": "Budjet taqchilligi / YaIM × 100 ko'rinishida",
+    "B": "Budjet daromadlari / YaIM × 100 ko'rinishida",
+    "C": "Budjet xarajatlari / YaIM × 100 ko'rinishida",
+    "D": "Umumiy davlat qarzi / YaIM × 100 ko'rinishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Kredit portfelidagi i-tarmoq ulushi (Uᵢ) qanday hisob-kitob orqali topiladi?",
+    "A": "Uᵢ = (i-tarmoqqa ajratilgan kredit / Jami kreditlar) × 100",
+    "B": "Uᵢ = (i-tarmoqqa ajratilgan kredit / Jami depozitlar) × 100",
+    "C": "Uᵢ = (i-tarmoqqa ajratilgan kredit / O'rtacha aktivlar) × 100",
+    "D": "Uᵢ = (Jami berilgan kreditlar / i-tarmoq qarzdorligi) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Bank kapitalining rentabelligini (ROE) baholashda qaysi hisoblash tartibi to'g'ri hisoblanadi?",
+    "A": "ROE = Sof foyda / O'rtacha kapital × 100",
+    "B": "ROE = Jami daromad / Jami kapital × 100",
+    "C": "ROE = Sof foyda / O'rtacha aktivlar × 100",
+    "D": "ROE = Ustav kapitali / Jami foyda × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat moliyasi statistikasida budjet saldosi qanday aniqlanadi va qachon budjet profitsiti yuzaga keladi?",
+    "A": "Budjet saldosi = Daromadlar − Xarajatlar; natija musbat bo'lganda profitsit yuzaga keladi",
+    "B": "Budjet saldosi = Daromadlar + Xarajatlar; natija nolga teng bo'lganda profitsit bo'ladi",
+    "C": "Budjet saldosi = Xarajatlar − Daromadlar; natija manfiy bo'lganda profitsit shakllanadi",
+    "D": "Budjet saldosi = Soliqlar − Boshqa xarajat; natija o'zgarmas bo'lsa profitsit deyiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bank likvidligini tavsiflovchi likvid aktivlar koeffitsienti (LAK) qaysi tartibda hisoblanadi?",
+    "A": "LAK = (Likvid aktivlar / Jami aktivlar) × 100",
+    "B": "LAK = (Jami aktivlar / Likvid aktivlar) × 100",
+    "C": "LAK = (Likvid aktivlar / Jami kapital) × 100",
+    "D": "LAK = (Likvid aktivlar / Majburiyatlar) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Sug'urta statistikasida sug'urta to'lovlari koeffitsienti (STK) qanday ifodalanadi?",
+    "A": "STK = (Sug'urta to'lovlari / Sug'urta mukofotlari) × 100",
+    "B": "STK = (Sug'urta mukofotlari / Sug'urta to'lovlari) × 100",
+    "C": "STK = (Sug'urta to'lovlari / Jami sug'urta summasi) × 100",
+    "D": "STK = (Sug'urta zaxiralari / Sug'urta to'lovlari) × 100",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashqi savdoning geografik konsentratsiyasini baholashda HHI ko‘rsatkichi qaysi formula orqali hisoblanadi?",
+    "A": "HHI = Σsi² tenglamasi yordamida",
+    "B": "HHI = Σsi³ tenglamasi yordamida",
+    "C": "HHI = Σ√si tenglamasi yordamida",
+    "D": "HHI = Σ1/si tenglamasi yordamida",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashqi iqtisodiy faoliyat statistikasida to‘g‘ridan-to‘g‘ri xorijiy investitsiyalarning asosiy mohiyati nimadan iborat?",
+    "A": "Investorning boshqa iqtisodiyotdagi korxonada uzoq muddatli manfaatdorligi va uning boshqaruviga ta’sirini ifodalash",
+    "B": "Investorning xorijiy fond birjalaridagi qimmatli qog‘ozlarni qisqa muddatli spekulyativ maqsadda sotib olishi",
+    "C": "Davlatlararo pul o‘tkazmalari va gumanitar moliyaviy yordamlarni milliy hisoblar tizimida qayd etib borish",
+    "D": "Tijorat banklarining xorijiy moliya institutlaridan jalb etgan qisqa muddatli likvid kreditlarini aks ettirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Mamlakatning tashqi iqtisodiy ochiqlik darajasini (O) hisoblash uchun quyidagi qaysi formuladan foydalaniladi?",
+    "A": "O = (E + I) / YaIM × 100% nisbati orqali umumiy tashqi savdo ochiqligi hisoblab chiqiladi.",
+    "B": "O = (E − I) / YaIM × 100% nisbati orqali umumiy tashqi savdo ochiqligi hisoblab chiqiladi.",
+    "C": "O = (E × I) / YaIM × 100% nisbati orqali umumiy tashqi savdo ochiqligi hisoblab chiqiladi.",
+    "D": "O = (E / I) × YaIM × 100% nisbati orqali umumiy tashqi savdo ochiqligi hisoblab chiqiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashqi savdo tahlilida savdo shartlari indeksi (Terms of Trade — ToT) qanday formula vositasida aniqlanadi?",
+    "A": "ToT = Px / Pm × 100 formula orqali eksport va import birlik qiymat indekslari nisbati o‘lchanadi.",
+    "B": "ToT = Pm / Px × 100 formula orqali import va eksport birlik qiymat indekslari nisbati o‘lchanadi.",
+    "C": "ToT = (Px + Pm) / 2 × 100 formula orqali savdo aylanmasining umumiy narx darajasi o‘lchanadi.",
+    "D": "ToT = (Px − Pm) / Px × 100 formula orqali savdo operatsiyalarining sof samaradorligi o‘lchanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar mamlakatning yillik eksporti 12 mlrd dollar, importi 15 mlrd dollarni tashkil qilsa, tashqi savdo balansi qanday bo‘ladi?",
+    "A": "Savdo balansi −3 mlrd dollarni tashkil etadi va tovar ayirboshlashda salbiy saldo mavjudligini bildiradi.",
+    "B": "Savdo balansi +3 mlrd dollarni tashkil etadi va tovar ayirboshlashda ijobiy saldo mavjudligini bildiradi.",
+    "C": "Savdo balansi 27 mlrd dollarni tashkil etadi va tovar ayirboshlashning umumiy aylanma hajmini bildiradi.",
+    "D": "Savdo balansi −0,8 mlrd dollarni tashkil etadi va eksportning importga nisbiy yetishmovchiligini bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashqi savdo ma’lumotlarining birinchi guruh axborot manbasi hisoblangan bojxona statistikasi qanday ma’lumotlarni beradi?",
+    "A": "Tovarlarning chegaradan o‘tishi, mahsulot kodi, miqdori, qiymati hamda kelib chiqish mamlakatini beradi.",
+    "B": "Faqat rezidentlarning chet el banklaridagi depozitlari va xorijiy qimmatli qog‘ozlar harakatini beradi.",
+    "C": "Kredit tashkilotlarining sof xalqaro zaxiralari va milliy valyutaning real ayirboshlash kurslarini beradi.",
+    "D": "Aholining xorijga shaxsiy transfertlari va transchegaraviy noqonuniy pul aylanmalari hajmini beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar eksport 12 mlrd, import 15 mlrd va YaIM 120 mlrd dollarga teng bo‘lsa, savdo ochiqligi darajasi qanchaga teng bo‘ladi?",
+    "A": "Savdo ochiqligi 22,5% ga teng bo‘lib, u (12 + 15) / 120 × 100% formulasi asosida aniqlanadi.",
+    "B": "Savdo ochiqligi 10,0% ga teng bo‘lib, u (15 − 12) / 120 × 100% formulasi asosida aniqlanadi.",
+    "C": "Savdo ochiqligi 18,5% ga teng bo‘lib, u (12 × 15) / 120 × 100% formulasi asosida aniqlanadi.",
+    "D": "Savdo ochiqligi 27,0% ga teng bo‘lib, u (15 + 12) / 100 × 100% formulasi asosida aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat qarzi yuklamasini (QY) baholashda amaliyotda qaysi ko‘rsatkichlar nisbati o‘rganiladi?",
+    "A": "Umumiy davlat qarzi hajmining YaIM ko‘rsatkichiga nisbati",
+    "B": "Ichki qarz miqdorining jami tashqi qarz miqdoriga nisbati",
+    "C": "Qarzga xizmat xarajatlarining umumiy xarajatlarga nisbati",
+    "D": "Fiskal tushumlar hajmining qarz portfeli hajmiga nisbati",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababli 'soliq tushumlari' va 'davlat budjeti daromadlari' tushunchalari aynan bir xil hisoblanmaydi?",
+    "A": "Budjet daromadlari tarkibida soliqsiz tushumlar ham mavjudligi sababli",
+    "B": "Soliq tushumlari faqat davlatning tashqi qarzi hisobiga yig‘ilgani sababli",
+    "C": "Budjet daromadlariga faqat jismoniy shaxslarning to‘lovlari kirgani sababli",
+    "D": "Soliq tushumlari faqat mahalliy budjet daromadlarini tashkil etgani sababli",
+    "javob": "A"
+  },
+  {
+    "savol": "Muayyan soliq turining jami tushumdagi tarkibiy ulushini hisoblash uchun qaysi formuladan foydalaniladi?",
+    "A": "Ui = Xi / X × 100%",
+    "B": "Ui = X / Xi × 100%",
+    "C": "Ui = Xi × X / 100%",
+    "D": "Ui = Xi − X × 100%",
+    "javob": "A"
+  },
+  {
+    "savol": "Soliq tushumlarining ijro koeffitsiyenti (K = Fakt / Reja × 100%) 100 foizdan past bo‘lsa, bu nimani bildiradi?",
+    "A": "Soliq tushumlari bo‘yicha belgilangan reja to‘liq bajarilmaganligini",
+    "B": "Soliq ma’murchiligi natijasida reja ortig‘i bilan bajarilganligini",
+    "C": "Budjet xarajatlari qat’iy belgilangan rejasidan oshib ketganligini",
+    "D": "Hududlar bo‘yicha soliq tushumi stavkasi sezilarli pasayganligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat qarzining YaIMga nisbati (QY) qaysi formula orqali hisoblanadi?",
+    "A": "QY = Davlat qarzi / YaIM × 100%",
+    "B": "QY = YaIM / Davlat qarzi × 100%",
+    "C": "QY = Davlat qarzi × YaIM / 100%",
+    "D": "QY = Davlat qarzi − YaIM × 100%",
+    "javob": "A"
+  },
+  {
+    "savol": "Jami soliq tushumi 200 mlrd so‘m, foyda solig‘i 50 mlrd so‘m bo‘lsa, foyda solig‘ining tarkibiy ulushi qanchaga teng?",
+    "A": "25% ni tashkil qiladi",
+    "B": "30% ni tashkil qiladi",
+    "C": "20% ni tashkil qiladi",
+    "D": "15% ni tashkil qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing tadqiqotlarida birlamchi ma’lumotlar qanday yo‘l bilan to‘planadi?",
+    "A": "Aynan tadqiqot maqsadi uchun so‘rovnoma, intervyu yoki eksperiment orqali yig‘iladi",
+    "B": "Ilgari o‘tkazilgan davlat statistik hisobotlari va tashqi axborotlardan saralanadi",
+    "C": "Korxonaning o‘tgan yillardagi buxgalteriya hujjatlari va ichki bazasidan ko‘chiriladi",
+    "D": "Raqobatchilarning rasmiy e’lon qilingan ochiq moliyaviy natijalaridan to‘g‘ridan olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Faktor tahlili marketing tadqiqotlarida qanday asosiy vazifani bajaradi?",
+    "A": "Ko‘plab o‘zaro bog‘liq savollar ortida turgan umumiy yashirin omillarni aniqlaydi",
+    "B": "Respondentlarni bir xil xususiyatlarga ko‘ra oldindan tayyor guruhlarga taqsimlaydi",
+    "C": "Vaqt qatorlaridagi oylik mavsumiy o‘zgarishlarning davriy tebranishini hisoblaydi",
+    "D": "Reklama investitsiyasining aniq moliyaviy qaytim sur’atini foizlarda ifodalaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Variatsiya koeffitsiyenti (V) formulasi qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "V = (σ / x̄) × 100% ko‘rinishida hisoblanadi va o‘zgaruvchanlikni foizda ko‘rsatadi",
+    "B": "V = (x̄ / σ) × 100% ko‘rinishida ifodalanib, standart xatoning o‘rtacha qiymatini beradi",
+    "C": "V = (D / n) × 100% ko‘rinishida belgilanib, kuzatuvlar sonining ulushini hisoblaydi",
+    "D": "V = (σ / D) × 100% ko‘rinishida olinib, dispersiyaning tarqoqlik darajasini ko‘rsatadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ehtimolsiz tanlama usullarining asosiy metodologik cheklovi nima bilan izohlanadi?",
+    "A": "Olingan natijalarni butun bosh to‘plamga umumlashtirish imkoniyati cheklangan bo‘ladi",
+    "B": "Tanlama hajmini matematik jihatdan yuz respondentdan oshirish mutlaqo imkonsiz bo‘ladi",
+    "C": "Birlamchi ma’lumotlarni yig‘ish uchun juda katta moliyaviy xarajatlar talab etiladi",
+    "D": "Respondentlar bilan yuzma-yuz muloqot qilish imkoniyatini butunlay istisno qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tavsifiy statistikada standart og‘ish ko‘rsatkichi nimani xarakterlaydi?",
+    "A": "Respondentlar bergan baholarning o‘rtacha qiymat atrofida qanchalik tarqalganligini",
+    "B": "Iste’molchilar tomonidan bildirilgan fikrlarning to‘liq bir xil ekanligi darajasini",
+    "C": "Tadqiqot jarayonida yo‘l qo‘yilgan barcha tasodifiy texnik xatolarning umumiy sonini",
+    "D": "Mustaqil omillarning o‘rganilayotgan bog‘liq natijaga ko‘rsatadigan mutlaq hissasini",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki miqdoriy o‘zgaruvchining o‘zaro bog‘liqligini grafik tarzda ko‘rsatish uchun qaysi vosita mos keladi?",
+    "A": "Nuqtali korrelyatsiyani ifodalovchi scatter plot grafigi",
+    "B": "Vaqt bo‘yicha tendensiyani aks ettiruvchi chiziqli grafik",
+    "C": "Taqsimot shaklini ko‘rsatuvchi oraliqli chastotali gistogramma",
+    "D": "Kategoriyalar bo‘yicha taqqoslashni beruvchi ustun diagramma",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar 100 tonna yuk 200 km masofaga tashilgan bo'lsa, yuk aylanmasi (Q = Σ(qᵢ × lᵢ)) qanchaga teng bo'ladi?",
+    "A": "Yuk aylanmasi 20 000 tonna-km ko'rsatkichiga teng bo'ladi",
+    "B": "Yuk aylanmasi 2 000 tonna-km ko'rsatkichiga teng bo'ladi",
+    "C": "Yuk aylanmasi 200 000 tonna-km ko'rsatkichiga teng bo'ladi",
+    "D": "Yuk aylanmasi 50 000 tonna-km ko'rsatkichiga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Asosiy statistik ko'rsatkichlar tizimida \"Order cycle time\" ko'rsatkichi qanday mazmunni ifodalaydi?",
+    "A": "Buyurtma qabul qilingan paytdan mijozga yetkazib berilguncha ketgan vaqtni",
+    "B": "Ombor xodimi tomonidan bir soatda yig'ilgan buyurtmalarning umumiy sonini",
+    "C": "Zaxiraning butun bir hisobot davri davomida to'liq aylanishlar miqdorini",
+    "D": "Yetkazib beruvchi tomonidan shartnoma talablarining buzilishlar davriyligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Zaxira aylanish koeffitsienti (Kz) qaysi formula yordamida aniqlanadi?",
+    "A": "Sotilgan yoki sarflangan tovarlar tannarxi / O‘rtacha zaxira qiymati",
+    "B": "O‘rtacha zaxira qiymati / Sotilgan yoki sarflangan tovarlar tannarxi",
+    "C": "Barcha logistika xarajatlari / Omborning to‘liq yuklanganlik darajasi",
+    "D": "Yillik jami tovar aylanmasi / Bir kunlik o‘rtacha logistika xarajati",
+    "javob": "A"
+  },
+  {
+    "savol": "Yetkazib berish vaqtining o‘rtachasi 5 kun, standart og‘ishi 1 kun bo‘lsa, variatsiya koeffitsienti nechaga teng?",
+    "A": "20% qiymatga teng bo‘ladi",
+    "B": "10% qiymatga teng bo‘ladi",
+    "C": "25% qiymatga teng bo‘ladi",
+    "D": "5% qiymatga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Logistika ko‘rsatkichlarini indeksga aylantirishda «destimul ko‘rsatkich» qanday ma’noga ega?",
+    "A": "Qiymatining kamayishi ijobiy deb baholanadigan operatsion ko‘rsatkich",
+    "B": "Qiymatining muttasil oshishi samaradorlik o‘sganini bildiruvchi parametr",
+    "C": "Faqatgina tovar zaxiralarining hajmiy ko‘payishini aks ettiruvchi mezon",
+    "D": "Yetkazib beruvchilarning shartnomaga rioya qilish darajasini baholash",
+    "javob": "A"
+  },
+  {
+    "savol": "Logistika xarajatlarining tarkibiy ulushini hisoblashda qaysi formula qo‘llaniladi?",
+    "A": "di = Ci / C × 100% (xarajat turi / jami logistika xarajati × 100%)",
+    "B": "di = C / Ci × 100% (jami logistika xarajati / xarajat turi × 100%)",
+    "C": "di = (Ci - C) / 100% (xarajat turi va jami xarajat ayirmasi ulushi)",
+    "D": "di = Ci × C / 100% (xarajat turlari ko‘paytmasining foiz ko‘rinishi)",
+    "javob": "A"
+  }
+]

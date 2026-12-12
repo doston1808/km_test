@@ -1,0 +1,1602 @@
+[
+  {
+    "savol": "Davlat kadastrlari asoslari fanining o‘rganish predmeti nimalardan iborat?",
+    "A": "Kadastr obyektlari va ular haqidagi turli ma’lumotlarning shakllanishi hamda yuritilishi jarayoni",
+    "B": "Faqatgina yer uchastkalarining chegaralarini belgilash va ularni davlat ro‘yxatiga kiritish tartibi",
+    "C": "Geodezik asbob-uskunalarni loyihalash va ularning texnik ekspluatatsiyasini tashkil qilish qoidalari",
+    "D": "Bino va inshootlarning konstruktiv mustahkamligini baholash hamda qurilish me’yorlari nazorati tizimi",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat kadastrlarini yuritishning asosiy maqsadi qaysi javobda to‘g‘ri ifodalangan?",
+    "A": "Obyektlar va resurslar haqida ishonchli, to‘liq, aniq hamda dolzarb axborot tizimini yaratish",
+    "B": "Faqatgina soliq tushumlarini rejalashtirish uchun yer egalarining umumiy ro‘yxatini shakllantirish",
+    "C": "Hududlarning topografik xaritalarini davriy ravishda chop etish va arxiv fondlarida saqlash",
+    "D": "Mulkdorlar o‘rtasida yuzaga keladigan barcha nizoli masalalarni sud organlarisiz hal qilish",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr tushunchasining birinchi tayanchi sifatida nima e’tirof etiladi?",
+    "A": "Kadastr hisobiga olinadigan yer, bino, inshoot, tarmoq yoki tabiiy resurs birligi",
+    "B": "Obyektning fazoviy chegaralarini xaritada aks ettiruvchi burchak koordinatalari",
+    "C": "Ko‘chmas mulk huquqini belgilovchi qonuniy me’yoriy hujjatlar va dalolatnomalar",
+    "D": "Mulkdorning to‘lov qobiliyati va obyektning bozor qiymatini aks ettiruvchi iqtisodiy baza",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli obyektlarning kadastr hisobida qaysi ko‘rsatkichlar asosiy o‘rinni egallaydi?",
+    "A": "Boshlanish va tugash nuqtasi, uzunlik, yo‘nalish, muhofaza zonasi hamda tarmoq elementlari",
+    "B": "Poydevor chuqurligi, seysmik bardoshlilik darajasi, qavatlar soni va xonalar maydoni",
+    "C": "Tuproq unumdorligi boniteti, yer osti suvlari sathi va sho‘rlanish darajasi ko‘rsatkichlari",
+    "D": "Xususiy mulkchilik shakli, qurilishda ishlatilgan g‘isht turlari va ularning tannarxi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma’lumotlar bazasida yagona obyekt identifikatorining asosiy vazifasi nimadan iborat?",
+    "A": "Obyektni xarita, reyestr va axborot tizimlarida takrorlanmas tarzda bir xil tanib olish",
+    "B": "Yer uchastkasi bo‘yicha soliq stavkasini avtomatik tarzda hisoblab chiqish va belgilash",
+    "C": "Obyektning yer sathidan balandligi va hajmiy ko‘rsatkichlarini uch o‘lchamda tasvirlash",
+    "D": "Ko‘chmas mulk egasining shaxsiy ma’lumotlarini xalqaro standartlar asosida kodlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastrning qaysi funksiyasi obyektning iqtisodiy ko‘rsatkichlarini aniqlashga xizmat qiladi?",
+    "A": "Baholash funksiyasi orqali obyektning qiymati va soliq bazasi aniqlanadi",
+    "B": "Hisobga olish funksiyasi obyektning barcha fizik ko‘rsatkichlarini belgilaydi",
+    "C": "Identifikatsiya funksiyasi obyektning fazoviy konturini chegaralab beradi",
+    "D": "Monitoring funksiyasi obyektning vaqt bo‘yicha o‘zgarishini kuzatib boradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sifatli kadastr tizimining «uzluksizlik» tamoyili qanday amaliy jarayonni talab qiladi?",
+    "A": "Obyektning qurilishi, buzilishi, bo‘linishi yoki huquq o‘zgarishini o‘z vaqtida bazaga kiritishni",
+    "B": "Ko‘chmas mulk obyektlarining koordinatalarini faqat yil yakunida bir marta tekshirib borishni",
+    "C": "Foydalanuvchilarga kadastr xizmatlarini uzluksiz tarzda bepul taqdim etish majburiyatini",
+    "D": "Obyekt to‘g‘risidagi qog‘oz hujjatlarni doimiy ravishda yangi nusxalarga ko‘chirib saqlashni",
+    "javob": "A"
+  },
+  {
+    "savol": "Qadimgi jamiyatlarda kadastr hisobining paydo bo‘lishi qanday amaliy omillar bilan bog‘liq bo‘lgan?",
+    "A": "Yer maydonini o‘lchash, hosildorlikni baholash, soliq belgilash va tabiiy toshqinlardan so‘ng chegarani tiklash",
+    "B": "Sun’iy yo‘ldosh orqali hududlarni kuzatish, zamonaviy shaharsozlik rejalarini tuzish va yo‘llar qurish",
+    "C": "Ko‘chmas mulk oldi-sotdi bitimlarini notarial tasdiqlash va fuqarolarga ipoteka kreditlari ajratish",
+    "D": "Hududiy chegaralarni harbiy mudofaa maqsadida mustahkamlash va sanoat korxonalari hisobini yuritish",
+    "javob": "A"
+  },
+  {
+    "savol": "XVIII va XIX asrlarda shakllangan klassik kadastr tizimining o‘ziga xos muhim belgisi nima edi?",
+    "A": "Geodezik o‘lchovlarga asoslangan grafik xarita bilan matnli yozma reyestrning o‘zaro bog‘lanishi",
+    "B": "Ko‘chmas mulk haqidagi ma’lumotlarning to‘liq raqamli elektron axborot tizimiga kiritilishi",
+    "C": "Barcha turdagi obyektlarning uch o‘lchamli fazoviy modeli va raqamli egizaklarining yaratilishi",
+    "D": "Idoralararo avtomatlashtirilgan integratsiya hamda masofaviy elektron xizmatlarning yo‘lga qo‘yilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "XX asrda aerofotosyomka va fotogrammetriyaning qo‘llanilishi kadastrda qanday imkoniyat yaratdi?",
+    "A": "Katta hududlarni tezroq, bir xil aniqlikda tasvirlash va xaritalar tuzishni jadallashtirish imkonini",
+    "B": "Obyektlarning huquqiy maqomini avtomatik tarzda aniqlash va nizoli masalalarni mustaqil yechishni",
+    "C": "Qog‘oz arxiv hujjatlaridan butunlay voz kechib, ma’lumotlarni faqat veb-serverlarda saqlashni",
+    "D": "Barcha yer uchastkalarining bozor narxini inson omilisiz mustaqil hisoblab chiqish imkoniyatini",
+    "javob": "A"
+  },
+  {
+    "savol": "XXI asr zamonaviy kadastr tizimlarida GNSS texnologiyasining asosiy o‘rni nimada namoyon bo‘ladi?",
+    "A": "Obyektlarning geografik koordinatalarini joyning o‘zida tezkor va yuqori aniqlikda aniqlashda",
+    "B": "Obyekt egalarining huquqiy majburiyatlarini avtomatik ro‘yxatga olish va shartnomalar tuzishda",
+    "C": "Kadastr xizmati xodimlarining oylik ish samaradorligini monitoring qilish va tahlil etishda",
+    "D": "Ko‘chmas mulk obyekti bo‘yicha soliq to‘lovlarini masofadan turib undirish tizimini yuritishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Tarixiy kadastr ma’lumotlarini raqamlashtirish jarayonida qanday muhim qoidaga amal qilish lozim?",
+    "A": "Eski materiallarni tekshirish, koordinata asosini aniqlash va ziddiyatlarni bartaraf etish",
+    "B": "Mavjud qog‘oz hujjatlarni hech qanday o‘zgarishsiz avtomatik skanerlab tizimga to‘g‘ridan yuklash",
+    "C": "Faqat so‘nggi bir yilda rasmiylashtirilgan yangi hujjatlarni elektron axborot bazasiga kiritish",
+    "D": "Xatoliklar mavjud bo‘lsa ham, ularni kelajakda tabiiy tarzda yo‘qolib ketishiga qoldirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Kelajak kadastrida uch o‘lchamli (3D) modellashtirishning zarurati qaysi omil bilan asoslanadi?",
+    "A": "Ko‘p qavatli bino va yer osti muhandislik tarmoqlarini tekislikda to‘liq ifodalash qiyinligi bilan",
+    "B": "Yer uchastkalarining faqatgina burchak koordinatalarini aniqlash talabining bekor qilinishi bilan",
+    "C": "Oddiy ikki o‘lchamli xaritalarning raqamli tizimlarga umuman mos kelmasligi va eskirganligi bilan",
+    "D": "Sun’iy intellekt tizimlari faqat uch o‘lchamli ma’lumotlar asosidagina ishlay olish xususiyati bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr axborotining mulkiy huquqlarni himoya qilishdagi asosiy funksiyasi qaysi bandda to‘g‘ri bayon etilgan?",
+    "A": "Obyekt, huquq egasi va asoslantiruvchi hujjat o‘rtasidagi rasmiy bog‘liqlik hamda chegaralarni mustahkamlash",
+    "B": "Har bir fuqaroning mulkiy mulkiga nisbatan yillik daromad solig‘i stavkalarini doimiy oshirib borish",
+    "C": "Ko‘chmas mulk bozorida barcha oldi-sotdi jarayonlarining narxini davlat tomonidan qat’iy belgilash",
+    "D": "Faqat davlat tasarrufidagi bino va yer maydonlarining xavfsizligini ta’minlash va ularni qo‘riqlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ish jarayonida versiyalash (tarixiy ketma-ketlikni yuritish) qanday imkoniyat beradi?",
+    "A": "Obyekt o‘zgarganda yangi holatni qayd etib, oldingi ma’lumotlarni saqlagan holda vaqt bo‘yicha o‘zgarishni kuzatishni",
+    "B": "Har yili eski kadastr hujjatlarini butunlay o‘chirib yuborib, tizim xotirasini bo‘shatish va tezlikni oshirishni",
+    "C": "Obyektning faqat dastlabki ro‘yxatga olingan paytdagi holatini o‘zgarishsiz abadiy qoldirish majburiyatini",
+    "D": "Barcha o‘zgarishlarni tekshiruvdan o‘tkazmasdan to‘g‘ridan-to‘g‘ri elektron reyestrga tezlik bilan joylashtirishni",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasini realizatsiya qilish tushunchasining mazmuni qaysi javobda to‘liq ochib berilgan?",
+    "A": "Yerga bo‘lgan huquqlarni qonunchilik asosida boshqa shaxsga o‘tkazish va davlat ro‘yxatidan o‘tkazish jarayonidir",
+    "B": "Yer uchastkasini faqat xususiy mulk sifatida bozor bahosida to‘liq sotish bo‘yicha o‘tkaziladigan savdo tadbiridir",
+    "C": "Bo‘sh turgan yer maydonlarini davlat ro‘yxatidan o‘tkazmasdan vaqtinchalik tekinga berish bo‘yicha amaliy harakatdir",
+    "D": "Yer maydonlarini faqat qishloq xo‘jalik mahsulotlarini yetishtirish maqsadida ijaraga berish bilan bog‘liq tartibdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasining kadastr qiyofasi tarkibiga quyidagi ko‘rsatkichlardan qaysilari kiritiladi?",
+    "A": "Unikal kadastr raqami, aniq koordinatalar, grafik chegara, maydoni, toifasi hamda barcha mavjud cheklovlar",
+    "B": "Faqatgina yerning umumiy maydoni, bozor bahosi, egalik huquqi guvohnomasi va yer solig‘ining yillik stavkasi",
+    "C": "Faqatgina yer uchastkasining pochta manzili, muhandislik tarmoqlari sxemasi hamda yer egasining pasport nusxasi",
+    "D": "Tuproqning unumdorlik darajasi, suv sarfi miqdori, ekin turlari hamda ijarachining yillik sof daromadi hisobi",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchastka maydonining noto‘g‘ri o‘lchanishi amaliyotda qanday salbiy oqibatlarga olib kelishi mumkin?",
+    "A": "Boshlang‘ich narx, ijara to‘lovlari va soliqlar noto‘g‘ri hisoblanishiga sabab bo‘ladi",
+    "B": "Barcha shaharsozlik bosh rejalari butunlay bekor qilinishiga bevosita sabab bo‘ladi",
+    "C": "Elektron auksion savdolari o‘tkazilish tizimining doimiy to‘xtatilishiga olib keladi",
+    "D": "Uchastkaning ma’muriy chegaralari o‘zgarib boshqa viloyat tasarrufiga o‘tishiga olib keladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat va jamoat ehtiyojlari uchun yer ajratish jarayoni qaysi harakat bilan boshlanadi?",
+    "A": "Buyurtmachining loyiha maqsadi va moliyalashtirish manbasi ko‘rsatilgan murojaatidan",
+    "B": "Kadastr agentligi tomonidan yer uchastkasiga ochiq savdo e’loni berilishi bilan",
+    "C": "Mulkdorning yer uchastkasini o‘z xohishiga ko‘ra davlatga hadya qilgan arizasidan",
+    "D": "Qurilish vazirligi tomonidan uchastkaga mustaqil loyiha smetasi ishlab chiqilishidan",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat va jamoat ehtiyojlari uchun yer ajratishning 4-bosqichida qanday asosiy vazifa bajariladi?",
+    "A": "Manfaatdor shaxslarni xabardor qilish, kompensatsiya va tashkilotlar bilan kelishish",
+    "B": "Elektron onlayn-auksion savdolarini o‘tkazish va g‘olib bilan shartnoma imzolash",
+    "C": "Geodezik o‘lchashlarni boshlash hamda obyektning koordinatalarini yangidan tuzish",
+    "D": "Davlat reyestridan mulkdorga nisbatan barcha cheklovlarni oldindan bekor qildirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Hukumatning 71-son qarori qaysi yer uchastkalarini realizatsiya qilish mexanizmini belgilaydi?",
+    "A": "Bo‘sh turgan qishloq xo‘jaligiga mo‘ljallanmagan yer uchastkalarini auksionda sotish",
+    "B": "Davlat o‘rmon fondi yerlarini qishloq xo‘jaligi korxonalariga doimiy foydalanishga berish",
+    "C": "Faqat dehqon xo‘jaliklari uchun ajratiladigan sug‘oriladigan ekin yer maydonlarini berish",
+    "D": "Muhofaza etiladigan hududlardagi yerlarni vaqtinchalik ijaraga berish jarayonini boshqarish",
+    "javob": "A"
+  },
+  {
+    "savol": "Auksionga chiqariladigan bo‘sh yer uchastkalarini aniqlash dastlab qaysi manbalar orqali tekshiriladi?",
+    "A": "Raqamli xarita, amaldagi kadastr bazasi, masofadan zondlash va joydagi dala ko‘rigi",
+    "B": "Faqat tuman hokimining og‘zaki ko‘rsatmasi va fuqarolar yig‘inining tavsiyanomalari",
+    "C": "Faqat soliq to‘lovchilar bazasi hamda bino-inshootlarning inventarizatsiya kitoblari",
+    "D": "Xususiy loyihalash institutlarining mustaqil arxitektura chizmalari va takliflari",
+    "javob": "A"
+  },
+  {
+    "savol": "Lot pasportining qaysi qismida chegara, koordinatalar, maydon va joylashuv ma’lumotlari beriladi?",
+    "A": "Ushbu ma’lumotlar lot pasportining maxsus grafik qismida batafsil ko‘rsatib beriladi",
+    "B": "Ushbu ma’lumotlar lot pasportining faqat moliyaviy hisob-kitoblar qismida yoziladi",
+    "C": "Ushbu ma’lumotlar faqat yakuniy bayonnoma tasdiqlangandan keyin ilova qilinadi",
+    "D": "Ushbu ma’lumotlar vakolatli bank beradigan to‘lov majburiyatlari ro‘yxatida bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Lot pasportining muhandislik infratuzilmasi qismini tekshirishdan ko‘zlangan asosiy maqsad nima?",
+    "A": "Muhandislik tarmoqlariga ulanish sharoitini baholash va qo‘shimcha xarajatlarning oldini olish",
+    "B": "Qo‘shni uchastka egalari bilan chegaraviy kelishmovchiliklar yuzaga kelishini to‘xtatish",
+    "C": "Uchastkaning kelgusidagi ijara to‘lovi va soliq imtiyozlarini oldindan hisoblab chiqish",
+    "D": "Qurilish maydonida noqonuniy qurilmalar mavjudligini aniqlash va ularni darhol buzdirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron onlayn-auksion yakunida shakllantirilgan bayonnoma qanday yuridik ahamiyatga ega?",
+    "A": "G‘olibni, yakuniy narxni, lot raqamini tasdiqlaydi va huquqni rasmiylashtirishga asos bo‘ladi",
+    "B": "Yer uchastkasiga nisbatan davlat ro‘yxatidan o‘tgan yakuniy mulk huquqini darhol yaratadi",
+    "C": "Talabgorga hech qanday to‘lovlarsiz yerda qurilish ishlarini darhol boshlashga ruxsat beradi",
+    "D": "Uchastkaning toifasini mustaqil ravishda o‘zgartirish uchun mutlaq va yakuniy huquq beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Hukumatning 709-son qaroriga muvofiq qaysi toifadagi yer uchastkalari savdoga chiqariladi?",
+    "A": "Qishloq xo‘jaligiga mo‘ljallangan yer uchastkalari ijara huquqi asosida elektron savdoga qo‘yiladi",
+    "B": "Sanoat korxonalari tasarrufidagi bo‘sh yer maydonlari xususiy mulk sifatida auksionga qo‘yiladi",
+    "C": "Aholi punktlaridagi bo‘sh yer maydonlari doimiy foydalanish huquqi bilan savdolarga qo‘yiladi",
+    "D": "O‘rmon fondi toifasidagi qo‘riqxona yerlari chet el investorlariga to‘liq sotuvga qo‘yiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo‘jaligi yerlarining sifati to‘g‘risidagi ma’lumotlar tarkibiga qaysi ko‘rsatkichlar kiradi?",
+    "A": "Tuproq boniteti, mexanik tarkib, sho‘rlanish, eroziya, sizot suvlari sathi va meliorativ holati",
+    "B": "Faqat hududdagi havo harorati, yillik yog‘in miqdori hamda shamol tezligi kabi iqlimiy omillar",
+    "C": "Eng yaqin temir yo‘l stansiyasigacha bo‘lgan masofa, elektr tarmog‘i quvvati va aloqa qamrovi",
+    "D": "Uchastkaga tutash avtomobil yo‘llarining qoplamasi, toifasi hamda transport o‘tkazish quvvati",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo‘jaligi yerlarini ijaraga olgan shaxsning asosiy qonuniy majburiyati nimadan iborat?",
+    "A": "Maqsadli foydalanish, tuproq unumdorligini saqlash va suvdan tejamkor foydalanish choralarini ko‘rish",
+    "B": "Yer uchastkasida xohlagan vaqtda yirik sanoat korxonalari yoki turar joy binolarini qurib bitkazish",
+    "C": "Uchastkaning chegaralarini qo‘shni hududlar hisobiga doimiy ravishda kengaytirib borishni ta’minlash",
+    "D": "Yer maydonini uchinchi shaxslarga hech qanday rasmiylashtiruvsiz ikkilamchi ijaraga taqdim etish",
+    "javob": "A"
+  },
+  {
+    "savol": "543, 71 va 709-son qarorlar asosida amalga oshiriladigan barcha tartiblarning umumiy jihati nima?",
+    "A": "Obyekt kadastr ma’lumoti aniqligi, jarayon hujjatlashtirilishi va yakuniy huquq ro‘yxatdan o‘tishi",
+    "B": "Barcha yerlarning faqat xususiy mulk huquqi asosida ochiq auksion orqali savdoga chiqarilishi",
+    "C": "Yer uchastkalarining faqat tuman hokimining yakka tartibdagi farmoyishi bilan to‘g‘ridan-to‘g‘ri berilishi",
+    "D": "Kompensatsiya to‘lovlarining faqat davlat byudjeti hisobidan to‘liq qoplab berilishi talabi",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat ro‘yxatidan o‘tkazish jarayonining asosiy huquqiy vazifasi qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "A": "Huquqning mavjudligi, egasi, turi, amal muddati va cheklovlarini reyestrda rasman qayd etishdir",
+    "B": "Uchastkaning kelgusidagi bozor narxini sun’iy ravishda oshirish uchun zamin yaratishdan iborat",
+    "C": "Yer uchastkasiga kiritiladigan barcha investitsiya mablag‘larining xavfsizligini sug‘urtalashdir",
+    "D": "Shaharsozlik hujjatlariga kiritiladigan o‘zgartirishlarni arxitektura organlarida muvofiqlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi holatlardan qaysi biri yerga bo‘lgan huquqni davlat ro‘yxatidan o‘tkazishni rad etishga asos bo‘ladi?",
+    "A": "Vakolatsiz organ hujjati, aniqlanmagan chegara, jiddiy tafovut yoki majburiy kelishuvlarning yo‘qligi",
+    "B": "Yer uchastkasi joylashgan hududda muhandislik tarmoqlarining qisman eskirganligi holati mavjudligi",
+    "C": "Talabgor tomonidan auksionda qatnashish uchun belgilangan zakalat pulining o‘z vaqtida kiritilishi",
+    "D": "Qo‘shni yer uchastkasida qishloq xo‘jaligi mahsulotlari yetishtirish to‘xtatilganligi holati aniqlanishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisobotining asosiy tushunchasi va kadastrdagi huquqiy maqomi qaysi javobda to‘g‘ri ifodalangan?",
+    "A": "Yer maydoni, toifasi, huquq egasi va sifat ko‘rsatkichlarini davriy umumlashtiruvchi davlat kadastri hujjati",
+    "B": "Faqatgina qishloq xo‘jaligi yerlarining ball bonitetini aniqlash maqsadida tuziladigan yillik tarmoq hujjati",
+    "C": "Uchastkalarning chegaralarini joyida belgilash va ularga egalik huquqini beruvchi bir martalik davlat dalolatnomasi",
+    "D": "Hududiy soliq tushumlarini rejalashtirish uchun yer uchastkalarining bozor qiymatini belgilovchi maxsus reyestr",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisobotining bosh vazifasi amaliy jihatdan nimalarni ta’minlashdan iborat?",
+    "A": "Yer resurslarining holati haqida ishonchli, to‘liq, taqqoslanadigan va yangilanadigan axborot yaratish",
+    "B": "Yer maydonlarini faqat yirik mulkdorlar o‘rtasida xususiylashtirish jarayonini jadallashtirish va yakunlash",
+    "C": "Faqatgina ma’muriy chegaralar bo‘yicha vujudga kelgan sud nizolarini qonuniy hal qilish choralarini ko‘rish",
+    "D": "Uchastkalarning joriy bozor bahosini aniqlab, ulardan olinadigan soliq stavkalarini har chorakda oshirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisobotining tarkibiy qismi bo‘lgan jadval shaklining asosiy mazmuni va amaliy vazifasi nimadan iborat?",
+    "A": "Maydon, toifa va foydalanuvchilar bo‘yicha sonli ko‘rsatkichlar orqali tarkibiy nisbatlarni hisoblash",
+    "B": "Chegaralarning fazoviy joylashuvini ko‘rsatish orqali yer toifalarining relyefdagi tasvirini aks ettirish",
+    "C": "Hisobot davrida sodir bo‘lgan barcha o‘zgarishlarning yuridik sabablarini so‘z bilan batafsil asoslash",
+    "D": "Axborotlar bazasini doimiy saqlab qolish va ularni idoralararo elektron tizimlarga avtomatik uzatish",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisobotida taqdim etiladigan matnli izoh qanday amaliy vazifani bajarishga mo‘ljallangan?",
+    "A": "Raqamli o‘zgarishlar, yirik tuzatishlar va muhim holatlarning qonuniy sabablarini yozma asoslash",
+    "B": "Konturlarning aniq chegaralarini xarita ustiga tushirib, fazoviy ustma-ust tushishlarni aniqlash",
+    "C": "Hisobotdagi raqamli ko‘rsatkichlarning vertikal va gorizontal yig‘indilarining tengligini tekshirish",
+    "D": "Uchastka egalarining soliq qarzdorligi dinamikasini va ularning umumiy moliyaviy balansini yoritish",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisobotida kartografik material qanday amaliy funksiyani bajaradi?",
+    "A": "Hisobot jadvalidagi maydonlar to‘g‘riligini konturlar va chegaralarning fazoviy joylashuvi bilan tekshirish",
+    "B": "Hududning faqat ma’muriy chegaralarini qonuniy tasdiqlash uchun huquqiy asos vazifasini to‘liq bajarish",
+    "C": "Tuproq unumdorligi pasaygan zonalarni hisobdan chiqarish orqali yangi yerlarni zaxiraga ajratib berish",
+    "D": "Faqatgina tumanlararo kelishilmagan nizoli maydonlarni vaqtincha muzlatib qo‘yish holatlarini ko‘rsatish",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisobotining ishonchliligini baholashda «aniqlik» mezoni nimani anglatadi?",
+    "A": "Hisob-kitob amallari hamda geodezik o‘lchov xatolarining belgilangan ruxsat etilgan me’yor doirasidaligini",
+    "B": "Hisobotga barcha ma’muriy-hududiy birliklar va majburiy ko‘rsatkichlarning istisnosiz to‘liq kiritilganini",
+    "C": "Keltirilgan ma’lumotlarning hisobot tuzilayotgan sanadagi amaldagi real holatga to‘la mos kelish darajasini",
+    "D": "Hisobotdagi har bir raqamli o‘zgarishning faqat vakolatli davlat organi qaroriga asoslangan ekanligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisobotining ishonchliligini ifodalovchi «muvofiqlik» mezoni qanday ta’riflanadi?",
+    "A": "Jadval, xarita va reyestr yozuvlari ayni bir obyektning parametrlarini bir xilda ko‘rsatishi holatini",
+    "B": "Barcha ko‘rsatkichlarning faqat vakolatli davlat organlari tasdiqlagan qonuniy hujjatlarga asoslanishini",
+    "C": "Tuman hisobotidagi yakuniy balans ko‘rsatkichlarining o‘tgan yilgi boshlang‘ich songa aynan tengligini",
+    "D": "Yer toifalari bo‘yicha amalga oshirilgan barcha o‘zgarishlarning belgilangan muddatlarda topshirilishini",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisobotida yerlarning sifat holatini aks ettirishda qaysi ko‘rsatkichlar majmui qo‘llaniladi?",
+    "A": "Tuproq boniteti, sho‘rlanish darajasi, eroziya, meliorativ holat va degradatsiya belgilari",
+    "B": "Uchastkalarning bozor bahosi, kadastr qiymati, ipoteka yuki va ijara haqi miqdorlari",
+    "C": "Aholi zichligi, infratuzilma qamrovi, transport tarmoqlari va kommunikatsiya ta’minoti",
+    "D": "Yer egalarining soni, ularning tashkiliy-huquqiy shakli va sof foyda ko‘rsatkichlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Viloyat bosqichida tuman hisobotlari ustidan olib boriladigan «Arifmetik nazorat» nimani aniqlaydi?",
+    "A": "Jami va tarkibiy maydonlar tengligini tekshirish orqali hisob-kitob yoki yaxlitlash xatosini",
+    "B": "Hisobot topshirmagan tumanlar yoki yetishmayotgan jadvallarning mavjud emasligini aniqlashni",
+    "C": "Bir toifadan boshqasiga o‘tkazishda maydonlarning asossiz ko‘payishi yoki kamayishi holatini",
+    "D": "Qabul qilingan o‘zgarishlarning vakolatsiz yoki noqonuniy hujjatlar asosida amalga oshirilganini",
+    "javob": "A"
+  },
+  {
+    "savol": "Viloyat bosqichida o‘tkaziladigan «Mantiqiy nazorat»ning mazmuni qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "Kirim-chiqim va toifalararo o‘zgarish bog‘liqligi orqali asossiz ko‘payish yoki kamayishni aniqlash",
+    "B": "Barcha tumanlar tomonidan barcha shakl va ilovalar to‘liq taqdim etilganligini ko‘zdan kechirish",
+    "C": "Raqamli chegaralardagi fazoviy ustma-ust tushishlar va hisobdan chetda qolgan bo‘shliqlarni topish",
+    "D": "Hisob-kitoblar jarayonida yo‘l qo‘yilgan arifmetik hamda yaxlitlash xatolarini bartaraf etish",
+    "javob": "A"
+  },
+  {
+    "savol": "Viloyat hisobotida qo‘shni tumanlar o‘rtasidagi chegaralarni GIS vositalari orqali tekshirishdan ko‘zlangan asosiy maqsad nima?",
+    "A": "Topologik xatolarni aniqlab, maydonlarning takror hisoblanishi yoki hisobdan tushib qolishini bartaraf etish",
+    "B": "Qo‘shni tumanlardagi qishloq xo‘jaligi yerlarining ball boniteti darajasini o‘zaro tenglashtirib belgilash",
+    "C": "Har bir tuman bo‘yicha soliq tushumlari miqdorini aniqlash uchun yerlarning bozor narxini qayta baholash",
+    "D": "Aholi punktlari chegarasidagi o‘zboshimchalik bilan egallangan yerlarni davlat zaxirasiga to‘g‘ridan-to‘g‘ri o‘tkazish",
+    "javob": "A"
+  },
+  {
+    "savol": "Viloyat yer hisobotini umumlashtirishda «Huquqiy nazorat» qanday amaliy muammoni bartaraf etadi?",
+    "A": "Hujjatsiz yoki vakolatli organ qarorisiz kiritilgan noqonuniy yer toifasi o‘zgarishlarini aniqlashni",
+    "B": "Qo‘shni tumanlar o‘rtasida yuzaga kelgan chegaraviy uzilishlar va fazoviy bo‘shliqlar mavjudligini",
+    "C": "Jadvallardagi ko‘rsatkichlarni yaxlitlash natijasida kelib chiqqan arifmetik tafovutlar ketma-ketligini",
+    "D": "Qaysidir tuman tomonidan hisobot shakllari yoki kartografik ilovalarning to‘liq topshirilmaganligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Respublika yer hisobotini tuzishda hududlararo taqqoslash mazmunini yo‘qotmaslik uchun qaysi asosiy talab bajarilishi shart?",
+    "A": "Barcha hududlarda qo‘llanadigan tasnif, metodika, davr va o‘lchov birliklarining qat’iy bir xil bo‘lishi",
+    "B": "Respublikadagi barcha viloyatlarning qishloq xo‘jalik yerlari bir xil hosildorlik darajasida hisoblanishi",
+    "C": "Hisobot jadvallarida har bir yer uchastkasining aniq bozor narxi hamda joriy ijara haqi ko‘rsatilishi",
+    "D": "Yer toifalaridagi har qanday o‘zgarish faqat tuman hokimining qarori bilan tasdiqlangan bo‘lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Hujjatga ko‘ra, elektron hisobot tizimini avtomatlashtirish qaysi jarayonni to‘liq almashtira olmaydi?",
+    "A": "Noodatiy o‘zgarishlar va huquqiy asoslarning mutaxassis tomonidan mantiqiy hamda mazmuniy baholanishini",
+    "B": "Hisobot jadvallaridagi gorizontal va vertikal sonli ko‘rsatkichlarning avtomatik arifmetik yig‘indisini",
+    "C": "Elektron shakldagi ma’lumotlarni idoralararo bazalarga raqamli aloqa kanallari orqali tezkor uzatishni",
+    "D": "Raqamli xaritalar bo‘yicha chegaralardagi fazoviy ustma-ust tushishlarni topologik tahlil qilish amalini",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisoboti ma’lumotlaridan davlat boshqaruvida qanday strategik maqsadlarda foydalaniladi?",
+    "A": "Yer resurslarini taqsimlash, oziq-ovqat xavfsizligi, urbanizatsiya hamda ekologik siyosatni rejalashtirishda",
+    "B": "Faqatgina ma’muriy chegaralar ustidan tushgan xususiy fuqarolik da’volarini sud organlarida ko‘rishda",
+    "C": "Yil oxiriga qadar barcha qishloq xo‘jaligi ekin maydonlarini to‘liq xususiy mulk sifatida kimoshdiga qo‘yishda",
+    "D": "Foydalanilmay yotgan barcha toifadagi yerlarni avtomatik tarzda sanoat ishlab chiqarish hududlariga qo‘shishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer hisobotining vertikal zanjirida tuman, viloyat va respublika bosqichlarining vazifalari ketma-ketligi qanday ifodalangan?",
+    "A": "Tuman ma’lumotni to‘playdi va hujjatlashtiradi, viloyat tekshiradi va birlashtiradi, respublika umummilliy fondni tuzadi",
+    "B": "Tuman faqat nazorat qiladi, viloyat boshlang‘ich hisobni yuritadi, respublika esa kadastr xaritalarini joyida tuzadi",
+    "C": "Respublika boshlang‘ich yozuvlarni kiritadi, viloyat ularni toifalarga taqsimlaydi, tuman esa yakuniy hisobotni tasdiqlaydi",
+    "D": "Tuman maydonlarni xatlovdan o‘tkazadi, respublika tekshiradi, viloyat esa davlat boshqaruvi qarorlarini ishlab chiqadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr agentligining boshqaruv tizimidagi asosiy huquqiy maqomi qaysi javobda to'g'ri ifodalangan?",
+    "A": "Sohada davlat siyosatini yurituvchi vakolatli respublika ijro etuvchi organi hisoblanadi.",
+    "B": "Ko'chmas mulk obyektlarini joyida bevosita o'lchovchi tuman darajasidagi amaliy ijrochisidir.",
+    "C": "Mulkdorlar o'rtasidagi fuqarolik nizolarini mustaqil hal qiluvchi maxsus adliya muassasasidir.",
+    "D": "Faqatgina xususiy yer egalariga pullik xizmat ko'rsatuvchi mustaqil xo'jalik boshqarmasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat kadastrlari yagona tizimini (DKYT) tashkil etishdan ko'zlangan asosiy maqsad nima?",
+    "A": "Barcha tarmoq kadastrlari ma'lumotlarini yagona fazoviy asosda to'liq uyg'unlashtirishdir.",
+    "B": "Ko'chmas mulk oldi-sotdi shartnomalarini notarial idoralardan butunlay tortib olishdir.",
+    "C": "Faqat qishloq xo'jaligi yerlarining ekin holati bo'yicha yillik statistik hisobotini yuritishdir.",
+    "D": "Hududlardagi geodeziya o'lchov ishlarini to'xtatib, barcha tizimni qog'oz shaklga keltirishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr siyosati va metodika yo'nalishida yagona talablarning joriy etilishi qanday natija beradi?",
+    "A": "Hududlarda bir xil tartib o'rnatiladi va taqqoslanadigan ishonchli ma'lumotlar shakllanadi.",
+    "B": "Mulkdorlar tomonidan to'lanadigan davlat bojlari miqdori bir necha barobarga qisqaradi.",
+    "C": "Geodeziya va kartografiya sohasida xalqaro koordinata tizimlaridan voz kechishga erishiladi.",
+    "D": "Hududiy bo'linmalarning barcha amaliy vakolatlari bevosita markaziy apparatga yuklatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat yer nazorati jarayonida amalga oshiriladigan asosiy vazifa qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "Yerdan maqsadli foydalanish, chegaralarga rioya etish va muhofaza qilishni tekshirishdir.",
+    "B": "Bino va inshootlarning ichki xonalarini dizayn talablari asosida qayta ta'mirlab chiqishdir.",
+    "C": "Ko'chmas mulk obyektlarining bozor qiymatini mustaqil baholab, auksion savdosiga qo'yishdir.",
+    "D": "Faqat sanoat korxonalarining yillik moliyaviy daromadlari va soliq balanslarini o'rganishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geodeziya va kartografiya sohasida davlat geodeziya tarmoqlarining muvofiqlashtirilishi nimani ta'minlaydi?",
+    "A": "Barcha kadastr o'lchovlarining yagona koordinata asosida aniq va mos kelishini ta'minlaydi.",
+    "B": "Har bir ma'muriy hudud uchun mutlaqo mustaqil mahalliy koordinatalar tizimini yaratadi.",
+    "C": "Kadastr xaritalarini tuzishda kosmik va aerofotosuratlardan foydalanishni cheklab qo'yadi.",
+    "D": "Bino va inshootlarni texnik inventarizatsiya qilish jarayonini to'liq bekor qilishga xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Masofadan zondlash, aerokosmik suratlar va dron tasvirlarining tahlil natijasi qanday ahamiyatga ega?",
+    "A": "Dala tekshiruvi va hujjatlar tahlilini maqsadli tashkil etish uchun axborot manbaidir.",
+    "B": "Sud organlarisiz huquqbuzarni to'g'ridan to'g'ri ma'muriy javobgarlikka tortuvchi asosdir.",
+    "C": "Ko'chmas mulk obyektiga bo'lgan huquqni reyestrda avtomatik bekor qiluvchi hujjatdir.",
+    "D": "Kadastr pasportini tayyorlashda joyiga chiqmasdan turib beriladigan yakuniy xulosadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr agentligining viloyat hududiy boshqarmalari qanday asosiy rolni bajaradi?",
+    "A": "Davlat siyosati va nazoratni viloyatda yuritib, markaziy talablarni amaliyot bilan bog'laydi.",
+    "B": "Har bir fuqaroning yer uchastkasini shaxsan borib o'lchaydi va kadastr pasportini topshiradi.",
+    "C": "Faqat respublika darajasidagi normativ-huquqiy hujjatlarning loyihalarini ishlab chiqadi.",
+    "D": "Tijorat banklariga ko'chmas mulk garovlarini rasmiylashtirish bo'yicha ruxsatnoma beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Palata faoliyatida nima sababdan obyekt identifikatsiyasi huquqni ro'yxatga olishdan oldin bajariladi?",
+    "A": "Obyekt to'g'ri aniqlanmasdan turib, unga bo'lgan huquqni ishonchli ro'yxatga olib bo'lmaydi.",
+    "B": "Huquqiy hujjatlar mavjud bo'lmaganda obyektning fizik chegaralari qonunan tan olinmaydi.",
+    "C": "Texnik xatlov ishlari har doim soliq idoralarining maxsus ko'rsatmasidan keyin o'tkaziladi.",
+    "D": "Ko'chmas mulk davlat reyestrida har bir subyekt alohida yuridik shaxs sifatida yuritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik xatlov davomida dala o'lchovi bilan mavjud hujjatlar o'rtasida tafovut aniqlansa, nima qilinadi?",
+    "A": "Tafovutning sababi aniqlanadi va faqat tekshirilgan haqqoniy ma'lumot rasmiy hujjatga kiradi.",
+    "B": "Avvalgi hujjatlar avtomatik tarzda bekor qilinib, obyekt davlat mulki sifatida qayd etiladi.",
+    "C": "Dala o'lchovi natijalari hisobga olinmasdan, faqat eski arxiv hujjati asos qilib belgilanadi.",
+    "D": "Obyekt bo'yicha barcha ro'yxatga olish jarayonlari noma'lum muddatga butunlay to'xtatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Palataning tuman va shahar filiallari faoliyati qaysi asosiy mezonlar bo'yicha baholanadi?",
+    "A": "Xizmat muddati, ma'lumot aniqligi, arizani asosli hal etish va tushunarli javob berish bilan.",
+    "B": "Undirilgan jarimalar miqdori, sudga oshirilgan da'volar soni va xodimlar shtati kengligi bilan.",
+    "C": "O'tkazilgan jamoat tadbirlari soni va tuman hokimligiga topshirilgan hisobotlar hajmi bilan.",
+    "D": "Xususiy buyurtmachilardan tushgan qo'shimcha homiylik mablag'larining umumiy miqdori bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Obyektning texnik o'lchovida xatolik aniqlangan taqdirda, javobgarlik kimning zimmasiga yuklatiladi?",
+    "A": "Ushbu texnik xatlov va o'lchov ishlarini bevosita bajargan Palataning tegishli bo'linmasiga.",
+    "B": "Sohada umumiy siyosat va uslubiy ko'rsatmalarni ishlab chiqqan Kadastr agentligi boshlig'iga.",
+    "C": "Ko'chmas mulk obyektiga egalik huquqini beruvchi qarorni dastlab chiqargan tuman hokimiga.",
+    "D": "Elektron integratsiya orqali soliq ma'lumotlarini qabul qilgan davlat soliq xizmati organiga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Hamkorlikda kadastr ma'lumotlari sifatini ta'minlash uchun qaysi asosiy mezonlar qo'llanadi?",
+    "A": "Aniqlik, to'liqlik, dolzarblik, qonuniylik, izchillik va himoyalanganlik mezonlari qo'llanadi.",
+    "B": "Tezkorlik, qisqalik, ochiqlik, tijoriylik, mavhumlik va faqat mahalliy qo'llanish mezonlari.",
+    "C": "Qimmatlilik, an'anaviylik, qog'oz shakli, qat'iylik va erkin o'zgartirilish kabi prinsiplar.",
+    "D": "Faqat buyurtmachi talabiga moslik, mustaqillik, ko'p nusxalilik va yopiqlik tamoyillari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqa davlat organlari bilan idoralararo axborot almashinuvining asosiy amaliy afzalligi nimada?",
+    "A": "Ko'chmas mulk obyektiga oid turli ma'lumotlarni fuqarolardan qayta-qayta talab qilish kamayadi.",
+    "B": "Hududiy kadastr organlarining faoliyat yuritishiga bo'lgan amaliy ehtiyoj butunlay yo'qoladi.",
+    "C": "Ko'chmas mulk oldi-sotdisi bo'yicha to'lanadigan barcha davlat soliqlari avtomatik bekor bo'ladi.",
+    "D": "Barcha toifadagi kadastr ma'lumotlari xavfsizlik cheklovisiz butun aholi uchun to'liq ochiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr axborot tizimlarida amalga oshirilgan barcha so'rov va o'zgarishlar nima sababdan jurnalga yoziladi?",
+    "A": "Tizimdan foydalanishning javobgarligi, shaffofligi va axborot xavfsizligini ta'minlash uchun.",
+    "B": "Foydalanuvchilardan qo'shimcha xizmat haqi undirish va ularga jarima belgilash maqsadida.",
+    "C": "Keyinchalik barcha elektron yozuvlarni qog'oz arxiv kitoblariga qayta ko'chirib yozish uchun.",
+    "D": "Tizimning tezkor ishlashini sun'iy ravishda sekinlashtirish va yuklamani pasaytirish uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Raqamli integratsiya jarayonida sifatsiz boshlang'ich ma'lumotlar mavjud bo'lishi qanday xavf tug'diradi?",
+    "A": "Xato va noto'g'ri ko'rsatkichlarning barcha integratsiyalashgan tizimlarga tez tarqalishiga olib keladi.",
+    "B": "Davlat xizmatlari ko'rsatish muddatlarining avtomatik tarzda haddan tashqari qisqarishiga sabab bo'ladi.",
+    "C": "Barcha ko'chmas mulk obyektlarining fazoviy koordinatalari o'z-o'zidan to'g'rilanib qolishini ta'minlaydi.",
+    "D": "Fuqarolarning shaxsiy ma'lumotlarini ruxsatsiz himoyalash mexanizmlarini to'liq ishdan chiqaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr yig‘majildining huquqiy bo‘limiga qanday asosiy materiallar va hujjatlar kiritiladi?",
+    "A": "Ariza, ishonchnoma, yer ajratish qarori, bitim, meros guvohnomasi va huquq vujudga kelish asoslari",
+    "B": "Nuqtalar koordinatalari, kadastr rejasi, bino fasad qismi chizmalari hamda ob’yekt fazoviy sxemasi",
+    "C": "Xonalar eksplikatsiyasi, qavatlar rejasi, maydon o‘lchov natijalari hamda konstruksiya tavsiflari",
+    "D": "Dala tekshiruv dalolatnomasi, kameral tuzatish qaydlari, solishtirma jadvallar va nazorat dalillari",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr yig‘majildining fazoviy bo‘limi qanday amaliy vazifani bajarishga xizmat qiladi?",
+    "A": "Obyektning raqamli xaritadagi aniq o‘rni, burilish nuqtalari va chegaralarini to‘liq belgilash",
+    "B": "Ko‘chmas mulk huquqining vujudga kelish qonuniyligi va yuridik kuchini to‘liq tasdiqlab berish",
+    "C": "Bino hamda inshootlarning konstruktiv mustahkamligi va muhandislik tavsiflarini shakllantirish",
+    "D": "Boshlang‘ich va yakuniy ma’lumotlar orasidagi nomuvofiqlik sabablarini solishtirish hamda asoslash",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr yig‘majildining tekshiruv bo‘limi qanday vazifani bajarish uchun mo‘ljallangan?",
+    "A": "Dalolatnomalar va solishtirish natijalari orqali ma’lumotlarning haqqoniyligini to‘liq asoslash",
+    "B": "Ko‘chmas mulk obyektiga oid qonuniy bitimlar va yer ajratish hujjatlari to‘plamini saqlab borish",
+    "C": "Yer uchastkasining burilish nuqtalari koordinatalarini xaritada joylashuv sxemasiga kiritish",
+    "D": "Xonalar eksplikatsiyasi va bino qavatlarining arxitektura rejasini grafik tarzda ifodalash",
+    "javob": "A"
+  },
+  {
+    "savol": "Dala bosqichida yer uchastkasini geodezik o‘lchash chog‘ida qaysi ko‘rsatkichlar aniqlanadi?",
+    "A": "Burilish nuqtalari koordinatalari, chegara chiziqlari, maydon, qo‘shnilar, servitut va muhofaza zonalari",
+    "B": "Faqatgina obyekt egasining shaxsiy ma’lumotlari, bank rekvizitlari va to‘langan davlat boji miqdorlari",
+    "C": "Xonalarning ichki pardozlash sifati, eshik va derazalarning soni hamda ularning konstruktiv detallari",
+    "D": "Binoning fizik eskirish darajasi, poydevor yuklamalari va qurilish materiallarining laboratoriya tahlili",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasi chegaralarini kadastr xaritasiga kiritishda qanday holat topologik xato hisoblanadi?",
+    "A": "Chegaraning qo‘shni uchastka bilan ustma-ust tushishi yoki ular orasida asossiz bo‘shliq hosil bo‘lishi",
+    "B": "Burilish nuqtalari koordinatalarining davlat geodezik koordinatalar tizimiga to‘liq bog‘langan bo‘lishi",
+    "C": "Uchastkaning barcha tashqi burilish burchaklari yopiq poligon konturi ko‘rinishida aks ettirilishi",
+    "D": "Chegaralarning tabiiy relyef chiziqlari hamda mavjud ariq yoqalari bo‘ylab aniq belgilab o‘tkazilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bino va inshootlarni texnik xatlovdan o‘tkazish jarayonida qaysi parametrlar qayd etiladi?",
+    "A": "Tashqi o‘lchamlar, qavatlar, xonalar, umumiy va foydali maydon, konstruksiya hamda foydalanish turi",
+    "B": "Faqatgina bino atrofidagi daraxt turlari, tuproq tarkibi va hududning ekologik tozalik ko‘rsatkichlari",
+    "C": "Mulkdorning oilaviy holati, yashash manzili va fuqarolik holati dalolatnomalarining reyestr raqamlari",
+    "D": "Bino qurilishiga sarflangan jami moliyaviy xarajatlar va pudratchi tashkilotning soliq to‘lovlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Bino chizmasida qanday ma’lumotlar va shartli belgilar majburiy tarzda aks ettirilishi zarur?",
+    "A": "Xonalar joylashuvi, o‘lchamlari, shartli belgilar, masshtab, shimol yo‘nalishi va zarur izohlar",
+    "B": "Faqatgina tashqi fasad ko‘rinishi, bino qurilgan yil va qurilishda qatnashgan ustalarning ro‘yxati",
+    "C": "Yer osti grunt suvlarining chuqurligi, zilzilabardoshlik hisoblari va poydevor tuproq bosimi",
+    "D": "Mulkdorning ish joyi tavsifi, elektr tarmoqlari narxlari va kommunal to‘lovlar bo‘yicha cheklar",
+    "javob": "A"
+  },
+  {
+    "savol": "Hududlarni kadastr bo‘yicha bo‘lish tizimining asosiy maqsadi qaysi javobda to‘g‘ri bayon etilgan?",
+    "A": "Ko‘chmas mulk obyektlarini izchil joylashtirish, tezkor qidirish va takrorlanmaydigan tarzda raqamlash",
+    "B": "Yer maydonlarini faqatgina qishloq xo‘jaligi ekinlari turlari bo‘yicha zonalarga ajratib chiqish",
+    "C": "Shahar va tuman hokimliklarining yillik soliq rejalari bajarilishini nazorat qilish va baholash",
+    "D": "Aholi punktlarining pochta indekslari tizimini qayta ishlab chiqish va pochta aloqasini osonlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr massivi yoki mavzesini ajratishda qaysi tabiiy yoki rejaviy belgilar asos qilib olinadi?",
+    "A": "Tabiiy chegara, avtomobil yo‘li, kanal, temir yo‘l, rejalashtirish chizig‘i yoki xo‘jalik xususiyati",
+    "B": "Faqatgina ma’muriy tumanlar chegaralari hamda fuqarolar yig‘inlarining vaqtinchalik qarorlari",
+    "C": "Bir mavsumda yetishtiriladigan ekin turlari, sug‘orish tarmog‘i chuqurligi va yer bonitirovkasi",
+    "D": "Hududda joylashgan korxonalarning ishlab chiqarish quvvati va ulardagi ishchilarning umumiy soni",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasining kadastr raqami va uning pochta manzili o‘rtasidagi asosiy farq nimada?",
+    "A": "Manzil o‘zgarishi mumkin, ammo kadastr identifikatori reyestrdagi tarixiy izchillikni ta’minlaydi",
+    "B": "Kadastr raqami har yili yangilanadi, pochta manzili esa mulk mavjud bo‘lgan davrda o‘zgarmaydi",
+    "C": "Manzil obyektning aniq fazoviy koordinatalarini ko‘rsatadi, kadastr raqami esa faqat tuman nomini bildiradi",
+    "D": "Kadastr raqami faqat yer solig‘ini to‘lashda kerak bo‘ladi, yuridik bitimlarda esa manzil ishlatiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasi bir nechta mustaqil qismlarga bo‘linganda ularning kadastr raqamlari qanday o‘zgaradi?",
+    "A": "Har bir yangi konturga yangi raqam beriladi, dastlabki raqam faol yozuvdan chiqarilib arxivlanadi",
+    "B": "Eski kadastr raqami bo‘lingan yer uchastkalarining barchasiga bir xil tartibda o‘zgarishsiz qoldiriladi",
+    "C": "Faqat birinchi yangi hosil bo‘lgan konturga raqam beriladi, qolgan konturlar raqamsiz hisobga olinadi",
+    "D": "Dastlabki raqam butunlay o‘chirib tashlanadi va yangi uchastkalar faqat pochta manzillari bilan yuritiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bino va inshootlarning kadastr raqami qaysi qoida asosida shakllantiriladi?",
+    "A": "U joylashgan yer uchastkasining kadastr identifikatori bilan uzviy bog‘langan holda shakllanadi",
+    "B": "Yer uchastkasi raqamiga bog‘lanmagan holda faqat respublika bo‘yicha umumiy navbat bilan beriladi",
+    "C": "Faqat bino qurilgan sana va uning umumiy ichki maydoni o‘lchamlarini ko‘rsatuvchi sonlardan tuziladi",
+    "D": "Ko‘chada joylashgan barcha binolarga umumiy bir xil raqam berilib, qavatlar soniga qarab ajratiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘p qavatli binodagi kvartira yoki alohida noturar joy qanday tartibda raqamlanadi?",
+    "A": "Bino identifikatori doirasida mustaqil qism sifatida alohida tartib raqami berish orqali",
+    "B": "Mustaqil yer uchastkasi kabi tuman bo‘yicha erkin yangi kadastr raqamini shakllantirish orqali",
+    "C": "Binoning umumiy kadastr raqamini o‘zgartirmasdan faqat uning ichki xona nomini yozish orqali",
+    "D": "Faqat kommunal xizmatlarning hisob raqamlari asosida elektron tizimga kiritib borish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli inshoot bir nechta kadastr hududidan o‘tgan taqdirda uning hisobi qanday yuritiladi?",
+    "A": "Uning fazoviy segmentlari va yagona obyekt identifikatori o‘rtasidagi bog‘lanish to‘liq saqlanadi",
+    "B": "Inshoot har bir hududda mustaqil va bir-biriga bog‘liq bo‘lmagan alohida obyekt sifatida ro‘yxatlanadi",
+    "C": "Chiziqli inshoot faqat u boshlangan birinchi kadastr hududida hisobga olinadi va qolgani yozilmaydi",
+    "D": "Inshootning faqat yer usti qismlariga alohida raqam berilib, yer osti qismlari hisobga kiritilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron kadastr yig‘majildida har bir faylga qanday parametrlar biriktiriladi?",
+    "A": "Obyekt identifikatori, yaratilgan sana, muallif ma’lumotlari va tasdiqlash holati",
+    "B": "Faqat faylning hajmi, kompyuter xotirasidagi o‘rni va qaysi dasturda chizilganligi",
+    "C": "Obyektning bozor bahosi, oylik ijara haqi miqdori va to‘langan soliq to‘lovlari summasi",
+    "D": "Arxitektura bo‘limi xodimining lavozimi, xizmat guvohnomasi raqami va maoshi miqdori",
+    "javob": "A"
+  },
+  {
+    "savol": "Bino va inshootlar davlat kadastriga ko‘ra obyekt sifatida e’tirof etilishning asosiy mezonlari qaysi javobda to‘g‘ri bayon etilgan?",
+    "A": "Yer bilan uzviy bog‘langan, ajratib olinishi nomutanosib zarar yetkazadigan obyektlar",
+    "B": "Konstruksiyasi yig‘iluvchi, oson ko‘chiriladigan va mavsumiy maqsadlarda foydalaniladigan",
+    "C": "Faqatgina davlat mulki hisoblangan, strategik ahamiyatga ega barcha muhandislik tarmoqlari",
+    "D": "Vaqtinchalik o‘rnatilgan, poydevorsiz hamda boshqa hududlarga osongina tashiladigan vositalar",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma’lumotlari tasnifida 'Fazoviy' ko‘rsatkichlar guruhiga qaysi namunaviy belgilar kiritilgan?",
+    "A": "Koordinata, yer uchastkasi joylashuvi, chegaraviy kontur va xaritadagi o‘rni",
+    "B": "Kadastr raqami, pochta manzili, obyektning rasmiy nomi va faoliyat turi",
+    "C": "Xonalar maydoni, qavatlar balandligi, hajmi hamda konstruktiv materiali",
+    "D": "Mulkdor huquqi, cheklov turi, ipoteka majburiyati va taqiq yozuvlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik xatlov jarayonida mutaxassis tomonidan qanday amaliy ishlar bajariladi?",
+    "A": "Obyektning tashqi va ichki o‘lchamlari, qavatlari, xonalar tarkibi va konstruksiyasi aniqlanadi",
+    "B": "Ko‘chmas mulk oldi-sotdi shartnomasi shartlari hamda to‘lov vositalari qonuniyligi tekshiriladi",
+    "C": "Mulkdorning bankdagi moliyaviy hisobvaraqlari va soliq qarzdorligi yuzasidan xulosa tuziladi",
+    "D": "Yer uchastkasining ekologik holati va atrof-muhitga yetkazadigan zarari tahlil qilib chiqiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik xatlov davomida amaldagi holat oldingi hujjatlardan farq qilishi aniqlansa, qanday chora ko‘riladi?",
+    "A": "Rekonstruksiya, qayta rejalashtirish yoki qo‘shimcha qurilishning huquqiy asosi tekshiriladi",
+    "B": "Bino zudlik bilan buzilishi lozim bo‘lgan noqonuniy qurilmalar ro‘yxatiga qat’iy kiritiladi",
+    "C": "Obyektning kadastr pasporti bekor qilinib, mulkdorga nisbatan ma’muriy jarima qo‘llaniladi",
+    "D": "Yangi o‘lchovlar avvalgi hujjatlarga e’tibor qaratilmasdan avtomatik ravishda tasdiqlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr pasporti bilan kadastr yig‘majildi o‘rtasidagi asosiy farq nimadan iborat?",
+    "A": "Pasport qisqa rasmiy tavsif bo‘lsa, yig‘majild uni asoslovchi kengroq dalillar majmuasidir",
+    "B": "Pasport yuridik shaxslarga beriladi, yig‘majild esa faqat jismoniy shaxslar uchun yuritiladi",
+    "C": "Pasport faqat bino rejasini o‘z ichiga olsa, yig‘majildda faqat yer uchastkasi chizmasi saqlanadi",
+    "D": "Pasport muddatsiz hisoblanadi, kadastr yig‘majildi esa har yili yangilanib turishi talab etiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bino yoki inshootning kadastr identifikatori nima bilan bevosita fazoviy bog‘lanadi?",
+    "A": "Obyekt joylashgan tegishli yer uchastkasi va uning kadastr konturi bilan",
+    "B": "Faqatgina tuman hokimligining ma’muriy-hududiy chegaralari kodi bilan",
+    "C": "Yaqin atrofda joylashgan umumiy muhandislik kommunikatsiya tarmoqlari bilan",
+    "D": "Ko‘chmas mulk bozoridagi o‘rtacha baholash zonalari va tariflari bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulkni boshqa shaxsga o‘tkazishda oldi-sotdi shartnomasining xarakterli xususiyati qaysi?",
+    "A": "Mulk egasi obyektni belgilangan kelishilgan narx va shartlarda topshirishi",
+    "B": "Ko‘chmas mulk hech qanday haq to‘lanmasdan tekinga begonalashtirilishi",
+    "C": "Ikkala tomonning o‘zaro tegishli mulklarini ayirboshlashi nazarda tutilishi",
+    "D": "Huquq faqat qonun yoki vasiyatnoma asosida vorislarga o‘tishi ta’minlanishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy shaxslar o‘rtasidagi bitimda qaysi muhim huquqiy omillar alohida tekshiriladi?",
+    "A": "Taraflar muomala layoqati, umumiy mulk egalari va voyaga yetmaganlar manfaati",
+    "B": "Yuridik shaxsning nizom fondi, korporativ ruxsatnoma va ta’sischilar bayonnomasi",
+    "C": "Mulkdorning ish haqi darajasi, kasaba uyushmasi tavsifi va bankdagi omonati",
+    "D": "Fuqaroning soliq to‘lovchilik toifasi va xorijiy davlatlarga chiqish huquqlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Yuridik shaxs ishtirokidagi ko‘chmas mulk bitimlarida qanday qo‘shimcha talablar tekshiriladi?",
+    "A": "Vakil vakolati, ustavdagi tasarruf cheklovlari va zarur korporativ qarorlar",
+    "B": "Faqatgina bosh buxgalterning attestatsiyadan o‘tganlik haqidagi sertifikati",
+    "C": "Korxonadagi barcha xodimlarning ko‘chmas mulk sotilishiga oid yozma roziligi",
+    "D": "Mahalliy hokimlikning yuridik shaxs ishlab chiqarish rejasiga rozilik xati",
+    "javob": "A"
+  },
+  {
+    "savol": "Bitim tuzishda obyekt tavsifining kadastr reyestridagi yozuvga mos bo‘lishi nega muhim?",
+    "A": "Noaniq yoki boshqa identifikator aks etsa, bitimni davlat ro‘yxatidan o‘tkazish qiyinlashadi",
+    "B": "Mos kelmaslik holatida soliq stavkasi avtomatik ravishda ikki barobarga oshiriladi",
+    "C": "Har qanday tafovut mavjud bo‘lganda sud orqali jarima solinishi belgilab qo‘yilgan",
+    "D": "Obyektning maydoni qog‘ozda ko‘rsatilgan kattalikka qarab amalda kengaytirib olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Notarial idoraning ko‘chmas mulk bitimlarini tasdiqlashdagi o‘rni qanday ifodalanadi?",
+    "A": "Obyektning huquqiy maqomi, taraflar irodasi va bitimning qonuniyligini tasdiqlaydi",
+    "B": "Kadastr xizmati o‘rniga joyiga chiqib bino o‘lchamlarini mustaqil inventarizatsiya qiladi",
+    "C": "Bino konstruksiyasining zilzilabardoshlik holati va texnik chizmalarini tasdiqlaydi",
+    "D": "Yer uchastkasining kadastr chegaralarini qayta o‘lchab koordinatalarni o‘zgartiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulkni topshirish-qabul qilish dalolatnomasining asosiy huquqiy roli nimadan iborat?",
+    "A": "Obyektning amalda berilganini tasdiqlaydi, lekin davlat ro‘yxatidan o‘tkazish o‘rnini bosmaydi",
+    "B": "Ushbu dalolatnoma imzolangach, davlat reyestrida yangi yozuv qayd etish zarurati qolmaydi",
+    "C": "Faqatgina kommunal xizmatlarning eski qarzlari bekor qilinganligini rasman bildiradi",
+    "D": "Mulkdorga tegishli yer uchastkasi toifasini o‘zgartirish uchun mustaqil asos bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Huquqni davlat ro‘yxatidan o‘tkazish bosqichida mutaxassis qaysi jihatlarni tekshiradi?",
+    "A": "Hujjatlar qonuniyligi, to‘liqligi, o‘zaro mosligi va reyestrdagi avvalgi yozuvlarni",
+    "B": "Mulk egasining daromad manbalari qonuniyligi hamda oylik kredit to‘lov qobiliyatini",
+    "C": "Obyektni qurishda foydalanilgan qurilish mahsulotlarining sifat sertifikatlarini",
+    "D": "Mulkdorning oilaviy hayoti, farzandlar soni va ijtimoiy kelib chiqishi ko‘rsatkichini",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulk hujjatlarida kamchilik aniqlanganda ro‘yxatdan o‘tkazuvchi organ qanday yo‘l tutadi?",
+    "A": "Aniqlangan kamchilikni bartaraf etish zarurati haqida murojaatchiga xabar beradi",
+    "B": "Obyekt bo‘yicha mulk huquqini darhol bekor qilib boshqa davlat tasarrufiga o‘tkazadi",
+    "C": "Murojaatchi hujjatlarini qaytarmasdan yo‘q qiladi va yangidan yig‘ishni buyuradi",
+    "D": "Kamchilik mavjudligiga qaramasdan davlat reyestriga shartli huquq egasini yozadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat reyestriga yangi huquq egasi to‘g‘risida yozuv kiritilganda avvalgi yozuv qanday holatga o‘tadi?",
+    "A": "Avvalgi faol yozuv yakunlanib, reyestrda tarixiy yozuv sifatida yangi huquq bilan bog‘lanadi",
+    "B": "Oldingi yozuv elektron bazadan butunlay o‘chirib tashlanadi va tiklab bo‘lmaydi",
+    "C": "Oldingi egasining huquqi yangi egasi bilan teng maqomda parallel saqlanib qolaveradi",
+    "D": "Yozuv faqat qog‘oz arxivga o‘tkazilib, elektron tizimda u haqida ma’lumot qoldirilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat kadastrlarining yagona tizimi (DKYAT) mohiyati qaysi javobda to'g'ri ifodalangan?",
+    "A": "Barcha tarmoq kadastrlarini yagona geofazoviy axborot muhitida bog'laydigan tizimdir",
+    "B": "Alohida tarmoq kadastrlari o'rnini to'liq egallovchi maxsus yagona idoraviy reyestrdir",
+    "C": "Faqat ko'chmas mulk va yer uchastkalarini ro'yxatga oluvchi hududiy ma'lumotlar bazasidir",
+    "D": "Shaharsozlik bosh rejalari va qizil chiziqlarini yurituvchi elektron kartografik fonddir",
+    "javob": "A"
+  },
+  {
+    "savol": "DKYATning asosiy vazifalaridan biri bo'lgan standartlashtirish qanday boshqaruv natijasini beradi?",
+    "A": "Turli idoraviy manbalardan kelib tushadigan kadastr ma'lumotlarini qiyoslash imkonini beradi",
+    "B": "Barcha obektlar bo'yicha yagona markazlashtirilgan qog'oz shakldagi hisobotlarni taqdim etadi",
+    "C": "Ma'lumotlar bazasidan xato yozuvlarni mustaqil ravishda butunlay o'chirib tashlashga xizmat qiladi",
+    "D": "Har bir tarmoq kadastriga o'zining xususiy koordinata tizimini erkin qo'llash imkonini beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "DKYAT doirasida kadastr ma'lumotlarini integratsiyalash qanday natijaga erishishni ta'minlaydi?",
+    "A": "Takroriy ma'lumotlar yuritilishini kamaytiradi va idoraviy uzilishlarning oldini oladi",
+    "B": "Idoralararo elektron tizimlardan foydalanish uchun ruxsatnomalar zaruriyatini yo'qotadi",
+    "C": "Tarmoq kadastr organlarining boshlang'ich ma'lumot yuritish bo'yicha mas'uliyatini bekor qiladi",
+    "D": "Barcha fazoviy qatlamlarni faqat bitta umumiy grafik atributga o'tkazishni kafolatlaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "DKYAT prinsiplariga binoan, ma'lumotlarning ochiqligi talabi amalda qanday tatbiq etiladi?",
+    "A": "Foydalanish darajasi qonunchilik va axborotning maxfiylik maqomiga muvofiq belgilanadi",
+    "B": "Barcha yopiq va maxfiy ma'lumotlar ham ommaviy portalga to'liq cheklovlarsiz joylashtiriladi",
+    "C": "Axborotdan faqat davlat muassasalari foydalanishi mumkin bo'lib, xususiy sektorga berilmaydi",
+    "D": "Kadastr ma'lumotlari faqat yozma murojaat qilingandagina to'lov asosida taqdim etiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tabiiy resurslar kadastri ma'lumotlari nima sababdan yer va shaharsozlik qatlamlari bilan birga tahlil qilinadi?",
+    "A": "Ekologik cheklov va resurslardan oqilona foydalanish choralarini rejalashtirish maqsadida",
+    "B": "Barcha muhofaza etiladigan hududlarni sanoat qurilishi hududlariga to'liq o'tkazish uchun",
+    "C": "Tabiiy obektlar ustidan o'rnatilgan davlat muhofazasi rejimlarini butunlay bekor qilish uchun",
+    "D": "Faqatgina suv havzalarining kadastr qiymatini sun'iy ravishda oshirish yoki pasaytirish uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Energetika va aloqa kadastrlarining chiziqli obektlari DKYATda qaysi muhim xususiyati tufayli alohida o'ringa ega?",
+    "A": "Ko'plab yer uchastkalarini kesib o'tishi sababli servitut va cheklov qatlamlarini hosil qiladi",
+    "B": "Faqatgina yopiq hududlarda joylashgani sababli xaritada ko'rsatilmaslik xususiyatiga ega",
+    "C": "O'zining fazoviy koordinatalariga ega emasligi tufayli faqat matn shaklida tavsiflanadi",
+    "D": "Ularning barchasi xususiy mulk bo'lgani sababli davlat kadastrida hisobga olinmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yangi loyiha rejalashtirilganda shaharsozlik kadastri qanday tahliliy vazifani bajarib beradi?",
+    "A": "Mavjud huquqlar, tarmoqlar, muhofaza zonalari va qurilish cheklovlarini kompleks baholaydi",
+    "B": "Qurilish maydonidagi barcha yer egalarining huquqlarini avtomatik tarzda bekor qilib beradi",
+    "C": "Faqat qurilish smeta hujjatlarini tekshirib, pudratchi tashkilotning hisob raqamini aniqlaydi",
+    "D": "Qurilish materiallarining xalqaro sifat sertifikatlariga muvofiqligini nazorat qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma'lumotlarining sifat nazoratida aniqlangan xatoliklar qanday tartibda bartaraf etiladi?",
+    "A": "Xato markaziy tizimda yashirilmasdan, tuzatish uchun birlamchi ma'lumot egasiga qaytariladi",
+    "B": "Markaziy operator xatoni o'z ixtiyori bilan tahrirlab, tarmoq organiga bildirmay tasdiqlaydi",
+    "C": "Xato aniqlangan obektning yozuvi butunlay o'chirib tashlanadi va qayta tiklanmaydi",
+    "D": "Bunday obektlar tizimda avtomatik arxivlanadi va tahlil jarayonlaridan chiqarib yuboriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr obekti o'z faoliyatini tugatganda (mavjud bo'lmay qolganda) DKYATda uning yozuvi bilan nima sodir bo'ladi?",
+    "A": "Yozuv o'chirilmaydi, o'zgarish sababi va hujjati bilan birga faol holatdan arxivga o'tkaziladi",
+    "B": "Bazadagi joyni tejash maqsadida obekt haqidagi barcha yozuvlar butunlay o'chirib yuboriladi",
+    "C": "Obekt ma'lumotlari darhol boshqa yangi yaratilgan qo'shni obekt balansiga qo'shib yuboriladi",
+    "D": "Barcha yozuvlar qog'oz shakliga ko'chiriladi va elektron tizimdan to'liq tozalab tashlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "DKYATni yuritish jarayonining 'Hududiy tekshirish' bosqichida qanday sifat talabi qo'yiladi?",
+    "A": "Taqdim etilgan obektning to'liqligi, atributlari va fazoviy mosligi mahalliy holat bilan solishtiriladi",
+    "B": "Faqatgina tarmoq tashkiloti rahbarining elektron raqamli imzosi mavjudligi tekshirib chiqiladi",
+    "C": "Obektning tijoriy qiymati va undan olinadigan soliqlar hajmining to'g'riligi baholanadi",
+    "D": "Barcha ma'lumotlar ochiq foydalanishga to'g'ridan-to'g'ri joylashtirilib, keyin tekshiruvdan o'tkaziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "DKYATni yuritish bosqichlaridan 'Markaziy integratsiya' bosqichining bosh sifat talabi nima?",
+    "A": "Obektlarning kod, takrorlanmas identifikator va umumiy elektron format birligini ta'minlash",
+    "B": "Har bir tarmoq uchun alohida mustaqil koordinata tizimlarini yaratish va saqlashdir",
+    "C": "Barcha fazoviy qatlamlarni faqat matnli reyestr ko'rinishida markaziy serverga yuklash",
+    "D": "Foydalanuvchilarning shaxsiy ma'lumotlarini ochiq e'lon qilish talablariga rioya etish",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr axboroti shakllantirilayotganda metadata sifatida qanday ma'lumotlar qayd etilishi lozim?",
+    "A": "Manba sanasi, aniqlik darajasi, ma'lumot muallifi va uning obektga bog'liqligi ko'rsatkichi",
+    "B": "Faqatgina dasturiy ta'minot yaratuvchisining nomi va litsenziya shartnomasi raqami",
+    "C": "Obektni kadastrga kiritish uchun to'langan davlat boji miqdori va to'lov kvitansiyasi",
+    "D": "Foydalanilgan kompyuterning texnik parametrlari va internet tarmog'ining ulanish tezligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Foydalanuvchi ma'lumotlar bazasiga kirganda, axborot xavfsizligini ta'minlash uchun qanday amaliy chora ko'riladi?",
+    "A": "Foydalanuvchi so'rovlari va tizimda amalga oshirilgan barcha o'zgarishlar maxsus jurnalga yoziladi",
+    "B": "Tizimga kirish uchun barcha foydalanuvchilardan bir xil umumiy paroldan foydalanish talab etiladi",
+    "C": "Foydalanuvchiga faqat bir marta tizimga kirish huquqi beriladi va keyinchalik profil o'chiriladi",
+    "D": "Faqatgina ma'lumotlar bazasining nusxalari olinadi, lekin foydalanuvchilar harakati qayd etilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "DKYAT vazifalaridan biri bo'lgan 'Taqdim etish' funktsiyasining boshqaruv natijasi nima hisoblanadi?",
+    "A": "Vakolat va qoidalar asosida tezkor xizmat ko'rsatish hamda asoslangan qaror qabul qilishdir",
+    "B": "Barcha ma'lumotlarni ochiq holda tijoriy maqsadlarda sotish orqali idoraviy daromadni oshirish",
+    "C": "Tarmoq organlari o'rtasidagi raqobatni kuchaytirish orqali yangi ish o'rinlarini ko'paytirish",
+    "D": "Idoralararo ma'lumot almashish jarayonida qog'oz aylanishini sun'iy ravishda ko'paytirish",
+    "javob": "A"
+  },
+  {
+    "savol": "DKYAT qatlamlari doirasida 'Transport kadastri' qanday turdagi asosiy obektlarni hisobga oladi?",
+    "A": "Avtomobil va temir yo'llar, bekatlar, ko'priklar va boshqa transport inshootlari majmuasini",
+    "B": "Elektr uzatish liniyalari, podstansiyalar, transformator punktlari va magistral neft quvurlarini",
+    "C": "O'rmon xo'jaligi yerlari, daryolar, ko'llar, tabiiy qo'riqxonalar va milliy bog'lar hududlarini",
+    "D": "Shaharsozlikning funksional zonalari, rejalashtirish chegaralari va ko'chalarning qizil chiziqlarini",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli davlat kadastri tushunchasining mazmuni va uning maydon obyektlaridan tub farqi nimada ifodalanadi?",
+    "A": "Uzluksiz yo‘nalishda bir nechta ma’muriy chegarani kesib o‘tuvchi tarmoq infratuzilmasini kompleks aks ettiradi.",
+    "B": "Faqatgina yakka tartibdagi yer uchastkasining chegaralari va uning burchak burilish nuqtalarini qat’iy belgilaydi.",
+    "C": "Muayyan hudud doirasida joylashgan yopiq konturli ko‘chmas mulk obyektlarining umumiy maydonini hisoblab chiqadi.",
+    "D": "Bino va inshootlarning ichki konstruktiv hajmi hamda ularning kadastr qiymatini aniqlash bilan cheklanib qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli obyekt modelida yangi «Segment» ajratilishiga sabab bo‘ladigan asosiy omil qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "Trassa davomida obyektning konstruktiv yoki asosiy texnik ko‘rsatkichlari o‘zgarganda amalga oshiriladi.",
+    "B": "Faqatgina tarmoq boshqa ma’muriy tuman yoki viloyat chegarasini kesib o‘tgan nuqtada hosil qilinadi.",
+    "C": "Chiziqli tarmoq relyef balandligi bo‘yicha dengiz sathidan sezilarli darajada ko‘tarilgan paytda bo‘linadi.",
+    "D": "Obyektning umumiy foydalanish muddati tugab, unga to‘liq amortizatsiya hisoblangan sanada yuzaga keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli kadastrlarda fazoviy ma’lumotlar guruhini shakllantirishda qaysi hujjatlar asosiy manba bo‘lib xizmat qiladi?",
+    "A": "Geodezik dala o‘lchovlari, ijro chizmalari hamda yuqori aniqlikdagi ortofotorejalar.",
+    "B": "Buxgalteriya balansi hisoboti, xatlov daftarlari hamda xarajatlar smetasi dalolatnomasi.",
+    "C": "Davlat reyestridan berilgan guvohnoma, ijara shartnomasi hamda yer ajratish qarorlari.",
+    "D": "Ekspluatatsiya jurnali, davriy ta’mirlash dalolatnomasi va texnik xizmat ko‘rsatish dalillari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Avtomobil yo‘llari davlat kadastrida yo‘l segmenti bo‘yicha qaysi asosiy atributlar hisobga olinadi?",
+    "A": "Texnik toifa, qoplama turi, qatnov qismi kengligi, polosalar soni va ekspluatatsion holat.",
+    "B": "Yo‘l bo‘yidagi xususiy mulk egalarining familiyasi, yer solig‘i stavkasi va ro‘yxat raqami.",
+    "C": "Trassadan o‘tgan transport vositalari soni, chipta narxlari hamda haydovchilar toifasi.",
+    "D": "Yo‘l chetidagi barcha daraxtlarning yoshi, ularning biologik turi va yog‘och zaxirasi hajmi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Temir yo‘llar davlat kadastrida trassa va ekspluatatsion obyektlar qanday fazoviy model asosida birlashtiriladi?",
+    "A": "Stansiyalar tugun, ular oralig‘idagi izlar esa segment sifatida yaxlit tarmoq modelida yuritiladi.",
+    "B": "Har bir temir yo‘l stansiyasi alohida maydoniy obyekt sifatida mustaqil holda saqlanadi.",
+    "C": "Faqatgina poyezdlar harakat jadvali va chipta sotish tizimiga asoslangan jadval yuritiladi.",
+    "D": "Barcha temir yo‘l izlari bir butun uzluksiz chiziq sifatida segmentlarga ajratilmasdan olinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Temir yo‘l kadastrini avtomobil yo‘li kadastri bilan taqqoslaganda qaysi texnik atribut unga xos hisoblanadi?",
+    "A": "Rels turi, izlar soni, elektrlashtirish holati va ruxsat etilgan poyezd harakat tezligi.",
+    "B": "Qatnov qismining asfalt qoplama qalinligi, polosalar soni va yo‘l yoqasining kengligi.",
+    "C": "Suv o‘tkazgich quvurlarining diametri, devor qalinligi va ishchi bosimning miqdori.",
+    "D": "Aloqa kabelining umumiy tolalari soni, kanal sig‘imi hamda kabel qudug‘ining chuqurligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quvurlar davlat kadastrida yer osti tarmoqlarini hisobga olishda eng muhim fazoviy ko‘rsatkichlar nimalardan iborat?",
+    "A": "Obyekt trassasining aniq koordinatalari hamda uning yer ostida yotish chuqurligi ko‘rsatkichi.",
+    "B": "Quvur ichidagi mahsulotning bozor narxi hamda iste’molchilar sonining umumiy o‘sish sur’ati.",
+    "C": "Quvurlar atrofida ekilgan ko‘kalamzorlashtirish daraxtlarining turi va ularning balandligi.",
+    "D": "Quvur liniyasiga xizmat ko‘rsatuvchi muhandis-texnik xodimlarning lavozim yo‘riqnomalari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quvurlar davlat kadastri modelida qaysi inshootlar tarmoqning «Tugunlari» sifatida qayd etiladi?",
+    "A": "Nasos yoki kompressor stansiyasi, kran uzeli, o‘lchash punkti va rezervuarlar.",
+    "B": "Faqatgina trassa bo‘ylab o‘rnatilgan kilometr ko‘rsatuvchi yog‘och yoki beton ustunlar.",
+    "C": "Quvur muhofaza zonasida qolib ketgan barcha xususiy uy-joylar va maishiy obyektlar.",
+    "D": "Quvur segmentlarining bir xil diametrga ega bo‘lgan to‘g‘ri chiziqli oraliq quvur qismlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aloqa obyektlari davlat kadastrida kabel segmentining asosiy atributlariga qaysilar kiradi?",
+    "A": "Kabel turi, tolalar yoki juftliklar soni, sig‘im, yotqizish usuli va texnik holat.",
+    "B": "Mobil aloqa operatorining yillik sof daromadi hamda mijozlarning umumiy miqdori.",
+    "C": "Optik tolalar orqali yuborilayotgan axborotlarning mazmuni va elektron fayl hajmi.",
+    "D": "Aloqa minorasi atrofidagi yer uchastkalarining bozor narxi va yer toifasi kodi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aloqa tarmog‘i boshqa yer osti kommunikatsiyalari bilan kesishgan joylarda kadastr yozuviga qanday talab qo‘yiladi?",
+    "A": "Koordinata, balandlik yoki chuqurlik aniqligi oshirilib, kelishuv hujjati va ijro chizmasiga bog‘lanadi.",
+    "B": "Faqatgina aloqa xodimlarining og‘zaki ruxsati olinib, xaritada hech qanday o‘zgarishsiz qoldiriladi.",
+    "C": "Trassa bu kesishmada avtomatik tarzda to‘xtatilib, yangi mustaqil obyekt sifatida ro‘yxatga olinadi.",
+    "D": "Kesishma joylarida barcha yer osti tarmoqlari bitta umumiy identifikator ostida birlashtirib yuboriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Energetika obyektlari davlat kadastrida podstansiya qanday obyekt turi sifatida aks ettiriladi?",
+    "A": "Tarmoq tuguni bo‘lib, unda transformator quvvati, shinalar sxemasi, kiruvchi va chiquvchi liniyalar qayd etiladi.",
+    "B": "Oddiy poligon bo‘lib, faqatgina egallab turgan yer maydonining umumiy perimetri bilan ifodalanadi.",
+    "C": "Chiziqli segment bo‘lib, unda elektr tokining harakat tezligi va simlarning umumiy qalinligi yoziladi.",
+    "D": "Xavfsizlik koridori bo‘lib, unda faqat daraxt kesish qoidalari va qurilish cheklovlari ko‘rsatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Energetika kadastrida nazorat qilinadigan asosiy xavflar va kadastr ko‘rsatkichlari to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+    "A": "Tok urishi va ortiqcha yuklama xavfi; kuchlanish, quvvat, tayanch va muhofaza zonasi nazorati.",
+    "B": "Suv sathining ko‘tarilishi va toshqinlar; daryo o‘zanining kengligi hamda suv oqimi tezligi nazorati.",
+    "C": "Mahsulot sizib chiqishi va oqish xavfi; quvurdagi bosim, quvur diametri va zaxira kranlar nazorati.",
+    "D": "Axborotning uzilib qolishi; optik tolalar soni, kabel qudug‘i va rezerv ulanish kanallari nazorati.",
+    "javob": "A"
+  },
+  {
+    "savol": "Masofadan zondlash (dron va sun’iy yo‘ldosh) ma’lumotlarining chiziqli kadastrni yuritishdagi asosiy cheklovi nimada?",
+    "A": "Yer osti kommunikatsiyalarini bevosita ko‘rsata olmasligi sababli geofizik va ijro o‘lchovlarini talab etishi.",
+    "B": "Hududning umumiy fazoviy o‘lchamlarini va bino-inshootlarning mavjudligini umuman aniqlay olmasligi.",
+    "C": "Faqatgina qishloq xo‘jaligi ekinlari holatini aniqlashga mo‘ljallangan bo‘lib, boshqa sohaga yaramasligi.",
+    "D": "Olingan tasvirlarning elektron xaritalar va GIS dasturlari koordinata tizimiga mutlaqo mos kelmasligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr yozuvini yangilash jarayonida «Versiyalash» qoidasining asosiy vazifasi qaysi javobda bayon etilgan?",
+    "A": "Oldingi kadastr yozuvini o‘chirib yubormasdan, uni sana va asos hujjati bilan obyekt tarixida saqlash.",
+    "B": "Eski ma’lumotlarni butunlay o‘chirib tashlash orqali axborot bazasidagi xotira hajmini tejab qolish.",
+    "C": "Kadastr xaritasidagi barcha o‘q chiziqlarni yangi loyiha parametrlariga asosan to‘liq qayta chizish.",
+    "D": "Foydalanuvchilarning axborot tizimiga kirish huquqlarini har safar yangidan tasdiqlashni ta’minlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli kadastr ma’lumotlarini Davlat kadastrlari yagona tizimiga (DKYAT) integratsiya qilishning maqsadi nima?",
+    "A": "Hududga ta’sirni kompleks baholash, yer ajratish, loyiha kelishuvi va favqulodda xavfsizlikni ta’minlash.",
+    "B": "Faqatgina har bir tarmoq korxonasining ichki buxgalteriya hisob-kitoblarini yagona standartga keltirish.",
+    "C": "Chiziqli obyektlarga xizmat ko‘rsatuvchi xususiy pudrat tashkilotlari o‘rtasida tenderlarni tashkil etish.",
+    "D": "Barcha tarmoqlarning texnik pasportlarini qog‘oz variantda arxivga topshirish jarayonini tezlashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulk ma’lumotlari tasnifida fazoviy ma’lumotlar guruhiga qaysi ko‘rsatkichlar kiradi?",
+    "A": "Koordinata, chegara, kontur, manzil va obyektlar bog‘lanishi",
+    "B": "Maydon, hajm, qavatlar soni, material va muhandislik tarmoqlari",
+    "C": "Asos hujjati, huquq turi, rasmiy cheklovlar va taqiq yozuvlari",
+    "D": "Kadastr raqami, pasport seriyasi, amal muddati va reyestr turi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bino obyektining asosiy hisob birligi qanday ifodalanadi?",
+    "A": "Tashqi kontur va ichki hajm",
+    "B": "Yopiq chegara yer konturi",
+    "C": "Kontur, chiziq yoki nuqta",
+    "D": "Xonalar va ichki devorlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Inshoot obyektlarining asosiy hisob birligi qaysi parametrlar orqali aks ettiriladi?",
+    "A": "Kontur, chiziq yoki nuqta",
+    "B": "Faqat yopiq yer chegarasi",
+    "C": "Ichki xonalar umum hajmi",
+    "D": "Qavatlararo oraliq sathi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulk kadastr ishlarining umumiy ketma-ketligida ikkinchi bosqich qanday nomlanadi va uning natijasi nima?",
+    "A": "Aniqlash bosqichi bo‘lib, natijasi obyektning dastlabki modelidir",
+    "B": "Qabul bosqichi bo‘lib, natijasi rasmiy xizmat topshirig‘i bo‘ladi",
+    "C": "Dala ishlari bosqichi bo‘lib, natijasi koordinata va fotolardir",
+    "D": "Kameral ish bosqichi bo‘lib, natijasi umumiy kadastr materialidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Dala o‘lchovlarida yer uchastkasi konturining yopilmasligi qanday salbiy oqibatga olib keladi?",
+    "A": "Maydon hisoblanmaydi yoki hisob-kitoblar butunlay buziladi",
+    "B": "Fazoviy kontur xaritada noaniq va xato tarzda joylashadi",
+    "C": "Chegaralarda ustma-ust tushish yoki bo‘shliqlar paydo bo‘ladi",
+    "D": "Bajarilgan o‘lchov natijalarini qayta tekshirish qiyinlashadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Dala o‘lchov jarayonida qo‘shnichilik talablari buzilsa qanday xatolik yuzaga keladi?",
+    "A": "Uchastkalar o‘rtasida ustma-ust tushish yoki bo‘shliq paydo bo‘ladi",
+    "B": "Barcha koordinatalar yagona davlat tizimidan chetga siljib ketadi",
+    "C": "Obyekt maydonini hisoblab chiqarish imkoni butunlay yo‘qqa chiqadi",
+    "D": "Foydalanilgan asboblar aniqligini qayta tekshirish qiyinlashadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasi chegaralarini dalada o‘lchashda qaysi geodezik vositalardan foydalaniladi?",
+    "A": "GNSS qabul qilgich va elektron taxeometr",
+    "B": "Lazerli masofa o‘lchagich va po‘lat tasma",
+    "C": "Barometrik nivelir hamda mexanik ekertosh",
+    "D": "Optik teodolit va statsionar gravimetrlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Xonalarning ichki o‘lchovlarini bajarish va qavat rejasini tuzishda asosan qaysi asbobdan foydalaniladi?",
+    "A": "Lazerli masofa o‘lchagich vositalari",
+    "B": "Sun’iy yo‘ldoshli GNSS qabulgichlari",
+    "C": "Katta masshtabli elektron taxeometr",
+    "D": "Maxsus optik nivelirlash majmualari",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulk axborot modelida obyektlar ierarxiyasining 1-darajasida qaysi obyekt turadi?",
+    "A": "Yer uchastkasi",
+    "B": "Alohida xonalar",
+    "C": "Ko‘p qavatli uy",
+    "D": "Inshoot konturi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulk axborot modelining 3-darajasiga qaysi obyekt to‘g‘ri keladi?",
+    "A": "Alohida joy (kvartira, ofis)",
+    "B": "Bino yoki muhandislik inshooti",
+    "C": "Umumiy yer uchastkasi maydoni",
+    "D": "Huquqni tasdiqlovchi hujjatlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma’lumotlarini tekshirishda \"Geometrik nazorat\" qaysi nomuvofiqlikni aniqlashga xizmat qiladi?",
+    "A": "Kontur yoki o‘lcham mos kelmasligini aniqlashga",
+    "B": "Material, qavat yoki maydon xatosini aniqlashga",
+    "C": "Asos hujjati va obyekt ziddiyatini aniqlashga",
+    "D": "Takroriy ID yoki noto‘g‘ri aloqani aniqlashga",
+    "javob": "A"
+  },
+  {
+    "savol": "Ma’lumotlar tekshiruvida material, qavat, vazifa yoki maydon xatosi aniqlanganda qanday tuzatish chorasi ko‘riladi?",
+    "A": "Tavsif va klassifikator tuzatiladi",
+    "B": "Qayta o‘lchash va hisoblash qilinadi",
+    "C": "Obyektning asos hujjati aniqlanadi",
+    "D": "Baza yozuvlari muvofiqlashtiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr yig‘majildining \"Huquqiy qism\" tarkibiga qanday hujjatlar kiritiladi?",
+    "A": "Qaror, shartnoma va boshqa huquqiy asoslar",
+    "B": "Ariza, shaxs va rasmiy vakolat hujjatlari",
+    "C": "O‘lchov, reja, hisob-kitob va fotosuratlar",
+    "D": "Tekshiruv hamda tasdiqlash dalolatnomasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Natijaviy hujjat sifatida taqdim etiladigan kadastr pasporti nimani aks ettiradi?",
+    "A": "Obyektning asosiy fazoviy va texnik ko‘rsatkichlarini",
+    "B": "Ro‘yxatdan o‘tgan barcha huquqlar va taqiq yozuvlarini",
+    "C": "Obyektning amaldagi bozor bahosi va sug‘urta hajmini",
+    "D": "Mulkdorning yillik moliyaviy holati hamda daromadini",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr tizimida \"versiyalash\" mexanizmi nima uchun qo‘llaniladi?",
+    "A": "Obyekt tarixini saqlash va ma’lum sanadagi holatini aniqlash uchun",
+    "B": "Ma’lumotlar bazasidagi eski xatoliklarni tozalab tashlash uchun",
+    "C": "Kadastr pasportini har yili majburiy yangisiga almashtirish uchun",
+    "D": "Mulkdorning shaxsiy ma’lumotlarini boshqa tizimdan berkitish uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma’lumotlarida obyekt buzilganda qanday kadastr ishi bajariladi va qaysi ma’lumot yangilanadi?",
+    "A": "Joyida tekshirish va obyekt holatini yopish bajariladi; amal holati va arxiv yozuvi yangilanadi",
+    "B": "Qayta o‘lchash va qavat rejasini tuzish bajariladi; bino hajmi hamda xonalar maydoni yangilanadi",
+    "C": "Yangi chegaralarni to‘liq shakllantirish bajariladi; yangi kadastr raqami va toifasi yangilanadi",
+    "D": "Mavjud hujjatlarni qayta rasmiylashtirish bajariladi; yangi texnik pasport seriyasi yangilanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr tizimida geometriya elementi qanday natijani ta’minlashga xizmat qiladi?",
+    "A": "Obyektning fazoviy o‘rnini koordinatalar va konturlar asosida aniq belgilash.",
+    "B": "Obyektning hisob birligi hamda hududiy joylashuv doirasini qat’iy tasdiqlash.",
+    "C": "Obyektning texnik tavsifini va konstruktiv material parametrlarini ko‘rsatish.",
+    "D": "Obyektning huquqiy asosi va vujudga kelish manbalarini to‘liq hujjatlashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr yuritishdagi «uzluksizlik» tamoyili o‘z mohiyatiga ko‘ra nimani anglatadi?",
+    "A": "Obyekt paydo bo‘lgan paytidan to tugatilgunga qadar uning tarixini saqlashni.",
+    "B": "Barcha hududlarda yagona koordinata va tasniflash tizimidan foydalanishni.",
+    "C": "O‘lchov hamda hisoblash xatolarini doimiy avtomatik nazorat qilib borishni.",
+    "D": "Har bir kadastr yozuvini faqat tegishli qonuniy me’yorlar bilan asoslashni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr axborot tizimida «yagonalik» tamoyilining amaliy ahamiyati nimadan iborat?",
+    "A": "Turli hududiy bazalarni yagona standartlar vositasida integratsiya qilish.",
+    "B": "Obyektlarning o‘lcham va hajm ko‘rsatkichlarini to‘g‘ri tavsiflab borish.",
+    "C": "Mulk obyekti bo‘yicha yuz bergan o‘zgarishlarni o‘z vaqtida qayd etib borish.",
+    "D": "Ma’lumotlar bazasining zaxira nusxalarini arxivda butun holda saqlab turish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr tuzilmasining hududiy bo‘linmasi qaysi asosiy vazifani amalga oshiradi?",
+    "A": "Boshlang‘ich ma’lumotlarni tekshirish, tasdiqlash va hududiy bazaga kiritish.",
+    "B": "Markaziy tizim uchun umumiy klassifikator va standart talablarini belgilash.",
+    "C": "Dala sharoitida dastlabki o‘lchov ishlarini bajarish va hujjatlarni yig‘ish.",
+    "D": "Mulkdorlar o‘rtasidagi chegaraviy nizolarni mustaqil tarzda bekor qilib turish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr tuzilmasida respublika darajasidagi markaziy tizimning asosiy roli nima?",
+    "A": "Standartlar, klassifikatorlar, integratsiya va axborot almashinuvini ta’minlash.",
+    "B": "Har bir alohida xonadonda bevosita texnik xatlov va o‘lchov ishlarini olib borish.",
+    "C": "Boshlang‘ich kadastr yig‘majildini tuzish uchun barcha arxiv hujjatlarni yig‘ish.",
+    "D": "Barcha ko‘chmas mulk obyektlariga joyiga chiqib yangi kadastr pasportini berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bino kadastr obyekti sifatida fazoviy jihatdan qanday geometrik shaklda aks ettiriladi?",
+    "A": "Tashqi kontur va 3D hajm ko‘rinishidagi fazoviy geometriya asosida.",
+    "B": "Faqat bir o‘lchamli chiziq hamda yo‘naltiruvchi koordinata asosida.",
+    "C": "Faqat yer maydonining umumiy chegara poligoni konturi asosida.",
+    "D": "Shartli piktogramma va manzil nuqtasi ko‘rsatkichlari asosida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Poydevor, devor, tom va orayopma qaysi texnik ko‘rsatkichlar guruhiga tegishli?",
+    "A": "Texnik xatlov asosida baholanadigan bino konstruktiv ko‘rsatkichlariga.",
+    "B": "Dala o‘lchovi asosida aniqlanadigan bino miqdoriy ko‘rsatkichlariga.",
+    "C": "Foydalanish turini ifodalovchi bino funksional ko‘rsatkichlariga.",
+    "D": "Kommunal tarmoqlar bilan bog‘liq bo‘lgan muhandislik parametrlariga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr raqami va identifikatorning asosiy funksional vazifasi nimadan iborat?",
+    "A": "Turli manbalardagi barcha ma’lumotlarni yagona obyekt atrofida birlashtirish.",
+    "B": "Obyektning bozor bahosi va yillik soliq stavkasini qat’iy belgilab qo‘yish.",
+    "C": "Mulkdorning shaxsiy ma’lumotlarini davlat reyestrida yashirin saqlab turish.",
+    "D": "Bino va yer uchastkasining fizik eskirish darajasini aniq belgilab berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Alohida xonalar maydoni yig‘indisi umumiy maydonga teng bo‘lmasligi qanday xatodir?",
+    "A": "Maydon va ko‘rsatkichlar nomuvofiqligini bildiruvchi arifmetik xatolik.",
+    "B": "Konturlarning ustma-ust tushishini ko‘rsatuvchi topologik xatolik.",
+    "C": "Obyekt turi va atributlarining mos kelmasligini bildiruvchi mantiqiy xato.",
+    "D": "Boshqa manzilga tegishli hujjat biriktirilishi oqibatidagi huquqiy xato.",
+    "javob": "A"
+  },
+  {
+    "savol": "Topologik sifat nazorati o‘tkazilganda qanday asosiy xatolik turi aniqlanadi?",
+    "A": "Konturlar orasida bo‘shliqlar paydo bo‘lishi yoki ularning ustma-ust tushishi.",
+    "B": "Bino umumiy maydonining xonalar maydonlari yig‘indisiga teng kelmasligi.",
+    "C": "Yer uchastkasi obyektiga qavatlar soni kabi noto‘g‘ri atribut yozib qo‘yilishi.",
+    "D": "Biriktirilgan huquqiy hujjat rekvizitlarining noto‘g‘ri kiritilgan bo‘lishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sifat nazorati jarayonida mantiqiy xatoga qaysi holat aniq misol bo‘la oladi?",
+    "A": "Yer uchastkasi tavsifiga binolarga xos qavatlar soni ko‘rsatkichining kiritilishi.",
+    "B": "Chizilgan kadastr konturining chegaralari tutashmay ochiq qolib ketganligi.",
+    "C": "Alohida xonalar maydonlari yig‘indisining umumiy maydondan ko‘p chiqishi.",
+    "D": "Tizimda bitta ko‘chmas mulk obyekti identifikatorining takrorlanib qolishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulk obyekti bo‘linganda kadastr tizimida qanday jarayon yuz beradi?",
+    "A": "Yangi obyektlar va yangi IDlar yaratiladi, dastlabki obyekt bilan aloqa saqlanadi.",
+    "B": "Dastlabki obyektning barcha yozuvlari ma’lumotlar bazasidan butunlay o‘chiriladi.",
+    "C": "Yangi paydo bo‘lgan barcha obyektlarga eski yagona identifikator biriktiriladi.",
+    "D": "Obyektning yangi chegaralari ko‘rsatilmasdan faqat maydoni qayta hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr pasportining kadastr yig‘majildidan asosiy farqi nimada namoyon bo‘ladi?",
+    "A": "U foydalanuvchiga obyektning asosiy fazoviy va texnik tavsifini ixcham ko‘rsatadi.",
+    "B": "U obyekt bo‘yicha barcha dastlabki hujjatlar va daliliy materiallarni to‘liq jamlaydi.",
+    "C": "U mustaqil ravishda yangi mulk huquqini vujudga keltirish qobiliyatiga ega bo‘ladi.",
+    "D": "U faqatgina davlat idoralari o‘rtasida ichki xizmatda foydalanish uchun yuritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulk davlat kadastri bilan davlat reyestri o‘zaro qaysi vosita orqali bog‘lanadi?",
+    "A": "Har bir obyektga biriktirilgan takrorlanmas yagona kadastr raqami orqali.",
+    "B": "Mulkdorning shaxsiy pasport seriyasi va soliq to‘lovchi identifikatori orqali.",
+    "C": "Yer uchastkasining shartli toifasi hamda shaharsozlik zonalari kodi orqali.",
+    "D": "Ko‘chmas mulk obyektining faqat pochta manzili va tuman nomi vositasida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Huquqlarni ro‘yxatga olishdagi «huquqiy ekspertiza» bosqichining maqsadi nima?",
+    "A": "Hujjatning qonuniyligi, vakolatlar va amaldagi cheklovlarni chuqur tekshirish.",
+    "B": "Obyektning yer maydonini dala sharoitida elektron taxeometrda qayta o‘lchash.",
+    "C": "Bino konstruktiv qismlarining jismoniy holati va eskirish foizini hisoblash.",
+    "D": "Foydalanuvchiga ko‘chmas mulk bo‘yicha yakuniy davlat pasportini rasmiylashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘zbekiston Respublikasida ko‘chmas mulkka bo‘lgan huquqlarni davlat ro‘yxatidan o‘tkazish tartibini belgilovchi asosiy qonun hujjati qaysi?",
+    "A": "O‘zbekiston Respublikasining O‘RQ-803-sonli amaldagi Qonuni",
+    "B": "O‘zbekiston Respublikasining O‘RQ-450-sonli amaldagi Qonuni",
+    "C": "O‘zbekiston Respublikasining O‘RQ-612-sonli amaldagi Qonuni",
+    "D": "O‘zbekiston Respublikasining O‘RQ-245-sonli amaldagi Qonuni",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri yer uchastkasini davlat ro‘yxatidan o‘tkazishning asosiy prinsiplari safiga kirmaydi?",
+    "A": "Bitimlarni faqat tomonlarning og‘zaki kelishuvi asosida tasdiqlash",
+    "B": "Huquqiy munosabatlarda qonuniylik va ro‘yxatdan o‘tkazish majburiyligi",
+    "C": "Davlat reyestriga kiritilgan yozuvlarning huquqiy jihatdan ustuvorligi",
+    "D": "Qonun doirasida oshkoralik va ariza beruvchilar huquqlarini himoyalash",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasiga nisbatan cheklovlar (masalan, taqiq, xatlov yoki ipoteka) mavjud bo‘lganda davlat reyestrida qanday qoida qo‘llanadi?",
+    "A": "Reyestr yozuvida yer uchastkasi, unga bo‘lgan huquq va mavjud cheklovlar birga ko‘rsatiladi",
+    "B": "Cheklov aniqlangan taqdirda dastlabki huquq egasining huquqi to‘liq bekor deb e’lon qilinadi",
+    "C": "Barcha cheklovlar faqat sud jarayoni boshlanganidan keyingina alohida jurnallarda saqlanadi",
+    "D": "Cheklovlar faqat yangi yer egasi ularni ixtiyoriy tan olib ariza bilan murojaat qilsa yoziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Servitut belgilanishining yer uchastkasiga bo‘lgan huquqni davlat ro‘yxatidan o‘tkazishdagi asosiy mazmuni nimalardan iborat?",
+    "A": "Boshqa obyekt foydasiga cheklangan tarzda foydalanish huquqini aks ettiradi",
+    "B": "Yer egasining o‘z mulkini boshqa shaxsga to‘liq begonalashtirishini anglatadi",
+    "C": "Uchastka maydonini davlat zaxira fondi hisobiga butunlay musodara etish demakdir",
+    "D": "Barcha qo‘shni uchastkalar o‘rtasidagi chegaralarni butunlay bekor qilish demakdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasini identifikatsiya qilish jarayonida raqamli xaritadagi kontur uchun qaysi texnik talab majburiy hisoblanadi?",
+    "A": "Konturning yopiq bo‘lishi va koordinatalar tizimining to‘g‘ri kelishi",
+    "B": "Konturning har doim faqat to‘rtburchak geometrik shaklda joylashishi",
+    "C": "Konturning qo‘shni barcha yer uchastkalari bilan qisman kesishishi",
+    "D": "Kontur chegarasining har besh yilda majburiy ravishda kengaytirilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Arizadagi maydon o‘lchami amaldagi koordinata hisobi natijasidan asossiz ravishda katta farq qilsa, qanday xavf yuzaga keladi?",
+    "A": "Davlat reyestriga kiritilayotgan huquq hajmining noaniq bo‘lib qolishi",
+    "B": "Kadastr raqamining o‘z-o‘zidan boshqa tuman tasarrufiga o‘tib ketishi",
+    "C": "Yer uchastkasi toifasining avtomatik tarzda o‘rmon fondiga aylanishi",
+    "D": "Huquqni belgilovchi hujjatning yuridik kuchga kirmasdan yo‘qolishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat xizmatlari orqali ishonchli vakil murojaat qilganda, ro‘yxatga oluvchi organ birinchi navbatda nimani tekshiradi?",
+    "A": "Vakolat beruvchi ishonchnomaning muddati, imzosi va vakolat doirasini",
+    "B": "Vakilning ma’lumoti, ish staji hamda avvalgi ish joyidagi tavsifnomasini",
+    "C": "Vakolatli organning barcha xodimlari bilan tuzilgan mehnat shartnomasini",
+    "D": "Vakilning mulkiy holati to‘g‘risidagi mahalla qo‘mitasining ma’lumotnomasini",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi hujjatlardan qaysi biri yer uchastkasiga bo‘lgan huquqni vujudga keltiruvchi asos hujjati hisoblanmaydi?",
+    "A": "Qo‘shni yer uchastkasi egasining norasmiy tilxati",
+    "B": "Vakolatli davlat organining yer ajratish qarori",
+    "C": "Notarial tartibda tasdiqlangan ijara shartnomasi",
+    "D": "Qonuniy kuchga kirgan sudning tegishli hujjati",
+    "javob": "A"
+  },
+  {
+    "savol": "Hujjatlarni qabul qilishni rad etish holati qanday holatda yuzaga keladi?",
+    "A": "Ariza vakolatsiz shaxs tomonidan berilganda yoki shakli buzilganda",
+    "B": "Yer uchastkasining bozor qiymati kadastr narxidan past baholanganda",
+    "C": "Arizachi ro‘yxatdan o‘tkazuvchi idoraga shaxsan o‘zi kelib bormaganda",
+    "D": "Davlat reyestrida ushbu hudud bo‘yicha yangi ma’lumotlar bazasi ochilganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Hujjatlarning huquqiy ekspertizasi jarayonida mutaxassis qanday holat aniqlansa ijobiy yozuv kiritishni rad etadi?",
+    "A": "Hujjat vakolatsiz organ tomonidan berilgan yoki qonunga zid bo‘lsa",
+    "B": "Hujjat asl nusxasi elektron tizimga skaner qilib biriktirilgan bo‘lsa",
+    "C": "Yer uchastkasi raqamli xaritasida kontur chegaralari to‘liq yopilsa",
+    "D": "Ariza beruvchi elektron xizmatlar portali orqali murojaat yuborgan bo‘lsa",
+    "javob": "A"
+  },
+  {
+    "savol": "Amallar jurnali (log-fayllar) axborot tizimida nima maqsadda yuritiladi va qanday ahamiyatga ega?",
+    "A": "Audit, shikoyat yoki sudda jarayonning qonuniyligini isbotlash uchun",
+    "B": "Kelajakda barcha yer uchastkalarining narxini oshirib borish maqsadida",
+    "C": "Faqat xodimlarning ishga kelib-ketish vaqtini nazorat qilish maqsadida",
+    "D": "Soliq to‘lovchilarning yillik moliyaviy hisobotini shakllantirish uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Reyestrdan ko‘chirma hujjati ariza beruvchiga taqdim etilganda uning qaysi xususiyati hisobga olinishi lozim?",
+    "A": "U berilgan paytdagi holatni aks ettiradi, keyin o‘zgarish bo‘lishi mumkin",
+    "B": "U berilgan kundan e’tiboran yigirma yil davomida mutlaqo o‘zgarmasdir",
+    "C": "U faqat notarial idorada tasdiqlangandagina yuridik kuchga ega bo‘ladi",
+    "D": "U o‘z ichiga faqat yer toifasini olib, huquq egasini qat’iyan ko‘rsatmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ro‘yxatdan o‘tkazuvchi organ tomonidan beriladigan asoslantirilgan rad xabarnomasida nimalar aks etishi shart?",
+    "A": "Bajarilmagan aniq talab, aniqlangan kamchilik va qo‘llangan qonun normasi",
+    "B": "Faqat arizaning rad etilganligi haqidagi umumiy va qisqa xulosa jumlasi",
+    "C": "Qo‘shni yer uchastkalari egalarining shaxsiy fikrlari va ularning imzolari",
+    "D": "Mulkdorning kelgusida ko‘radigan ehtimoliy moliyaviy zararlari hisob-kitobi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr xaritasida ikkita yer uchastkasi konturining ustma-ust tushishi aniqlanganda ro‘yxatga oluvchi qanday yo‘l tutadi?",
+    "A": "O‘zboshimchalik bilan chegara belgilamay, kadastr tuzatishini talab qiladi",
+    "B": "Ikkala yer uchastkasining maydonini teng ikkiga bo‘lib yangi raqam beradi",
+    "C": "Birinchi topshirgan shaxs foydasiga ikkinchi shaxsning huquqini o‘chiradi",
+    "D": "Barcha qo‘shni uchastkalar chegaralarini avtomatik ravishda bekor qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ro‘yxatdan o‘tkazish bo‘yicha qabul qilingan qaror ustidan norozi bo‘lgan ariza beruvchi qanday qonuniy choralar ko‘rishi mumkin?",
+    "A": "Yuqori organga ma’muriy shikoyat berishi yoki sudga murojaat qilishi mumkin",
+    "B": "Faqat bir yildan keyin xuddi shu tartibda takroriy yangi ariza berishi mumkin",
+    "C": "Faqat tuman hokimligining binosida jamoatchilik eshituvini talab qilishi lozim",
+    "D": "Qarorni faqat qo‘shni uchastka egalarining yozma roziligi bilan o‘zgartiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Xo‘jalik kadastrining asosiy xususiyati va vazifasi nimadan iborat?",
+    "A": "Obyektlarning o‘zaro hududiy va texnologik aloqalarini to‘liq saqlash",
+    "B": "Hududdagi barcha ekin yerlarining umumiy bozor narxini aniqlab berish",
+    "C": "Faqatgina yer maydonining umumiy o‘lchamini davlat hisobiga kiritish",
+    "D": "Yangi qurilgan bino va inshootlarni texnik ekspertizadan o‘tkazmaslik",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr tizimidagi 'Yer hisobi' qismining boshqaruvdagi asosiy vazifasi nima?",
+    "A": "Yer balansini yuritish",
+    "B": "Aktivlarni boshqarish",
+    "C": "Xavfsizlikni ta’minlash",
+    "D": "Yozuvni tasdiqlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr tizimida 'Infratuzilma' qismiga qaysi obyektlar kiritiladi?",
+    "A": "Yo‘l, suv, elektr, gaz va aloqa tarmoqlari",
+    "B": "Sex, ustaxona, ombor va texnika maydonlari",
+    "C": "Boshqaruv binolari hamda maishiy inshootlar",
+    "D": "Ekin maydoni, bog‘, yaylov va issiqxonalar",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr yuritishda funksional zonalash nima maqsadda amalga oshiriladi?",
+    "A": "Yer resurslaridan foydalanish holatini ko‘rsatib ichki balans tuzish",
+    "B": "Hududiy soliq stavkalarini har bir mavsumda muntazam o‘zgartirib turish",
+    "C": "Yer maydonlarini faqat xususiy mulk sifatida qayta rasmiylashtirish",
+    "D": "Fermer xo‘jaligining barcha moliyaviy hisobotlarini bekor qilib borish",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksional zonalashda qaysi holat kadastr sifatidagi xatolik deb baholanadi?",
+    "A": "Konturlarda bo‘shliq yoki takror hisob yuzaga kelishi",
+    "B": "Barcha ekin maydonlarining yagona konturga kirishi",
+    "C": "Inshootlarning texnik holati to‘liq qayd etilishi",
+    "D": "Ichki yo‘llarning alohida toifaga ajratib olinishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bino va inshootlarni texnik xatlovdan o‘tkazishda qanday parametrlar kiritiladi?",
+    "A": "Tashqi kontur, maydon, qavatlar soni, material va foydalanish vazifasi",
+    "B": "Ishchilar soni, oylik maosh fondi hamda yillik mahsulot yetishtirish hajmi",
+    "C": "Mulkdorning shaxsiy daromadlari, qarzlari va barcha bankdagi hisoblari",
+    "D": "Faqatgina binoning ichki bo‘yoq rangi hamda xonalarning derazalar soni",
+    "javob": "A"
+  },
+  {
+    "savol": "Muhandislik tarmoqlari kadastr xaritasida qanday geometrik shakllarda aks ettiriladi?",
+    "A": "Tarmoq yo‘nalishi chiziqli, taqsimlash punktlari esa tugun obyektlari tarzida",
+    "B": "Barcha tarmoqlar faqatgina yopiq poligon shaklida alohida chegaralangan holda",
+    "C": "Faqat yer osti quvurlari nuqtali, havo tarmoqlari esa relyef chiziqlari ko‘rinishida",
+    "D": "Barcha muhandislik tarmoqlari umumiy maydon poligoni sifatida yaxlit holatda",
+    "javob": "A"
+  },
+  {
+    "savol": "Gaz tarmoqlari kadastrida qo‘shimcha obyekt sifatida qaysi elementlar kiritiladi?",
+    "A": "Kran va hisoblash punkti",
+    "B": "Tayanch va transformator",
+    "C": "Ko‘rik qudug‘i va nasos",
+    "D": "Drenaj quvuri va ariqlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Obyektlarga beriladigan takrorlanmaydigan kadastr identifikatorining asosiy vazifasi nima?",
+    "A": "Obyektning turli ro‘yxatlarda takrorlanishi yoki begona yerga bog‘lanishining oldini olish",
+    "B": "Xo‘jalikdagi barcha mol-mulkning bozor qiymatini avtomatik ravishda oshirib ko‘rsatish",
+    "C": "Dala xatlovini o‘tkazmasdan turib obyekt chegaralarini o‘zboshimchalik bilan belgilash",
+    "D": "Yer solig‘i stavkalarini xo‘jalik foydalanuvchisi xohishiga qarab o‘zgartirib turish",
+    "javob": "A"
+  },
+  {
+    "savol": "Bino ID raqamiga qabul dalolatnomasining biriktirilishi qaysi bog‘lanish turiga misol bo‘ladi?",
+    "A": "Obyekt–hujjat bog‘lanishiga",
+    "B": "Bino–funksiya bog‘lanishiga",
+    "C": "Tarmoq–tugun bog‘lanishiga",
+    "D": "Yer–chegara bog‘lanishiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr yig‘majildining 'Huquqiy qism' bo‘limi qanday vazifani bajaradi?",
+    "A": "Yer huquqi va obyekt kelib chiqishi hujjatlarini saqlab, qonuniy asos bo‘lish",
+    "B": "Bino va inshootlarning konstruktiv materiallari hamda jismoniy holatini aks ettirish",
+    "C": "Yer chegaralarining burchak burilish nuqtalari koordinatalarini hisoblab chiqish",
+    "D": "Obyektning o‘tmishdagi barcha grafik rejalarini qayta tiklash imkonini ta’minlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma’lumotlar bazasida sifat nazoratining 'Arifmetik' turi nimani tekshiradi?",
+    "A": "Konturlar maydonlari jami umumiy yer maydoniga tengligini",
+    "B": "Barcha chiziqli tarmoqlarning tutashgan nuqtalaridagi uzilishni",
+    "C": "Obyekt vazifasi va kodlarining klassifikatorga to‘g‘ri kelishini",
+    "D": "Elektron hujjat rekvizitlarining asos fayllarga biriktirilganligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Ombor binosining ekin maydoni sifatida kodlanishi qaysi nazorat turidagi xatolik hisoblanadi?",
+    "A": "Atribut nazoratidagi xatolik",
+    "B": "Tarixiy nazoratdagi xatolik",
+    "C": "Topologik nazoratdagi xato",
+    "D": "Arifmetik nazoratdagi xato",
+    "javob": "A"
+  },
+  {
+    "savol": "Rekonstruksiya natijasida binoning qavati ko‘paytirilsa, qaysi ma’lumotlar yangilanadi?",
+    "A": "Qavatlar soni, hajm va qavat rejasi",
+    "B": "Yer toifasi, chegara va huquq turi",
+    "C": "Faqatgina bino atrofi muhofaza zonasi",
+    "D": "Yer uchastkasining umumiy kadastr kodi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir nechta yer uchastkasi birlashtirilganda qanday yakuniy holat yuzaga keladi?",
+    "A": "Yagona tashqi kontur va yangi umumiy maydon shakllanadi",
+    "B": "Dastlabki barcha ichki chegaralar qatlamda faol saqlanadi",
+    "C": "Har bir kontur o‘zining eski kadastr raqamida qolaveradi",
+    "D": "Hududdagi mavjud barcha binolar hisobdan butunlay chiqariladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Buzilgan bino yoki inshoot kadastr bazasidan qanday tartibda chiqariladi?",
+    "A": "Faol holati tugatilib, ma’lumotlar sanasi bilan tarixiy versiyaga o‘tkaziladi",
+    "B": "Tizimdan barcha grafik va matnli yozuvlar butunlay o‘chirib yuboriladi",
+    "C": "Faqatgina bino fotosurati o‘chirilib, kontur xaritada o‘zgarishsiz qoldiriladi",
+    "D": "Buzilgan obyekt yangi qo‘shni xo‘jalik hududi balansiga avtomatik o‘tkaziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kartografiya-geodeziya davlat kadastrining asosiy predmeti va mazmuniga qaysi javobda to‘g‘ri ta’rif berilgan?",
+    "A": "Geodezik punktlar, koordinata-balandlik asoslari, kartografik materiallar va metama’lumotlar tizimidir.",
+    "B": "Yer uchastkalarining bozor narxi, mulkiy chegaralari va soliq stavkalarini belgilovchi hisob tizimidir.",
+    "C": "Faqatgina ma’muriy chegaralar va shahar ko‘chalarining chizma planlarini saqlovchi arxiv jamg‘armasidir.",
+    "D": "Foydali qazilma konlari, geologik qidiruv quduqlari va konchilik qatlamlarini ifodalovchi ma’lumotdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kartografiya-geodeziya davlat kadastrini yuritishning bosh maqsadi nimalardan iborat deb ko‘rsatilgan?",
+    "A": "Davlat, xo‘jalik yurituvchi subyektlar va aholini ishonchli geodezik hamda kartografik axborot bilan ta’minlash.",
+    "B": "Mulkdorlarning yer maydonlari uchun to‘lanadigan majburiy soliq to‘lovlarini yagona tizimda hisobga olish.",
+    "C": "Shaharsozlik bosh rejalari asosida yangi qurilayotgan barcha ko‘p qavatli binolarga texnik pasport berish.",
+    "D": "Foydali qazilmalarni qazib olish hajmlarini aniqlash va ularning yillik sarf-xarajatlarini tahlil qilish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Barcha idoralar yagona koordinata tizimi va aniqlik talablaridan foydalanganda qanday amaliy natijaga erishiladi?",
+    "A": "Obyektlar xaritada o‘zaro aniq mos keladi, takroriy o‘lchovlar kamayadi va ma’lumot almashinuvi tezlashadi.",
+    "B": "Aerokosmik suratga olish xarajatlari qisqaradi va sun’iy yo‘ldosh navigatsiyasiga bo‘lgan talab pasayadi.",
+    "C": "Ko‘chmas mulk obyektlarining bozor qiymati oshadi hamda yer ajratish jarayonlari to‘liq soddalashadi.",
+    "D": "Topografik xaritalarning masshtab qatori qisqaradi va qog‘oz xaritalarni chop etish butkul to‘xtatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kartografiya-geodeziya kadastrida moddiy obyektlar guruhiga qaysi resurslar kiritilgan?",
+    "A": "Yerda mustahkamlangan geodezik markazlar, tashqi belgilar, nivelir reperlari va doimiy GNSS stansiyalari.",
+    "B": "Raqamli relyef modellari, ortofotoplanlar, uchuvchisiz apparat tasvirlari va elektron koordinata jurnallari.",
+    "C": "Topografik xaritalar nomenklaturasi, koordinatalar kataloglari, dala hisobotlari va qatlamlar bazasi.",
+    "D": "Fazoviy ma’lumotlar metama’lumotlari, klassifikatorlar, shaharsozlik sxemalari va yer hisobi daftarlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geodezik punkt pasporti qanday amaliy maqsadlar uchun xizmat qiladi?",
+    "A": "Punktni joyda topish, undan to‘g‘ri foydalanish va uning texnik holatini baholash uchun zarurdir.",
+    "B": "Punkt atrofidagi yer maydonining bozor qiymatini aniqlash va xususiy mulk sifatida rasmiylashtirish.",
+    "C": "Qurilish obyektlariga beriladigan yagona arxitektura ruxsatnomasining o‘rnini bosuvchi hujjat bo‘lish.",
+    "D": "Faqatgina davlat xavfsizlik organlari uchun mo‘ljallangan maxfiy koordinatalar ro‘yxatini tuzish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dala inventarizatsiyasi jarayonida geodezik punktlar qanday holat toifalariga ajratiladi?",
+    "A": "“Saqlangan”, “shikastlangan”, “topilmadi” yoki “tiklash talab etiladi” kabi belgilar bilan qayd etiladi.",
+    "B": "“Doimiy”, “vaqtinchalik”, “iqtisodiy yaroqsiz” yoki “rekonstruksiya qilingan” toifalariga ajratiladi.",
+    "C": "“Yuqori darajali”, “o‘rtacha xavfli”, “foydalanishga yaroqli” yoki “eskirgan” holatlari belgilanadi.",
+    "D": "“Birlamchi”, “ikkilamchi”, “hududiy ahamiyatga ega” yoki “arxivlangan” mezonlariga ajratiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Topografik xaritalarning matematik asosi tarkibiga qaysi elementlar kiradi?",
+    "A": "Kartografik proyeksiya, koordinata to‘ri, xarita masshtabi va geodezik tayanch punktlari.",
+    "B": "Gidrografiya obyektlari, relyef gorizontallari, yo‘llar tarmog‘i va tuproq qoplami chegaralari.",
+    "C": "Aholi punktlarining izohli yozuvlari, shartli belgilar jadvali va foydalanish yo‘riqnomasi.",
+    "D": "Dala tekshiruv jurnallari, burchak o‘lchov dalolatnomalari va mutaxassisning xulosalari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr syomkasi, bino-inshootlar va shaharsozlik loyihalarida asosan qaysi masshtab guruhidagi xaritalar qo‘llanadi?",
+    "A": "Bino va mayda konturlarni to‘liq ko‘rsatuvchi yirik masshtabdagi plan va xaritalar.",
+    "B": "Respublika miqyosida umumiy tahlil o‘tkazishga mo‘ljallangan mayda masshtabdagi xaritalar.",
+    "C": "Faqatgina viloyatlararo transport koridorlarini aks ettiruvchi o‘rta masshtabdagi xaritalar.",
+    "D": "Yer sharining umumiy tuzilishini ifodalovchi global miqyosli mayda masshtabli atlaslar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oddiy aerofotosuratlardan ortofotoplan tayyorlashda ortofototransformatsiya qanday vazifani bajaradi?",
+    "A": "Kamera qiyaligi va relyef sababli yuzaga kelgan geometrik siljishlarni to‘liq bartaraf etadi.",
+    "B": "Tasvirdagi barcha tabiiy ranglarni spektral tahlil qilib, ularni sun’iy ravishda boyitadi.",
+    "C": "Qog‘oz formatidagi qadimiy xaritalarni yuqori aniqlikda raqamlashtirish imkonini yaratadi.",
+    "D": "Sun’iy yo‘ldosh signallaridagi ionosfera va troposfera xatoliklarini avtomatik tuzatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Raqamli relyef modeli (DEM) bilan raqamli sirt modeli (DSM) o‘rtasidagi asosiy tafovut nima?",
+    "A": "Sirt modeli daraxt va binolar sathini qamrab oladi, relyef modeli esa faqat yalang‘och yerni ifodalaydi.",
+    "B": "Relyef modeli faqatgina tekisliklarni ko‘rsatadi, sirt modeli esa faqat tog‘li zonalarni qamrab oladi.",
+    "C": "Sirt modeli faqat vektor formatda bo‘ladi, relyef modeli esa faqat rastr formatida shakllantiriladi.",
+    "D": "Relyef modeli matematik formulalar orqali yasaladi, sirt modeli esa faqat qo‘lda chizib chiqiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geoma’lumotlar bazasida topologik qoidalarning qo‘llanilishi qanday maqsadga xizmat qiladi?",
+    "A": "Chegaralarning ustma-ust tushmasligi, chiziqlar uzilmasligi va poligonlarda bo‘shliq qolmasligini ta’minlaydi.",
+    "B": "Ma’lumotlar hajmini bir necha barobar qisqartirib, ularni arxivlash jarayonini tezlashtiradi.",
+    "C": "Tasvirlarning rang sifatini yaxshilab, ularni avtomatik tarzda 3D formatga aylantirishga yordam beradi.",
+    "D": "Har bir geodezik asbobning burchak o‘lchash aniqligini matematik hisoblash imkoniyatini yaratadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma’lumotlarini yaratishning kameral bosqichida qanday ishlar amalga oshiriladi?",
+    "A": "Hisoblash, geodezik tarmoqni tenglashtirish, koordinata chiqarish, fotogrammetrik ishlov va raqamlashtirish.",
+    "B": "Uchuvchisiz apparatlar orqali parvozlarni rejalashtirish, dala vizirlash ishlari va reperlarni o‘rnatish.",
+    "C": "Yer uchastkalarining chegaralariga ustunlar o‘rnatish va mulkdorlar bilan dalolatnomalarni imzolash.",
+    "D": "Qurilish maydonida taxeometr yordamida burchaklarni o‘lchash va chuqurliklarni nivelirlash ishlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat kartografiya-geodeziya fondi qanday asosiy vazifani bajarishga mo‘ljallangan?",
+    "A": "Uzoq muddatli qiymatga ega bo‘lgan materiallarni markazlashgan tartibda hisobga olish va saqlash.",
+    "B": "Faqatgina joriy yilda yaratilgan soliq va mulkchilikka oid elektron hisob-kitoblarni arxivlash.",
+    "C": "Ko‘chmas mulk oldi-sotdi shartnomalarini rasmiylashtirish va ularning huquqiy maqomini tasdiqlash.",
+    "D": "Foydalanish muddati tugagan eskirgan barcha qog‘oz xaritalarni to‘liq yo‘q qilish bilan shug‘ullanish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma’lumotlarini yangilash jarayonida oldingi (tarixiy) versiyalarni saqlash nega zarur?",
+    "A": "Hudud dinamikasini tahlil qilish, nizoli vaziyatlarda oldingi holatni aniqlash va xatolar vaqtini topish uchun.",
+    "B": "Axborot tizimidagi barcha yangi ma’lumotlarni avvalgi o‘lchamlarga majburiy qaytarish imkonini saqlash uchun.",
+    "C": "Yangi topografik xaritalarni tayyorlashda geodezik o‘lchovlarni to‘liq takrorlash zaruriyatini yo‘qotish uchun.",
+    "D": "Faqatgina xalqaro standartlar talabi bo‘yicha serverlardagi xotira maydonini band qilib turish maqsadida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Favqulodda vaziyatlar oqibatlarini bartaraf etishda kadastr materiallaridan qanday foydalaniladi?",
+    "A": "Topografik xarita va tezkor kosmik tasvirlar orqali suv toshqini, ko‘chki va yong‘in hududlari baholanadi.",
+    "B": "Buzilgan barcha binolarning qoldiq bozor narxini aniqlash va mulkdorlarga tovon pulini hisoblashda.",
+    "C": "Qutqaruv xizmatlarining transport vositalari yoqilg‘i sarfini aniq nazorat qilish va taqsimlashda.",
+    "D": "Zararlangan hududlardagi korxonalarning ishlab chiqarish quvvatlarini yangidan qayta rejalashtirishda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kartografiya-geodeziya kadastrini rivojlantirishning istiqbolli yo‘nalishlariga nimalar kiradi?",
+    "A": "Doimiy GNSS stansiyalari tarmog‘ini kengaytirish, fondni raqamlashtirish va sun’iy intellektni joriy etish.",
+    "B": "Barcha dala o‘lchovlarini to‘xtatib, faqatgina bepul ochiq internet qatlamlaridan to‘liq foydalanish.",
+    "C": "Fazoviy ma’lumotlar tizimidan barcha metama’lumotlar talablarini chiqarib tashlash va soddalashtirish.",
+    "D": "Topografik xaritalarni chop etishda faqat an’anaviy qo‘lda chizish uslublariga qayta o‘tishni yo‘lga qo‘yish.",
+    "javob": "A"
+  }
+]

@@ -1,0 +1,1602 @@
+[
+  {
+    "savol": "Masalani tahlil qilish bosqichida qaysi elementlarni aniqlash muhim hisoblanadi?",
+    "A": "Berilganlar, noma'lumlar, shartlar va cheklovlarni aniqlash masalani to'g'ri yechish uchun juda muhimdir.",
+    "B": "Faqat dasturiy kodning sintaksis xatolarini va uning ishlash tezligini aniqlashga e'tibor qaratiladi.",
+    "C": "Matematik model turlarini tanlash va dastur uchun grafik interfeysni loyihalashni talab etadi.",
+    "D": "Kelajakda dasturni kengaytirish imkoniyatlarini hamda foydalanuvchi interfeysini loyihalashdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik model nima va u real obyekt yoki jarayonni qanday ifodalaydi?",
+    "A": "U real obyekt, jarayon yoki muammoning muhim xususiyatlarini formulalar, tenglamalar, funksiyalar va mantiqiy bog'lanishlar orqali ifodalashdir.",
+    "B": "Bu kompyuterning operatsion tizimini boshqarish va uning ish faoliyatini optimallashtirish uchun ishlatiladigan vositadir.",
+    "C": "Dasturlash tilining grafik elementlarini vizual tarzda ko'rsatuvchi vosita bo'lib, xatolarni avtomatik tuzatadi.",
+    "D": "Dastur kodining bajarilish jarayonini kuzatish va uning xotira iste'molini tahlil qilish uchun mo'ljallangan tizimdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Modul (birlik) testlash deb nimaga aytiladi?",
+    "A": "Dastur kodining alohida qismlarini (test funksiyalari) tekshirishga qaratilgan sinov turi hisoblanadi.",
+    "B": "Dastur modullari o'rtasidagi o'zaro ishlashni tekshirishni o'z ichiga oladigan murakkab testlash usulidir.",
+    "C": "Butun dasturning umumiy ishlashini, ya'ni tizimning barcha komponentlarining birgalikdagi ishini tekshirishdir.",
+    "D": "Dasturning foydalanuvchi talablariga mosligini tekshirish, yakuniy foydalanuvchi nuqtai nazaridan baholashdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar natija kutilganidek bo'lmasa, qanday harakat qilish tavsiya etiladi?",
+    "A": "Kirish ma'lumotlarini tekshirish, dastur kodini qayta ko'rib chiqish, mantiqiy xatolarni aniqlash va algoritmni takomillashtirish.",
+    "B": "Boshqa dasturlash tiliga o'tish va dasturni butunlay yangidan yozish, chunki dastlabki tanlov xato bo'lgan.",
+    "C": "Muammoni butunlay e'tiborsiz qoldirish va boshqa loyihaga o'tish, chunki bu masala yechimga ega emas.",
+    "D": "Kompyuterni qayta ishga tushirish va dasturni bir necha marta takroran ishlatish, bu esa xatolarni yo'qotishi mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kompyuterda masala yechish tushunchasining ta'rifi qaysi javobda to'g'ri ifodalangan?",
+    "A": "Real hayotdagi muammoni formal shaklga keltirib, uni algoritm va dastur yordamida qayta ishlab, kerakli natijani olish jarayoni.",
+    "B": "Faqatgina dasturlash tilida kod yozish va undagi sintaksis xatolarni bartaraf etishga qaratilgan amallar majmuasi.",
+    "C": "Berilgan ma'lumotlarni kompyuter xotirasida saqlash va ularni keyinchalik vizual tarzda foydalanuvchiga taqdim etish usuli.",
+    "D": "Mavjud dasturiy ta'minotlarni yangilash, xavfsizlik kamchiliklarini bartaraf etish hamda unumdorlikni oshirish jarayoni.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'g'ri matematik modelning masala yechish jarayonidagi ahamiyati nimada?",
+    "A": "Murakkab jarayonni soddalashtiradi, o'zgaruvchilarni aniqlaydi va dasturlashdan oldin mantiqni tekshirish imkonini beradi.",
+    "B": "Faqatgina dasturiy kodni tezroq yozishga yordam beradi va sintaksis xatolarning avtomatik tuzatilishini ta'minlaydi.",
+    "C": "Dastur ishlashini avtomatik testlash va unumdorligini optimal darajaga olib chiqish uchun zarur bo'lgan shartlarni belgilaydi.",
+    "D": "Dasturiy loyihani boshqarish, jamoa a'zolari o'rtasida vazifalarni taqsimlash va resurslarni samarali boshqarish tizimi.",
+    "javob": "A"
+  },
+  {
+    "savol": "'Testlash' bosqichining asosiy maqsadi nimadan iborat?",
+    "A": "Dastur to'g'ri ishlashini tekshirish, xatolarni aniqlash va ularni bartaraf etish orqali dastur sifatini oshirish va ishonchliligini ta'minlash.",
+    "B": "Dastur kodini iloji boricha qisqa va ixcham qilib yozish, uning o'qish qulayligini maksimal darajada oshirish.",
+    "C": "Dasturning vizual interfeysini foydalanuvchi talablariga mos ravishda loyihalash va ranglar palitrasini tanlash.",
+    "D": "Dasturga qo'shimcha funksional imkoniyatlar qo'shish, uning umumiy murakkabligini oshirmasdan bajarish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Algoritmning \"aniqlik\" xususiyati uning qanday talabga javob berishini aniq anglatadi?",
+    "A": "Har bir qadam aniq va bir ma'noli boʻlib, ikki xil talqin qilib bo'lmasligi kerakligini bildiradi.",
+    "B": "Jarayon chekli qadamdan so'ng tugashi shart, aks holda algoritm natija bermaydi, bu natijasiz jarayon.",
+    "C": "Algoritm bajarilish natijasida doim aniq bir yechim (natija) olinishi zarurligini ta'minlaydi va bajarilishi shart.",
+    "D": "Amallar bitta xususiy masalaga emas, balki bir turdagi masalaning barcha holatlariga qo'llanilishi lozim.",
+    "javob": "A"
+  },
+  {
+    "savol": "Algoritmni tabiiy tilda ifodalash usulining asosiy xarakteristikasi nimadan iborat?",
+    "A": "Algoritm oddiy, kundalik so'zlashuv tilida, mantiqiy ketma-ketlikni anglash uchun qulay tarzda bayon qilinadi.",
+    "B": "Algoritm maxsus grafik belgilar yordamida, vizual tasvir orqali uning ishlash mantig'ini ko'rsatadi.",
+    "C": "Algoritm dasturlash tiliga yaqin, aniq sintaksisga ega bo'lmagan, mantiqni tekshirishga imkon beruvchi usul.",
+    "D": "Algoritm muayyan dasturlash tilining qoidalari asosida yoziladi va kompyuterda bevosita bajariladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Blok-sxemadagi \"Oval\" shakli (\"Boshlash/Tugatish\") qanday ma'noni aniq anglatadi?",
+    "A": "Algoritmning boshlanishi va tugashini bildirib, jarayonning cheklanganligini vizual tasvirlaydi.",
+    "B": "Ma'lumotlarni kiritish yoki natijani chiqarish amallarini koʻrsatib, axborot almashishni ifodalaydi.",
+    "C": "Hisoblash amallarini bajarish jarayonini ifodalab, har qanday operatsiyani ta'riflaydi.",
+    "D": "Mantiqiy shartni tekshirishni bildiradi, uning natijasiga ko'ra ikki yo'nalishdan biri tanlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkita sonning yig'indisini topish algoritmi qaysi algoritm turiga mansub deb hisoblanadi?",
+    "A": "Ikkita sonning yig'indisini topish amali hech qanday shart tekshirmaydi, shuning uchun u chiziqli algoritm.",
+    "B": "Bu algoritm shartga qarab turli yo'nalishlarni tanlash imkonini berganligi sababli, tarmoqlanuvchi turga kiradi.",
+    "C": "Bu algoritm amallarni ma'lum bir shart bajarilguncha qayta-qayta takrorlagani sababli, siklli algoritmga kiradi.",
+    "D": "Bu algoritm bir nechta o'zaro bog'liq masalalarni hal qilganligi uchun murakkab (kombinatsiyalashgan) algoritmga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Algoritmning \"Aniqlik\" xususiyati nimani talab qiladi?",
+    "A": "Algoritmning har bir qadami aniq va bir ma'noli bo'lishi, ikki xil talqin bo'lmasligi kerak.",
+    "B": "Algoritm har doim chekli qadamlardan so'ng tugallanishi va natija berishi kerak.",
+    "C": "Algoritm faqat bitta xususiy masalaga emas, balki bir turdagi masalalarga qo'llanila olishi kerak.",
+    "D": "Algoritm qadamlari alohida, ketma-ket bajariladigan va to'liq tugallangan bo'lishi kerak.",
+    "javob": "A"
+  },
+  {
+    "savol": "Algoritmning \"Umumiylik (ommaviylik)\" xususiyati nimani ifodalaydi?",
+    "A": "Algoritm bitta xususiy masalaga emas, balki bir turdagi masalaga qo'llanila olishi.",
+    "B": "Algoritmning barcha bosqichlari aniq va ravshan tarzda ifodalanishi majburiyatini.",
+    "C": "Algoritmning cheksiz davom etmasligi va ma'lum vaqtda yakunlanishi zaruratini.",
+    "D": "Algoritmning har doim oldindan aniqlangan natijani berishi majburiyatini ta'minlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yaxshi tuzilgan algoritm dastur yaratishning asosi hisoblanadi. Unda qaysi xususiyatlar algoritmning ishonchli va qayta ishlatiladigan vosita bo'lishini ta'minlaydi?",
+    "A": "Algoritmning aniqlik, tartiblilik, cheklanganlik, natijaviylik va umumiylik xususiyatlari.",
+    "B": "Algoritm faqat dasturlash tilida ifodalangan va to'g'ridan-to'g'ri bajarilishi tufayli.",
+    "C": "Algoritm murakkab masalalarni yechish uchun faqat bitta usulni qo'llagani sababli.",
+    "D": "Algoritmning blok-sxemada vizual tasvirlanishi va oddiy tilda yozilishi tufayli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturlash tushunchasi quyidagi ta'riflarning qaysi biriga eng to'g'ri mos keladi?",
+    "A": "Masalani hal qilish algoritmini kompyuter tushunadigan kodga aylantirish jarayonidir, uning yordamida buyruqlar bajariladi.",
+    "B": "Kompyuter tizimlarini boshqarish hamda uning apparat qismlarini yig'ish va texnik xizmat ko'rsatish bilan bog'liq jarayondir.",
+    "C": "Mavjud dasturiy ta'minotni o'rnatish, uni foydalanuvchilar ehtiyojlariga moslashtirish va sozlash amaliyotidir.",
+    "D": "Kompyuter bilan ma'lumot almashish uchun foydalaniladigan tarmoq protokollarini o'rganish va ularni tizimga implementatsiya qilishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturlashda \"haqiqiy son turi\" (float) nimalarni ifodalaydi va uning asosiy misollari qaysilar?",
+    "A": "Kasr qismiga ega bo'lgan sonlarni ifodalaydi, masalan, 3.14, -0.5, 9.6 kabi qiymatlar bunga kiradi.",
+    "B": "Faqat manfiy va musbat butun sonlarni ifodalaydi, masalan, 5, -12, 1000 kabi qiymatlar bunga kiradi.",
+    "C": "Harflar, so'zlar va matnlarni ifodalaydi, ularni qo'shtirnoq ichiga olish va formatlash talab etiladi.",
+    "D": "Mantiqiy qiymatlarni (True/False) ifodalaydi, matematik operatsiyalarda keng qo'llaniladi va shartli tekshiruvlar uchun muhim.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturlashda taqqoslash operatorlarining asosiy vazifasi nimadan iborat?",
+    "A": "Ikkita qiymatni solishtiradi va natijada mantiqiy qiymat (True/False) qaytaradi.",
+    "B": "Matematik hisoblash amallarini bajaradi (qo'shish, ayirish, ko'paytirish, bo'lish), bu jarayonlar raqamli ma'lumotlar bilan bog'liq.",
+    "C": "Bir nechta shartni birlashtirish va ularning umumiy mantiqiy natijasini aniqlash uchun foydalaniladi.",
+    "D": "O'zgaruvchiga qiymat berish yoki uni boshqa o'zgaruvchiga tenglashtirish, bu tayinlash amalini anglatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyi darajali dasturlash tillarining asosiy xususiyatlari qanday?",
+    "A": "Kompyuterning ichki tuzilishi va protsessor buyruqlariga juda yaqin bo'ladi.",
+    "B": "Inson tiliga yaqin, o'qish va yozish uchun ancha oson va qulay hisoblanadi.",
+    "C": "Dasturni yozish jarayonida ko'p vaqt talab qiladi, ammo tezda ishga tushirilmaydi.",
+    "D": "Faqatgina ma'lumotlar bazasini boshqarish tizimlarida keng qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ma'lumot turlarini to'g'ri tanlashning dastur uchun ahamiyati nimada?",
+    "A": "Dastur xotiradan samarali foydalanishiga va amallarning to'g'ri bajarilishiga bevosita ta'sir etadi.",
+    "B": "Faqatgina dasturning vizual ko'rinishini va foydalanuvchi interfeysini yaxshilashga yordam beradi.",
+    "C": "Dasturni tarmoq orqali uzatish tezligini oshiradi, boshqa jihatlarga ta'sir ko'rsatmaydi.",
+    "D": "Algoritmlarni avtomatik optimallashtirishga xizmat qiladi, bu esa dasturchi vazifasini yengillashtiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dastur bajarilishi davomida qiymati oʻzgarmaydigan miqdor nima deb ataladi?",
+    "A": "Konstanta deb ataladi va ko'pincha katta harflar bilan yoziladi, masalan: PI = 3.14159.",
+    "B": "Oʻzgaruvchi deb ataladi, chunki uning qiymati dastur davomida faqat bir marta belgilanadi.",
+    "C": "Funksiya deb ataladi, u ma'lum bir vazifani bajarish uchun chaqiriladi va natija qaytaradi.",
+    "D": "Operator deb ataladi, u qiymatlar ustida mantiqiy yoki arifmetik amallarni bajaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturda kod ichida yozilib, dasturning bajarilishiga ta'sir ko'rsatmaydigan matnlar nima deb nomlanadi?",
+    "A": "Izohlar deb nomlanadi, ular kodni tushuntirish va eslatma qoldirish uchun ishlatiladi.",
+    "B": "Sintaksis elementlari deb nomlanadi, ular tilning qoidalariga rioya qilishni ta'minlaydi.",
+    "C": "Kalit so'zlar deb nomlanadi, ular dasturlash tilining ajralmas qismlarini tashkil etadi.",
+    "D": "Ma'lumotlar turlari deb nomlanadi, ular o'zgaruvchilarda saqlanadigan qiymat turini belgilaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python sintaksisida identifikatorlar (nomlar) qoʻyishda qaysi qoida toʻgʻri hisoblanadi?",
+    "A": "Nom harf yoki pastki chiziq bilan boshlanishi lozim, raqamdan emas",
+    "B": "Nom faqat katta harflardan tuzilishi shart, belgilar kiritilmaydi",
+    "C": "Nom maxsus if, for xizmatchi soʻzlari bilan boshlanishi mumkin",
+    "D": "Nom istalgan turdagi tinish belgilari bilan erkin boshlana oladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qavslar mavjud boʻlmaganda operatorlarning toʻgʻri bajarilish ketma-ketligini toping.",
+    "A": "Daraja, koʻpaytirish/boʻlish, qoʻshish/ayirish, taqqoslash, mantiqiy",
+    "B": "Koʻpaytirish/boʻlish, daraja, qoʻshish/ayirish, mantiqiy, taqqoslash",
+    "C": "Mantiqiy, taqqoslash, daraja, koʻpaytirish/boʻlish, qoʻshish/ayirish",
+    "D": "Taqqoslash, daraja, qoʻshish/ayirish, koʻpaytirish/boʻlish, mantiqiy",
+    "javob": "A"
+  },
+  {
+    "savol": "Pythonʼda foydalanuvchidan maʼlumot oluvchi input() funksiyasining xususiyati qaysi?",
+    "A": "U foydalanuvchi kiritgan har qanday qiymatni faqat satr (str) koʻrinishida qaytaradi",
+    "B": "U foydalanuvchi kiritgan butun sonlarni avtomatik ravishda butun son (int) qiladi",
+    "C": "U kiritilgan qiymat turini kiritish jarayonida avtomatik ravishda toʻgʻri aniqlaydi",
+    "D": "U kiritilgan har qanday qiymatni doimiy ravishda roʻyxat (list) shakliga oʻtkazadi",
+    "javob": "A"
+  },
+  {
+    "savol": "print(1, 2, 3, sep=\"-\") kodi bajarilganda konsolga qanday natija chiqariladi?",
+    "A": "1-2-3 qiymati yaxlit ekranga chiqariladi",
+    "B": "1 2 3 - qiymati ajralib ekranga chiqadi",
+    "C": "-1-2-3 qiymati toʻliq ekranga chiqadi",
+    "D": "1, 2, 3 qiymati vergul bilan chiqariladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python shartli operatorlarida quyidagi qiymatlarning qaysi guruhi False hisoblanadi?",
+    "A": "Boʻsh roʻyxat ([]), sonli nol (0) hamda None qiymatlari",
+    "B": "Elementi mavjud roʻyxat ([0]) hamda boʻsh boʻlmagan satr",
+    "C": "Manfiy butun sonlar (-1, -5) va har qanday toʻliq kortej",
+    "D": "Haqiqiy musbat sonlar hamda maxsus True mantiqiy belgisi",
+    "javob": "A"
+  },
+  {
+    "savol": "Lugʻat (dict) tuzilmasida ishlatiladigan kalitlarga nisbatan qanday talab mavjud?",
+    "A": "Kalitlar doimo takrorlanmas va oʻzgarmas turda boʻlishi lozim",
+    "B": "Kalitlar har doim faqat butun son (int) turida berilishi shart",
+    "C": "Kalitlar faqat oʻzgaruvchan roʻyxat (list) shaklida boʻlishi darkor",
+    "D": "Kalitlar bir xil nom bilan bir necha marta takrorlanishi mumkin",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida roʻyxat (list) qanday asosiy xususiyatlarga ega maʼlumotlar tuzilmasi hisoblanadi?",
+    "A": "Elementlari tartiblangan, dinamik oʻlchamli hamda qiymatlari oʻzgartiriladigan tuzilma hisoblanadi.",
+    "B": "Elementlari tartiblanmagan, statik oʻlchamli hamda qiymatlari oʻzgarmas qoladigan tuzilma hisoblanadi.",
+    "C": "Faqat bir xil maʼlumot turidagi qiymatlarni oʻzida saqlovchi oʻzgarmas maʼlumot tuzilmasi hisoblanadi.",
+    "D": "Kalit va qiymat juftliklaridan tashkil topgan, oʻlchami oldindan qatʼiy belgilangan tuzilma hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi `list(range(1, 6))` kodi bajarilishi natijasida qanday roʻyxat shakllanadi?",
+    "A": "[1, 2, 3, 4, 5] koʻrinishidagi sonlar roʻyxati hosil boʻladi.",
+    "B": "[1, 2, 3, 4, 5, 6] koʻrinishidagi sonlar roʻyxati shakllanadi.",
+    "C": "[0, 1, 2, 3, 4, 5] koʻrinishidagi butun sonlar roʻyxati olinadi.",
+    "D": "[2, 3, 4, 5, 6] elementlaridan iborat yangi roʻyxat yaratiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻrtta elementdan iborat boʻlgan roʻyxatda `mevalar[4]` indeksiga murojaat qilinganda qanday holat yuz beradi?",
+    "A": "Mavjud boʻlmagan indeks sababli IndexError xatoligi yuzaga keladi.",
+    "B": "Roʻyxatning eng oxirgi elementi avtomatik tarzda ekranga chiqariladi.",
+    "C": "Murojaat qilingan oʻringa sukut boʻyicha None qiymati qaytariladi.",
+    "D": "Indeks mavjud boʻlmagani uchun dasturda TypeError xatosi koʻrsatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Roʻyxatga element qoʻshuvchi `append()` va `extend()` metodlari oʻrtasidagi asosiy farq nimadan iborat?",
+    "A": "append argumentni bitta yaxlit element qilib, extend esa birma-bir qoʻshadi.",
+    "B": "append faqat sonli qiymatlarni, extend esa faqat matnli elementlarni qoʻshadi.",
+    "C": "append elementni roʻyxat boshiga, extend esa uni roʻyxat oxiriga joylaydi.",
+    "D": "append yangi roʻyxat nusxasini yaratadi, extend esa asl roʻyxatni oʻzgartiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Roʻyxatdan elementni oʻchirishda `pop()` metodining `remove()` metodidan asosiy farqi nimada?",
+    "A": "pop koʻrsatilgan indeks boʻyicha oʻchiradi va shu element qiymatini qaytaradi.",
+    "B": "pop berilgan qiymat boʻyicha qidirib oʻchiradi, lekin hech narsa qaytarmaydi.",
+    "C": "pop roʻyxatdagi barcha bir xil elementlarni birdaniga butunlay oʻchirib tashlaydi.",
+    "D": "pop faqat roʻyxatning birinchi elementini oʻchirib, yangi roʻyxat hosil qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sikl yordamida roʻyxat elementlari bilan birga ularning tartib indeksini ham olish uchun qaysi funksiyadan foydalaniladi?",
+    "A": "Har bir element va uning indeksini juftlikda qaytaruvchi enumerate funksiyasidan.",
+    "B": "Faqat roʻyxat elementlari sonini hisoblab beruvchi len oʻrnatilgan funksiyasidan.",
+    "C": "Elementlarning indekslarini alohida generatsiya qiluvchi range funksiyasidan.",
+    "D": "Roʻyxat elementlarini saralab indekslar ketma-ketligini beruvchi sorted vositasidan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan `matritsa = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]` roʻyxatida `matritsa[1][2]` ifodasi qaysi qiymatni qaytaradi?",
+    "A": "6 qiymatini qaytaradi, yaʼni 1-qatordagi 2-indeksdagi elementni oladi.",
+    "B": "4 qiymatini qaytaradi, yaʼni 1-qatordagi 0-indeksdagi elementni oladi.",
+    "C": "8 qiymatini qaytaradi, yaʼni 2-qatordagi 1-indeksdagi elementni oladi.",
+    "D": "5 qiymatini qaytaradi, yaʼni markazda joylashgan oʻrta elementni ajratadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida alohida belgi (char) maʼlumotlar toifasi qanday tashkil etilgan?",
+    "A": "Alohida toifa mavjud emas, belgi uzunligi birga teng oddiy qatordir",
+    "B": "Har bir belgi xotirada alohida char nomli maxsus toifada saqlanadi",
+    "C": "Belgilar avtomatik ravishda butun sonli baytlar toifasiga oʻtadi",
+    "D": "Alohida belgi doimo oʻzgarmas kortej elementi sifatida belgilanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Koʻp qatorli matnlarni hosil qilish uchun qanday tirnoq belgilaridan foydalaniladi?",
+    "A": "Matn chegaralarida uchta bir xil tirnoq belgilaridan foydalaniladi",
+    "B": "Matn chegaralarida bittadan teskari qiyshiq chiziq qoʻllanadi",
+    "C": "Matn chegaralarida maxsus burchakli qavslar juftligi qoʻllanadi",
+    "D": "Matn chegaralarida figurali qavslar va doiraviy belgilar yoziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mavjud boʻlmagan indeks orqali qator belgisiga murojaat qilinganda qanday xatolik yuzaga keladi?",
+    "A": "Dastur Indexerror: string index out of range xatoligini qaytaradi",
+    "B": "Dastur Typeerror: invalid string indexing type xatoligini qaytaradi",
+    "C": "Dastur Valueerror: sequence subscript out limit xatoligini qaytaradi",
+    "D": "Dastur Syntaxerror: unexpected boundary range xatoligini qaytaradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Roʻyxat elementlarini bitta satrga birlashtirish uchun qaysi metoddan foydalaniladi?",
+    "A": "Elementlar orasiga belgi qoʻyib birlashtiruvchi join() metodidan",
+    "B": "Elementlar orasiga belgi qoʻyib birlashtiruvchi merge() metodidan",
+    "C": "Elementlar orasiga belgi qoʻyib birlashtiruvchi union() metodidan",
+    "D": "Elementlar orasiga belgi qoʻyib birlashtiruvchi concat() metodidan",
+    "javob": "A"
+  },
+  {
+    "savol": "f-qatorda {ball:.2f} format spetsifikatori qoʻllanilganda natija qanday koʻrinishda boʻladi?",
+    "A": "Haqiqiy sonning kasr qismi aynan ikkita raqamgacha yaxlitlab beriladi",
+    "B": "Berilgan sonning butun qismiga ikkita noldan iborat belgi qoʻshiladi",
+    "C": "Sonli qiymat ikkita boʻsh joy qoldirgan holda oʻng tomonga siljiydi",
+    "D": "Haqiqiy son avtomatik tarzda foiz koʻrinishidagi satrga aylantiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida ord() funksiyasi qanday asosiy vazifani bajaradi?",
+    "A": "Berilgan belgining xalqaro Unicode tizimidagi sonli kodini qaytaradi",
+    "B": "Berilgan sonli kodga mos keluvchi belgining oʻzini matn qilib beradi",
+    "C": "Berilgan qatordagi barcha elementlarni tartiblangan roʻyxatga oladi",
+    "D": "Berilgan satrning umumiy belgilar sonini butun qiymatda hisoblaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Palindrom soʻzni aniqlash dasturida qatorning oʻziga xos qaysi xususiyati tekshiriladi?",
+    "A": "Qatorning toʻgʻridan va teskaridan bir xil oʻqilishi solishtiriladi",
+    "B": "Qator tarkibidagi unli va undosh harflar sonining tengligi qaraladi",
+    "C": "Qator uzunligi aynan juft sondan iborat ekanligi tekshirib koʻriladi",
+    "D": "Qator bosh harf bilan boshlanib oxiri nuqta bilan tugashi tekshiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Roʻyxatda a = [10, 20, 30, 40, 50] berilgan boʻlsa, a[1:4] kesim (slice) amali qanday natijani qaytaradi?",
+    "A": "[20, 30, 40] elementlaridan iborat qism roʻyxatni qaytaradi.",
+    "B": "[10, 20, 30] elementlaridan iborat qism roʻyxatni qaytaradi.",
+    "C": "[20, 30, 40, 50] qiymatlaridan iborat qism roʻyxatni uzatadi.",
+    "D": "[10, 20, 30, 40] elementlaridan iborat yangi kesim beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Roʻyxat elementlarini oʻchirishda remove() va pop() metodlari oʻrtasidagi asosiy farq nimadan iborat?",
+    "A": "remove qiymat boʻyicha oʻchiradi, pop esa indeks boʻyicha oʻchirib qiymatni qaytaradi.",
+    "B": "remove faqat oxirgi elementni oladi, pop esa indeks boʻyicha barcha qiymatni tozalaydi.",
+    "C": "remove indeks boʻyicha oʻchiradi, pop esa faqat birinchi uchragan qiymatni yoʻqotadi.",
+    "D": "remove xatolik bermay oʻchiradi, pop metodi esa mavjud boʻlmagan qiymatda toʻxtaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kortej (tuple) obyektiga nisbatan qaysi metodlarni toʻgʻridan-toʻgʻri qoʻllash mumkin?",
+    "A": "Faqat count() va index() metodlarini qoʻllash imkoniyati mavjud.",
+    "B": "Faqat append() va remove() kabi oʻzgartiruvchi metodlar ishlaydi.",
+    "C": "Faqat sort() hamda reverse() amallari yordamida qayta tartiblanadi.",
+    "D": "Faqat clear() va pop() amallari orqali tozalash amali bajariladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kortej elementlarini t = (1, 2, 3); x, y, z = t koʻrinishida alohida oʻzgaruvchilarga ajratish jarayoni nima deb ataladi?",
+    "A": "Unpacking jarayoni deb nomlanadi va toʻplam qismlarga ajratiladi.",
+    "B": "Indexing usuli deb ataladi va har bir element alohida chaqiriladi.",
+    "C": "Slicing amali hisoblanadi va toʻplam maʼlum bir qadam bilan kesiladi.",
+    "D": "Mapping qoidasi deyiladi va kalitlar qiymatlarga oʻzaro bogʻlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻplamdan (set) elementni oʻchirishda remove() va discard() metodlarining farqi nimada?",
+    "A": "Mavjud boʻlmagan element oʻchirilganda remove xato beradi, discard esa xato bermaydi.",
+    "B": "Mavjud boʻlmagan element tanlanganda discard xato beradi, remove esa jim oʻtkazadi.",
+    "C": "remove metodi tasodifiy elementni oʻchiradi, discard esa koʻrsatilgan qiymatni oladi.",
+    "D": "discard amali butun toʻplamni tozalaydi, remove esa faqat bitta elementni yoʻqotadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻplamning (set) oʻzgarmas (immutable) varianti Python tilida qanday nomlanadi?",
+    "A": "frozenset turi deb ataladi va uning tarkibini keyinchalik oʻzgartirib boʻlmaydi.",
+    "B": "tupleset shakli deb ataladi va u faqat raqamli qiymatlarni oʻzida qabul qiladi.",
+    "C": "staticset varianti deb yuritiladi va u faqat satrli maʼlumotlarni saqlashga xizmat qiladi.",
+    "D": "constset toʻplami hisoblanadi va xotiradan doimiy ravishda statik joy egallab turadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Lugʻatdan maʼlumot oʻqishda get(k, default) metodidan foydalanishning asosiy afzalligi nima?",
+    "A": "Kalit lugʻatda mavjud boʻlmagan taqdirda dastur toʻxtab qolmasdan birlamchi qiymat qaytadi.",
+    "B": "Kalit lugʻatda mavjud boʻlmagan paytda KeyError xatoligini majburiy ravishda ekranga chiqaradi.",
+    "C": "Qidirilgan kalitni avtomatik ravishda birlamchi qiymat bilan lugʻat tarkibiga qoʻshib qoʻyadi.",
+    "D": "Lugʻatning barcha kalit va qiymat juftliklarini toʻliq oʻchirib, yangidan indekslab beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida sikl tushunchasining asosiy vazifasi qaysi javobda to'g'ri ifodalangan?",
+    "A": "Muayyan amallar blokini shart bajarilguncha yoki ketma-ketlik tugaguncha takroran bajarish",
+    "B": "Dasturdagi barcha o'zgaruvchilarning turlarini dinamik tarzda avtomatik xotirada tekshirish",
+    "C": "Foydalanuvchi kiritgan ma'lumotlarni mantiqiy xatolardan avtomatik tozalash va saqlash",
+    "D": "Matnli ma'lumotlarni qat'iy belgilangan tartibda ekranga bir martagina chiqarib berish",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi qiymatlardan qaysi biri Python sikl shartida tekshirilganda avtomatik ravishda False deb baholanadi?",
+    "A": "Bo'sh satr, nol soni (0), bo'sh ro'yxat hamda None obyekti",
+    "B": "Faqat manfiy sonlar hamda maxsus kiritilgan simvollarning barchasi",
+    "C": "Har qanday bo'sh bo'lmagan matnli satrlar va noldan katta butun sonlar",
+    "D": "Faqat mantiqiy True qiymatini saqlovchi o'zgaruvchilar to'plami",
+    "javob": "A"
+  },
+  {
+    "savol": "list(range(2, 9, 3)) ifodasi bajarilganda qanday natija hosil bo'ladi?",
+    "A": "[2, 5, 8] ro'yxati shakllanadi",
+    "B": "[2, 5, 8, 11] ro'yxati olinadi",
+    "C": "[2, 3, 6, 9] ro'yxati hosil bo'ladi",
+    "D": "[3, 6, 9] ko'rinishidagi ro'yxat",
+    "javob": "A"
+  },
+  {
+    "savol": "Sikllarni boshqarishda break operatorining vazifasi to'g'ri ko'rsatilgan javobni aniqlang.",
+    "A": "Siklni darhol to'xtatadi va boshqaruvni sikldan keyingi operatorga uzatadi",
+    "B": "Faqat joriy iteratsiyani tashlab, siklning navbatdagi iteratsiyasiga o'tadi",
+    "C": "Ichma-ich sikllarda bir vaqtning o'zida barcha tashqi sikllarni to'xtatadi",
+    "D": "Mantiqiy shart False bo'lishini kutib, siklni vaqtincha to'xtatib turadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kod bajarilishi natijasida ekranga nima chop etiladi?for i in range(1, 5): if i == 3: continue print(i, end=\" \")",
+    "A": "1 2 4 natijasi chiqariladi",
+    "B": "1 2 natijasi chiqariladi",
+    "C": "1 2 3 4 natijasi chiqadi",
+    "D": "3 4 5 natijasi chiqadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python sikllaridagi else bloki qaysi holatda bajariladi?",
+    "A": "Sikl tanasi break operatori orqali to'xtatilmasdan, tabiiy ravishda to'liq tugaganda",
+    "B": "Sikl har bir iteratsiyani yakunlagan paytda uzluksiz ravishda qayta ishga tushganda",
+    "C": "Sikl ichida break operatori muvaffaqiyatli ishlab, sikl muddatidan oldin uzilganda",
+    "D": "Faqat siklning boshlang'ich sharti birinchi tekshirishdayoq noto'g'ri (False) bo'lganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Pythonda pass operatorining vazifasi va amaliy ahamiyati nimadan iborat?",
+    "A": "Hech qanday amal bajarmaydi, sintaksis tana talab qilganda bo'sh joyni to'ldirishga xizmat qiladi",
+    "B": "Sikl hisoblagichini avtomatik ravishda bittaga oshirib, keyingi iteratsiyani chaqirib beradi",
+    "C": "Mavjud xatoliklarni e'tiborsiz qoldirib, dastur bajarilishini majburiy ravishda davom ettiradi",
+    "D": "Sikl bajarilishi tugagandan so'ng xotirada band qilingan barcha o'zgaruvchilarni butunlay o'chiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturida istisno ushlanmay qolganda chiqariladigan Traceback xabarining eng pastki qatorida nima aks etadi?",
+    "A": "Yuzaga kelgan istisnoning aniq turi hamda uning sababini izohlovchi matnli xabari ko'rsatiladi.",
+    "B": "Dasturning eng birinchi chaqirilgan asosiy moduli va undagi birinchi qator raqami keltiriladi.",
+    "C": "Xato sodir bo'lishidan oldin muvaffaqiyatli bajarilgan barcha ichki funksiyalar to'liq ro'yxati beriladi.",
+    "D": "Operatsion tizimning xotira holati va protsessorning joriy registrlaridagi ma'lumotlar yoziladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python istisnolar ierarxiyasida eng yuqori cho'qqida turuvchi barcha istisnolarning asosiy ota sinfi qaysi hisoblanadi?",
+    "A": "BaseException sinfi hisoblanadi.",
+    "B": "ArithmeticError sinfi hisoblanadi.",
+    "C": "StandardError sinfi hisoblanadi.",
+    "D": "SystemException sinfi hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturida \"5\" + 3 ifodasi hisoblanishga urinilganda qanday sababga ko'ra qaysi istisno yuzaga keladi?",
+    "A": "Satr va butun son ustida qo'shish amali mos kelmaganligi sababli TypeError xatosi chiqariladi.",
+    "B": "Satr qiymatini raqamga aylantirib bo'lmaganligi sababli ValueError xatosi chiqariladi.",
+    "C": "Berilgan ifodada qavslar to'g'ri yopilmaganligi sababli SyntaxError xatosi chiqariladi.",
+    "D": "Butun son obyekti xotirada noto'g'ri taqsimlanganligi sababli MemoryError xatosi chiqariladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "except ValueError as e: sintaksisidagi e o'zgaruvchisining asosiy vazifasi va mavjudlik doirasi nimadan iborat?",
+    "A": "Istisno haqidagi xabar matnini o'zida saqlaydi va faqatgina mos except bloki ichida mavjud bo'ladi.",
+    "B": "Dastur xatosini to'liq global miqyosda saqlaydi va kodning istalgan joyidan murojaat qilish mumkin bo'ladi.",
+    "C": "Xatoning faqat qator raqamini butun son sifatida saqlaydi va finally blokida ishlatish uchun uzatiladi.",
+    "D": "Yuzaga kelgan xatoni tuzatish bo'yicha takliflarni ro'yxat ko'rinishida doimiy xotirada saqlab turadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "except bloki ichida hech qanday argumentsiz shunchaki raise operatori chaqirilsa, qanday hodisa ro'y beradi?",
+    "A": "Ushbu blokda ushlangan joriy istisno hech qanday o'zgarishsiz yuqori chaqiruv zanjiriga qayta uzatiladi.",
+    "B": "Dastur o'z ishini xotirjam davom ettiradi va avvalgi yuzaga kelgan barcha xatolarni o'chirilgan deb hisoblaydi.",
+    "C": "Barcha istisnolarni darhol RuntimeError turiga aylantiradi va foydalanuvchiga tizimli ogohlantirish beradi.",
+    "D": "Dasturning boshlang'ich qatoriga qaytib, xato ro'y bergan amallarni avtomatik ravishda boshidan qayta bajaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python'da raise ... from operatori qanday amaliy maqsadda qo'llaniladi?",
+    "A": "Boshqa xatoni ko'tarishda asl boshlang'ich xato sababini yo'qotmasdan Traceback zanjirida saqlab qolish uchun.",
+    "B": "Yuzaga kelgan xatolikni butunlay e'tiborsiz qoldirish va uni fayl jurnaliga yozmasdan chetlab o'tish uchun.",
+    "C": "Bir vaqtning o'zida ikkita mustaqil try blokini bir-biri bilan parallel holatda ishga tushirish uchun.",
+    "D": "Faqatgina ma'lumotlar bazasi bilan ulanish uzilganda funksiyani avtomatik tarzda qayta yuklash uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan foydalanuvchi kiritgan ma'lumotlarni tekshirish uchun assert operatoridan foydalanish tavsiya etilmaydi?",
+    "A": "Python -O (optimizatsiya) rejimida ishga tushirilganda assert tekshiruvlari butunlay o'chirib tashlanadi.",
+    "B": "assert operatori matnli qiymatlar bilan ishlay olmaydi va faqat mantiqiy True qiymatlarini qabul qiladi.",
+    "C": "assert tekshiruvi xato bo'lganda dasturni to'xtatmaydi, balki noto'g'ri qiymatlarni sukut bo'yicha qoldiradi.",
+    "D": "Foydalanuvchi ma'lumotlarida assert ishlatilsa, ma'lumotlar bazasidagi barcha ulanishlar darhol uziladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kod bajarilganda konsolga nima chiqadi?def daraja(son, daraja=2): return son ** darajaprint(daraja(4))",
+    "A": "16 qiymati chop etiladi",
+    "B": "8 qiymati chop etiladi",
+    "C": "4 qiymati chop etiladi",
+    "D": "2 qiymati chop etiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python funksiyasidan 'return a, b' ko'rinishida bir nechta qiymat qaytarilsa, natija qaysi ma'lumot turida bo'ladi?",
+    "A": "Kortej (tuple) ko'rinishida qaytariladi",
+    "B": "Ro'yxat (list) ko'rinishida qaytariladi",
+    "C": "Lug'at (dict) ko'rinishida qaytariladi",
+    "D": "To'plam (set) ko'rinishida qaytariladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya ichida turib global o'zgaruvchining qiymatini o'zgartirish uchun qaysi kalit so'z ishlatiladi?",
+    "A": "global kalit so'zi ishlatiladi",
+    "B": "extern kalit so'zi ishlatiladi",
+    "C": "public kalit so'zi ishlatiladi",
+    "D": "static kalit so'zi ishlatiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida lambda funksiyalarning asosiy xususiyati nimada?",
+    "A": "Yagona ifodadan tashkil topgan, nomsiz va bir qatorli qisqa funksiyalarni tezkor yaratish",
+    "B": "Murakkab tuzilmali sikllarni cheksiz miqdorda birlashtirib, tizim xotirasini qisqartirish",
+    "C": "Funksiya parametrlarini har qanday turdagi xatoliklardan avtomatik tarzda to'liq himoyalash",
+    "D": "Faqat bir xil qiymat qaytaruvchi o'zgarmas global konstantalarni e'lon qilishda qo'llash",
+    "javob": "A"
+  },
+  {
+    "savol": "Rekursiv funksiyalarda 'bazaviy holat' (to'xtash sharti) nima sababdan bo'lishi shart?",
+    "A": "Funksiyaning o'zini o'zi cheksiz chaqirishi va xotira to'lib xatolik ro'y berishini oldini olish uchun",
+    "B": "Funksiyaga uzatilayotgan barcha argumentlarning turlarini qat'iy tekshirib nazorat qilish uchun",
+    "C": "Dastur kodining bajarilish jarayonida faqat standart ma'lumotlar bilan ishlashini ta'minlash uchun",
+    "D": "Funksiyadan qaytadigan barcha natijalarni avtomatik tarzda matnli satrga aylantirib berish uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Python tilida funksiya nima vazifa bajarishini tushuntiruvchi docstring qanday yoziladi va qaysi maxsus atribut orqali o'qiladi?",
+    "A": "Uchta qo'shtirnoq (\"\"\") ichida yoziladi va __doc__ maxsus atributi orqali o'qiladi",
+    "B": "Bitta panjara (#) belgisi bilan yoziladi va __info__ maxsus atributi orqali o'qiladi",
+    "C": "Ikkita yulduzcha (**) ichida yoziladi va __help__ maxsus atributi orqali o'qiladi",
+    "D": "Kvadrat qavslar ([]) ichida yoziladi va __name__ maxsus atributi orqali o'qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python da «sys.path» ro'yxatining asosiy vazifasi nima?",
+    "A": "Modullarni import qilish paytida qidiriladigan kataloglar manzillarini saqlash",
+    "B": "Dasturda ishlatilayotgan barcha global o'zgaruvchilarning nomlarini saqlash",
+    "C": "Loyihadagi barcha funksiyalarning bajarilish vaqtini avtomatik hisoblab borish",
+    "D": "Faqat tashqi virtual muhitlarga o'rnatilgan paketlar katalogini aniqlab berish",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlarida «if __name__ == '__main__':» konstruksiyasidan qanday maqsadda foydalaniladi?",
+    "A": "Fayl mustaqil ishga tushirilgandagina bajarilishi lozim bo'lgan kodni ajratish uchun",
+    "B": "Modul boshqa faylga import qilinganda uning barcha funksiyalarini avtomatik ishlatish",
+    "C": "Dasturdagi barcha global o'zgaruvchilarni himoyalangan lokal maydonga ko'chirish uchun",
+    "D": "Loyiha ichidagi siklik import holatlarini aniqlash va ularni bartaraf qilish maqsadida",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlashida siklik import (circular import) muammosi qanday vaziyatda yuzaga keladi?",
+    "A": "Ikki yoki undan ortiq modullar o'zaro bir-birini bevosita yoki bilvosita import qilganda",
+    "B": "Bitta modul ichida bitta nomli funksiya bir necha marta qayta-qayta e'lon qilingan paytda",
+    "C": "Modul nomi bilan Python standart kutubxonasidagi tayyor modul nomi ustma-ust tushganda",
+    "D": "Foydalanuvchi mavjud bo'lmagan tashqi paketni pip orqali o'rnatishga urinish ko'rsatganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlarida katalog ichidagi «__init__.py» faylining asosiy vazifasi nimadan iborat?",
+    "A": "Katalogni Python paketi sifatida belgilash va kerakli paket sozlamalarini bajarish",
+    "B": "Katalogdagi barcha .py fayllarni o'chirib faqat bitta boshqaruv modulini qoldirish",
+    "C": "Modul ichidagi barcha sinflarni avtomatik tarzda abstract holatga o'tkazib berish",
+    "D": "Tashqi kutubxonalarning barchasini to'g'ridan-to'g'ri operatsion tizimga o'rnatish",
+    "javob": "A"
+  },
+  {
+    "savol": "Python da xavfsiz autentifikatsiya parollari yoki kriptografik tokenlar yaratish uchun nega random moduli emas, balki secrets moduli tavsiya etiladi?",
+    "A": "random moduli kriptografik xavfsiz emas, secrets esa maxsus xavfsiz algoritmlardan foydalanadi",
+    "B": "random moduli faqat butun sonlar hosil qiladi, secrets esa matnli ma'lumotlarni yarata oladi",
+    "C": "random moduli faqat bitta tizimda ishlaydi, secrets esa turli platformalarda universal ishlaydi",
+    "D": "random moduli xotirani juda ko'p sarflaydi, secrets esa dastur tezligini oshirishga xizmat qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python standart kutubxonasining «collections» modulidagi «Counter», «defaultdict» va «deque» sinflarining tegishli vazifalari qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "Elementlarni sanash, mavjud bo'lmagan kalitga birlamchi qiymat berish va ikki tomonlama navbat hosil qilish",
+    "B": "Ma'lumotlarni saralash, matnlardan andoza bo'yicha so'z qidirish hamda binar xesh funksiyalarini hisoblash",
+    "C": "SQLite bazasiga ulanish, operatsion tizim muhitini o'rganish va sanalarni matn ko'rinishida formatlash",
+    "D": "Tasodifiy sonlar generatsiyasi, massivlar o'lchamini o'zgartirish va internetdan fayllarni yuklab olish",
+    "javob": "A"
+  },
+  {
+    "savol": "Python da «PyPI» (Python Package Index) ning asosiy maqsadi va undan foydalanish tartibi qanday?",
+    "A": "Dasturchilar uchun ochiq paketlar ombori bo'lib, undagi paketlar loyihaga «pip» orqali o'rnatiladi",
+    "B": "Python kodini mashina tiliga o'tkazuvchi kompilyator bo'lib, u tizim xotirasida bevosita ishlaydi",
+    "C": "Mahalliy ma'lumotlar bazalarini boshqarish uchun xizmat qiladigan standart SQL drayver hisoblanadi",
+    "D": "Loyihaning barcha bayt-kod keshlarini avtomatik tozalab turuvchi maxsus operatsion tizim xizmatidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturlashda keng qo'llanadigan Unix timestamp qiymati qaysi vaqt lahzasidan boshlab o'tgan soniyalarni ifodalaydi?",
+    "A": "1970-yil 1-yanvar soat 00:00:00 UTC lahzasidan boshlab hisoblangan soniyalarni bildiradi.",
+    "B": "1980-yil 1-yanvar soat 00:00:00 UTC lahzasidan boshlab hisoblangan soniyalarni bildiradi.",
+    "C": "2000-yil 1-yanvar soat 00:00:00 UTC lahzasidan boshlab hisoblangan soniyalarni bildiradi.",
+    "D": "1900-yil 1-yanvar soat 00:00:00 UTC lahzasidan boshlab hisoblangan soniyalarni bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "calendar modulining monthrange(yil, oy) funksiyasi chaqirilganda qanday natija qaytaradi?",
+    "A": "Oyning birinchi kuni hafta kuni tartib raqami hamda shu oydagi jami kunlar sonini qaytaradi.",
+    "B": "Oyning birinchi va oxirgi sanalarini bildiruvchi ikkita date sinfi obyektlarini qaytaradi.",
+    "C": "Faqat berilgan oydagi dam olish kunlari soni hamda jami ish kunlari miqdorini qaytaradi.",
+    "D": "Ko'rsatilgan oyning barcha haftalarini ichma-ich joylashgan ro'yxatlar ko'rinishida beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "timedelta obyekti ichki ko'rinishda davomiylikni qaysi uchta asosiy birlikda saqlaydi?",
+    "A": "Kunlar (days), soniyalar (seconds) va mikrosoniyalar (microseconds) birliklarida.",
+    "B": "Haftalar (weeks), soatlar (hours) hamda millisoniyalar (milliseconds) birliklarida.",
+    "C": "Yillar (years), oylar (months) hamda daqiqalar (minutes) o'lchov birliklarida.",
+    "D": "Soatlar (hours), daqiqalar (minutes) va soniyalar (seconds) o'lchov birliklarida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aware holatdagi datetime obyektini boshqa vaqt mintaqasiga o'tkazish uchun qaysi metoddan foydalaniladi?",
+    "A": "astimezone() metodi orqali vaqt boshqa vaqt mintaqasiga to'g'ri qayta hisoblab o'tkaziladi.",
+    "B": "replace() metodi orqali obyektning barcha vaqt parametrlari o'zgarishsiz qayta belgilanadi.",
+    "C": "combine() metodi yordamida yangi mintaqa obyekti avvalgi sanaga shunchaki qo'shib qo'yiladi.",
+    "D": "fromisoformat() metodi orqali sana matn sifatida o'qilib boshqatdan generasiya qilinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "datetime.strptime() metodida berilgan format satri kiritilgan sana matniga to'liq mos kelmasa nima yuz beradi?",
+    "A": "Dastur matnni tahlil qila olmagani sababli darhol ValueError xatosini keltirib chiqaradi.",
+    "B": "Dastur hech qanday xatolik bermaydi va sukut bo'yicha None qiymatini qaytarib beradi.",
+    "C": "Matn avtomatik tarzda ISO formatiga keltiriladi va jarayon xatosiz davom ettiriladi.",
+    "D": "Mos kelmagan belgilar tashlab yuborilib, faqat to'g'ri sonlar asosida obyekt tuziladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Alohida mavjud bo'lgan date obyekti va time obyektini yagona datetime obyektiga aylantirish uchun qaysi metod ishlatiladi?",
+    "A": "datetime.combine(sana, vaqt) metodi orqali ikkala ma'lumot bitta obyektga birlashtiriladi.",
+    "B": "datetime.concat(sana, vaqt) funksiyasi orqali ikkala obyekt matn sifatida ulab olinadi.",
+    "C": "date.merge(vaqt) metodi yordamida mavjud sana obyektiga vaqt parametrlari qo'shiladi.",
+    "D": "time.attach(sana) funksiyasi orqali vaqt obyekti kalendar sanasi bilan biriktiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturlashda rekursiv funksiya tushunchasiga berilgan eng to‘g‘ri ta’rif qaysi?",
+    "A": "Funksiya tanasi ichida o‘z nomiga qayta murojaat qiluvchi dasturiy blokdir.",
+    "B": "Sikl operatorlari yordamida buyruqlarni bir necha bor bajaruvchi moduldir.",
+    "C": "Boshqa biror funksiyaning manzilini argument sifatida qabul qiluvchi koddir.",
+    "D": "Dastur ishga tushishi bilan xotiradan avtomatik tarzda o‘chiriluvchi qismdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Rekursiv funksiyalarda «chaqiruv chuqurligi» (recursion depth) tushunchasi nimani ifodalaydi?",
+    "A": "Stekda bir vaqtning o‘zida yakunlanmasdan saqlanib turgan chaqiruvlar sonini.",
+    "B": "Rekursiv funksiya tanasiga yozilgan barcha qatorlar va buyruqlar yig‘indisini.",
+    "C": "Funksiyaga argument sifatida berilishi mumkin bo‘lgan eng katta butun sonni.",
+    "D": "Funksiya o‘z ishini to‘liq yakunlashi uchun sarflangan umumiy vaqt miqdorini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Evklid algoritmi asosida EKUB(a, b) ni rekursiv topish funksiyasida bazaviy holat qanday shart bilan belgilanadi?",
+    "A": "b parametrining qiymati 0 ga teng bo‘lganida a ning moduli qaytariladi.",
+    "B": "a va b parametrlari o‘zaro teng bo‘lmaguniga qadar ayirish bajariladi.",
+    "C": "a parametrining qiymati 1 ga yetgan holatda darhol 1 qiymati olinadi.",
+    "D": "b parametrining qiymati a dan oshib ketganida b ning qiymati olinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fibonachchi ketma-ketligini hisoblovchi oddiy rekursiv funksiyada nima uchun ikkita bazaviy holat kiritiladi?",
+    "A": "Har bir had oldingi ikki had yig‘indisi bo‘lgani uchun n=0 va n=1 talab etiladi.",
+    "B": "Musbat va manfiy kiruvchi qiymatlarni alohida tarmoqlarda qayta ishlash zarurati.",
+    "C": "Juft va toq o‘rinda joylashgan sonlarni alohida mantiqiy qoidada hisoblash uchun.",
+    "D": "Rekursiya chaqiruvlari sonini har bir bosqichda ikki baravarga qisqartirish uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Memoizatsiya (memoization) usulining vazifasi nimadan iborat va u rekursiyada qanday muammoni hal qiladi?",
+    "A": "Oldin hisoblangan natijalarni saqlab borib, ortiqcha takroriy hisoblashlarni bartaraf etadi.",
+    "B": "Funksiyadagi barcha mahalliy o‘zgaruvchilarni avtomatik tarzda global maydonga o‘tkazadi.",
+    "C": "Rekursiv chaqiruvlar o‘rniga avtomatik tarzda for siklini qo‘yib dasturni tezlashtiradi.",
+    "D": "Chaqiruvlar steki chegarasini tizim darajasida cheksiz kengaytirish imkonini beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Faktorialni rekursiv hisoblash funksiyasining (def faktorial(n)) vaqt va qo‘shimcha xotira murakkabligi qanday baholanadi?",
+    "A": "Vaqt sarfi bo‘yicha O(n) hamda chaqiruvlar steki xotirasi bo‘yicha O(n) murakkablikka ega bo‘ladi.",
+    "B": "Vaqt sarfi bo‘yicha O(1) hamda chaqiruvlar steki xotirasi bo‘yicha O(n) murakkablikka ega bo‘ladi.",
+    "C": "Vaqt sarfi bo‘yicha O(n²) hamda chaqiruvlar steki xotirasi bo‘yicha O(1) murakkablikka ega bo‘ladi.",
+    "D": "Vaqt sarfi bo‘yicha O(log n) hamda chaqiruvlar steki bo‘yicha O(log n) murakkablikka ega bo‘ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Rekursiv algoritm tuzilishidagi «rekursiv qadam» tushunchasining asosiy vazifasi nima?",
+    "A": "Masalani o‘ziga o‘xshash kichikroq hajmga keltirib, funksiyaning o‘ziga qayta murojaat qilish.",
+    "B": "Barcha amallar muvaffaqiyatli bajarilgach, dastur natijasini foydalanuvchiga chop etib berish.",
+    "C": "Funksiya steki ichidagi barcha lokal o‘zgaruvchilarni navbatdagi amallar uchun tozalab chiqish.",
+    "D": "Kiruvchi argumentlarning to‘g‘ri ma’lumot turiga tegishli ekanligini mantiqiy jihatdan tekshirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnli fayllarni open() funksiyasi orqali ochishda encoding='utf-8' parametrini ko‘rsatish nima uchun zarur?",
+    "A": "Turli tillardagi lotin va kirill belgilarining xatosiz dekodlanishini kafolatlash uchun.",
+    "B": "Fayl hajmini qattiq diskda siqish orqali sarflanadigan xotirani ikki barobar tejash uchun.",
+    "C": "Fayl ichidagi ma'lumotlarni ruxsatsiz o‘zgarishlardan ishonchli kriptografik himoyalash uchun.",
+    "D": "Dastur bajarilish jarayonida operativ xotiradan foydalanish tezligini maksimal oshirish uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnli faylni o‘qish jarayonida f.read(10) buyrug‘i berilsa, qanday amal bajariladi?",
+    "A": "Fayl ko‘rsatkichi turgan joriy pozitsiyadan boshlab navbatdagi 10 ta belgi o‘qib olinadi.",
+    "B": "Fayldagi dastlabki 10 ta to‘liq qator ro‘yxat ko‘rinishida ketma-ket o‘qib olinadi.",
+    "C": "Faylning umumiy hajmidan dastlabki 10 kilobayt ma'lumot operativ xotiraga yuklanadi.",
+    "D": "Faylning o‘ninchi qatoriga o‘tib faqat o‘sha bitta qatorning to‘liq matni o‘qib olinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fayldan o‘qilgan satrga nisbatan qator.strip() metodi qo‘llanganda qanday o‘zgarish sodir bo‘ladi?",
+    "A": "Satrning boshidagi va oxiridagi barcha bo‘sh joylar hamda yangi satr belgilari olib tashlanadi.",
+    "B": "Satr ichidagi barcha tinish belgilari hamda maxsus belgilar butunlay tozalab tashlanadi.",
+    "C": "Satrdagi barcha kichik harflar avtomatik ravishda bosh harflarga almashtirib beriladi.",
+    "D": "Satr oxiriga majburiy ravishda yangi qatorga o‘tishni bildiruvchi maxsus belgi qo‘shiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fayl obyektining writelines() metodi haqidagi qaysi fikr to‘g‘ri hisoblanadi?",
+    "A": "Satrlar ketma-ketligini faylga yozadi, biroq elementlar orasiga o‘zi yangi qator belgisini qo‘shmaydi.",
+    "B": "Berilgan ro‘yxat elementlarining har biridan so‘ng avtomatik ravishda yangi satr belgisini qo‘yadi.",
+    "C": "Faqat butun va haqiqiy sonlardan tashkil topgan sonli massivlarni faylga ketma-ket yozishda ishlaydi.",
+    "D": "Faylga yangi ma'lumot yozishdan oldin uning ichidagi barcha eski yozuvlarni majburiy tozalab yuboradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fayl bilan ishlashda tell() va seek() metodlari qanday vazifalarni bajaradi?",
+    "A": "tell() ko‘rsatkichning joriy o‘rnini qaytaradi, seek() esa ko‘rsatkichni berilgan joyga ko‘chiradi.",
+    "B": "tell() faylning umumiy hajmini baytlarda aniqlaydi, seek() esa matn ichidan so‘zlarni qidiradi.",
+    "C": "tell() fayldagi qatorlar sonini hisoblaydi, seek() esa xatolik yuz berganda faylni darhol yopadi.",
+    "D": "tell() fayl kengaytmasini matn sifatida ko‘rsatadi, seek() esa fayl kodlash turini tekshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "pathlib moduli yordamida joriy katalog hamda uning barcha ichki kataloglaridan .txt kengaytmali fayllarni qidirish uchun qaysi usul qo‘llanadi?",
+    "A": "papka.rglob('*.txt') metodi orqali barcha ichki pog‘onalardagi mos fayllar qidiriladi.",
+    "B": "papka.iterdir('*.txt') metodi orqali faqat joriy papka ichidagi mos fayllar qidiriladi.",
+    "C": "papka.findall('.txt') metodi orqali barcha mos fayllar to‘g‘ridan-to‘g‘ri ro‘yxat qilinadi.",
+    "D": "papka.search('*.txt') metodi orqali faqat yashirin bo‘lmagan fayllar qidirib topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "match...case operatorida satrli qiymatni tekshirishda 'case admin:' va 'case \"admin\":' yozuvlari o'rtasida qanday asosiy farq mavjud?",
+    "A": "case admin qiymatni yangi nomga biriktiradi, case \"admin\" esa satr qiymatiga tenglikni tekshiradi",
+    "B": "case admin faqat kalit so'zlarni qabul qiladi, case \"admin\" esa butun sonlar uchun qo'llaniladi",
+    "C": "case admin sintaktik xato keltirib chiqaradi, case \"admin\" esa yangi o'zgaruvchi e'lon qiladi",
+    "D": "case admin mantiqiy rost qiymatni tekshiradi, case \"admin\" esa bo'sh satrlarni aniqlab beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "match...case operatorida bir nechta muqobil qiymatlardan birontasi mos kelishini tekshirish uchun qaysi belgidan foydalaniladi?",
+    "A": "Qiymatlar orasiga vertikal chiziq (|) belgisini qo'yish orqali",
+    "B": "Qiymatlar orasiga ikkita ampersand (&amp;&amp;) belgisini qo'yish orqali",
+    "C": "Qiymatlar orasiga ketma-ket vergul (,) belgisini qo'yish orqali",
+    "D": "Qiymatlar orasiga 'or' mantiqiy kalit so'zini yozib qo'yish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Guard sharti qo'llanilgan \"case n if n &gt; 0:\" ko'rinishidagi andozada tekshiruv qaysi ketma-ketlikda amalga oshiriladi?",
+    "A": "Dastlab pattern mosligi tekshirilib o'zgaruvchi bog'lanadi, so'ngra if orqasidagi shart baholanadi",
+    "B": "Dastlab if orqasidagi mantiqiy shart baholanadi, shart rost bo'lsa keyin pattern mosligi qidiriladi",
+    "C": "Mantiqiy shart va pattern bir vaqtning o'zida mustaqil ravishda parallel tarzda tekshirib chiqiladi",
+    "D": "Faqatgina if sharti tekshiriladi, patternning o'zi esa butun tekshiruv davomida inobatga olinmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Lug'atlar bilan ishlashda \"case {'rol': 'admin', 'ism': ism}:\" andozasining moslashtirish qoidasi qanday?",
+    "A": "Lug'atda ko'rsatilgan kalitlar bo'lishi kifoya, boshqa qo'shimcha kalitlarning mavjudligiga ruxsat beriladi",
+    "B": "Lug'at faqat va faqat ko'rsatilgan ikkita kalitdan iborat bo'lishi shart, ortiqcha kalitlar xato keltirib chiqaradi",
+    "C": "Lug'atdagi barcha kalitlarning qiymatlari majburiy ravishda matn (str) tipida bo'lishi qat'iy talab etiladi",
+    "D": "Ushbu andoza lug'atni tekshirishdan oldin uni avtomatik tarzda kortej ma'lumot turiga aylantirib beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kod bajarilganda konsolga qanday natija chiqariladi? buyruq = [\"start\", \"server\"]; match buyruq: case [\"start\"]: print(\"Boshlandi\"); case [\"start\", nomi, port]: print(f\"{nomi}:{port}\"); case _: print(\"Noma'lum format\")",
+    "A": "Noma'lum format xabari konsolga chiqadi",
+    "B": "Boshlandi degan xabar konsolga chiqariladi",
+    "C": "server:None ko'rinishidagi xabar chiqadi",
+    "D": "Sintaksis xatosi tufayli dastur to'xtaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "match...case konstruksiyasida bo'sh ro'yxat (list) holatini aniqlash uchun qaysi andozadan foydalaniladi?",
+    "A": "case []: ko'rinishidagi bo'sh kvadrat qavslardan",
+    "B": "case None: ko'rinishidagi maxsus qiymat andozasidan",
+    "C": "case [None]: ko'rinishidagi bir elementli andozadan",
+    "D": "case False: ko'rinishidagi mantiqiy qiymat turidan",
+    "javob": "A"
+  },
+  {
+    "savol": "Dastur yozilish qoidalariga rioya qilinmaganda yuz beradigan va dastur umuman ishlamaydigan xato turi qanday ataladi?",
+    "A": "Bunday xato 'Sintaksis xato' deb nomlanadi va dasturning ishga tushishiga toʻsqinlik qiladi.",
+    "B": "Bu 'Mantiqiy xato' boʻlib, dastur ishlasa ham, notoʻgʻri natija chiqaradi.",
+    "C": "U 'Bajarilish vaqtidagi xato' hisoblanadi, dastur ishlayotganda kutilmaganda toʻxtab qoladi.",
+    "D": "Bu dasturchining beparvoligi tufayli kelib chiqqan 'Dasturlash xatosi' deyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Masalani kompyuterda yechish uchun zarur boʻlgan asosiy vositalarga qaysilar kiradi?",
+    "A": "Kompyuter va Python dasturlash tili oʻrnatilgan muhit, matn muharriri yoki IDE.",
+    "B": "Faqat qogʻoz va qalam yetarli, kompyuter dasturlash uchun shart emas hisoblanadi.",
+    "C": "Faqatgina onlayn kompilyator, boshqa vositalarga ehtiyoj yoʻq boʻladi.",
+    "D": "Masalani yechish uchun faqatgina matnli fayllar va hisoblash mashinalari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kompyuterda masalalarni yechishning yetti bosqichi qaysi tartibda amalga oshiriladi?",
+    "A": "Masalani qoʻyish, tahlil qilish, matematik model tuzish, algoritm yaratish, dasturlash, testlash, natijani tahlil qilish.",
+    "B": "Algoritm yaratish, dasturlash, testlash, natijani tahlil qilish, masalani qoʻyish, tahlil qilish, matematik model tuzish.",
+    "C": "Matematik model tuzish, masalani qoʻyish, tahlil qilish, algoritm yaratish, dasturlash, testlash, natijani tahlil qilish.",
+    "D": "Dasturlash, testlash, natijani tahlil qilish, masalani qoʻyish, tahlil qilish, matematik model tuzish, algoritm yaratish.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Masalani qoʻyish\" bosqichida asosan nimalar aniqlanadi?",
+    "A": "Nimani hisoblash kerakligi, qanday ma'lumotlar berilganligi va qanday natija kutilishi aniq belgilanadi.",
+    "B": "Algoritmni amalga oshirish uchun eng optimal dasturlash tili va platforma tanlovi to'g'risida qaror qabul qilinadi.",
+    "C": "Dastur tuzilishining asosiy komponentlari va ular orasidagi bogʻliqliklar tizimli ravishda belgilanadi.",
+    "D": "Tizimning umumiy arxitekturasi, shuningdek, uning xavfsizlik protokollari batafsil rejalashtiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Masalalarni kompyuterda yechish jarayoni nechta asosiy bosqichdan iborat va ular qaysilar?",
+    "A": "Etti asosiy bosqichdan iborat: masalani qo'yishdan natijani tahlil qilishgacha.",
+    "B": "Beshta muhim bosqichdan tashkil topgan: rejalashtirish va amalga oshirishdan iborat.",
+    "C": "Oltita amaliy bosqichdan iborat: tahlildan testlashgacha boʻlgan qadamlarni oʻz ichiga oladi.",
+    "D": "Toʻrtta majburiy bosqichni oʻz ichiga oladi: model tuzish va dasturlashni qamrab oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Natijani tahlil qilish bosqichida qanday amallar bajariladi va uning yakuniy maqsadi nima?",
+    "A": "Olingan natijani kutilgan natija bilan solishtirib, yakuniy xulosalar chiqarish.",
+    "B": "Dasturning kodini qayta yozish va uning tuzilishini butunlay boshqatdan oʻzgartirish.",
+    "C": "Yangi dasturlash tilini oʻrganish va uni loyihaga muvaffaqiyatli integratsiya qilish.",
+    "D": "Asosiy muammolarni aniqlash va ularni hal qilish uchun yangi gʻoyalar topishga urinish.",
+    "javob": "A"
+  },
+  {
+    "savol": "N ta sonning oʻrtacha arifmetik qiymatini hisoblash uchun matematik model qaysi formuladan iborat?",
+    "A": "x̄ = (a₁ + a₂ + ... + aₙ) / n formulasi, bu yerda x̄ – oʻrtacha qiymatni ifodalaydi.",
+    "B": "x̄ = (a₁ ⋅ a₂ ⋅ ... ⋅ aₙ) / n formulasi, bu yerda x̄ – geometrik oʻrtacha qiymatni bildiradi.",
+    "C": "x̄ = √(a₁² + a₂² + ... + aₙ²) / n formulasi, bu yerda x̄ – kvadratik oʻrtacha hisoblanadi.",
+    "D": "x̄ = max(a₁, a₂, ..., aₙ) formulasi, bu yerda x̄ – eng katta qiymatni topishga xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Natijaviylik\" algoritmni bajarishdan kutiladigan asosiy talab nima ekanligini belgilaydi?",
+    "A": "Algoritm bajarilishi natijasida aniq bir natija (yechim) olinishi kerak.",
+    "B": "Algoritmning tezligi va samaradorligi doimiy ravishda maksimal bo'lishi.",
+    "C": "Algoritmning har bir qadami bir xil va noaniqsiz bo'lishini ta'minlashi.",
+    "D": "Algoritmning ko'p turdagi ma'lumotlar bilan ishlash imkoniyatini berishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Algoritmning \"Umumiylik (ommaviylik)\" xususiyati nimani anglatadi?",
+    "A": "Bir turdagi masalaning turli xil boshlang'ich ma'lumotlari uchun ham qo'llanila olishi.",
+    "B": "Algoritmning faqat bitta turdagi kirish ma'lumotlari bilan cheklanib ishlashi.",
+    "C": "Algoritm faqat ma'lum bir dasturlash tilida ifodalanishi shart ekanligi.",
+    "D": "Algoritm barcha holatlarda doimiy bir xil natija berishini ta'minlashi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli va tarmoqlanuvchi algoritmlar o'rtasidagi asosiy farq nimada?",
+    "A": "Chiziqli algoritm shartsiz ketma-ket bajarilsa, tarmoqlanuvchi shart natijasiga ko'ra yo'nalish tanlaydi.",
+    "B": "Chiziqli algoritm faqat bir marta takrorlanadi, tarmoqlanuvchi esa cheksiz qayta takrorlanadi.",
+    "C": "Chiziqli algoritmda natija aniq emas, tarmoqlanuvchi algoritmda esa natija aniq bo'ladi.",
+    "D": "Chiziqli algoritmda ma'lumot kiritilmaydi, tarmoqlanuvchi algoritmda esa ma'lumot kiritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Algoritmning 'Aniqlik' xususiyati nimani anglatadi, uni qanday tushunish mumkin?",
+    "A": "Algoritmning har bir qadami aniq va bir ma'noli boʻlishi, ikki xil talqin qilinmasligi kerak.",
+    "B": "Algoritmning ishlash tezligi doimo yuqori boʻlishi va natijani tezda taqdim etishi lozimdir.",
+    "C": "Algoritm faqatgina to'g'ri natijalarni berishi va xatolarga yo'l qoʻymasligi shart qilingan.",
+    "D": "Algoritm har doim bir xil turdagi ma'lumotlar bilan ishlashi va boshqa turlarni qabul qilmasligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Algoritmning 'Umumiylik' (ommaviylik) xususiyati qanday ahamiyatga ega va nimani bildiradi?",
+    "A": "Algoritm bir turdagi masalaning turli xil boshlang'ich ma'lumotlari uchun ham qoʻllanila olishi kerak.",
+    "B": "Algoritm faqatgina bir marta tuzilib, keyin oʻzgarishlarsiz abadiy ishlatilishi shartdir.",
+    "C": "Algoritm har doim faqatgina bitta aniq masalani yechishga qaratilgan boʻlishi lozim.",
+    "D": "Algoritm har qanday kompyuterda muammosiz ishlashi va mos kelishi kerakdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli algoritmning ta'rifi va uning asosiy ishlash prinsipini aniqlang.",
+    "A": "Barcha amallar bir marta, ketma-ket, hech qanday shart tekshirilmasdan va takrorlanmasdan bajariladi.",
+    "B": "Ma'lum bir shartga qarab turli yo'nalishlardan birini tanlaydigan, murakkab algoritm turidir.",
+    "C": "Amallar guruhi shart bajarilguncha yoki belgilangan marta takrorlanadigan algoritm turi.",
+    "D": "Faqatgina sonlar bilan ishlashga moʻljallangan, matematik hisoblarni bajaruvchi algoritm.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturlash tilida algoritmni ifodalashning asosiy maqsadi nimadan iborat?",
+    "A": "Algoritmni muayyan dasturlash tilining qoidalari asosida yozib, kompyuterda bevosita bajarish.",
+    "B": "Uni mantiqiy jihatdan tekshirish va xatolarni aniqlash uchun oddiy matn shaklini yaratish.",
+    "C": "Algoritmni odamlar uchun oson tushunarli boʻlgan shaklda, grafik elementlarsiz bayon qilish.",
+    "D": "Algoritmning umumiy tuzilishini vizual tarzda tasvirlash uchun diagrammalar yaratish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlarini yozish va ishga tushirish uchun tavsiya etilgan dasturlash muhitlari qaysilar?",
+    "A": "IDLE, PyCharm yoki VS Code kabi muhitlar Python dasturlash uchun tavsiya etilgan.",
+    "B": "Microsoft Word yoki Excel kabi ofis ilovalari dasturlash uchun ishlatiladi.",
+    "C": "Adobe Photoshop yoki GIMP kabi grafik dizayn vositalari aynan Python uchun.",
+    "D": "VLC Media Player yoki Winamp kabi media pleerlar kod yozishga yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturlash tillari qanday asosiy toifalarga ajratiladi va bu tasniflash nimaga asoslanadi?",
+    "A": "Dasturlash tillari quyi darajali va yuqori darajali tillarga boʻlinadi, bu ularning mavhumlik darajasi.",
+    "B": "Dasturlash tillari interpretatsiya va kompilyatsiya qilinadigan tillarga boʻlinadi, bu ishga tushirish usuliga bogʻliq.",
+    "C": "Dasturlash tillari obʼektga yoʻnaltirilgan va protsedurali tillarga boʻlinadi, bu dasturlash paradigmasini ifodalaydi.",
+    "D": "Dasturlash tillari statik va dinamik turlarga ega tillarga boʻlinadi, bu oʻzgaruvchilarning turini belgilash usuli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqqoslash operatorlarining Python dasturlash tilidagi asosiy vazifasi va ular qanday natija berishi qanday?",
+    "A": "Taqqoslash operatorlari ikki qiymatni solishtiradi va mantiqiy natija (True yoki False) qaytaradi, bu shartli ifodalarda ishlatiladi.",
+    "B": "Taqqoslash operatorlari sonlar ustida matematik amallarni (qoʻshish, ayirish) bajarishga xizmat qiladi.",
+    "C": "Taqqoslash operatorlari oʻzgaruvchilarga qiymat tayinlash va ularning dasturdagi holatini oʻrnatish uchun moʻljallangan.",
+    "D": "Taqqoslash operatorlari matnli maʼlumotlarni birlashtirish va ularning uzunligini hisoblashga yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida for siklining asosiy vazifasi va u qanday turdagi takroriy amallarni bajarish uchun qoʻllaniladi?",
+    "A": "for sikli belgilangan oraliqdagi qiymatlar yoki ketma-ketlik elementlari ustida takroriy amal bajarish uchun ishlatiladi.",
+    "B": "for sikli maʼlum bir shart rost boʻlib turgan paytda amalga oshiriladigan takrorlanishlar uchun moʻljallangan.",
+    "C": "for sikli faqat cheksiz takrorlanishlarni amalga oshirish va dasturni toʻxtatishni oldini olish uchun qoʻllaniladi.",
+    "D": "for sikli dasturda mantiqiy qarorlar qabul qilish va shartlarga asoslangan kod bloklarini ishga tushirish uchun xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python'da matnli ma'lumotlarni saqlash uchun qaysi ma'lumot turi ishlatiladi?",
+    "A": "`str` ma'lumot turi har qanday matnli qiymatlarni ifodalash uchun ishlatiladigan turdir.",
+    "B": "`int` ma'lumot turi matn uzunligini raqamli ko'rinishda saqlashga imkon beradigan turdir.",
+    "C": "`float` ma'lumot turi matnning o'rtacha uzunligini kasr son sifatida saqlash uchun turdir.",
+    "D": "`bool` ma'lumot turi matnning bo'sh yoki to'liq ekanligini belgilash uchun ishlatiladigan turdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python'da mantiqiy (True/False) qiymatlarni saqlash uchun qaysi ma'lumot turi qo'llaniladi?",
+    "A": "`bool` ma'lumot turi mantiqiy True yoki False qiymatlarini ifodalash uchun ishlatiladi.",
+    "B": "`str` ma'lumot turi 'True' yoki 'False' so'zlarini matn sifatida saqlash uchun ishlatiladi.",
+    "C": "`int` ma'lumot turi 1 (True) va 0 (False) qiymatlarini raqam sifatida saqlash uchun turdir.",
+    "D": "`float` ma'lumot turi mantiqiy holatlarning ehtimolligini hisoblash uchun mo'ljallangan turdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Foydalanuvchidan ma'lumot kiritish uchun Python'da qaysi funksiya ishlatiladi?",
+    "A": "`input()` funksiyasi foydalanuvchidan matnli ma'lumot qabul qilish uchun qo'llaniladi.",
+    "B": "`print()` funksiyasi foydalanuvchiga ma'lumotni ekranda ko'rsatish uchun ishlatiladi.",
+    "C": "`get()` funksiyasi ma'lumotlar bazasidan qiymatlarni olish uchun maxsus funksiyadir.",
+    "D": "`read()` funksiyasi fayllardan ma'lumotlarni o'qish uchun ishlatiladigan standart funksiyadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Roʻyxat kesimi (slice) sintaksisida olingan yangi qism haqida qaysi mulohaza nazariy jihatdan toʻgʻri?",
+    "A": "Kesim har doim yangi roʻyxat qaytaradi va asl roʻyxatning tarkibiy holatiga hech qanday taʼsir koʻrsatmaydi.",
+    "B": "Kesim asl roʻyxatga toʻgʻridan-toʻgʻri havola qaytaradi va undagi har qanday oʻzgarish asl roʻyxatda aks etadi.",
+    "C": "Kesim olinganda faqat manfiy indekslar boʻyicha yangi obyekt yaratiladi, musbatlarida esa havola olinadi.",
+    "D": "Kesim bajarilishi natijasida asl roʻyxatning xotiradagi oʻrni oʻchib ketadi va yangi xotira bloki ochiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "append() va extend() metodlarining roʻyxatga maʼlumot qoʻshish mexanizmidagi asosiy farqi nimadan iborat?",
+    "A": "append() argumentni bitta yaxlit element qilib qoʻshadi, extend() esa uning elementlarini birma-bir qoʻshadi.",
+    "B": "append() faqat sonli maʼlumotlarni qabul qila oladi, extend() esa faqat matnli satrlar bilan ishlay oladi.",
+    "C": "append() elementni roʻyxat boshiga joylashtiradi, extend() esa yangi qiymatlarni doim roʻyxat oxiriga qoʻyadi.",
+    "D": "append() yangi nusxa roʻyxat yaratib qaytaradi, extend() esa asl roʻyxat ustida hech qanday amal bajarmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Roʻyxatning insert(i, x) metodi chaqirilganda qanday jarayon sodir boʻladi?",
+    "A": "Berilgan x elementi i-indeksli oʻringa qoʻyiladi va undan keyingi barcha elementlar oʻngga suriladi.",
+    "B": "Berilgan x elementi i-indeksdagi element ustiga yozilib, eski element butunlay oʻchirib yuboriladi.",
+    "C": "Berilgan x elementi i marotaba takrorlangan holda roʻyxatning eng oxirgi qismiga ketma-ket qoʻshiladi.",
+    "D": "Berilgan x elementi faqat i-indeks roʻyxat uzunligidan oshib ketgan taqdirdagina roʻyxatga kiritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "pop() metodiga hech qanday indeks argumenti berilmagan taqdirda u qanday amalni bajaradi?",
+    "A": "Roʻyxatning eng oxirgi elementini oʻchiradi va oʻchirilgan oʻsha element qiymatini qaytaradi.",
+    "B": "Roʻyxatning birinchi turgan elementini oʻchiradi hamda oʻchirilgan qiymatni ekranga uzatadi.",
+    "C": "Roʻyxatdagi eng kichik qiymatli elementni topib oʻchiradi va roʻyxatni qayta saralab beradi.",
+    "D": "Hech qanday elementni oʻchirmaydi, aksincha roʻyxatning umumiy uzunligini qiymat qilib beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "del s[1:3] buyrugʻi bajarilganda roʻyxatda qanday oʻzgarish sodir boʻladi?",
+    "A": "Roʻyxatning 1 va 2-indekslarida joylashgan elementlari butunlay oʻchirib tashlanadi.",
+    "B": "Roʻyxatning 1, 2 va 3-indekslarida joylashgan barcha elementlari toʻliq oʻchiriladi.",
+    "C": "Roʻyxatning faqat 3-indeksidagi elementi oʻchirilib, 1-indeks oʻzgarishsiz qoladi.",
+    "D": "Roʻyxatning 1-indeksidan boshlab 3 ta ketma-ket kelgan elementlari olib tashlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sikl yordamida roʻyxat elementlari ustida aylanayotgan (iteratsiya) paytda nima sababdan toʻgʻridan-toʻgʻri element qoʻshish yoki oʻchirish tavsiya etilmaydi?",
+    "A": "Bu indekslarning siljishiga va dasturda kutilmagan mantiqiy xatoliklar yuzaga kelishiga sabab boʻladi.",
+    "B": "Bu holat amalga oshishi bilanoq dastur toʻxtab ekranda SyntaxError xatoligi keltirib chiqariladi.",
+    "C": "Bu jarayonda roʻyxat elementlari birdan oʻzgaruvchanlik holatini butunlay yoʻqotib kortejga aylanadi.",
+    "D": "Bu harakat oqibatida for sikli darhol toʻxtab qoladi va barcha maʼlumotlar xotiradan butunlay oʻchadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi list comprehension kodi qanday natija qaytaradi: [x ** 2 for x in range(1, 5)]?",
+    "A": "[1, 4, 9, 16] sonlaridan tashkil topgan yangi roʻyxatni qaytaradi.",
+    "B": "[1, 4, 9, 16, 25] sonlaridan iborat boʻlgan toʻliq roʻyxat beradi.",
+    "C": "[2, 4, 6, 8] koʻrinishidagi ikkiga koʻpaygan elementlar toʻplamini.",
+    "D": "[1, 2, 3, 4] boshlangʻich sonlarining oʻzgarmagan yangi nusxasini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida qator (str) qanday maʼlumot turi sifatida tavsiflanadi?",
+    "A": "Belgilarning tartiblangan va oʻzgarmas ketma-ketligi",
+    "B": "Belgilarning dinamik oʻzgaruvchan chiziqli massivi",
+    "C": "Faqat ASCII kodli elementlardan tuzilgan toʻplami",
+    "D": "Xotirada tartibsiz saqlanuvchi xatchoʻplar roʻyxati",
+    "javob": "A"
+  },
+  {
+    "savol": "Python tilida \"Z\" < \"a\" mantiqiy ifodasi nima uchun True qiymatini qaytaradi?",
+    "A": "Katta harflarning Unicode kodi kichik harflarnikidan kichik boʻlganligi uchun",
+    "B": "Lotin alifbosida Z harfi a harfidan oldinroq joylashgani maʼlum boʻlganligi uchun",
+    "C": "Python dasturida harflar alifbo tartibiga teskari leksikografik taqqoslangani uchun",
+    "D": "Katta harflar xotirada kamroq bayt egallab, qisqa uzunlikka ega boʻlganligi uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "swapcase() metodining qator ustida bajaradigan asosiy vazifasi nima?",
+    "A": "Katta harflarni kichikka, kichik harflarni kattaga almashtiradi",
+    "B": "Faqat birinchi soʻz bosh harfini kichik harf shakliga oʻzgartiradi",
+    "C": "Qatordagi barcha tinish belgilarini boʻsh probel bilan almashtiradi",
+    "D": "Satrdagi juft oʻrinda turgan barcha belgilarni butunlay oʻchiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "find() va index() metodlari qidirilayotgan qism-qator topilmaganda qanday natija beradi?",
+    "A": "find() metodi -1 qaytaradi, index() esa ValueError xatoligini chiqaradi",
+    "B": "find() metodi ValueError beradi, index() esa 0 qiymatini qaytaradi",
+    "C": "Ikkala metod ham mos ravishda qidiruv natijasiz boʻlsa False qaytaradi",
+    "D": "Ikkala metod ham bir xil tarzda dasturda IndexError xatoligini chaqiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "isdigit() metodi qanday holatda True mantiqiy qiymatini qaytaradi?",
+    "A": "Qatordagi barcha belgilar istisnosiz faqat raqamlardan iborat boʻlsa",
+    "B": "Qator tarkibida kamida bitta butun yoki oʻnlik son belgisi mavjud boʻlsa",
+    "C": "Qator faqat harflar hamda raqamlarning aralashmasidan tashkil topgan boʻlsa",
+    "D": "Qator manfiy yoki musbat haqiqiy son formatida toʻgʻri yozilgan boʻlsa",
+    "javob": "A"
+  },
+  {
+    "savol": "ord() va chr() funksiyalarining oʻzaro bogʻliq vazifalari qaysi javobda toʻgʻri koʻrsatilgan?",
+    "A": "ord() belgining kodini beradi, chr() esa kod boʻyicha belgini topadi",
+    "B": "ord() kod boʻyicha belgi topadi, chr() esa belgining kodini aniqlaydi",
+    "C": "ord() qator uzunligini oʻlchaydi, chr() esa belgilarni roʻyxatga oladi",
+    "D": "ord() qatorni baytga kodlaydi, chr() esa baytlarni matnga aylantiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python'da satrlarni taqqoslash amali ('a' < 'b' yoki 'Z' < 'a') qanday tamoyil asosida amalga oshiriladi?",
+    "A": "Belgilarning Unicode jadvalidagi o'rni va ularning sonli kod qiymatlariga ko'ra.",
+    "B": "Satrlarning umumiy uzunligi hamda ularda qatnashgan unli harflar miqdoriga ko'ra.",
+    "C": "Satrdagi barcha so'zlarning alifbo tartibida joylashgan bosh harflari hajmiga ko'ra.",
+    "D": "Har bir satrning kompyuter tezkor xotirasida egallagan umumiy baytlari soniga ko'ra.",
+    "javob": "A"
+  },
+  {
+    "savol": "Satr metodlaridan find() va index() buyruqlari o'rtasidagi asosiy farq nimadan iborat?",
+    "A": "Belgi topilmasa find() usuli -1 qaytaradi, index() esa ValueError xatosini beradi.",
+    "B": "Belgi topilsa find() oxirgi indeksni, index() usuli esa faqat birinchisini beradi.",
+    "C": "Belgi topilmasa find() xatolik beradi, index() usuli esa bo'sh qiymat qaytaradi.",
+    "D": "Belgi topilsa find() matn shaklida, index() usuli esa son ko'rinishida chiqaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "s.split() metodiga hech qanday parametr berilmaganda u satrni qaysi belgi bo'yicha bo'laklaydi?",
+    "A": "Standart holatda probellar va boshqa barcha bo'sh joy belgilari bo'yicha bo'ladi.",
+    "B": "Standart holatda faqat vergul hamda nuqtali vergul tinish belgilari bo'yicha bo'ladi.",
+    "C": "Standart holatda faqat yangi satrga o'tish ya'ni \\n maxsus buyrug'i bo'yicha bo'ladi.",
+    "D": "Standart holatda har bir alohida harf va raqamli belgilar chegarasi bo'yicha bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "sep.join(royxat) metodi qanday natija qaytaradi va qanday talabga ega?",
+    "A": "Ro'yxatdagi satrlarni sep orqali ulab, bitta yaxlit satr natijasini shakllantiradi.",
+    "B": "Ro'yxatdagi sonlarni yig'indi qilib, yangi matematik qiymatni hisoblab chiqaradi.",
+    "C": "Bitta satrni bir nechta qismlarga bo'lib, ulardan yangi to'plam obyekti yaratadi.",
+    "D": "Ro'yxat ichidagi barcha takroriy elementlarni o'chirib, tartiblangan kortej tuzadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "s.partition(x) metodining ishlashi natijasida qanday ma'lumot tuzilmasi qaytariladi?",
+    "A": "x dan oldingi qism, x ning o'zi va x dan keyingi qismdan iborat 3 elementli kortej.",
+    "B": "x ajratgichi bo'yicha bo'lingan barcha qismlarni o'z ichiga olgan dinamik ro'yxat.",
+    "C": "Faqatgina x belgisi olib tashlangan ikkita qismdan iborat bo'lgan yangi to'plam.",
+    "D": "x ning satrda uchrash soni hamda uning indekslari ko'rsatilgan maxsus lug'at turi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Satr tarkibini tekshiruvchi metodlar (masalan, isdigit, isalpha) qanday turdagi qiymat qaytaradi?",
+    "A": "Mantiqiy ifoda natijasi bo'lgan True yoki False qiymatlarini qaytarishga xizmat qiladi.",
+    "B": "Tekshirilayotgan belgilarning sonini ifodalovchi butun musbat int qiymatini qaytaradi.",
+    "C": "Shartga mos kelgan barcha belgilardan tuzilgan yangi str ma'lumot turini shakllantiradi.",
+    "D": "Natija mavjud bo'lsa topilgan indeksni, aks holda manfiy son qiymatini ishlab beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Formatlashda qo'llaniladigan f'{ball:.2f}' ifodasining aniq vazifasi nimadan iborat?",
+    "A": "Haqiqiy sonni yaxlitlab, kasr qismidan keyin aynan 2 ta raqam bilan aks ettirish.",
+    "B": "Sonning butun qismini 2 xonali qilib, oldiga nollarni qo'shib chiqarishni ta'minlash.",
+    "C": "Berilgan sonni yuzlik ko'paytuvchiga ko'paytirib, oxiriga foiz belgisini joylashtirish.",
+    "D": "Katta sonlarni minglik guruhlarga ajratish uchun har ikki raqamdan so'ng vergul qo'yish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida roʻyxat (list) toʻplamining asosiy xarakteristikalari qaysi javobda toʻgʻri keltirilgan?",
+    "A": "Elementlari tartiblangan, oʻzgartiriladigan va takroriy qiymatlarni saqlay oladi.",
+    "B": "Elementlari tartibsiz, oʻzgarmas boʻlib faqat noyob maʼlumot turlarini qabul qiladi.",
+    "C": "Elementlari kalitlar asosida saqlanadi va indekslanish xususiyatiga mutlaqo ega emas.",
+    "D": "Elementlari tartiblangan, lekin ularni dastur davomida oʻzgartirish imkonsiz boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Pythonda kortej (tuple) toʻplamida mavjud boʻlgan standart metodlar toʻgʻri koʻrsatilgan qatorni aniqlang.",
+    "A": "count() va index() metodlari",
+    "B": "append() va remove() metodlari",
+    "C": "insert() va update() metodlari",
+    "D": "extend() va popitem() metodlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻplamning (set) elementlari oʻzgarmas boʻlgan maxsus varianti Python tilida qanday nomlanadi?",
+    "A": "frozenset toʻplami",
+    "B": "immutableset turi",
+    "C": "constset obyekti",
+    "D": "staticset toifasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Lugʻat (dict) toʻplamida kalitlar (keys) sifatida qanday turdagi qiymatlardan foydalanish talab etiladi?",
+    "A": "Faqat noyob hamda oʻzgarmas (immutable) turdagi qiymatlar boʻlishi kerak.",
+    "B": "Faqat oʻzgaruvchan va takrorlanuvchi har qanday toʻplamlar boʻlishi kerak.",
+    "C": "Faqat roʻyxat (list) kabi indekslanadigan murakkab tiplar boʻlishi kerak.",
+    "D": "Faqat butun sonlar (int) hamda manfiy indeksli qiymatlar boʻlishi kerak.",
+    "javob": "A"
+  },
+  {
+    "savol": "baho = {\"Ali\": 5} lugʻatidan baho[\"Dilnoza\"] koʻrinishida murojaat qilinganda dasturda nima sodir boʻladi?",
+    "A": "Dasturda KeyError xatoligi yuzaga keladi.",
+    "B": "Avtomatik tarzda None qiymati qaytariladi.",
+    "C": "Lugʻatga ushbu kalit boʻsh holda qoʻshiladi.",
+    "D": "Dasturda TypeError xatoligi yuzaga keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "oylar = [\"yanvar\", \"fevral\", \"mart\", \"aprel\", \"may\"] boʻlsa, oylar[1:3] kesimining natijasi qanday boʻladi?",
+    "A": "['fevral', 'mart']",
+    "B": "['yanvar', 'mart']",
+    "C": "['yanvar', 'aprel']",
+    "D": "['fevral', 'aprel']",
+    "javob": "A"
+  },
+  {
+    "savol": "Python muhitida tasodifan yuzaga kelgan cheksiz siklni to'xtatish uchun qaysi klavishlar birikmasi bosiladi?",
+    "A": "Ctrl+C klavishlar birikmasi",
+    "B": "Ctrl+Z klavishlar birikmasi",
+    "C": "Ctrl+X klavishlar birikmasi",
+    "D": "Ctrl+D klavishlar birikmasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python tilida while sikli shartida tekshirilganda quyidagilardan qaysi biri False qiymat deb hisoblanadi?",
+    "A": "Qiymati nolga teng butun son (0)",
+    "B": "Elementlarga ega bo'lgan satr (\"a\")",
+    "C": "Birdan katta ixtiyoriy butun son (5)",
+    "D": "Manfiy ishorali barcha butun sonlar (-1)",
+    "javob": "A"
+  },
+  {
+    "savol": "range(start, stop, step) funksiyasining ishlashida qaysi parametr natijaviy ketma-ketlik tarkibiga kirmaydi?",
+    "A": "Sikl to'xtash chegarasini bildiruvchi stop parametri",
+    "B": "Ketma-ketlikning boshlanish nuqtasi bo'lgan start qiymati",
+    "C": "Elementlar orasidagi o'zgarish kattaligi bo'lgan step qiymati",
+    "D": "Boshlang'ich indeksga qo'shiladigan dastlabki siljish qiymati",
+    "javob": "A"
+  },
+  {
+    "savol": "Pythonda hali yozilmagan yoki bo'sh qoldirilgan sikl tanasi uchun qaysi to'ldiruvchi operator ishlatiladi?",
+    "A": "pass operatori",
+    "B": "void operatori",
+    "C": "null operatori",
+    "D": "skip operatori",
+    "javob": "A"
+  },
+  {
+    "savol": "Sikl tanasida continue operatori bajarilganda dastur qanday yo'l tutadi?",
+    "A": "Joriy iteratsiyaning qolgan qismini tashlab, keyingi iteratsiyaga o'tadi",
+    "B": "Siklning barcha iteratsiyalarini muddatidan oldin to'liq to'xtatib qo'yadi",
+    "C": "Sikldan butunlay chiqib, uning else blokidagi amallarni bajarishga o'tadi",
+    "D": "Sikl hisoblagichini avvalgi qiymatga qaytarib, amallarni boshidan boshlaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sikllarga (for va while) biriktirilgan else bloki qaysi holatda bajariladi?",
+    "A": "Sikl break operatorisiz, o'zining tabiiy sharti orqali tugaganida",
+    "B": "Sikl tanasi break operatori vositasida to'xtatilgan har qanday holatda",
+    "C": "Sikl ichidagi continue operatori kamida bir marta ishga tushirilganda",
+    "D": "Sikl o'zgaruvchisining qiymati boshlang'ich chegaradan oshib ketganida",
+    "javob": "A"
+  },
+  {
+    "savol": "while siklida takrorlanish shartiga ta'sir qiluvchi o'zgaruvchi sikl tanasida yangilanmasa nima sodir bo'ladi?",
+    "A": "Sikl sharti doimo True bo'lib qolib, cheksiz sikl vujudga keladi",
+    "B": "Dastur siklga kirmasdan uning else blokidagi buyruqlariga o'tadi",
+    "C": "Birinchi iteratsiyadan keyin dasturda SyntaxError yuzaga keladi",
+    "D": "Python avtomatik ravishda sikl o'zgaruvchisini bittaga oshiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida sintaksis xatolari (SyntaxError) qaysi bosqichda aniqlanadi?",
+    "A": "Kod ishga tushirilishidan avval, Python uni tahlil qilayotgan paytda aniqlanadi",
+    "B": "Dastur bajarilayotgan paytda, bevosita noto'g'ri buyruq kelgan vaqtda aniqlanadi",
+    "C": "Faqat mantiqiy shartlar noto'g'ri bajarilib, natija kutilgandek chiqmaganda chiqadi",
+    "D": "try-except bloklari orqali maxsus ushlab qolinib, ekranga xabar berilganda chiqadi",
+    "javob": "A"
+  },
+  {
+    "savol": "LookupError sinfidan to'g'ridan-to'g'ri meros oluvchi istisnolar juftligi qaysi?",
+    "A": "IndexError va KeyError",
+    "B": "ValueError va TypeError",
+    "C": "OSError va FileNotFoundError",
+    "D": "SyntaxError va SystemExit",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan aniq istisnolar umumiy istisnolardan (masalan, Exception) oldin yozilishi shart?",
+    "A": "Umumiy ota sinf avval yozilsa, aniq istisno bloki hech qachon ishlamay qoladi",
+    "B": "Aks holda kompilyator sintaktik xato chiqarib, dasturni umuman ishga tushirmaydi",
+    "C": "Umumiy istisnolar faqat finally bloki bilan birgalikda ishlash qoidasiga ega",
+    "D": "Aniq istisnolarni keyinroq yozish xotiradan ko'p joy egallashiga olib keladi",
+    "javob": "A"
+  },
+  {
+    "savol": "try-except-else-finally tuzilmasidagi 'finally' blokining asosiy vazifasi nimadan iborat?",
+    "A": "Xato bo'lishi yoki bo'lmasligidan qat'i nazar har doim bajarilib, resurslarni yopish",
+    "B": "Faqat dasturda istisno yuzaga kelganda xatoni ro'yxatga olib, uni qayta ko'tarish",
+    "C": "try blokidagi xatolarni tekshirib, ularni boshqa turdagi istisnolarga aylantirish",
+    "D": "Xatolik yuz bermagan taqdirdagina dastur natijalarini ekranga chiqarib berish",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan 'finally' bloki ichida return operatorini yozish tavsiya etilmaydi?",
+    "A": "Chunki u try yoki except blokida yuzaga kelgan asl istisnoni yashirib qo'yadi",
+    "B": "Chunki u operativ xotirada o'chmas cheksiz sikl hosil bo'lishiga olib keladi",
+    "C": "Chunki Python sintaksisi finally ichida return yozilishiga ruxsat bermaydi",
+    "D": "Chunki u funksiyaning qaytaruvchi qiymatini har doim majburan None ga aylantiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturchi o'zining shaxsiy istisno sinfini yaratishi uchun odatda qaysi sinfdan meros olishi lozim?",
+    "A": "Exception",
+    "B": "BaseException",
+    "C": "SystemExit",
+    "D": "SyntaxError",
+    "javob": "A"
+  },
+  {
+    "savol": "Obyekt 'with' kontekst menejeri bilan to'g'ri ishlashi uchun qaysi sehrli metodlarga ega bo'lishi kerak?",
+    "A": "__enter__ va __exit__",
+    "B": "__open__ va __close__",
+    "C": "__start__ va __stop__",
+    "D": "__init__ va __del__",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kod bajarilgach ekranga qanday natija chiqariladi?def f(x): return x * 3a = f(4)print(a)",
+    "A": "12",
+    "B": "64",
+    "C": "None",
+    "D": "7",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kod parchasining bajarilishi natijasida konsolga nima chiqadi?def salom(ism=\"mehmon\"): return \"Salom, \" + ismprint(salom())",
+    "A": "Salom, mehmon",
+    "B": "Salom, None",
+    "C": "TypeError xato",
+    "D": "Salom,",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya e'lonida *args sintaksisi qanday maqsad uchun xizmat qiladi?",
+    "A": "Ixtiyoriy sondagi pozitsion argumentlarni kortej ko'rinishida qabul qilish uchun",
+    "B": "Faqat kalitli argumentlarni lug'at ma'lumotlar tuzilmasiga joylash maqsadida",
+    "C": "Funksiyaning barcha lokal o'zgaruvchilarini global ko'lamga o'tkazish maqsadida",
+    "D": "Faqat bir xil turdagi butun sonli massivlarni avtomatik tartiblab olish uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kod bajarilgach konsolga qanday natija chiqariladi?x = 20def f(): x = 5f()print(x)",
+    "A": "20",
+    "B": "5",
+    "C": "15",
+    "D": "25",
+    "javob": "A"
+  },
+  {
+    "savol": "Pythonda lambda funksiyasi qanday ta'riflanadi?",
+    "A": "Nomsiz, bitta ifodadan iborat qisqa funksiya hisoblanadi",
+    "B": "Faqat bir marta ishga tushadigan murakkab rekursiv sikldir",
+    "C": "Ko'p qatorli murakkab kod bloklarini saqlovchi modul turidir",
+    "D": "Faqat matnli ma'lumotlarni saralashga mo'ljallangan sinfdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya vazifasini hujjatlashtirish uchun uch qo'shtirnoq ichida yoziladigan izoh qanday ataladi?",
+    "A": "Docstring hujjat satri deb ataladi",
+    "B": "Inline izoh operatori deb ataladi",
+    "C": "Metadata qatori sifatida yuritiladi",
+    "D": "Annotatsiya bloki sifatida yuritiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning docstring matnini dastur davomida qaysi maxsus atribut yordamida o'qib olish mumkin?",
+    "A": "__doc__ atributi orqali olinadi",
+    "B": "__text__ atributi orqali olinadi",
+    "C": "__info__ atributi orqali olinadi",
+    "D": "__help__ atributi orqali olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida modul tushunchasiga berilgan eng to‘g‘ri ta’rif qaysi?",
+    "A": "Funksiya, sinf va o‘zgaruvchilarni o‘z ichiga olgan mustaqil .py kengaytmali fayl",
+    "B": "Faqat tizimli o‘zgaruvchilar va buyruqlar satrini saqlovchi maxsus binar kutubxona",
+    "C": "Faqat ma’lumotlar bazasi bilan aloqa o‘rnatishga mo‘ljallangan maxsus SQL skripti",
+    "D": "Bir nechta loyihani birlashtiruvchi va operatsion tizim tomonidan boshqariladigan muhit",
+    "javob": "A"
+  },
+  {
+    "savol": "Python da modul birinchi marta import qilinganidan so‘ng keyingi chaqiruvlarda uning qayta bajarilishining oldini oluvchi kesh qaysi?",
+    "A": "sys.modules lug‘ati",
+    "B": "sys.path ro‘yxati",
+    "C": "os.environ to‘plami",
+    "D": "sys.argv massivi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python tilida «from modul import *» sintaksisidan foydalanish nima sababdan amaliyotda tavsiya etilmaydi?",
+    "A": "Nomlar fazosini keraksiz identifikatorlar bilan to‘ldirib, yashirin nomlar to‘qnashuvini keltirib chiqaradi",
+    "B": "Fayldagi barcha funksiyalarni o‘chirib yuboradi va interpretatorda sintaktik xatolik paydo qiladi",
+    "C": "Modul ichidagi funksiyalarning ishlash tezligini kamaytiradi va ortiqcha xotira ajratilishiga sabab bo‘ladi",
+    "D": "Import qilinayotgan modulning bayt-kod ko‘rinishidagi .pyc fayli diskda saqlanishiga butunlay to‘sqinlik qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python faylida «if __name__ == '__main__':» tekshiruvidan foydalanishning asosiy maqsadi nima?",
+    "A": "Fayl to‘g‘ridan-to‘g‘ri ishga tushirilganda bajariladigan kodni boshqa modul import qilganda cheklash",
+    "B": "Dasturdagi barcha global o‘zgaruvchilarni avtomatik tarzda xotiradan tozalab, ishlashni tezlashtirish",
+    "C": "Modul ichidagi maxfiy funksiyalarni tashqi foydalanuvchilar chaqirib olishiga to‘liq cheklov qo‘yish",
+    "D": "Interpretatorni faylni kompilyatsiya qilmasdan faqat dinamik rejimda bajarishga majburiy yo‘naltirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki modul bir-birini o‘zaro import qilishi natijasida ImportError yuzaga kelishi qanday ataladi?",
+    "A": "Siklik (aylanma) import muammosi",
+    "B": "Dinamik xotira to‘lib ketishi xatosi",
+    "C": "Nomlar fazosining bo‘shab qolishi",
+    "D": "Sintaktik ierarxiya uzilishi holati",
+    "javob": "A"
+  },
+  {
+    "savol": "Nisbiy importda «..» (ikkita nuqta) belgisi nimani anglatadi?",
+    "A": "Joriy paket darajasidan bitta pog‘ona yuqoridagi paketga murojaat qilishni",
+    "B": "Faqat loyihaning ildiz (root) papkasidagi barcha modullarni chaqirib olishni",
+    "C": "Joriy katalog ichidagi barcha pastki qism kataloglariga parallel ulanishni",
+    "D": "Tizimning standart kutubxonalar katalogiga bevosita murojaat qilish tartibini",
+    "javob": "A"
+  },
+  {
+    "savol": "datetime obyektlarida \"naive\" va \"aware\" tushunchalari qanday ma'noni anglatadi?",
+    "A": "Naive obyektda mintaqa yo'q, aware obyektda esa vaqt mintaqasi aniq belgilangan bo'ladi.",
+    "B": "Naive obyektda vaqt to'liq ko'rsatiladi, aware obyektda esa faqat sana qismi saqlanadi.",
+    "C": "Naive obyekt vaqt mintaqasini saqlaydi, aware obyekt esa faqat mahalliy tizimga bog'liq.",
+    "D": "Naive obyekt o'zgarmas holatda bo'ladi, aware obyekt esa xotirada to'g'ridan o'zgaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Naive va aware turdagi datetime obyektlari o'rtasida taqqoslash yoki arifmetik amal bajarilganda nima sodir bo'ladi?",
+    "A": "Dasturda ikkala tur bir-biriga mos kelmaganligi sababli TypeError xatosi yuzaga keladi.",
+    "B": "Dastur avtomatik ravishda ikkala obyektni UTC vaqtiga o'tkazib, amalni to'g'ri bajaradi.",
+    "C": "Tizim xatolik bermasdan barcha hisoblashlarni faqat mahalliy vaqt bo'yicha yakunlaydi.",
+    "D": "Kiritilgan sana qiymati noto'g'ri deb topilib, dasturda ValueError istisnosi ko'tariladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python 3.12 versiyasidan boshlab eskirgan datetime.utcnow() o'rniga qaysi to'g'ri usul tavsiya etiladi?",
+    "A": "datetime.now(timezone.utc) chaqiruvidan foydalangan holda aware obyekt hosil qilish.",
+    "B": "datetime.today() chaqiruviga qo'shimcha timedelta(hours=0) qiymatini qo'shib olish.",
+    "C": "time.time() natijasini int turiga o'tkazib, so'ngra undan timezone obyektini ajratish.",
+    "D": "date.today() funksiyasini chaqirib, unga UTC ko'rsatkichini majburiy kiritib saqlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Alohida mavjud bo'lgan date va time obyektlarini bitta yaxlit datetime obyektiga aylantirish uchun qaysi metod qo'llaniladi?",
+    "A": "datetime.combine() metodi orqali sana va vaqt yaxlit bitta obyektga birlashtiriladi.",
+    "B": "datetime.replace() metodi orqali sana obyektining atributlariga vaqt yuklab beriladi.",
+    "C": "datetime.join() metodi orqali ikkita obyekt matnga aylantirilib so'ng qayta ulanadi.",
+    "D": "datetime.merge() metodi orqali har ikkala obyekt bitta umumiy kortejga joylashtiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "datetime.strptime(\"31.02.2026\", \"%d.%m.%Y\") kodi bajarilganda qanday natija yuz beradi?",
+    "A": "Mavjud bo'lmagan sana berilganligi sababli dasturda ValueError xatosi yuzaga keladi.",
+    "B": "Sana avtomatik ravishda 2026-yilning 3-mart kuniga to'g'rilanib yangi obyekt beradi.",
+    "C": "Fevral oyining oxirgi mavjud sanasi tanlanib, 28-fevral kuni natija sifatida olinadi.",
+    "D": "Tizimda matn formati noto'g'ri kiritilganligi sababli TypeError xatoligi ko'tariladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "datetime obyektini ISO 8601 xalqaro standartiga mos matn shakliga o'tkazish uchun qaysi metod chaqiriladi?",
+    "A": "isoformat() metodi orqali obyekt standart ISO 8601 matn ko'rinishiga o'tkaziladi.",
+    "B": "to_iso() metodi orqali obyekt xalqaro standart talablariga moslab matnga yoziladi.",
+    "C": "strftime() funksiyasiga \"%ISO\" parametri kiritilib yangi matnli qator olinadi.",
+    "D": "isocalendar() metodi chaqirilib sana standart ko'rinishdagi kortejga kiritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Rekursiv funksiyada bazaviy holatning (base case) asosiy vazifasi nimadan iborat?",
+    "A": "Rekursiv murojaatni to‘xtatib, yakuniy natijani qaytarish uchun xizmat qiladi.",
+    "B": "Funksiyaga berilgan dastlabki argumentlar to‘g‘riligini doimiy tekshirib boradi.",
+    "C": "Chaqiruvlar stekidagi o‘zgaruvchilar uchun qo‘shimcha dinamik xotira ajratadi.",
+    "D": "Dasturdagi takrorlanuvchi qadamlar sonini hisoblovchi ichki sanagichni oshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyalarni bajarishda chaqiruvlar steki (call stack) qaysi tamoyil asosida ishlaydi?",
+    "A": "LIFO — oxirgi chaqirilgan funksiya har doim birinchi bo‘lib yakunlanadi.",
+    "B": "FIFO — birinchi chaqirilgan funksiya har doim birinchi bo‘lib yakunlanadi.",
+    "C": "Prioritet — eng kam argumentli funksiya har doim birinchi bo‘lib yakunlanadi.",
+    "D": "Tasodifiy — xotiradan bo‘sh joy mavjudligiga qarab funksiyalar yakunlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Son raqamlari yig‘indisini topuvchi quyidagi funksiyada yigindi(245) chaqirilganda natija nima bo‘ladi?def yigindi(n): if n &lt; 10: return n return n % 10 + yigindi(n // 10)",
+    "A": "11",
+    "B": "10",
+    "C": "12",
+    "D": "15",
+    "javob": "A"
+  },
+  {
+    "savol": "Fibonachchi sonlari uchun nima sababdan kamida ikkita bazaviy holat (n == 0 va n == 1) zarur?",
+    "A": "Har bir yangi had o‘zidan oldingi ikkita hadning yig‘indisiga tayanganligi sababli.",
+    "B": "Chaqiruvlar steki faqat ikkita argument bilan parallel ravishda ishlay olishi sababli.",
+    "C": "Python dasturlash tilida shartli operatorlar bittadan ortiq qiymat talab qilishi sababli.",
+    "D": "Fibonachchi ketma-ketligi manfiy sonlar sohasiga o‘tib ketmasligini ta’minlash sababli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sodda rekursiv Fibonachchi algoritmining fib(n) asosiy kamchiligi nima hisoblanadi?",
+    "A": "Bir xil kichik qiymatlar takroriy hisoblanishi natijasida vaqt eksponensial o‘sadi.",
+    "B": "Dastur faqat toq sonlar uchun to‘g‘ri ishlab, juft sonlarda xatolik yuzaga keltiradi.",
+    "C": "Har doim cheksiz rekursiyaga tushib, doimiy ravishda nol qiymatini qaytaradi.",
+    "D": "Xotirada chaqiruvlar steki umuman ishlatilmagani uchun hisoblashlar sustlashadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Faktorialni hisoblashda iterativ va rekursiv usullarning qo‘shimcha xotira sarfi qanday farqlanadi?",
+    "A": "Rekursiv usul O(n) stek xotirasini talab qiladi, iterativ usul esa odatda O(1) xotira sarflaydi.",
+    "B": "Rekursiv usul O(1) xotira talab qiladi, iterativ usul esa har bir qadam uchun O(n) xotira oladi.",
+    "C": "Har ikki usul ham xotiradan mutlaqo bir xil miqdorda, ya’ni doimiy O(n²) hajmda foydalanadi.",
+    "D": "Iterativ usul operativ xotirani to‘ldiradi, rekursiv usul esa faqat kesh xotirada bajariladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Python tilida fayllar bilan ishlashda with operatoridan foydalanishning asosiy afzalligi nimada?",
+    "A": "Blok yakunlanganda faylni avtomatik tarzda xavfsiz yopadi",
+    "B": "Fayldagi barcha ma'lumotlarni xotiraga tezkorlik bilan o'qiydi",
+    "C": "Matn kodlash tizimini operatsion tizimga moslab o'zgartiradi",
+    "D": "Fayl hajmini avtomatik tarzda siqib xotira sarfini kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "readlines() metodining o'ziga xos xususiyati va qaytaradigan ma'lumot turi qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "Fayldagi har bir qatorni alohida element qilgan ro'yxat qaytaradi",
+    "B": "Fayldagi barcha qatorlarni bitta yaxlit matn sifatida qaytaradi",
+    "C": "Fayldagi umumiy qatorlar sonini butun son ko'rinishida qaytaradi",
+    "D": "Fayl ko'rsatkichining joriy joylashuv o'rnini indeksda qaytaradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Juda katta hajmdagi matnli fayllarni o'qishda operativ xotiradan unumli foydalanish uchun qaysi usul tavsiya etiladi?",
+    "A": "Fayl obyektining o'zi bo'ylab for sikli yordamida qatorma-qator o'tish",
+    "B": "readlines() metodi orqali barcha ma'lumotni birdaniga ro'yxatga olish",
+    "C": "read() metodi yordamida butun faylni bitta satr o'zgaruvchisiga o'qish",
+    "D": "Fayl tarkibini avval CSV formatiga o'tkazib keyin xotiraga yuklab olish",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida faylni 'x' rejimida ochishning asosiy qoidasi nima?",
+    "A": "Yangi fayl yaratadi, lekin fayl allaqachon mavjud bo'lsa xatolik beradi",
+    "B": "Faylni ochib uning ichidagi ma'lumotlarni to'liq shifrlab xotiraga oladi",
+    "C": "Faylni bir vaqtning o'zida ikkilik va matnli rejimda ochishni ta'minlaydi",
+    "D": "Fayl mavjud bo'lmasa xatolik beradi, mavjud bo'lsa oxiriga yangi yozadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Pythonda tasvirlar, audio yoki video kabi ikkilik fayllarni xavfsiz o'qishda open() funksiyasining qaysi rejimidan foydalaniladi?",
+    "A": "'rb' rejimida baytlar ketma-ketligi sifatida o'qish",
+    "B": "'rt' rejimida belgilar ketma-ketligi sifatida o'qish",
+    "C": "'w+' rejimida matnli satrlar to'plami sifatida o'qish",
+    "D": "'a' rejimida formatlangan qatorlar sifatida o'qish",
+    "javob": "A"
+  },
+  {
+    "savol": "pathlib kutubxonasida berilgan papkadagi va uning barcha ichki kataloglaridagi fayllarni andoza bo'yicha rekursiv qidirish uchun qaysi metod qo'llaniladi?",
+    "A": "rglob() metodi orqali ichki kataloglar bo'ylab qidiriladi",
+    "B": "glob() metodi orqali faqat bitta papka bo'ylab qidiriladi",
+    "C": "iterdir() metodi orqali faqat fayllar ro'yxati saralanadi",
+    "D": "unlink() metodi orqali topilgan barcha obyektlar yig'iladi",
+    "javob": "A"
+  },
+  {
+    "savol": "CSV fayllariga ma'lumot yozishda open('fayl.csv', 'w', newline='', encoding='utf-8') kodidagi newline='' parametri nima maqsadda ishlatiladi?",
+    "A": "Yozish jarayonida ortiqcha bo'sh qatorlar paydo bo'lishining oldini oladi",
+    "B": "Matn satrlarini avtomatik tarzda ustunlar bo'yicha ajratishni ta'minlaydi",
+    "C": "Har bir yangi qator oxiriga nuqtali vergul belgisini avtomatik kiritadi",
+    "D": "Fayl oxiriga yangi bo'sh satr qo'shilmasdan faylni darhol yopishni bildiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Python dasturlash tilida strukturaviy moslashtirish (match...case) konstruksiyasi ilk bor qaysi versiyada joriy qilingan?",
+    "A": "Python 3.10 versiyasida rasman taqdim etilgan",
+    "B": "Python 3.8 versiyasida rasman taqdim etilgan",
+    "C": "Python 3.6 versiyasida rasman taqdim etilgan",
+    "D": "Python 3.12 versiyasida rasman taqdim etilgan",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kod qismining natijasi nima bo‘ladi?son = 15match son: case n if n &lt; 0: print('Manfiy') case n if n &gt; 0 and n % 2 == 0: print('Juft') case n if n &gt; 0: print('Toq') case _: print('Nol')",
+    "A": "Toq",
+    "B": "Juft",
+    "C": "Nol",
+    "D": "Manfiy",
+    "javob": "A"
+  },
+  {
+    "savol": "Ketma-ketliklar (tuple yoki list) bilan strukturaviy moslashtirish bajarilganda qaysi xususiyatlar tekshiriladi?",
+    "A": "Ketma-ketlik elementlarining umumiy soni, ularning joylashuv tartibi va qiymatlari",
+    "B": "Faqatgina ketma-ketlik egallagan xotira hajmi va elementlarning umumiy soni",
+    "C": "Faqat ketma-ketlikning birinchi elementi turi va uning oxirgi indeksi qiymati",
+    "D": "Ketma-ketlikning qat'iy tartiblanganligi va uning o‘zgarmas (immutable) turi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kod bajarilgach ekranga qanday natija chiqariladi?nuqta = (0, 25)match nuqta:case (0, 0):print('Markaz')case (x, 0):print('Abssissa')case (0, y):print('Ordinata')case (x, y):print('Boshqa')",
+    "A": "Ordinata",
+    "B": "Abssissa",
+    "C": "Markaz",
+    "D": "Boshqa",
+    "javob": "A"
+  },
+  {
+    "savol": "Lug‘at andozasida ko‘rsatilmagan barcha qo‘shimcha kalit-qiymat juftliklarini lug‘at sifatida ajratib olish uchun nima qo‘llaniladi?",
+    "A": "** belgisi bilan yozilgan o‘zgaruvchi (masalan, **qolgan)",
+    "B": "* belgisi bilan yozilgan o‘zgaruvchi (masalan, *qolgan)",
+    "C": "&amp; belgisi bilan yozilgan o‘zgaruvchi (masalan, &amp;qolgan)",
+    "D": "% belgisi bilan yozilgan o‘zgaruvchi (masalan, %qolgan)",
+    "javob": "A"
+  },
+  {
+    "savol": "Klass obyektlarini match...case yordamida atributlari bo‘yicha moslashtirishda odatda qaysi turdagi sinflar qulay vosita sanaladi?",
+    "A": "dataclass yordamida yaratilgan sinflar",
+    "B": "faqatgina abstract sinflar va interfeyslar",
+    "C": "tizimdagi istalgan xatolik klasslari (Exception)",
+    "D": "Faqat bir dona atributga ega bo‘lgan sinflar",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kod bajarilganda konsolga qaysi yozuv chiqariladi?status = 404match status:case 200:print('Muvaffaqiyatli')case 301 | 302:print('Yo‘naltirish')case 404:print('Sahifa topilmadi')case _:print('Boshqa')",
+    "A": "Sahifa topilmadi",
+    "B": "Muvaffaqiyatli",
+    "C": "Yo‘naltirish",
+    "D": "Boshqa",
+    "javob": "A"
+  }
+]

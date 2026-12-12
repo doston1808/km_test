@@ -1,0 +1,1602 @@
+[
+  {
+    "savol": "Iqtisodiy tahlilning shakli tushunchasi o‘zida qanday mazmun va belgilarni to‘liq ifodalaydi?",
+    "A": "Tahlilning tashqi ko‘rinishi bilan birga uni amalga oshirish yo‘llari hamda usullari majmuasini",
+    "B": "Buxgalteriya hisoboti ko‘rsatkichlarini taqqoslash orqali olingan xulosalarning ilmiy asosini",
+    "C": "Xo‘jalik jarayonlarining o‘tkazilish muddati hamda ularni nazorat qilish tartib qoidalarini",
+    "D": "Iqtisodiy faoliyat natijalariga salbiy ta’sir ko‘rsatuvchi sabablar va zaxiralarning ro‘yxatini",
+    "javob": "A"
+  },
+  {
+    "savol": "Barcha xarajatlarni doimiy va o‘zgaruvchiga ajratgan holda o‘tkaziladigan tahlil qanday nomlanadi?",
+    "A": "Marjinal tahlil usuli hisoblanadi",
+    "B": "Stoxastik tahlil usuli hisoblanadi",
+    "C": "Loyiha tahlili usuli hisoblanadi",
+    "D": "Omilli tahlil usuli hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Natija va omillar o‘rtasidagi funksional bo‘lmagan bog‘liqlik sharoitida qaysi tahlil turi qo‘llaniladi?",
+    "A": "Stoxastik tahlil turi qo‘llaniladi",
+    "B": "Solishtirish tahlili qo‘llaniladi",
+    "C": "Marjinal tahlil turi qo‘llaniladi",
+    "D": "Auditorlik tahlili qo‘llaniladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlil fani o‘rganish jarayonida iqtisodiy hodisalarning aynan qaysi jihatiga e’tibor qaratadi?",
+    "A": "Jarayonlarning sodir bo‘lish paytini emas, balki ularning yakuniy natijalarini o‘rganadi",
+    "B": "Jarayonlarning huquqiy me’yorlarga mosligini hamda ularning boshlang‘ich sabablarini o‘rganadi",
+    "C": "Xo‘jalik jarayonlarining faqat texnologik ketma-ketlikda bajarilish tartibini o‘rganadi",
+    "D": "Hisob hujjatlarining o‘z vaqtida rasmiylashtirilishi hamda qonuniylik holatini o‘rganadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan iqtisodiy tahlil jarayonida bitta emas, balki ko‘rsatkichlar tizimidan foydalaniladi?",
+    "A": "Iqtisodiy jarayonlar o‘zaro dialektik bog‘liq holda bir vaqtning o‘zida sodir bo‘lganligi sababli",
+    "B": "Moliya organlari tomonidan taqdim etiladigan hisobot shakllari juda ko‘p bo‘lganligi sababli",
+    "C": "Korxonada ichki zaxiralarni aniqlash faqat turli xil hisob usullarini talab qilganligi sababli",
+    "D": "Boshqaruv tizimida reja topshiriqlarining muntazam o‘zgarib turishi kuzatilganligi sababli",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik-iqtisodiy tahlilning moliya-iqtisodiy tahlildan asosiy farqli xususiyati nimada ko‘rinadi?",
+    "A": "Texnika, texnologiya va ishlab chiqarishni tashkil etish kabi omillarni chuqur o‘rganishida",
+    "B": "Faqat korxonaning to‘lov qobiliyati va moliyaviy barqarorlik ko‘rsatkichlarini tekshirishida",
+    "C": "Soliq to‘lovlari hamda bank krediti foizlarining o‘z vaqtida to‘lanishini nazorat qilishida",
+    "D": "Korxona aksiyalarining fond bozoridagi narxi hamda ularning dividend darajasini aniqlashida",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy ma’lumotlar tahlilini o‘tkazishning birinchi bosqichi qanday ish bilan boshlanadi?",
+    "A": "Korxona faoliyatining umumiy iqtisodiy natijalarini ko‘rib chiqishdan boshlanadi",
+    "B": "Biznes-reja ko‘rsatkichlariga ta’sir etgan asosiy omillarni ajratish bilan boshlanadi",
+    "C": "Ichki xo‘jalik zaxiralarini hisoblab to‘plam zaxiralarni aniqlash bilan boshlanadi",
+    "D": "Boshqaruv apparatining tarkibiy tuzilmasi samaradorligini baholash bilan boshlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Xo‘jalik faoliyatini iqtisodiy tahlil qilish uchun asos bo‘lgan tamoyillardan biri to‘g‘ri ifodalangan javobni toping.",
+    "A": "Hisob va hisobotning tahlilda asosiy axborot manbai ekanligi",
+    "B": "Faqat tashqi muhit omillarining natijaga ta’sirini e’tiborga olish",
+    "C": "Barcha tarmoqlarda faqat yakka ko‘rsatkichdan foydalanish talabi",
+    "D": "Korxonaning ichki auditiga doir xulosalarni sir saqlash qoidasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kelgusi jarayonlarni belgilash va biznes-reja tuzishda foydalaniladigan tahlil turi qaysi?",
+    "A": "Istiqbol tahlili (loyiha tahlili)",
+    "B": "Retrospektiv davriy tahlil turi",
+    "C": "Tezkor boshqaruv tahlili uslubi",
+    "D": "Ichki funksional tahlil tizimi",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik-iqtisodiy tahlil fani qaysi tahlil turlarining birikishi natijasida hosil bo'lgan?",
+    "A": "Kompleks iqtisodiy tahlil va muhandislik tahlili",
+    "B": "Retrospektiv tahlil hamda operativ hisob-kitoblar",
+    "C": "Funksional-qiymat tahlili va loyihaviy izlanishlar",
+    "D": "Moliyaviy menejment va buxgalteriya auditi tizimi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulotning texnik darajasi va sifat ko'rsatkichlari amaliyotda qanday aniqlanadi?",
+    "A": "Mahsulotlarni belgilangan tartibda attestatsiya qilish orqali",
+    "B": "Buxgalteriya balansidagi aktivlar qiymatini tekshirish orqali",
+    "C": "Tezkor smena hisobotlaridagi ma'lumotlarni umumlashtirish orqali",
+    "D": "Shartnoma majburiyatlarining bajarilish foizini sanash orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "L. Maylson FQT uslubini rivojlantirib, dastlab qaysi korxonada muvaffaqiyatli qo'llagan?",
+    "A": "«Djeneral elektrik» kompaniyasida",
+    "B": "«Ford Motors» avtomobil korxonasida",
+    "C": "«Siemens» konserni zavodlarida",
+    "D": "«General Motors» ishlab chiqarishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliyotda bajariladigan tahliliy ishlarning umumiy hajmida joriy tahlil qancha salmoqni egallaydi?",
+    "A": "90 foiz miqdoridagi salmoqni tashkil qiladi.",
+    "B": "50 foiz miqdoridagi salmoqni tashkil qiladi.",
+    "C": "30 foiz miqdoridagi salmoqni tashkil qiladi.",
+    "D": "10 foiz miqdoridagi salmoqni tashkil qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik-iqtisodiy tahlil qaysi ikki soha yo'nalishlarining birikishi natijasida hosil bo'lgan?",
+    "A": "Kompleks iqtisodiy tahlil va muhandislik tahlilining birikuvidan.",
+    "B": "Strategik rejalashtirish va soliq auditining o'zaro birikuvidan.",
+    "C": "Moliya nazorati va sotsiologik tadqiqotlarning birikuvidan.",
+    "D": "Statistika hisoboti va marketing izlanishlarining birikuvidan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tezkor tahlil o'zining axborot bazasi bo'yicha asosan qanday ma'lumotlarga tayanadi?",
+    "A": "Korxonaning birlamchi boshlang'ich va tezkor hisob ma'lumotlariga",
+    "B": "Yillik rasmiy tasdiqlangan buxgalteriya balansi ko'rsatkichlariga",
+    "C": "Standartlashtirilgan davlat statistik hisoboti ko'rsatkichlariga",
+    "D": "Tarmoq bo'yicha tuzilgan uzoq muddatli istiqbolli strategiyalarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Kelgusi faoliyatni oldindan o'rganish va biznes-reja tuzish maqsadida o'tkaziladigan tahlil qanday ataladi?",
+    "A": "Korxonaning kelajak faoliyatiga mo'ljallangan istiqbol (loyiha) tahlili",
+    "B": "Korxonaning o'tgan davrdagi faoliyatiga asoslangan retrospektiv tahlil",
+    "C": "Ishlab chiqarishning muhandislik parametrlarini tekshiruvchi texnik tahlil",
+    "D": "Alohida olingan buyum funksiyalarini baholovchi funksional-qiymat tahlili",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy jarayonlarni tahlil qilishda dominant (asosiy) rolni qaysi omil o'ynaydi?",
+    "A": "Insonning abstrakt tafakkur kuchi",
+    "B": "Zamonaviy laboratoriya jihozlari",
+    "C": "Maxsus kimyoviy reaktiv vositalar",
+    "D": "Optik kattalashtiruvchi uskunalar",
+    "javob": "A"
+  },
+  {
+    "savol": "Yunoncha «analysis» so'zining lug'aviy ma'nosi va mohiyati to'g'ri ifodalangan qatorni toping.",
+    "A": "Bir butunni bo'laklarga ajratib o'rganish",
+    "B": "Alohida elementlarni yagona shaklga keltirish",
+    "C": "Xususiy xususiyatlarni birlashtirib jamlash",
+    "D": "Mavjud ko'rsatkichlarni o'zaro tenglashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyida keltirilganlardan qaysi biri iqtisodiy-matematik usullar guruhiga kiradi?",
+    "A": "Korrelyatsiya va regressiya",
+    "B": "Mutlaq farqlar metodologiyasi",
+    "C": "Qayta hisoblash amallari usuli",
+    "D": "Balans usuli orqali taqqoslash",
+    "javob": "A"
+  },
+  {
+    "savol": "Bilish nazariyasining ikkinchi bosqichi bo'lgan abstrakt tafakkurda nima aniqlanadi?",
+    "A": "Hodisalarning ichki mohiyati va rivojlanish qonuniyatlari",
+    "B": "Hodisalarning dastlabki vizual hamda tashqi ko'rinishlari",
+    "C": "Korxonaning faqat o'tgan davrdagi moliyaviy hisobot shakli",
+    "D": "Ishlab chiqarish vositalarining jismoniy eskirish mezonlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Bilish nazariyasining birinchi bosqichi hisoblangan jonli mushohada jarayonida nimalar o'rganiladi?",
+    "A": "o'rganilayotgan barcha hodisalarning faqat tashqi xususiyatlari",
+    "B": "iqtisodiy jarayonlarning chuqur ichki qonuniyatlari va mohiyati",
+    "C": "xo'jalik faoliyatining yakuniy moliyaviy natijalari ko'rsatkichi",
+    "D": "ishlab chiqarish resurslaridan oqilona foydalanishning mezonlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy ma'lumotlar tahlili bilan xo'jalik faoliyatini tahlil qilish o'rtasidagi asosiy farq nimada?",
+    "A": "iqtisodiy ma'lumotlar tahlili boshqaruvning uchala darajasi bilan bevosita bog'liq",
+    "B": "xo'jalik faoliyatini tahlil qilish faqatgina korxona ichki darajasida olib boriladi",
+    "C": "iqtisodiy ma'lumotlar tahlili faqatgina tarmoq miqyosidagi ko'rsatkichlarga tayanadi",
+    "D": "xo'jalik faoliyati tahlili davlat darajasidagi umumiy strategik hisobni aks ettiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilganlardan qaysi biri korxona faoliyatidagi miqdor omillari guruhiga mansub hisoblanadi?",
+    "A": "xodimlar sonining o'sishi",
+    "B": "mehnat unumdorligi oshishi",
+    "C": "texnika bazasi samaradorligi",
+    "D": "ekinlar hosildorlik darajasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yunoncha «analysis» va «synthesis» so'zlarining tub lug'aviy ma'nosi qanday ifodalanadi?",
+    "A": "bo'laklarga ajratish va umumlashtirish",
+    "B": "umumiydan xususiyga qarab yo'naltirish",
+    "C": "xususiydan umumiyga tomon o'rganishlar",
+    "D": "tahlil natijasini amalda sinab ko'rish",
+    "javob": "A"
+  },
+  {
+    "savol": "Sotish jarayonida tuziladigan tovar balansi tenglamasi to‘g‘ri ifodalangan qatorni aniqlang.",
+    "A": "T1 + M = R + T2 ko‘rinishida ifodalanadi",
+    "B": "T1 + T2 = M + R ko‘rinishida ifodalanadi",
+    "C": "M - T1 = R + T2 ko‘rinishida ifodalanadi",
+    "D": "R - M = T1 + T2 ko‘rinishida ifodalanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlilda korxonaning sof mahsulot ko‘rsatkichi qanday hisoblab topiladi?",
+    "A": "Tovar mahsulotidan moddiy sarflar va asosiy fondlar amortizatsiyasi summasini ayirish orqali",
+    "B": "Yalpi mahsulot hajmiga korxonaning barcha ishlab chiqarish xarajatlarini qo‘shib chiqish orqali",
+    "C": "Sotilgan tovarlar tushumidan ishchilarning oylik ish haqi va mukofot summalarini chegirish orqali",
+    "D": "Barcha daromadlar summasidan byudjetga to‘langan aksiz va qo‘shilgan qiymat soliqlarini ayirish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Shartli sof mahsulot ko‘rsatkichi iqtisodiy tahlilda qaysi formulaga binoan aniqlanadi?",
+    "A": "Sof mahsulot qiymatiga asosiy fondlarning amortizatsiya summasini qo‘shish orqali aniqlanadi",
+    "B": "Tovar mahsulotidan barcha moddiy xarajatlar va transport harajatlarini chegirish orqali topiladi",
+    "C": "Yalpi mahsulot hajmidan ishchilarning barcha ish haqi fondini to‘liq ayirib tashlash orqali topiladi",
+    "D": "Sotilgan mahsulot hajmiga davr xarajatlari hamda amaldagi sof foydani jamlab hisoblash orqali topiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sotish rejasining shartnoma majburiyatlarini hisobga olgan holda bajarilish darajasi qaysi chegaradan oshmaydi?",
+    "A": "Rejaning bajarilish ko‘rsatkichi 100 foizdan oshmaydi va eng maqbuli aynan 100 foiz hisoblanadi",
+    "B": "Rejaning bajarilish ko‘rsatkichi 105 foizgacha boradi va eng yuqori natija 110 foiz hisoblanadi",
+    "C": "Rejaning bajarilish ko‘rsatkichi mutlaq cheklanmagan bo‘lib, 120 foizgacha yetishi mumkin bo‘ladi",
+    "D": "Rejaning bajarilish ko‘rsatkichi korxona quvvatiga bog‘liq holda 90 foizdan yuqori bo‘la olmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulotning xilma-xilligi bo‘yicha rejaning bajarilishini baholashda qaysi usul keng qo‘llaniladi?",
+    "A": "Eng kam son miqdorini hisobga olish usuli qo‘llaniladi",
+    "B": "Zanjirli almashtirish va mutlaq farqlar usuli qo‘llaniladi",
+    "C": "Korrelyatsion va regressiv tahlil qilish usuli qo‘llaniladi",
+    "D": "Logarifmlash hamda integral tenglamalar usuli qo‘llaniladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot xilma-xilligi bo‘yicha biznes-rejaning bajarilishini hisoblashda qaysi qoida asos qilib olinadi?",
+    "A": "Faqat reja chegarasi ichida ishlab chiqarilgan mahsulot summasi hisobga olinadi, rejadan ortig‘i kirmaydi",
+    "B": "Barcha turlar bo‘yicha rejadagi va rejadan ortiqcha ishlab chiqarilgan barcha mahsulotlar to‘liq qo‘shiladi",
+    "C": "Rejadan ortiqcha ishlab chiqarilgan mahsulot kam ishlab chiqarilgan boshqa mahsulot o‘rnini to‘liq qoplaydi",
+    "D": "Faqatgina rejadan ortiqcha bajarilgan mahsulot turlari bo‘yicha umumiy foiz ko‘rsatkichi hisoblab chiqiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tovar mahsuloti ishlab chiqarish tahlilida 'mehnat vositalari omillari' guruhiga qaysi masalalar tegishli?",
+    "A": "Asosiy fondlar bilan ta’minlanish, texnik holat va ulardan foydalanish samaradorligi masalalari",
+    "B": "Ishchi xodimlarning soni, ularning malaka toifasi va bir kunlik ish vaqtidan foydalanish darajasi",
+    "C": "Xomashyo va materiallar bilan ta’minlanganlik hamda moddiy resurslar sarfi samaradorligi holati",
+    "D": "Hisob-kitob raqamidagi pul mablag‘lari aylanmasi hamda korxona debitorlik qarzlarining tarkibi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlil jarayonini tashkil etishning eng birinchi bosqichi qaysi qatorda ko‘rsatilgan?",
+    "A": "Tahlil dasturini tuzish bosqichi",
+    "B": "Ma’lumotlar tanlash va tekshirish",
+    "C": "Ko‘rsatkichlarni tanlash va hisoblash",
+    "D": "Ichki xo‘jalik zaxiralarini aniqlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulotning tovarlilik darajasi uning qaysi jihatini xarakterlaydi?",
+    "A": "Taklif elementi sifatida uning aniq xaridoriga ega ekanligini",
+    "B": "Korxonaning yillik sof foydasining oshish darajasiga egaligini",
+    "C": "Ishlab chiqarish tannarxining keskin pasayishi ta'minlanganini",
+    "D": "Texnik hujjatlarning me'yoriy qoidalariga to'liq mos kelishini",
+    "javob": "A"
+  },
+  {
+    "savol": "Oliy sifat kategoriyasiga mansub mahsulot qanday tavsiflanadi?",
+    "A": "Milliy va xalqaro sifat belgilariga to'laqonli ega bo'lgan mahsulotlar",
+    "B": "Faqat ichki davlat standartlari darajasida tasdiqlangan mahsulotlar",
+    "C": "Korxonaning ichki sifat nazorati bo'limidan o'tgan tajriba mahsulotlar",
+    "D": "Eksport uchun mo'ljallanmagan, ommaviy ishlab chiqarilgan mahsulotlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi sifat kategoriyasidagi mahsulotlar qanday talablarga javob beradi?",
+    "A": "Davlat sifat belgisiga hamda barcha iste'molchilar talablariga mos kelishi",
+    "B": "Faqat xorijiy bozorlarning maxsus ekologik talablariga mos ishlab chiqilishi",
+    "C": "Mahsulot tannarxini eng past darajada ushlab turish talablariga javob berishi",
+    "D": "Texnikaviy ko'rik o'tkazilmasdan to'g'ridan-to'g'ri bozorga chiqarilishi lozimligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qurilish materiallari sanoatida ohak va ganchning sifati qaysi xususiyatiga qarab aniqlanadi?",
+    "A": "Ushbu materiallarning o'zaro bog'lovchilik qobiliyatiga qarab baholanadi",
+    "B": "Materiallarning qadoqlash zichligi va tashqi rangi bo'yicha baholanadi",
+    "C": "Xomashyoning namlikni o'ziga singdirish darajasiga ko'ra belgilanadi",
+    "D": "Tarkibidagi erimaydigan mineral moddalar ulushiga qarab baholanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot sifatini ballar orqali baholashda darajalarga qanday ballar ajratiladi?",
+    "A": "Oliy sifatga 5 ball, birinchi darajaga 3 ball, ikkinchi darajali sifatga esa 1 ball beriladi",
+    "B": "Oliy sifatga 3 ball, birinchi darajaga 2 ball, ikkinchi darajali sifatga esa 1 ball beriladi",
+    "C": "Oliy sifatga 10 ball, birinchi darajaga 5 ball, ikkinchi darajali sifatga esa 2 ball beriladi",
+    "D": "Oliy sifatga 4 ball, birinchi darajaga 3 ball, ikkinchi darajali sifatga esa 2 ball beriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Xalq iste'moli mollari ishlab chiqaruvchi korxonalar har chorakda qaysi shakl bo'yicha hisobot topshiradi?",
+    "A": "1-m-«Sanoat mahsulotlarining navlari» shakli",
+    "B": "2-m-«Korxona mahsulotlarining sifati» shakli",
+    "C": "3-s-«Iste'mol mollarining turlari» shakli",
+    "D": "4-t-«Mahsulotlarning tovar belgilari» shakli",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi sanoat tarmoqlarida texnologik jarayonlar murakkabligi sababli yaroqsiz mahsulot rejalashtiriladi?",
+    "A": "Quyma buyumlar ishlab chiqarish hamda oynasozlik sanoatida",
+    "B": "Yengil sanoat to'qimachilik hamda trikotaj korxonalarida",
+    "C": "Go'sht-sut mahsulotlari hamda un tegirmonlari korxonalarida",
+    "D": "Avtomobilsozlik hamda og'ir stanoksozlik ishlab chiqarishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonada yaroqsiz mahsulotni tahlil qilish uchun zarur ma'lumotlar yillik hisobotning qaysi shaklidan olinadi?",
+    "A": "1-t-«Sanoat mahsulotining tannarxi hisoboti» nomli shaklidan olinadi",
+    "B": "1-f-«Korxona moliyaviy natijalari to'g'risidagi hisoboti» shaklidan",
+    "C": "2-m-«Ishlab chiqarilgan tovarlarning fizik hajmi hisoboti» shaklidan",
+    "D": "3-b-«Asosiy vositalar harakati to'g'risidagi hisoboti» shaklidan",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat resurslari tahlilida o'tgan davr ma'lumotlari bilan taqqoslash nimaniki aniqlaydi?",
+    "A": "Xodimlar dinamikasi, ya'ni ularning o'tgan yilga nisbatan ortishi yoki kamayishini",
+    "B": "Korxonaning reja bo'yicha haqiqiy ishchi kuchi bilan ta'minlanganlik ko'rsatkichini",
+    "C": "Barcha tarmoqlarda texnologik jarayonlarning avtomatlashtirilganlik darajasini",
+    "D": "Xodimlarning shtat jadvalidagi kasbiy malaka razryadlariga muvofiqlik darajasini",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy mehnat unumdorligi ko'rsatkichini aniqlash qaysi hisob-kitob orqali amalga oshiriladi?",
+    "A": "Milliy daromad hajmini korxona xodimlarining umumiy soniga bo'lish orqali",
+    "B": "Jami ishlab chiqarilgan mahsulotni sarflangan ish soatlari miqdoriga bo'lish",
+    "C": "Sof foyda hajmini sanoat ishlab chiqarish xodimlarining maoshiga ko'paytirish",
+    "D": "Yalpi mahsulot tannarxini asosiy ishlab chiqarish ishchilari soniga bo'lish",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat unumdorligi iqtisodiy nuqtayi nazardan amalda qanday o'lchanadi?",
+    "A": "Vaqt birligida ishlab chiqarilgan mahsulot yoki mahsulot birligiga sarflangan vaqt",
+    "B": "Xodimning maoshiga nisbatan olingan sof daromad hamda rentabellikning ko'rsatkichi",
+    "C": "Bir smenada ishlab chiqarilgan yaroqsiz mahsulotlar sonining umumiy hajmga nisbati",
+    "D": "Korxonaning asosiy fondlari qiymatining jami band bo'lgan xodimlar soniga ulushi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir ishchining bir kunlik ish unumi qaysi ko'rsatkichlar nisbati orqali aniqlanadi?",
+    "A": "Jami mahsulot hajmini ishlab chiqarishdagi jami ishchilar soniga bo'lish orqali",
+    "B": "Jami sarflangan vaqtni ishlab chiqarilgan tayyor tovarlar birligiga ko'paytirish",
+    "C": "Tayyor tovarlar hajmini sanoatdagi rahbar xodimlarning umumiy soniga bo'lish yo'li",
+    "D": "Umumiy ishlab chiqarish xarajatlarini ishlangan kishi-soatlar miqdoriga taqsimlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir ishchi mahsuloti o'zgarishining bir xodim mahsulotiga ta'siri qanday aniqlanadi?",
+    "A": "Bir ishchi mahsulotining bazisdan farqini hisobotdagi ishchilar salmog'iga ko'paytirish",
+    "B": "Bir ishchi mahsulotining bazisdan farqini bazisdagi sanoat xodimlari soniga ko'paytirish",
+    "C": "Ishchilarning o'rtacha sonidagi farqni hisobotdagi bir ishchi mahsulotiga nisbatan bo'lish",
+    "D": "Bir ishchining rejadagi unumdorligini hisobot davridagi umumiy ishchilar soniga bo'lish",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoat korxonasida mehnat unumdorligi oshishining bevosita iqtisodiy oqibati nima?",
+    "A": "Mahsulot hajmi ko'payadi va bazis davriga nisbatan xodimlar soni qisqarishiga erishiladi",
+    "B": "Ishlab chiqarish xarajatlari ortadi va korxonada ishchilarning qo'nimsizligi kuchayadi",
+    "C": "Ish vaqti yo'qotishlari mutanosib ortadi hamda dastgohlarning yuklanish darajasi pasayadi",
+    "D": "Mahsulot tannarxi sun'iy ravishda ko'tariladi va yaroqsiz mahsulotlar ulushi ortib boradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir ishchiga to'g'ri keladigan o'rtacha yillik mahsulot hajmiga ta'sir etuvchi omillarga qaysi kiradi?",
+    "A": "Yil davomida ishlangan kishi-kunlari, ish kuni davomiyligi hamda soatlik ish unumi",
+    "B": "Kadrlar qo'nimsizligi koeffitsiyenti, ma'muriy jarimalar va ta'til kunlari soni",
+    "C": "Ishlab chiqarish sexlarining maydoni, binoning amortizatsiyasi va isitish xarajati",
+    "D": "Mahsulot sotish narxining oshishi, xomashyo turlarining tannarxi hamda inflyatsiya",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoatda ishlab chiqarish xodimlari toifasiga quyidagi qaysi xodimlar guruhi kiritiladi?",
+    "A": "Ishchilar, rahbar xodimlar, mutaxassislar va xizmatchilar",
+    "B": "Faqat ishlab chiqarish jarayonida qatnashuvchi mutaxassis",
+    "C": "Uy-joy xo'jaligi va korxonaning maishiy xizmat xodimlari",
+    "D": "Bog'cha tarbiyachilari hamda tibbiy punkt xizmatchilari",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy mehnat unumdorligi ko'rsatkichi qaysi tartibda aniqlanadi?",
+    "A": "Milliy daromad miqdorini jami xodimlar soniga bo'lish orqali",
+    "B": "Yillik foyda miqdorini asosiy ishchilarning soniga ko'paytirib",
+    "C": "Ishlab chiqarilgan tovar hajmini kishi-soatlariga taqsimlab",
+    "D": "Sof mahsulot qiymatini jami ketgan ishchi kunlariga bo'lishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Foizlarni hisoblashning diskret usulida odatda qanday hisob-kitob davrlari qabul qilinadi?",
+    "A": "Hisoblash oraliqlari oy, chorak va yil sifatida qabul qilinadi",
+    "B": "Hisoblash muddatlari hafta, dekada va mavsum bilan o‘lchanadi",
+    "C": "Hisoblash bosqichlari faqat bir yillik davr shaklida olinadi",
+    "D": "Hisoblash tartiblari faqat kunlik o‘zgarish orqali hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mablag‘larni qaytarish muddatiga ko‘ra pul bozori va kapital bozori bir-biridan qanday farqlanadi?",
+    "A": "Pul bozori muddati 1 yilgacha, kapital bozori esa 1 yildan yuqori",
+    "B": "Pul bozori muddati 3 yilgacha, kapital bozori esa 5 yildan yuqori",
+    "C": "Pul bozori muddati 6 oygacha, kapital bozori esa 2 yildan yuqori",
+    "D": "Pul bozori muddati 2 yilgacha, kapital bozori esa 7 yildan yuqori",
+    "javob": "A"
+  },
+  {
+    "savol": "Moliyaviy aktivlarning likvidlilik darajasi qaysi omillarga bevosita bog‘liq holda aniqlanadi?",
+    "A": "Pulga aylanish tezligi, kam xarajatliligi va uning oddiyligiga",
+    "B": "Emitentning obro‘yi, yillik sof daromadi hamda qarz hajmiga",
+    "C": "Bozor infratuzilmasi, qatnashchilar soni va ulush miqdoriga",
+    "D": "Inflyatsiya darajasi, ssuda foizlari hamda bank aktivlariga",
+    "javob": "A"
+  },
+  {
+    "savol": "Markaziy bank tomonidan tijorat banklariga beriladigan kreditlar stavkasi nima deb ataladi?",
+    "A": "Hisob yuritish yoki qayta moliyalashtirish stavkasi deb ataladi",
+    "B": "Suzib yuruvchi banklararo birja marjasi stavkasi deb ataladi",
+    "C": "Birlamchi pul emissiyasining nominal marjasi deb hisoblanadi",
+    "D": "Aktivlar likvidliligining chegaralangan me’yori deb yuritiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kredit resurslari bozorining eng asosiy iqtisodiy vazifalaridan biri nimadan iborat?",
+    "A": "Aholining bo‘sh mablag‘larini investitsiyalarga yo‘naltirish",
+    "B": "Korxonalarning barcha ichki to‘lovlarini to‘liq nazorat qilish",
+    "C": "Qimmatli qog‘ozlar muomalasini markazlashgan holda to‘xtatish",
+    "D": "Barcha xususiy tijorat banklarini davlat hisobiga birlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Foizlarni hisoblashning diskret usulida odatda qaysi davrlar hisob-kitob bazasi sifatida qabul qilinadi?",
+    "A": "Hisoblash davrlari sifatida oy, chorak va yil muddatlari bir xilda qabul qilinadi.",
+    "B": "Hisoblash davrlari sifatida faqat o'n yillik hamda yigirma yillik oraliqlar olinadi.",
+    "C": "Hisoblash davrlari sifatida mutlaq faqatgina bir necha soatlik vaqt oralig'i olinadi.",
+    "D": "Hisoblash davrlari sifatida istisnosiz har besh yillik strategik rejalar belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Suzib yuruvchi foiz stavkalarining shakllanish jarayoni qanday tamoyilga asoslanadi?",
+    "A": "Bazaviy stavkaga shartnomada belgilangan fiksirlangan qo'shimcha marja qo'shiladi.",
+    "B": "Inflyatsiya darajasidan qat'i nazar muddat davomida mutlaqo o'zgarmasdan saqlanadi.",
+    "C": "Har bir oy yakunida faqat tijorat bankining sof foydasiga qarab qayta belgilanadi.",
+    "D": "Mijozning kredit tarixiga asosan foiz to'lovlari muttasil pasaytirib boriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy moliyaviy aktivlarning likvidlilik darajasi qaysi omillarga qarab aniqlanadi?",
+    "A": "Pulga aylanish jarayonining tezligi, kam xarajatliligi va uning oddiyligiga bog'liq.",
+    "B": "Kompaniyaning ustav kapitali miqdori hamda uning davlat ro'yxatidan o'tganligiga.",
+    "C": "Emitentning qancha xodimga ega ekanligi va ishlab chiqarish binolari hajmiga bog'liq.",
+    "D": "Bozordagi raqobatchi tashkilotlarning soni hamda ularning yillik sof aylanmasiga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tijorat banklari tomonidan kreditlar va depozitlarning cheksiz oshirilishini nima cheklab turadi?",
+    "A": "Markaziy bank tomonidan qat'iy o'rnatilgan majburiy zaxira talablari.",
+    "B": "Tijorat banklaridagi barcha xodimlarning umumiy malaka darajasi ko'rsatkichi.",
+    "C": "Xalqaro moliya institutlari tomonidan beriladigan yillik grant mablag'lari.",
+    "D": "Aholining xorijiy valyutada omonat ochishga bo'lgan umumiy qiziqishi pasayishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulotlar nomenklaturasi tushunchasiga berilgan to'g'ri ta'rifni aniqlang.",
+    "A": "Miqdor holida tovarlar guruhlari, kichik guruhlari va pozitsiyalarini hisobga olish ro'yxatidir.",
+    "B": "Tovarlarning navi, o'lchami, markasi hamda artikullariga qarab ajratiladigan mahsulotlar xilidir.",
+    "C": "Bozor talabidan kelib chiqib faqat bir turdagi tovarlarni rejalashtirish va hisobga olish tizimidir.",
+    "D": "Ishlab chiqarish korxonasining moliyaviy natijalar hisobotida keltirilgan barcha buyumlar jamidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot sotish rejasini tahlil qilish nima sababdan jo'natilgan tovar qismini o'rganishdan boshlanadi?",
+    "A": "Chunki jo'natilgan tovar bilan sotilgan mahsulot vaqt jihatidan o'zaro farqlanadi.",
+    "B": "Chunki korxonada reja har doim faqat jo'natilgan tovarlar hajmi bo'yicha tuziladi.",
+    "C": "Chunki mahsulot ombordan jo'natilgandagina uni sotilgan deb hisobga olish shart.",
+    "D": "Chunki tovarlar uchun mablag' har doim yetkazib berilishidan oldin kelib tushadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tovarlar uchun qonunchilikda belgilangan to'lov muddati necha kun qilib belgilangan?",
+    "A": "3 oy, ya'ni 90 kalendar kuni.",
+    "B": "1 oy, ya'ni 30 kalendar kuni.",
+    "C": "2 oy, ya'ni 60 kalendar kuni.",
+    "D": "6 oy, ya'ni 180 kalendar kuni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy shaxs (tadbirkor) qachon bankrotlik alomatiga ega deb e'tirof etiladi?",
+    "A": "Qarz 6 oy to'lanmay, summasi unga tegishli mol-mulk qiymatidan oshib ketgan bo'lsa.",
+    "B": "Majburiyatlar 9 oy davomida to'lanmay, sof foydasi keskin ravishda kamayib ketsa.",
+    "C": "Moliyaviy majburiyatlari 3 oy mobaynida davriy ravishda bajarilmay kelingan bo'lsa.",
+    "D": "Qarz miqdori yillik aylanma mablag'lar hajmidan ortiq bo'lib, 12 oy to'lanmasa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot sotish rejasining bajarilishi bo'yicha ma'lumotlar qaysi hisobot shaklidan olinadi?",
+    "A": "\"Moliyaviy natijalar to'g'risidagi hisobot\" (2-shakl)ning 010-satridan.",
+    "B": "\"Buxgalteriya balansi\" hisobotining (1-shakl) aylanma aktivlar qismidan.",
+    "C": "\"Pul oqimlari to'g'risidagi hisobot\" (4-shakl)ning asosiy ko'rsatkichidan.",
+    "D": "\"Xususiy kapital to'g'risidagi hisobot\" (5-shakl)ning daromadlar satridan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sotish dinamikasi tahlilida hisobot yili haqiqiy sotish hajmi o'tgan yilga nisbatan necha foiz bo'ldi?",
+    "A": "209,32 foizni tashkil qildi.",
+    "B": "128,42 foizni tashkil qildi.",
+    "C": "118,81 foizni tashkil qildi.",
+    "D": "156,75 foizni tashkil qildi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulotlar nomenklaturasi tushunchasiga berilgan eng to‘g‘ri ta’rifni aniqlang.",
+    "A": "Miqdor holida tovarlar guruhlari va pozitsiyalarini belgilashda qabul qilingan ro‘yxatidir.",
+    "B": "Bozorga chiqarilgan tovarlarning fizik o‘lchami hamda ularning navlariga ko‘ra bo‘lingan xilidir.",
+    "C": "Korxonada ishlab chiqarilgan mahsulotlarning faqat qiymat ifodasidagi umumiy ko‘rsatkichidir.",
+    "D": "Shartnoma asosida xaridorlarga yetkazib berilishi lozim bo‘lgan tovarlarning to‘liq majmuidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘rtacha assortiment rejasining bajarilish foizini aniqlash formulasi qanday ifodalanadi?",
+    "A": "Assortiment hisobiga qabul qilingan hajmni rejadagi jami ishlab chiqarish hajmiga bo‘lish.",
+    "B": "Haqiqatda ishlab chiqarilgan barcha mahsulotlar hajmini rejadagi jami hajmga nisbatlash.",
+    "C": "Reja ko‘rsatkichidan ortiq bajarilgan tovarlar hajmini biznes rejadagi qiymatga bo‘lish.",
+    "D": "Korxonada hisobot davrida sotilgan tovarlar hajmini ishlab chiqarilgan jami hajmga bo‘lish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yuridik shaxs tashkil etmagan yakka tartibdagi tadbirkor qachon bankrot deb e’tirof etilishi mumkin?",
+    "A": "Majburiyat 6 oy davomida bajarilmay, summasi uning mol-mulki qiymatidan oshib ketgan bo‘lsa.",
+    "B": "Majburiyat 9 oy davomida bajarilmay, biznes rejadagi sotuv hajmidan to‘liq ortib ketgan bo‘lsa.",
+    "C": "Majburiyat 3 oy davomida to‘lanmay, debitorlik qarzlaridan ancha kam miqdorni tashkil etsa.",
+    "D": "Majburiyat 1 yil davomida uzilmay, faqat bank kreditlari bo‘yicha foiz qarzi mavjud bo‘lsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat samaradorligi ko'rsatkichlari amaliyotda asosan qaysi ikki asosiy mezon orqali baholanadi?",
+    "A": "Ishlab chiqarish jarayonida bajarilgan ishlarning hajmiy miqdori hamda ularning sifati orqali.",
+    "B": "Jalb qilingan ishchi kuchining umumiy soni va ularga to'lanadigan ish haqining fondi orqali.",
+    "C": "Faqatgina xodimlarning ma'lumoti darajasi va ularning egallab turgan rasmiy lavozimlari orqali.",
+    "D": "Asosiy fondlarning o'rtacha yillik qiymati hamda korxona binosining umumiy maydoni orqali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot ishlab chiqarish hajmiga ta'sir etuvchi mehnat omillari tarkibida qaysi ko'rsatkich o'rganiladi?",
+    "A": "Korxonaning ishchi kuchi bilan ta'minlanganligi, vaqtdan foydalanish va unumdorlik darajasi.",
+    "B": "Tashkilotdagi barcha binolarning umumiy maydoni va ularning amortizatsiya ajratmalari miqdori.",
+    "C": "Bozorga yetkazib berilayotgan tayyor mahsulotlarning transportda tashilish narxlarining o'zgarishi.",
+    "D": "Ta'minotchi korxonalarning xomashyo narxlarini oshirishi va ularning to'lov muddatlariga rioyasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoat korxonasining qaysi toifadagi xodimlari bevosita sanoat ishlab chiqarish xodimlari guruhiga kiradi?",
+    "A": "Sex uskunalarini ta'mirlovchilar, boshqaruv bo'limi, konstruktor byurosi va yong'in xavfsizligi xodimlari.",
+    "B": "Uy-joy xo'jaligi, madaniy-ma'rifiy muassasalar hamda korxona bolalar bog'chasida ishlovchi xodimlar.",
+    "C": "Faqatgina korxonaning dam olish maskanlari va sanatoriy-profilaktoriylariga xizmat ko'rsatuvchi xodimlar.",
+    "D": "Faqat shahar jamoat transporti liniyalarida ishlovchi va korxona tasarrufiga kirmaydigan haydovchilar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat unumdorligi (Mu) formulasining to'g'ri ifodasi qaysi javobda ko'rsatilgan?",
+    "A": "Ishlab chiqarilgan mahsulot hajmi / Xodimlar soni (yoki jami kishi-kuni, kishi-soatlari).",
+    "B": "Asosiy vositalarning qoldiq qiymati / Ishlab chiqarilgan mahsulotning umumiy miqdori.",
+    "C": "Ish vaqti fondi / Korxonadagi barcha ishchilar sonining umumiy o'rtacha kvadratik chetlanishi.",
+    "D": "Jami sarflangan moddiy xarajatlar hajmi / Ishchilarning o'rtacha oylik ish haqi fondi miqdori.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'rtacha soatlik mahsulot ishlab chiqarishni ko'paytirish zahirasi (R↑SM) ifodasida 'Tx' nimani anglatadi?",
+    "A": "Mahsulotning haqiqiy hajmini ishlab chiqarishga sarflangan ish vaqtining haqiqiy sarfini.",
+    "B": "Ishlab chiqarish jarayonlarini mexanizatsiyalash evaziga ish vaqtini qisqartirish zahirasini.",
+    "C": "Mahsulot ishlab chiqarishni kengaytirish bilan bog'liq bo'lgan qo'shimcha mehnat sarfini.",
+    "D": "Kelgusi hisobot davri uchun korxona tomonidan rejalashtirilgan ish vaqtining me'yoriy fondini.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'rtacha soatlik mahsulot o'sish zahirasidan o'rtacha kunlik mahsulot o'sish zahirasi qanday hisoblanadi?",
+    "A": "O'rtacha soatlik o'sish zahirasini ish kunining rejalashtirilgan davom etishiga ko'paytirib.",
+    "B": "O'rtacha soatlik o'sish zahirasini korxonadagi xodimlarning umumiy shtat soniga bo'lish yo'li bilan.",
+    "C": "O'rtacha soatlik o'sish zahirasiga bir yillik umumiy dam olish kunlari sonini qo'shish vositasida.",
+    "D": "O'rtacha soatlik o'sish zahirasidan korxonadagi texnologik yo'qotishlar vaqtini ayirib tashlash bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishchilarning o'rtacha yillik mahsulot ishlab chiqarishining o'sish zahirasini aniqlash tartibi qanday?",
+    "A": "Ortish zahirasini bitta ishchining rejalashtirilgan ish vaqti fondi miqdoriga ko'paytirish orqali.",
+    "B": "Ortish zahirasini korxonaning jami yillik xarajatlari smetasidagi ulushiga proporsional bo'lish orqali.",
+    "C": "Bitta ishchining yillik ish haqini mahsulot tannarxining umumiy o'zgarish foiziga ko'paytirish orqali.",
+    "D": "Korxona foydasini yillik ishlab chiqarilgan jami shartli-natural mahsulotlar birligiga bo'lish orqali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlilda korxonaning 'mehnat omillari' deganda aynan qaysi holatlar tushuniladi?",
+    "A": "Ishchi kuchi bilan ta'minlanish, ish vaqtidan foydalanish va unumdorlik darajasini ifodalovchilar.",
+    "B": "Asosiy vositalar bilan ta'minlanganlik darajasi, ularning tarkibi hamda texnik holati ko'rsatkichlari.",
+    "C": "Korxonaning xomashyo va asosiy materiallar bilan ta'minlanganligi hamda material sig'imi miqdori.",
+    "D": "Ishlab chiqarish jarayonida hosil bo'ladigan texnologik chiqindilar va ularni qayta ishlash omillari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modellashtirishning ikkinchi – identifikatsiya qilish bosqichining asosiy maqsadi nima?",
+    "A": "Eng kichik kvadratlar usuli yordamida modelning parametrlarini aniqlash.",
+    "B": "Nazariy tahlil asosida modelga kiritiladigan omillarni ajratib olish.",
+    "C": "Modelning umumiy sifatini korrelyatsiya koeffitsienti bilan baholash.",
+    "D": "Iqtisodiy ko‘rsatkichlar bo‘yicha yakuniy bashorat qiymatlarini tuzish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Verifikatsiya bosqichida modelning sifati qaysi statistik ko‘rsatkichlar yordamida baholanadi?",
+    "A": "Ko‘plikdagi korrelyatsiya koeffitsienti va determinatsiya koeffitsienti.",
+    "B": "Faqatgina Darbin-Uotson mezoni va qoldiqlar dispersiyasining qiymati.",
+    "C": "Kuzatuvlar sonining umumiy hajmi va erkinlik darajalari yig‘indisi.",
+    "D": "O‘zgaruvchilarning o‘rtacha arifmetik qiymati hamda ularning medianasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuzilgan ekonometrik modelning ahamiyati qaysi mezonlar orqali tekshiriladi?",
+    "A": "Approksimatsiya xatoligi va Fisher mezoni yordamida baholanadi.",
+    "B": "Faqatgina Styudent mezoni va korrelyatsiya to‘ri orqali tekshiriladi.",
+    "C": "Erkli o‘zgaruvchilarning dispersiyasi va standart og‘ishi asosida.",
+    "D": "Darbin-Uotson koeffitsienti va juft korrelyatsiya mezoni orqali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik model parametrlarining ishonchliligi qaysi mezon yordamida aniqlanadi?",
+    "A": "Styudent mezoni (t-statistika) ko‘rsatkichlari bo‘yicha baholanadi.",
+    "B": "Approksimatsiyaning o‘rtacha xatoligi orqali to‘liq aniqlab olinadi.",
+    "C": "Darbin-Uotson mezoni qiymatlarini kritik jadvallar bilan taqqoslab.",
+    "D": "Faqat ko‘plikdagi determinatsiya koeffitsienti tahlili yordamida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modellardagi endogen o‘zgaruvchilarning asosiy belgisi nimada?",
+    "A": "Ularning qiymatlari bevosita modelning ichida hisoblab topiladi.",
+    "B": "Ularning qiymatlari modelga tashqi muhitdan tayyor holda kiritiladi.",
+    "C": "Ular faqat oldingi vaqt oraliqlarining qiymatlarini ifodalab keladi.",
+    "D": "Ular natijaviy ko‘rsatkichga mutlaqo ta’sir ko‘rsatmaydigan omildir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya tenglamasida multikollinearlik qanday holatda vujudga keladi?",
+    "A": "Omillar o‘rtasida funksional yoki unga yaqin bog‘lanishlar mavjud bo‘lganda.",
+    "B": "Kuzatuvlar soni tanlangan omillar sonidan o‘n barobardan ziyod oshib ketganda.",
+    "C": "Erkli o‘zgaruvchilar natijaviy o‘zgaruvchi bilan mutlaqo bog‘lanmagan paytda.",
+    "D": "Model qoldiqlari normal taqsimot qonuniyatiga to‘liq bo‘ysungan holatlarda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modellarga qo‘yiladigan asosiy talablardan biri qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "Bog‘liq bo‘lmagan x omillar o‘zaro sust (kuchsiz) bog‘langan bo‘lishi kerak.",
+    "B": "Bog‘liq bo‘lmagan x omillar o‘zaro o‘ta kuchli funksional bog‘lanishi lozim.",
+    "C": "Natijaviy y o‘zgaruvchisi bilan erkin omillar o‘rtasida aloqa bo‘lmasligi lozim.",
+    "D": "Erkin omillarning barchasi sifat jihatidan turli jinsli to‘plamdan iborat bo‘lishi shart.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tavsiflash modellarining asosiy o‘ziga xos xususiyati nimadan iborat?",
+    "A": "Ularning parametrlari ko‘p hollarda chuqur iqtisodiy mazmunga ega bo‘lmaydi.",
+    "B": "Ularning parametrlari har doim aniq iqtisodiy mohiyatni to‘la ochib beradi.",
+    "C": "Ular faqat sanoat tarmoqlarining harakatlantiruvchi kuchlarini aniqlaydi.",
+    "D": "Ularda omillar o‘rtasidagi sabab-oqibat mexanizmi oldindan to‘liq beriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'zbekistonda mahsulot tannarxi tarkibi va moliyaviy natijalarni shakllantirish tartibi qaysi huquqiy hujjat bilan tartibga solinadi?",
+    "A": "Vazirlar Mahkamasining 1999-yil 5-fevraldagi 54-sonli qarori bilan tasdiqlangan maxsus Nizom asosida.",
+    "B": "Davlat Soliq qo'mitasining 2005-yil 12-apreldagi ichki idoraviy yo'riqnomasi va uning metodik talablari.",
+    "C": "Iqtisodiyot vazirligining 2010-yil 1-yanvardagi sanoat korxonalarini modernizatsiyalash konsepsiyasi.",
+    "D": "Moliya vazirligi tomonidan 1995-yilda e'lon qilingan xo'jalik hisobini yuritish standartlari qoidalari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoat mahsulotlarining umumiy ishlab chiqarish xarajatlari tarkibida moddiy xarajatlar salmog'i odatda qancha miqdorni tashkil etadi?",
+    "A": "Jami ishlab chiqarish xarajatlarining 60 foizidan 80 foizigacha bo'lgan salmoqli qismini tashkil qiladi.",
+    "B": "Jami ishlab chiqarish xarajatlarining 10 foizidan 20 foizigacha bo'lgan kichik qismini tashkil qiladi.",
+    "C": "Jami ishlab chiqarish xarajatlarining 85 foizidan 95 foizigacha bo'lgan mutlaq qismini tashkil qiladi.",
+    "D": "Jami ishlab chiqarish xarajatlarining 30 foizidan 45 foizigacha bo'lgan o'rtacha qismini tashkil qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishlab chiqarish jarayonida moddiy xarajatlar tarkibiga quyidagilarning qaysi biri kiritiladi?",
+    "A": "Texnologik maqsadlar va korxona xo'jalik ehtiyojlariga sarflanadigan yoqilg'i hamda energiya turlari.",
+    "B": "Ishlab chiqarish liniyasida band bo'lgan asosiy ishchi xodimlarga hisoblangan oylik tarif stavkalari.",
+    "C": "Korxona ma'muriy xodimlariga berilgan yillik xizmat yakunlari bo'yicha bir martalik rag'batlantirish.",
+    "D": "Tayyor tovarlar sotilishidan keyin olingan yalpi foydadan budjetga to'lanadigan daromad soliqlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xomashyo va materiallarga qilingan xarajatlar to'g'risidagi qaysi fikr to'g'ri hisoblanadi?",
+    "A": "Resurslarni sotib olgandan to korxonaga olib kelgunga qadar barcha komission va vositachilik xarajatlarini oladi.",
+    "B": "Faqatgina ta'minotchi tashkilot tomonidan taqdim etilgan hisob-fakturada ko'rsatilgan sof xarid narxini oladi.",
+    "C": "Resurslarni ishlab chiqarish sexlariga tarqatish va ularni qayta ishlash davridagi barcha qo'shimcha sarflarni oladi.",
+    "D": "Faqat bojxona to'lovlari hamda omborxonalarda yuklarni saqlash uchun sarflangan mablag'lar yig'indisini oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri mahsulot tannarxidagi mehnatga haq to'lash xarajatlari tarkibiga kiradi?",
+    "A": "Bajarilgan ishlar hajmi uchun to'lovlar, kasb mahorati ustamalari va ko'p yillik xizmat mukofotlari.",
+    "B": "Ishlab chiqarish binolarini isitish uchun chetdan sotib olingan barcha yoqilg'i-energiya sarf-xarajatlari.",
+    "C": "Asosiy vositalar va ishlab chiqarish uskunalarining belgilangan me'yorlar bo'yicha eskirish qiymatlari.",
+    "D": "Mahsulot partiyalarini temir yo'l orqali iste'molchilarga yetkazib berish bo'yicha transport to'lovlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot tannarxiga kiritiladigan boshqa xarajatlar guruhiga quyidagilarning qaysi biri tegishli?",
+    "A": "Mulkni majburiy sug'urtalash, xizmat safari, aloqa xizmati hamda yong'indan saqlash xarajatlari.",
+    "B": "Sex ishchilariga natura ko'rinishida beriladigan qishloq xo'jaligi mahsulotlarining haqiqiy qiymati.",
+    "C": "Ishlab chiqarish jarayonida to'g'ridan-to'g'ri sarflangan asosiy va yordamchi xomashyo materiallari.",
+    "D": "Tayyor mahsulotni reklama qilish va bozor konyukturasini o'rganish uchun qilingan marketing sarflari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonaning ichki xarajatlari qanday iqtisodiy usul orqali baholanadi?",
+    "A": "O'z resurslari qiymatini bozordagi shunga o'xshash muqobil resurslarning bozor baholariga taqqoslash orqali.",
+    "B": "Bank muassasalari tomonidan taqdim etilgan to'lov topshiriqnomalari va kassa orderlari ma'lumotlari orqali.",
+    "C": "Davlat soliq inspeksiyasining tekshiruv dalolatnomalaridagi soliqqa tortiladigan sof baza ko'rsatkichlari orqali.",
+    "D": "Xodimlarning haqiqiy ishlagan vaqti qayd etilgan tabel hisobotlari va mehnat unumdorligi ko'rsatkichlari orqali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonada mahsulot tannarxini tahlil qilish jarayonida foydalaniladigan asosiy statistik hisobot shakli qaysi?",
+    "A": "Korxona sarf-xarajatlari to'g'risidagi 5-S hamda mehnat hisoboti bo'yicha 1-T shaklidagi ma'lumotlar.",
+    "B": "Kichik biznes subyektlarining faoliyat natijalari to'g'risidagi 2-investitsiya yillik statistik shakli.",
+    "C": "Tashqi savdo aylanmasi va bojxona to'lovlari to'g'risidagi maxsus 3-savdo oylik axborot hisoboti.",
+    "D": "Korxonaning moliyaviy barqarorligi va debitorlik qarzlarini baholovchi 4-moliyaviy yakun shakli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing tushunchasining iqtisodiy mohiyati qaysi javobda to'g'ri ifodalangan?",
+    "A": "Ayirboshlash orqali insonlarning ehtiyojlarini qondirishga qaratilgan faoliyatdir",
+    "B": "Mahsulot tannarxini pasaytirish hisobiga maksimal foyda olishga erishish tizimidir",
+    "C": "Faqat korxonaning ichki moddiy resurslarini taqsimlash va hisobga olish usulidir",
+    "D": "Tayyor tovarlarni omborlarda jamlash hamda uzoq muddat saqlash bo'yicha chora tadbirdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlilda aholining o'z qobiliyatini to'la namoyon etishga ishtiyoqi va uning samarasi nima deb ataladi?",
+    "A": "Tadbirkorlik layoqati",
+    "B": "Mehnat intizomliligi",
+    "C": "Ishlab chiqarish quvvati",
+    "D": "Kasbiy mahorat darajasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing faoliyatini tahlil qilishda «Bozor tahlili» yo'nalishiga quyidagilarning qaysi biri kiradi?",
+    "A": "Kelgusidagi istiqbollar, bozor jozibadorligi va sotishni prognoz qilish",
+    "B": "Reklama shakllarini sinovdan o'tkazish va tashqi dizaynni tahlil qilish",
+    "C": "Tovar logistikasini baholash va mol yetkazib beruvchilarni tahlil qilish",
+    "D": "Optimal narxni belgilash hamda talabning narx egiluvchanligini o'rganish",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing faoliyatining «Raqobatchilarni tahlil qilish» yo'nalishi qanday vazifani o'z ichiga oladi?",
+    "A": "Raqobatchilarning biznes va marketing faoliyatini qiyosiy jihatdan baholashni",
+    "B": "Xomashyo va materiallarni tashishda eng qulay transport yo'nalishini tanlashni",
+    "C": "Ishlab chiqarish tannarxini pasaytirish maqsadida ichki zaxiralarni aniqlashni",
+    "D": "Mahsulotning texnologik parametrlarini standart talablariga moslashtirishni",
+    "javob": "A"
+  },
+  {
+    "savol": "Tovar siyosati tahlili yo'nalishida qaysi ko'rsatkichlar asosiy o'rganish obyekti hisoblanadi?",
+    "A": "Mahsulotning bozordagi joylashuvi, brendning bozor qiymati va tovar imidji",
+    "B": "Reklama kompaniyalari samaradorligi va yangi reklama vositalari ro'yxati",
+    "C": "Mol yetkazib beruvchilarning moliyaviy holati va tovar logistikasi tizimi",
+    "D": "Talab va taklif egiluvchanligi asosida optimal chegirmalar joriy etish tartibi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy nazariyada «talab» tushunchasining aniq ta'rifi qaysi javobda keltirilgan?",
+    "A": "Ne'mat yoki xizmatlarga bo'lgan ehtiyojning pul vositasida ta'minlanishi",
+    "B": "Bozorga ma'lum bir davrda yetkazib berilishi lozim bo'lgan tovarlar massasi",
+    "C": "Korxonaning ma'lum vaqt oralig'ida ishlab chiqarishi mumkin bo'lgan hajmi",
+    "D": "Iste'molchilarning kelajakdagi xaridlari uchun jamg'arib qo'ygan daromadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda «taklif» tushunchasi nimani anglatadi?",
+    "A": "Muayyan paytda bozorda mavjud yoki yetkazib berilishi mumkin bo'lgan tovarlar massasini",
+    "B": "Aholining xarid qobiliyati orqali shakllangan barcha tovar va xizmatlarga umumiy ehtiyojini",
+    "C": "Ishlab chiqarish korxonasining ichki omborlarida zaxira sifatida saqlanayotgan xomashyoni",
+    "D": "Sotuvchilar tomonidan iste'molchilarga taqdim etilgan kafolatli servis xizmatlari turini",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot ishlab chiqarish maromiyligini baholashning bilvosita ko'rsatkichlari qatorini aniqlang.",
+    "A": "Ishdan tashqari mehnatga to'lovlar, bekor turib qolishlar va brak sababli yo'qotishlar",
+    "B": "Maromiylik koeffitsiyenti, variatsiya koeffitsiyenti va davriy ishlab chiqarish ulushi",
+    "C": "Mahsulot sotish hajmining o'sish sur'atlari va foyda normasining dinamikasi tahlili",
+    "D": "Asosiy vositalarning yangilanish darajasi va ularning texnik eskirish koeffitsiyentlari",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘rganilayotgan obyektni qamrab olish darajasi bo‘yicha tahlil qaysi turlarga tasniflanadi?",
+    "A": "Batafsil va tanlab o‘tkaziladigan tahlil turlariga.",
+    "B": "Global, lokal hamda tematik tahlil yo‘nalishlariga.",
+    "C": "Dastlabki, yakuniy va joriy tahlil ko‘rinishlariga.",
+    "D": "Tarmoqlararo va korxona ichki tahlil guruhlariga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fanning predmeti bilan uning obyekti o‘rtasidagi asosiy farq nimadan iborat?",
+    "A": "Predmetning mohiyati o‘zgarmaydi, obyekt esa tahlil qilinayotgan makonga qarab o‘zgaradi.",
+    "B": "Obyekt nazariy qoidalarni belgilaydi, predmet esa faqatgina hisobot hujjatlarini qamraydi.",
+    "C": "Predmet doimo qisqarib boradi, obyekt esa barcha iqtisodiy qonuniyatlarni o‘zida aks ettiradi.",
+    "D": "Ular orasida hech qanday farq mavjud emas va ikkalasi amaliyotda aynan bir ma’noga ega.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy ma’lumotlar tahlilini o‘tkazishning birinchi bosqichida nima amalga oshiriladi?",
+    "A": "Korxona faoliyatining umumiy iqtisodiy natijalari ko‘rib chiqiladi va solishtiriladi.",
+    "B": "Butun zaxiralarni o‘z ichiga olgan yig‘ma zaxiralar hisoblab chiqiladi va baholanadi.",
+    "C": "Kelgusi o‘n yillik ishlab chiqarish quvvatlarining prognoz modeli shakllantiriladi.",
+    "D": "Xodimlarning mehnat unumdorligi bo‘yicha shaxsiy ko‘rsatkichlari qayta ko‘rib chiqiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodchi olim A.D.Sheremet tomonidan taklif etilgan turkumlash belgilari qatoriga nima kiradi?",
+    "A": "Tahlil vazifalari va qarorlarning xarakteri",
+    "B": "Xodimlarning malaka darajasi va ish haqlari",
+    "C": "Korxona ishlab chiqargan mahsulot turlari",
+    "D": "Bojxona to‘lovlari va soliq stavkalari hajmi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlil fanining predmeti nimani o‘rganishdan iborat deb ta’riflanadi?",
+    "A": "Jarayonlar holatiga baho berish va yo‘llar ishlab chiqishni",
+    "B": "Faqatgina birlamchi buxgalteriya hujjatlarini rasmiylashtirish",
+    "C": "Korxonadagi barcha xodimlarning davomatini nazorat qilishni",
+    "D": "Mahsulot tannarxiga kiritiladigan soliqlarni hisoblashni",
+    "javob": "A"
+  },
+  {
+    "savol": "Bozor iqtisodiyoti sharoitida iqtisodiy tahlilning markaziy vazifasi qaysi javobda keltirilgan?",
+    "A": "Imkoniyatlarni aniqlash va ularni amaliyotga safarbar qilish",
+    "B": "Faqat yuqori organlar tomonidan berilgan rejalarni tekshirish",
+    "C": "Boshqaruv xodimlariga intizomiy jazo choralarini qo‘llash",
+    "D": "Soliq idoralari talabiga ko‘ra jarimalar miqdorini belgilash",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy ma’lumotlar tahlilini o‘tkazishning birinchi bosqichi nimadan boshlanadi?",
+    "A": "Umumiy iqtisodiy natijalarni ko‘rib chiqishdan",
+    "B": "Ichki zaxiralarni darhol ishlab chiqarishga jalb etishdan",
+    "C": "Barcha yig‘ma zaxiralar bo‘yicha yakuniy hisob-kitobdan",
+    "D": "Xodimlarning oylik maoshini qayta hisoblab chiqishdan",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy ma’lumotlar tahlilini o‘tkazishning uchinchi bosqichida nima amalga oshiriladi?",
+    "A": "Natijalarni umumlashtirish va butun zaxiralarni hisoblash",
+    "B": "Birlamchi ma’lumotlarni faqat tizimli guruhlarga ajratish",
+    "C": "Omillarning salbiy ta’sirini butunlay e’tibordan qoldirish",
+    "D": "Texnologik jarayonlarning yangi modellarini sinovdan o‘tkazish",
+    "javob": "A"
+  },
+  {
+    "savol": "Tezkor tahlil joriy tahlildan farqli ravishda qanday ma’lumotlarga asoslanadi?",
+    "A": "Sex va uchastkalarning tezkor boshlang‘ich ma’lumotlariga",
+    "B": "Tasdiqlangan yillik moliyaviy buxgalteriya balanslariga",
+    "C": "Statistika organlariga taqdim etilgan yakuniy hisobotlarga",
+    "D": "Vazirliklar tomonidan e’lon qilingan tarmoq qoidalariga",
+    "javob": "A"
+  },
+  {
+    "savol": "Tezkor tahlil o‘tkazishda natijalarning mutlaq aniqligiga nisbatan nima muhimroq hisoblanadi?",
+    "A": "Zarur ma’lumot va ko‘rsatkichlarni o‘z vaqtida tezkorlik bilan olish",
+    "B": "Tannarx kalkulyatsiyasini barcha moddalar bo‘yicha to‘liq hisoblash",
+    "C": "Faqat yakuniy davr hisobotlariga tayangan holda xulosa chiqarish",
+    "D": "Ko‘rsatkichlar tizimini kengaytirib ularni chuqur o‘rganib chiqish",
+    "javob": "A"
+  },
+  {
+    "savol": "Xo‘jalik yurituvchi subyektning kelgusi faoliyatini oldindan o‘rganishga qaratilgan tahlil turi qaysi?",
+    "A": "Istiqbol (loyiha) tahlili",
+    "B": "Retrospektiv joriy tahlili",
+    "C": "Funksional-qiymatli tahlil",
+    "D": "Ichki korxona tezkor tahlili",
+    "javob": "A"
+  },
+  {
+    "savol": "Moliya-iqtisodiy tahlilning predmeti sifatida nima qaraladi?",
+    "A": "Iqtisodiy jarayonlar va ko‘rsatkichlarning sababiy bog‘lanishi",
+    "B": "Mahsulotning chizmalari va konstruktiv xususiyatlari majmui",
+    "C": "Texnologik operatsiyalarda ishlatiladigan dastgohlar holati",
+    "D": "Ishlab chiqarish quvvatlarining pasayish sabablari ro‘yxati",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksional-qiymat tahlili (FQT) g‘oyasi dastlab kim tomonidan ilgari surilgan?",
+    "A": "Muhandis-iqtisodchi Yu.M. Sobolev tomonidan ilgari surilgan",
+    "B": "Amerikalik muhandis L. Maylson tomonidan ilgari surilgan",
+    "C": "General Electric kompaniyasi rahbarlari tomonidan yaratilgan",
+    "D": "Germaniyalik sanoat mutaxassislari kengashi tomonidan tuzilgan",
+    "javob": "A"
+  },
+  {
+    "savol": "FQT uslubini 1960-yillarda AQShning qaysi korxonasida muvaffaqiyatli tatbiq etishgan?",
+    "A": "Djeneral elektrik korxonasida ishlab chiqarishga joriy etilgan",
+    "B": "Ford Motors korxonasida avtomobil ishlab chiqarish jarayonida",
+    "C": "Boeing kompaniyasida yangi samolyotlarni loyihalash bosqichida",
+    "D": "DuPont kimyo korxonasida mahsulot tannarxini tushirish paytida",
+    "javob": "A"
+  },
+  {
+    "savol": "Hisob-kitoblarga ko‘ra, mahsulot tannarxida qo‘shimcha funksiyaning salmog‘i o‘rtacha qancha?",
+    "A": "Mahsulot umumiy tannarxining o‘rtacha oltmish foizini tashkil etadi",
+    "B": "Mahsulot umumiy tannarxining o‘rtacha qirq besh foizini tashkil etadi",
+    "C": "Mahsulot umumiy tannarxining o‘rtacha o‘ttiz foizini tashkil etadi",
+    "D": "Mahsulot umumiy tannarxining o‘rtacha o‘n besh foizini tashkil etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoat mahsulotini ishlab chiqarish bilan bog‘liq xarajatlar necha guruhga bo‘linadi?",
+    "A": "To‘rt guruhga: konstruktiv, texnologik, tashkiliy va tabiiy omillar",
+    "B": "Uch guruhga: moddiy xarajatlar, ish haqi va ma’muriy xarajatlar majmui",
+    "C": "Besh guruhga: asosiy, yordamchi, texnik, moliyaviy va soliq to‘lovlari",
+    "D": "Ikki guruhga: o‘zgaruvchan hamda doimiy xarajatlar tarkibiy qismlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlilning nazariy va uslubiy asoslari qaysi fanlarga tayanadi?",
+    "A": "Dialektika va iqtisodiy nazariya fanlarining qoidalariga",
+    "B": "Oliy matematika va amaliy statistika fanlari asoslariga",
+    "C": "Strategik menejment va buxgalteriya hisobi qoidalariga",
+    "D": "Moliyaviy rejalashtirish va audit nazariyasi asoslariga",
+    "javob": "A"
+  },
+  {
+    "savol": "Bilish nazariyasining dialektik mantiqiy bosqichlari ketma-ketligi qaysi javobda to'g'ri berilgan?",
+    "A": "Jonli mushohada, abstrakt tafakkur hamda amaliyot bosqichlari",
+    "B": "Abstrakt tafakkur, hisobiy tahlil hamda amaliyot bosqichlari",
+    "C": "Hisobiy tahlil, mantiqiy mushohada hamda amaliyot bosqichlari",
+    "D": "Statistik tahlil, nazariy mushohada hamda amaliyot bosqichlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Dialektik bilish nazariyasida haqiqatni bilishning asosiy mezoni nima hisoblanadi?",
+    "A": "Amaliyot jarayonida olingan natijalarning isboti",
+    "B": "Nazariy jihatdan ishlab chiqilgan mavhum g'oyalar",
+    "C": "Statistik hisobotlarda aks etgan mutlaq raqamlar",
+    "D": "Modellashtirish orqali olingan mavhum xulosalar",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy hodisalarning ichki mohiyati va rivojlanish qonuniyatlari bilishning qaysi bosqichida o'rganiladi?",
+    "A": "Abstrakt tafakkur yuritish bosqichida",
+    "B": "Jonli mushohada qilish jarayonlarida",
+    "C": "Axborotlarni yig'ish va jamlash paytida",
+    "D": "Tajriba va amaliyotni o'tkazish davrida",
+    "javob": "A"
+  },
+  {
+    "savol": "«Sintez» (synthesis) usulining dialektik mohiyati to'g'ri ifodalangan javobni ko'rsating.",
+    "A": "Xususiylikdan umumiylik sari tadqiq etish",
+    "B": "Umumiylikdan xususiylik sari tahlil qilish",
+    "C": "Butunni mayda qismlarga bo'laklab o'rganish",
+    "D": "Hodisani faqat tashqi belgilariga ajratish",
+    "javob": "A"
+  },
+  {
+    "savol": "Moliya-iqtisodiy tahlilda keng qo'llaniladigan deduktiv usulning mohiyati nimadan iborat?",
+    "A": "Umumiy ko'rsatkichlardan xususiy bo'laklarga o'tish",
+    "B": "Xususiy ko'rsatkichlardan umumiy xulosaga yetishish",
+    "C": "Hodisalarni faqat bir-biri bilan taqqoslab o'rganish",
+    "D": "Jarayonlarni matematik modellar vositasida hisoblash",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlilda «zaxiralar» deganda qanday imkoniyatlar tushuniladi?",
+    "A": "Ijobiy ta'sirni kuchaytirish va salbiyni tugatish imkoni",
+    "B": "Korxona omborlarida mavjud bo'lgan xomashyolar miqdori",
+    "C": "Ishlab chiqarishda foydalanilmay turgan uskunalar soni",
+    "D": "Kelgusi yillar uchun ajratiladigan barcha moddiy mablag'",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir ishchiga to'g'ri keladigan yillik ish unumdorligi bevosita qaysi ko'rsatkichlarga bog'liq?",
+    "A": "Ishlangan kishi-kunlar, kun uzunligi va soatlik ish unumiga",
+    "B": "Xodimlar soni, oylik maosh stavkasi hamda korxona fondlariga",
+    "C": "Ish smenalari soni, texnika quvvati hamda yillik xarajatiga",
+    "D": "Mahsulot tannarxi, reja ko'rsatkichi va xomashyo sarf-xarjiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri an'anaviy tahlil usullari guruhiga mansub hisoblanadi?",
+    "A": "Balans, zanjirli almashtirish, indeks usullari",
+    "B": "Korrelyatsiya, regressiya va matritsa usullari",
+    "C": "Chiziqli dasturlash hamda o'yinlar nazariyasi",
+    "D": "Yalpi xizmat nazariyasi hamda dinamik modellar",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonaning tayyor mahsuloti to‘liq tavsiflanishi uchun qanday mezonlarga javob berishi talab etiladi?",
+    "A": "Barcha bosqichlardan to‘la o‘tgan, texnika nazoratidan qabul qilingan va omborga topshirilgan bo‘lishi",
+    "B": "Ishlab chiqarish sexida to‘liq tayyorlangan, lekin texnika nazorati bo‘limi tekshiruvidan o‘tmagan bo‘lishi",
+    "C": "Omborga qabul qilinmasdan to‘g‘ridan-to‘g‘ri shartnoma bo‘yicha xaridorga jo‘natishga tayyorlangan bo‘lishi",
+    "D": "Faqat dastlabki texnologik ishlov berish bosqichidan muvaffaqiyatli o‘tib sexlararo saqlashga qo‘yilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda sof mahsulot qiymati qanday uslubiy yondashuv orqali hisoblab topiladi?",
+    "A": "Tovar mahsulotidan moddiy sarflar va asosiy fondlar amortizatsiyasi summasini ayirish orqali",
+    "B": "Yalpi mahsulot hajmidan ishchilarning asosiy va qo‘shimcha ish haqi xarajatlarini chegirish orqali",
+    "C": "Sotilgan mahsulot tushumidan soliqlar va majburiy to‘lovlar miqdorini to‘liq chiqarib tashlash orqali",
+    "D": "Tayyor tovarlar hajmi ustiga ishlab chiqarish jarayonidagi barcha sof foyda summasini qo‘shish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Shartnoma majburiyatlari asosida sotish rejasining bajarilish darajasi qaysi chegaradan oshmaydi?",
+    "A": "Rejaning bajarilish ko‘rsatkichi 100 foizdan oshmaydi va uning eng maqbul miqdori 100 foiz hisoblanadi",
+    "B": "Rejaning bajarilish ko‘rsatkichi 105 foizdan oshmaydi va uning eng maqbul miqdori 102 foiz hisoblanadi",
+    "C": "Rejaning bajarilish ko‘rsatkichi 110 foizdan oshmaydi va uning eng maqbul miqdori 105 foiz hisoblanadi",
+    "D": "Rejaning bajarilish ko‘rsatkichi 120 foizdan oshmaydi va uning eng maqbul miqdori 110 foiz hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot ishlab chiqarish tahlilida mehnat vositalari omillari guruhiga qaysi ko‘rsatkichlar mansub?",
+    "A": "Asosiy fondlar bilan ta’minlanganlik, ularning texnik holati va foydalanish samaradorligi masalalari",
+    "B": "Korxonaning ishchi kuchi bilan ta’minlanganligi, smenalilik koeffitsiyenti va umumiy mehnat intizomi",
+    "C": "Xomashyo resurslarining yetarliligi, moddiy ta’minot sifati va material sarfi tejamkorligi masalalari",
+    "D": "Tayyor tovarlar sotilish tezligi, debitorlik qarzlarining undirilishi va pul aylanmasi ko‘rsatkichlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonada ishlab chiqarilgan sof mahsulot koʻrsatkichi qanday tartibda aniqlanadi?",
+    "A": "Tovar mahsulotidan moddiy sarflar va asosiy ishlab chiqarish fondlarining amortizatsiyasi summasini ayirish orqali",
+    "B": "Yalpi mahsulot hajmidan joriy yilda sotilgan tovarlarning amaldagi tannarxi va toʻlangan soliqlar summasini ayirish orqali",
+    "C": "Sotilgan mahsulot summasiga korxona ishchilarining ish haqi va barcha ijtimoiy ajratmalar qiymatini qoʻshish yoʻli bilan",
+    "D": "Tovar mahsulotiga tugallanmagan ishlab chiqarish qoldigʻini qoʻshib, meʼyoriy foyda miqdorini chegirib tashlash orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulotning xilma-xilligi (assortimenti) boʻyicha biznes-reja bajarilishini aniqlashda qaysi maxsus usul qoʻllaniladi?",
+    "A": "Reja koʻrsatkichlarini tahlil qilishda eng kam son miqdorini hisobga olish usuli qoʻllaniladi",
+    "B": "Omillarning mahsulot hajmiga taʼsirini baholashda zanjirli bogʻlanish usuli tatbiq etiladi",
+    "C": "Ishlab chiqarish quvvatlarini oʻrganish maqsadida mutlaq va nisbiy farqlar usuli ishlatiladi",
+    "D": "Sexlar boʻyicha tovar hajmini taqqoslash jarayonida guruhlashtirish hamda balans usuli olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Xilma-xillik boʻyicha biznes-rejaning bajarilish darajasini hisoblashda rejadan ortiqcha ishlab chiqarilgan mahsulotlar qanday hisobga olinadi?",
+    "A": "Rejadan ortiqcha ishlab chiqarilgan mahsulotlar xilma-xillik boʻyicha bajarilishni aniqlashda hisobga kirmaydi",
+    "B": "Rejadan ortiqcha ishlab chiqarilgan tovarlar boshqa yetishmayotgan mahsulotlar oʻrnini qoplash uchun qoʻshiladi",
+    "C": "Rejadan ortiqcha tovarlar summasi umumiy bajarilish foizini oshirish maqsadida ikki barobar qiymatda kiritiladi",
+    "D": "Rejadan ortiqcha mahsulot hajmi faqatgina eksport qilingan taqdirdagina toʻliq miqdorda hisob-kitobga olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tovar balansi formulasidagi T2 belgisi qaysi ko'rsatkichni ifodalaydi?",
+    "A": "Sotilmagan mahsulotlarning yil oxiriga bo'lgan qoldig'i",
+    "B": "Sotilmagan mahsulotlarning yil boshiga bo'lgan qoldig'i",
+    "C": "Joriy hisobot yilida sotilgan tovar mahsuloti miqdori",
+    "D": "Korxonada yangidan ishlab chiqarilgan mahsulot hajmi",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonada iqtisodiy tahlil jarayonini tashkil etishning birinchi bosqichi qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "Tahlil dasturini tuzish",
+    "B": "Birlamchi ma'lumot tanlash",
+    "C": "Ko'rsatkichlarni hisoblash",
+    "D": "Zaxiralarni umumlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot sifatining ergonomik xususiyati oʻzida qanday mezonlarni aks ettiradi?",
+    "A": "Inson salomatligiga koʻrsatadigan taʼsirini hamda foydalanishdagi qulaylik darajasini",
+    "B": "Tashqi koʻrinishining jozibadorligini va xaridorlarda uygʻotadigan estetik zavq holatini",
+    "C": "Bozordagi yakuniy sotuv narxini hamda uning tannarx bilan oʻzaro mutanosiblik nisbatini",
+    "D": "Xomashyoning kimyoviy tarkibini hamda kafolatlangan umumiy xizmat koʻrsatish muddatini",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot sifati va texnikaviy darajasini tahlil qilish uchun asosiy maʼlumot qaysi hisobotdan olinadi?",
+    "A": "11-SAT raqamli sanoat mahsulotining sifati va texnik darajasi toʻgʻrisidagi hisobotdan",
+    "B": "1-t raqamli sanoat korxonasining mahsulot tannarxi toʻgʻrisidagi davriy hisobotidan",
+    "C": "1-m raqamli xalq isteʼmoli tovarlarining navlari toʻgʻrisidagi kvartallik hisobotidan",
+    "D": "2-moliyaviy hisobot shakli boʻyicha korxona moliyaviy natijalari toʻgʻrisidagi blankdan",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuzatib boʻladigan yaroqsiz mahsulotlar boʻyicha korxona koʻrgan yoʻqotishlar qanday aniqlanadi?",
+    "A": "Ushbu mahsulotlardagi nuqsonlarni bartaraf etish uchun sarflangan jami xarajatlar bilan",
+    "B": "Brak mahsulotning korxona tomonidan dastlab hisoblangan fabrika-zavod tannarxi bilan",
+    "C": "Mazkur tovarlarning birinchi nav boʻyicha belgilangan amaldagi ulgurji sotuv bahosi bilan",
+    "D": "Isteʼmolchilarga toʻlab berilgan daʼvo arizalari hamda moddiy jarimalarning summasi bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot sifati va texnik darajasi bo'yicha qaysi statistik hisobot olinadi?",
+    "A": "11-SAT shaklidagi davlat statistik hisoboti shakli",
+    "B": "1-t shaklidagi tannarx bo'yicha yillik hisobot shakli",
+    "C": "1-m shaklidagi sanoat tovarlari nav hisoboti shakli",
+    "D": "2-moliyaviy natijalar to'g'risidagi yillik hisoboti",
+    "javob": "A"
+  },
+  {
+    "savol": "O'rtacha navlilik koeffitsiyentini topishda shartli o'tkazish koeffitsiyenti qanday aniqlanadi?",
+    "A": "Har bir nav bahosini birinchi nav bahosiga bo'lish yo'li bilan",
+    "B": "Har bir nav hajmini umumiy mahsulot hajmiga bo'lish yo'li bilan",
+    "C": "Birinchi nav bahosini eng past nav bahosiga bo'lish yo'li bilan",
+    "D": "Jami tovarlar summasini birinchi nav miqdoriga ko'paytirishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi sifat kategoriyasidagi mahsulotlarga qanday mahsulotlar kiritiladi?",
+    "A": "Davlat sifat belgisidagi hamda barcha isteʼmolchilar talabiga javob beruvchi mahsulotlar",
+    "B": "Faqat xorijiy bozorlar talabiga mos keluvchi va eksport uchun saralangan mahsulotlar",
+    "C": "Ishlab chiqarish jarayonida nuqsoni aniqlanib qayta ishlashga yuborilgan mahsulotlar",
+    "D": "Korxona standartlari asosida ikkinchi nav bilan belgilangan arzon narxli mahsulotlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot sifati va texnikaviy darajasini tahlil qilish uchun qaysi statistik hisobot shaklidan foydalaniladi?",
+    "A": "11-SAT sonli statistik hisobot shaklidan",
+    "B": "1-t sonli korxona moliyaviy hisobot shaklidan",
+    "C": "2-m sonli korxona statistik hisobot shaklidan",
+    "D": "5-SB sonli davlat statistik hisobot shaklidan",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonada tuzatib boʻladigan yaroqsiz mahsulotlar boʻyicha yoʻqotishlar qanday belgilanadi?",
+    "A": "Ularni tuzatishga sarf etilgan barcha xarajatlar miqdori bilan belgilanadi",
+    "B": "Ushbu mahsulotlarning toʻliq fabrika-zavod tannarxi qiymati bilan baholanadi",
+    "C": "Ular boʻyicha xaridorlarga toʻlangan jarimalar summasi bilan hisoblanadi",
+    "D": "Mahsulotning rejadagi sof foydadan mahrum boʻlgan summasi bilan belgilanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoat-ishlab chiqarish xodimlarining haqiqiy sonini reja ko'rsatkichi bilan taqqoslashdan asosiy maqsad nima?",
+    "A": "Korxonaning ishchi kuchi bilan ta'minlanganlik darajasini aniqlash",
+    "B": "Ishchilar sonining o'tgan yilga nisbatan o'sish dinamikasini topish",
+    "C": "Ishlab chiqarilgan mahsulot tannarxidagi mehnat ulushini baholash",
+    "D": "Texnologik jarayonlarning to'liq avtomatlashtirilganligini bilish",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat resurslari va ish vaqtidan foydalanish tahlili uchun ma'lumotlar asosan qaysi hisobot shaklidan olinadi?",
+    "A": "Mehnat resurslari bo'yicha taqdim etiladigan 1-T statistik hisoboti",
+    "B": "Buxgalteriya balansining asosiy vositalar harakati to'g'risidagi ilovasi",
+    "C": "Korxonaning moliyaviy natijalari to'g'risidagi 2-shakl hisobot hujjati",
+    "D": "Pul mablag'larining harakati to'g'risidagi 4-shakl moliyaviy hisoboti",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir xodimga to'g'ri keladigan o'rtacha yillik mahsulot hajmi qaysi ikki ko'rsatkichning ko'paytmasiga teng?",
+    "A": "Ishchilarning salmog'i va bir ishchining o'rtacha yillik mahsuloti",
+    "B": "Ishchilarning soni hamda bir ishchining bir kunlik ish unumdorligi",
+    "C": "Boshqaruv xodimlari salmog'i va bir soatlik o'rtacha ish mahsuldorligi",
+    "D": "Xodimlarning umumiy soni hamda bitta sexning yillik tovar aylanmasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat resurslarini tahlil qilishning asosiy vazifalaridan biri to'g'ri ko'rsatilgan qatorni aniqlang.",
+    "A": "Mehnat resurslaridan to'liq foydalanmaslik natijasidagi yo'qotishlarni aniqlash",
+    "B": "Bozordagi raqobatchi korxonalarning mahsulotlariga narx siyosatini belgilash",
+    "C": "Asosiy vositalarni amortizatsiya qilishning tezlashtirilgan normasini tanlash",
+    "D": "Bank kreditlari bo'yicha foiz stavkalarining optimal darajasini pasaytirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyot ishlab chiqarishning qaysi ikki asosiy omilini tan oladi?",
+    "A": "Moddiy va shaxsiy omillarini",
+    "B": "Moliyaviy va tabiiy omillarini",
+    "C": "Axborot va texnik omillarini",
+    "D": "Ijtimoiy va huquqiy omillarini",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoat ishlab chiqarish xodimlari sonini o'tgan davr ko'rsatkichlari bilan taqqoslash nimani aniqlashga xizmat qiladi?",
+    "A": "Xodimlarning o'tgan yilga nisbatan o'sishi yoki kamayishi dinamikasini",
+    "B": "Mehnat unumdorligining normativ chegaradan chetga chiqish darajasini",
+    "C": "Korxonaning joriy yilda ishchi kuchi bilan to'liq ta'minlanganligini",
+    "D": "Mahsulot ishlab chiqarish tannarxida ish haqining tejalgan miqdorini",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoat xodimlari tarkibidagi ishchilar salmog'i o'zgarishining bir xodim mahsulotiga ta'siri qanday aniqlanadi?",
+    "A": "Salmoqning hisobot va bazis farqini bazisdagi ishchining o'rtacha yillik mahsulotiga ko'paytirib",
+    "B": "Ishchilar sonining hisobot davri ko'rsatkichini bazisdagi ishchi unumining umumiy farqiga bo'lib",
+    "C": "Salmoqning bazis davridagi ko'rsatkichini hisobot davridagi umumiy ishchilar soniga ko'paytirib",
+    "D": "Ishchilarning amaldagi sonini bazis davridagi barcha sanoat xodimlarining mahsulotiga bo'lib",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoat ishlab chiqarish xodimlari sonini reja bilan taqqoslash natijasida nima aniqlanadi?",
+    "A": "Korxonaning ishchi kuchi bilan ta'minlanganlik darajasi",
+    "B": "Mehnat unumdorligining o'tgan davrdagi o'sish sur'atlari",
+    "C": "Sanoat mahsulotlarini sotishdan olingan sof tushum miqdori",
+    "D": "Korxona xodimlarining qo'nimsizlik koeffitsiyenti darajasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaytarish muddati bir yildan yuqori bo'lgan qarzli majburiyatnomalar va aksiyalar savdosi yuritiladigan bozor qanday ataladi?",
+    "A": "Uzoq muddatli aktivlarga ixtisoslashgan kapital bozori",
+    "B": "Likvidli to'lov vositalari aylanadigan qisqa pul bozori",
+    "C": "Banklararo qisqa muddatli kredit resurslari ayirboshuvi",
+    "D": "Hosilaviy moliyaviy instrumentlarning muddatli aylanmasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Omonatning dastlabki asosiy summasiga nisbatan barcha davrlarda doimiy hisoblab boriladigan foiz turi qanday yuritiladi?",
+    "A": "Oddiy foizlar (simple interest) hisob usuli",
+    "B": "Uzluksiz jamg'arib boriladigan murakkab foiz",
+    "C": "Banklararo kelishuvlarga asoslangan marja turi",
+    "D": "Differensial tartibda o'suvchi hisob stavkasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Differensial to'lov tizimida kreditning asosiy qarz summasi qaytarilish tartibi qanday amalga oshiriladi?",
+    "A": "Har oy asosiy qarzning teng qismi to'lanib boriladi",
+    "B": "Asosiy qarz miqdori har oyda mutanosib ortib boradi",
+    "C": "Foizlar teng taqsimlanib asosiy qarz qoldiqdan olinadi",
+    "D": "Har oy umumiy to'lov miqdori mutlaqo o'zgarmas qoladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bank tizimida depozit multiplikatsiyasi va kredit ekspansiyasini bevosita cheklovchi vosita nima hisoblanadi?",
+    "A": "Markaziy bank tomonidan o'rnatilgan majburiy zaxira",
+    "B": "Tijorat banklarining talab qilib olinguncha depoziti",
+    "C": "Aholining uzoq muddatli shaxsiy jamg'arma schotlari",
+    "D": "Pul bozorida muomalada bo'lgan korxona veksellari",
+    "javob": "A"
+  },
+  {
+    "savol": "Mablag'larning bir bankdan boshqasiga zanjirsimon tarzda o'tishi va kredit massasi kengayishi nima deb ataladi?",
+    "A": "Depozit multiplikatsiyasi hamda kredit ekspansiyasi",
+    "B": "Aktivlar likvidliligining pasayishi va deflyatsiya",
+    "C": "Kredit konvertatsiyasining to'xtashi va turg'unlik",
+    "D": "Real foiz stavkalarining tebranishi va monetarizm",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnga binoan bir-biridan tubdan farq qiluvchi to'rtta asosiy stavka turlari to'g'ri keltirilgan qatorni toping.",
+    "A": "Oddiy va murakkab foiz hamda oddiy va murakkab hisob stavkalari",
+    "B": "Nominal va real foiz hamda qisqa va uzoq muddatli ssuda stavkasi",
+    "C": "Annuitet va differensial stavkalar hamda fiksirlangan marjalar",
+    "D": "LIBOR stavkasi va qayta moliyalashtirish hamda depozit stavkasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Annuitet to'lov usulida oylik to'lov summasini (A) hisoblash uchun qaysi matematik formula qo'llaniladi?",
+    "A": "A = K · i / [1 − (1 + i)⁻ⁿ]",
+    "B": "A = K/n + (Qoldiq · i · 12)",
+    "C": "A = K · (1 + i)ⁿ / (1 + x)",
+    "D": "A = K · i · n / (1 − i · n)",
+    "javob": "A"
+  },
+  {
+    "savol": "Annuitet to‘lov sxemasida oylik to‘lov summasini (A) aniqlash formulasi qanday ifodalanadi?",
+    "A": "A = K · i / [1 − (1+i)⁻ⁿ]",
+    "B": "A = K/n + (Qoldiq · i)",
+    "C": "A = K · (1 + i · n) / 12",
+    "D": "A = (K + i) / [n · (1−i)]",
+    "javob": "A"
+  },
+  {
+    "savol": "Differensial usulda 10 000 000 so‘m kredit (12 oyga, oylik i=0.02) olinganda 2-oylik umumiy to‘lov qanchaga teng?",
+    "A": "1 016 667 so‘m miqdorida",
+    "B": "1 033 333 so‘m miqdorida",
+    "C": "942 389 so‘m miqdorida",
+    "D": "850 000 so‘m miqdorida",
+    "javob": "A"
+  },
+  {
+    "savol": "Keltirilgan tahlilda assortiment rejasining bajarilmasligi darajasi necha foizni tashkil etgan?",
+    "A": "2,74 % ko‘rsatkichini tashkil qilgan.",
+    "B": "5,18 % ko‘rsatkichini tashkil qilgan.",
+    "C": "3,45 % ko‘rsatkichini tashkil qilgan.",
+    "D": "1,85 % ko‘rsatkichini tashkil qilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bugungi kunda tovarlar uchun belgilangan to‘lov muddati qancha vaqtni tashkil etadi?",
+    "A": "3 oy, ya’ni 90 kalendar kuni qilib belgilangan.",
+    "B": "1 oy, ya’ni 30 kalendar kuni qilib belgilangan.",
+    "C": "2 oy, ya’ni 60 kalendar kuni qilib belgilangan.",
+    "D": "6 oy, ya’ni 180 kalendar kuni qilib belgilangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot sotish hajmi tahlilida foydalanilgan hisobot shakli qaysi hisoblanadi?",
+    "A": "“Moliyaviy natijalar to‘g‘risidagi hisobot” (2-shakl) ma’lumotlaridan olingan.",
+    "B": "“Buxgalteriya balansi” deb nomlanuvchi (1-shakl) ma’lumotlaridan olingan.",
+    "C": "“Pul oqimlari to‘g‘risidagi hisobot” (4-shakl) ma’lumotlaridan olingan.",
+    "D": "“Xususiy kapital to‘g‘risidagi hisobot” (5-shakl) ma’lumotlaridan olingan.",
+    "javob": "A"
+  },
+  {
+    "savol": "2-shakldagi qaysi satr ko‘rsatkichidan sotish hajmi tahlili uchun ma’lumot olingan?",
+    "A": "2-shaklning 010 satridan olingan sof tushum summasidan foydalanilgan.",
+    "B": "2-shaklning 020 satridan olingan davr xarajatlari summasidan foydalanilgan.",
+    "C": "2-shaklning 050 satridan olingan yalpi foyda ko‘rsatkichidan foydalanilgan.",
+    "D": "2-shaklning 100 satridan olingan soliq to‘lovlari summasidan foydalanilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tovar (ish, xizmat)lar assortimenti deganda iqtisodiy tahlilda nima tushuniladi?",
+    "A": "Mahsulotlarning turlari, navi, o'lchami, markasi va artikullariga qarab ajratiladigan xilidir.",
+    "B": "Faqatgina o'tgan hisobot davriga nisbatan ishlab chiqarish hajmining o'sish sur'atlari tizimidir.",
+    "C": "Xaridorgir tovarlarning amaldagi ulgurji baholar bo'yicha shakllantirilgan umumiy qiymatidir.",
+    "D": "Korxonada mavjud bo'lgan xomashyo va materiallarning me'yoriy sarflanishi hisobot shaklidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri mahsulot assortimentini shakllantirish sistemasining asosiy jihatlaridan biri hisoblanadi?",
+    "A": "Mahsulotning bozordagi hayotiylik tsiklini o'rganish va yangi zamonaviy tovarlar turini yaratish.",
+    "B": "Ishchilarga to'lanadigan ish haqining barcha turlari bo'yicha shtat jadvalini qat'iy qisqartirish.",
+    "C": "Asosiy vositalarning eskirish darajasini faqat balans qiymati asosida yillik qayta baholab borish.",
+    "D": "Barcha turdagi soliq to'lovlarini to'lash muddatlarini sud tartibida sun'iy ravishda kechiktirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot sotish rejasining bajarilishini tahlil qilish bevosita qaysi jarayonni o'rganishdan boshlanadi?",
+    "A": "Iste'molchilarga jo'natilgan tovar qismini atroflicha tahlil etishdan.",
+    "B": "Omborda qolgan xomashyo qoldiqlarini to'liq inventarizatsiya qilishdan.",
+    "C": "Ishlab chiqarish quvvatlarining texnik eskirish darajasini baholashdan.",
+    "D": "Ishchilarning o'rtacha oylik ish haqi fondini rejaga taqqoslab ko'rishdan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday muddatdan oshgan qarzlar iqtisodiy amaliyotda muddati o'tgan qarzlar deb ataladi?",
+    "A": "3 oydan oshgan qarzlar.",
+    "B": "1 oydan oshgan qarzlar.",
+    "C": "6 oydan oshgan qarzlar.",
+    "D": "9 oydan oshgan qarzlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Muayyan turdagi mahsulot birligini ishlab chiqarish uchun sarflangan vaqt qanday ko'rsatkich hisoblanadi?",
+    "A": "Mehnat unumdorligini tavsiflovchi xususiy ko'rsatkich",
+    "B": "Ishlab chiqarish samaradorligining umumlashgan omili",
+    "C": "Ish vaqtidan foydalanish bo'yicha yordamchi mezoni",
+    "D": "Mahsulot ishlab chiqarishning qiymat ifodasi shakli",
+    "javob": "A"
+  },
+  {
+    "savol": "Muayyan ish turining birligiga yoki vaqt birligida bajarilgan ish hajmiga sarflangan vaqt qanday ataladi?",
+    "A": "Mehnat unumdorligining yordamchi ko'rsatkichi",
+    "B": "Mehnat unumdorligining umumiy ko'rsatkichi",
+    "C": "Mehnat unumdorligining xususiy ko'rsatkichi",
+    "D": "Mehnat unumdorligining qiymat ko'rsatkichi",
+    "javob": "A"
+  },
+  {
+    "savol": "Shartli-natural ko'rsatkichlar qanday maqsadlarda va qaysi asosda korxonalarda qo'llaniladi?",
+    "A": "Turli xil mahsulotlarni yagona o'lchamga keltirish zarurati tug'ilganda qo'llaniladi",
+    "B": "Faqat bir turdagi bir jinsli mahsulot hajmini massada o'lchash zarurati bo'lganda",
+    "C": "Mahsulot tannarxini hisoblashda barcha moddiy xarajatlarni hisobga olish maqsadida",
+    "D": "Korxonadagi xodimlarning umumiy yillik ish vaqti sarflarini baholash uchun amalda",
+    "javob": "A"
+  },
+  {
+    "savol": "Qiymat ko'rsatkichini korxonada amaliyotda qo'llashda qaysi 2 muhim shartni hisobga olish zarur?",
+    "A": "Mahsulotga qo'yilgan baho va uning xilma-xilligi o'zgarmasligi lozim",
+    "B": "Mahsulot tannarxi pasayishi va ish vaqti fondi qisqarishi shartdir",
+    "C": "Xodimlarning umumiy soni va ularning malaka darajasi o'zgarmasligi",
+    "D": "Mehnat sig'imi qisqarishi va ishlab chiqarish quvvati ortishi zarur",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri noishlab chiqarish sohasidagi xodimlar tarkibiga kiradi?",
+    "A": "Uy-joy xo'jaligi, bolalar bog'chasi va madaniy-ma'rifiy soha xodimlari",
+    "B": "Tsex uskunalarini ta'mirlash xodimlari va konstruktor byurosi muhandislari",
+    "C": "Yong'indan muhofaza qilish xizmati va korxona boshqaruv bo'limi xodimlari",
+    "D": "Ishlab chiqarish texnologik liniyalariga xizmat qiluvchi asosiy ishchilar",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishlab chiqarish quvvatidan to'laroq foydalanish mehnat unumdorligiga qanday ta'sir ko'rsatadi?",
+    "A": "Mahsulot hajmi oshishi bilan vaqtning o'zgaruvchan qismi hisobiga unumdorlik o'sadi",
+    "B": "Ishlab chiqarish hajmi kamayishi natijasida ish vaqti sarfi to'liq barqarorlashadi",
+    "C": "Boshqaruv xarajatlari ortishi hisobiga xodimlarning vaqt birligidagi unumi pasayadi",
+    "D": "Mahsulot birligiga sarflanadigan doimiy ish vaqti xarajatlari keskin ortib boradi",
+    "javob": "A"
+  },
+  {
+    "savol": "R↑SM = (MChₓ + R↑MCh)/(Tₓ - R↑T + Tₖ) - MChₓ/Tₓ formulasida \"Tₖ\" belgisi nimani ifodalaydi?",
+    "A": "Mahsulot ishlab chiqarishni ko'paytirish bilan bog'liq qo'shimcha mehnat sarflarini",
+    "B": "Mahsulotning haqiqiy hajmini ishlab chiqarishga sarflangan jami haqiqiy ish vaqtini",
+    "C": "Texnika tadbirlari hisobiga ish vaqtini qisqartirish bo'yicha tejalgan ish vaqtlarini",
+    "D": "Fan-texnika taraqqiyotini joriy etish hisobiga erishilgan yalpi mahsulot zahiralarini",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Mehnat omillari\" tushunchasi o'z ichiga qaysi ko'rsatkichlarni qamrab oladi?",
+    "A": "Korxonaning ishchi kuchi bilan ta'minlanishi, ish vaqtidan foydalanish va mehnat unumdorligi",
+    "B": "Korxonaning asosiy vositalar bilan ta'minlanganligi, ularning tarkibi hamda texnik holati",
+    "C": "Korxonaning xomashyo va asosiy materiallar bilan ta'minlanganligi hamda unumli sarflanishi",
+    "D": "Korxonaning aylanma mablag'lar bilan ta'minlanishi, ularning harakati va aylanuvchanligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Eng kichik kvadratlar usulining bajarilish shartlari qaysi mezon orqali tekshiriladi?",
+    "A": "Darbin-Uotson mezoni qo'llanilishi orqali tekshiriladi",
+    "B": "Fisher mezonining qiymatlari taqqoslanishi orqali o'rganiladi",
+    "C": "Styudent koeffitsientining chegaraviy soni orqali aniqlanadi",
+    "D": "Determinatsiya koeffitsientining darajasi orqali baholanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekzogen o'zgaruvchilarning asosiy xususiyati qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "Qiymatlari modelga tashqaridan kiritiladigan erkin o'zgaruvchilardir",
+    "B": "Qiymatlari modelning o'zida hisoblab topiladigan natijaviy belgilar sanaladi",
+    "C": "Oldingi vaqt davrlari bo'yicha shakllanadigan kechikuvchi o'lchovlardir",
+    "D": "Faqat tasodifiy xatoliklar ta'sirida vujudga keluvchi noaniq kattaliklardir",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy-statistik modellashtirishda noaniqlik yuzaga kelishining axborotli sababi nima?",
+    "A": "Axborotdagi xatolik, ko'rsatkichlar va obyektlar majmuining noaniqligi",
+    "B": "Iqtisodiy tizimda aniqlanmagan obyektiv xilma-xilliklarning borligi",
+    "C": "Ko'rsatkichlar va dalillar o'rtasidagi bog'lanish shaklining noto'g'riligi",
+    "D": "O'zgaruvchilar o'rtasida chiziqli bog'lanish mavjud emasligi holati",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik model tuzishda ajratiladigan ikkinchi guruh omillarining mohiyati nimadan iborat?",
+    "A": "Modelda bevosita qatnashmaydi, biroq tadqiqotchi tomonidan nazorat qilinadi",
+    "B": "Modelga bevosita kiritiladi va natijaviy belgiga eng kuchli ta'sir ko'rsatadi",
+    "C": "Modelga kiritilmaydi hamda tadqiqotchi tomonidan mutlaqo nazorat qilinmaydi",
+    "D": "Faqatgina kechikuvchi xususiyatga ega bo'lgan ekzogen o'zgaruvchilardan iborat",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya tenglamasiga kiritiladigan omillar soni kuzatishlar soniga nisbatan qanday bo'lishi lozim?",
+    "A": "Kuzatishlar sonidan 3-5 marta kam bo'lishi talab etiladi",
+    "B": "Kuzatishlar sonidan 8-10 marta kam bo'lishi tavsiya etiladi",
+    "C": "Kuzatishlar miqdori bilan teng miqdorda bo'lishi maqsadga muvofiq",
+    "D": "Kuzatishlar sonidan 1.5-2 baravar ko'p bo'lishi ko'zda tutiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishlab chiqarishning boshlang'ich omillari tushunchasiga berilgan eng to'g'ri izoh qaysi?",
+    "A": "Keyinchalik bo'lib taqsimlab bo'lmaydigan resurslar harajatidir",
+    "B": "Ishlab chiqarish yakunida olingan sof foyda va tayyor mahsulotdir",
+    "C": "Kelgusi rejalashtirish davrida kiritiladigan investitsiyalar hajmidir",
+    "D": "Bozordagi talab va taklif asosida o'zgaruvchi narx ko'rsatkichidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Tavsiflash modellarining asosiy xarakterli xususiyati qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "Bunday hollarda modelning parametrlari chuqur mazmundor ma'noga ega bo'lmaydi",
+    "B": "Model parametrlari iqtisodiy jarayonning harakatlantiruvchi kuchini to'liq ochadi",
+    "C": "Tarkibida faqat nazorat qilinmaydigan tasodifiy o'zgaruvchilar ishtirok etadi",
+    "D": "O'zgaruvchilar o'rtasidagi funksional bog'lanishlarni qat'iy isbotlashga tayanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modellashtirishning uchinchi bosqichi qaysi va uning vazifasi nima?",
+    "A": "Verifikatsiya qilish bo'lib, tuzilgan modelning ahamiyati tekshiriladi",
+    "B": "Spetsifikatsiyalash bo'lib, iqtisodiy muammoning nazariy qo'yilishi bajariladi",
+    "C": "Identifikatsiya qilish bo'lib, noma'lum parametrlar qiymati hisoblanadi",
+    "D": "Bashoratlash bo'lib, istiqbolli ko'rsatkichlar miqdori oldindan aniqlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrikada korrelyatsion bog'lanishning to'liqsiz hisoblanishiga asosiy sabab nima?",
+    "A": "Natijaga ta'sir etuvchi omillarning to'liq soni noma'lum bo'lishi",
+    "B": "Omillar orasida qat'iy funksional bog'lanish shakllangan bo'lishi",
+    "C": "Tadqiqotda faqat bitta erkin o'zgaruvchidan foydalanilgan bo'lishi",
+    "D": "Kuzatishlar sonining belgilangan me'yordan ortiq darajada ko'pligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanoat korxonalarida mahsulot tannarxini hisoblash tartibi qaysi normativ hujjat bilan tartibga solinadi?",
+    "A": "Vazirlar Mahkamasining 1999-yil 5-fevraldagi 54-sonli qarori bilan tasdiqlangan maxsus Nizom",
+    "B": "Soliq kodeksi asosida tasdiqlangan ichki xo'jalik operatsiyalarini yuritish standartlari",
+    "C": "Bandlik vazirligi tomonidan ishlab chiqilgan tarmoq tarif kelishuvlari va reglamentlari",
+    "D": "Davlat statistika qo'mitasi tomonidan e'lon qilinadigan yillik uslubiy ko'rsatmalar to'plami",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishlab chiqarish korxonalarida moddiy xarajatlar jami xarajatlarning odatda qancha qismini tashkil etadi?",
+    "A": "Jami ishlab chiqarish xarajatlarining 60 foizidan 80 foizigacha bo'lgan salmoqli qismini",
+    "B": "Jami ishlab chiqarish xarajatlarining 10 foizidan 25 foizigacha bo'lgan boshlang'ich qismini",
+    "C": "Jami ishlab chiqarish xarajatlarining 30 foizidan 45 foizigacha bo'lgan oraliq ulush qismini",
+    "D": "Jami ishlab chiqarish xarajatlarining 85 foizidan 95 foizigacha bo'lgan deyarli barcha qismini",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi xarajat turlarining qaysi biri bevosita moddiy xarajatlar tarkibiga kiritiladi?",
+    "A": "Texnologik maqsadlar hamda xo'jalik ehtiyojlariga sarflanadigan barcha energiya xarajatlari",
+    "B": "Korxona ma'muriy boshqaruv binosini qo'riqlash uchun xususiy xizmatlarga to'langan mablag'lar",
+    "C": "Ishchilarga ko'p yillik xizmatlari uchun amaldagi tartibda to'lanadigan ustama to'lovlari",
+    "D": "Bankdan olingan qisqa muddatli kreditlar bo'yicha to'lanadigan yillik foiz ajratmalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Tannarx shakllanishida hisoblanadigan 25 foizlik ijtimoiy sug'urta ajratmasining asosiy qismi qayerga yo'naltiriladi?",
+    "A": "Ushbu ajratmaning 24,8 foizi to'g'ridan-to'g'ri Davlat pensiya jamg'armasiga o'tkaziladi",
+    "B": "Ushbu ajratmaning 20,0 foizi to'g'ridan-to'g'ri Davlat bandlikka ko'maklashish fondiga beriladi",
+    "C": "Ushbu ajratmaning 15,5 foizi kasaba uyushmalari ixtiyoridagi maxsus ijtimoiy fondga tushadi",
+    "D": "Ushbu ajratmaning 12,5 foizi korxonaning ichki moddiy rag'batlantirish hisobiga o'tkaziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ijtimoiy sug'urta fondiga ajratiladigan 25 foizli umumiy to'lovdan bandlik fondiga qancha miqdorda o'tkaziladi?",
+    "A": "Hisoblangan ish haqi fondining 0,1 foizi miqdorida",
+    "B": "Hisoblangan ish haqi fondining 1,0 foizi miqdorida",
+    "C": "Hisoblangan ish haqi fondining 2,5 foizi miqdorida",
+    "D": "Hisoblangan ish haqi fondining 5,0 foizi miqdorida",
+    "javob": "A"
+  },
+  {
+    "savol": "Kasaba uyushmalari fondiga ijtimoiy sug'urta ajratmasi tarkibidan qancha ulush ajratiladi?",
+    "A": "Hisoblangan umumiy ish haqi fondining 0,1 foizi",
+    "B": "Hisoblangan umumiy ish haqi fondining 0,5 foizi",
+    "C": "Hisoblangan umumiy ish haqi fondining 1,2 foizi",
+    "D": "Hisoblangan umumiy ish haqi fondining 2,0 foizi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda «tashqi xarajatlar» (buxgalteriya xarajatlari) deb qanday xarajatlarga aytiladi?",
+    "A": "Zarur resurs va xizmatlar uchun chetga to'lov qilinib, to'lov hujjatlari bilan tasdiqlanadigan sarflar",
+    "B": "Korxonaning faqat o'ziga tegishli resurslaridan tekin foydalanishi natijasida vujudga kelgan sarflar",
+    "C": "Bozordagi muqobil imkoniyatlar qiymatini aniqlash maqsadida hisob-kitob qilinadigan noaniq xarajatlar",
+    "D": "Hisobot davrida korxona balansida aks ettirilmaydigan barcha yashirin iqtisodiy yo'qotishlar summasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Soliqqa tortiladigan foyda nima sababdan buxgalteriya hisobidagi foydadan farq qiladi?",
+    "A": "Soliq qonunchiligiga ko'ra korxona xarajatlarining ma'lum bir qismi soliq bazasidan chegirilmagani uchun",
+    "B": "Buxgalteriya hisobida amortizatsiya ajratmalarini hisoblash butunlay taqiqlanganligi sababli",
+    "C": "Soliq hisobida sotilgan mahsulotning haqiqiy tannarxi umuman inobatga olinmasligi natijasida",
+    "D": "Korxonaning barcha muomala xarajatlari to'g'ridan-to'g'ri soliq stavkasiga qo'shib hisoblangani uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing tushunchasining iqtisodiy mazmuni qaysi javobda to‘g‘ri ifodalangan?",
+    "A": "Insonning ayirboshlash vositasida talab va ehtiyojini qondirishga qaratilgan faoliyat",
+    "B": "Korxonada ishlab chiqarilgan mahsulotlarni faqat saqlash va taqsimlash jarayonlari",
+    "C": "Bozor narxlarini faqat davlat tomonidan belgilash va ularni majburiy nazorat qilish",
+    "D": "Xomashyo xarid qilish va ularni omborlarda joylashtirish bilan bog‘liq boshqaruv",
+    "javob": "A"
+  },
+  {
+    "savol": "Bozor iqtisodiyoti sharoitida korxonani boshqarishda ishlab chiqarishning asosiy omili nima hisoblanadi?",
+    "A": "Bozor talablari va xaridorlarning ehtiyojlariga qat’iy yo‘naltirilgan marketing faoliyati",
+    "B": "Mavjud texnik uskunalarning maksimal quvvatidan mutlaqo to‘xtovsiz foydalanish jarayoni",
+    "C": "Rejali iqtisodiyot talablariga mos ravishda yuqori idoralar tomonidan berilgan topshiriq",
+    "D": "Ishlab chiqarish xarajatlarini hisobga olmasdan faqat mahsulot hajmini muttasil oshirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulot, ish va xizmat hajmiga ta’sir etuvchi iqtisodiy omillar qanday to‘rtta guruhga ajratiladi?",
+    "A": "Mehnat omillari, ashyoviy omillar, mehnat vositalari omillari, tadbirkorlik qobiliyati",
+    "B": "Moliya omillari, texnika vositalari, ekologik holat hamda ma’muriy boshqaruv omillari",
+    "C": "Axborot oqimlari, investitsiya fondlari, transport vositalari va tashqi muhit tizimi",
+    "D": "Soliq yuki, davlat subsidiyalari, import hajmi hamda korxona infratuzilmasi omillari",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishlab chiqarishning shaxsiy omili sifatida o‘rganiladigan iqtisodiy omillar guruhiga nima kiradi?",
+    "A": "Mehnat bilan bog‘liq bo‘lgan miqdor va sifat ko‘rsatkichlarini ifodalovchi omillar",
+    "B": "Asosiy vositalar va ulardan foydalanish darajasini tavsiflovchi texnik vositalar",
+    "C": "Korxonaning xomashyo va materiallar zaxiralari bilan ta’minlanganlik ko‘rsatkichlari",
+    "D": "Bozorda korxona tovarlariga bo‘lgan talab va taklif mutanosibligini belgilovchi holat",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat vositalari bilan bog‘liq omillar guruhiga qaysi ko‘rsatkichlar mansub hisoblanadi?",
+    "A": "Asosiy vositalar bilan qurollanish, ularning samaradorligi va intensiv rivojlanishi",
+    "B": "Xomashyo va yarim tayyor mahsulotlarning sifat tarkibi hamda xarid narxlari darajasi",
+    "C": "Ishchilarning oylik ish haqi fondi va qo‘shimcha to‘lovlarining jami salmog‘i ulushi",
+    "D": "Tashqi bozor konyunkturasi va xorijiy valyuta kurslarining o‘zgaruvchanlik ko‘lami",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing tadqiqoti jarayonidagi kompleks iqtisodiy tahlil obyektlari qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "Real bozor jarayoni ishtirokchilari hamda korxonaning ichki ishlab chiqarish imkoniyati",
+    "B": "Faqatgina xorijiy bozorlar holati va bojxona to‘lovlarining yillik stavkalari o‘zgarishi",
+    "C": "Korxonadagi xodimlarning lavozim yo‘riqnomalari va ichki mehnat intizomi qoidalari tizimi",
+    "D": "Davlat byudjeti xarajatlarining umumiy tuzilmasi hamda soliq qonunchiligi moddalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Kompleks marketing tahlilida ichki axborot manbalariga qaysi hujjatlar va ma’lumotlar kiritiladi?",
+    "A": "Buxgalteriya va statistika hisobotlari, tezkor va joriy ishlab chiqarish manbalari",
+    "B": "Davlat statistika to‘plamlari, davriy matbuot sharhlari va ilmiy jurnallar maqolalari",
+    "C": "Raqobatchilarning rasmiy veb-saytlari hamda ularning reklama tarqatma materiallari",
+    "D": "Xalqaro ko‘rgazma va anjumanlarda taqdim etilgan tahliliy ma’ruza hamda hisobotlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Marketing faoliyatini tahlil qilish yo‘nalishlaridan biri bo‘lgan bozor tahlili o‘z ichiga nimani oladi?",
+    "A": "Kelgusi istiqbollarni, bozor jozibadorligini va sotish hajmini prognoz qilish jarayonini",
+    "B": "Korxona xodimlarining oylik ish haqini hisoblash va mehnat intizomini nazorat qilishni",
+    "C": "Asosiy vositalarni texnik ko‘rikdan o‘tkazish va ta’mirlash rejalarini tasdiqlashni",
+    "D": "Ishlab chiqarish chiqindilarini qayta ishlash hamda utilizatsiya qilish usullarini",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy nazariyada taklif tushunchasi nimani ifodalaydi?",
+    "A": "Muayyan paytda bozorda mavjud bo‘lgan yoki unga yetkazib berilishi mumkin bo‘lgan tovarlar",
+    "B": "Iste’molchilarning o‘z daromadlari doirasida xarid qilishni xohlagan mahsulotlar hajmi",
+    "C": "Korxona tomonidan xarid qilinishi lozim bo‘lgan asosiy vositalar va uskunalar ro‘yxati",
+    "D": "Ishlab chiqarish jarayonida hosil bo‘ladigan va qayta ishlanadigan xomashyo chiqindilari",
+    "javob": "A"
+  }
+]
