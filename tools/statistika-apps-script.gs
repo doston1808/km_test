@@ -10,7 +10,8 @@
  *   4. Ruxsat so'ralsa, Google hisobingiz bilan tasdiqlang.
  *   5. Berilgan "Web app URL" manzilini (…/exec bilan tugaydi) saytga qo'shish uchun yuboring.
  *
- * "Urinishlar" va "Hisobot" varaqlari birinchi ma'lumot kelganda avtomatik yaratiladi.
+ * 6. Muharrirda "ornatish" funksiyasini tanlab "Run" bosing (bir marta) —
+ *    "Hisobot" varag'i quriladi va har 5 daqiqada avtomatik yangilanib turadi.
  */
 
 const SHEET_ATTEMPTS = 'Urinishlar';
@@ -108,80 +109,116 @@ function ensureSheets_() {
     sh.setColumnWidths(1, HEADERS.length, 120);
     sh.setColumnWidth(9, 260);
   }
-  if (!ss.getSheetByName(SHEET_REPORT)) buildReport_(ss);
   return sh;
 }
 
 /**
- * Jadval tili (masalan, rus yoki o'zbek) formulalarda vergul o'rniga nuqtali vergul talab qilishi mumkin.
- * Shu sababli ajratuvchi belgi avval sinab aniqlanadi.
+ * HISOBOT — formulalarsiz: skript ma'lumotlarni o'zi hisoblab, "Hisobot" varag'iga yozadi.
+ * Har 5 daqiqada avtomatik yangilanadi (ornatish() bir marta ishga tushirilgach).
  */
-function argSep_(ss) {
-  const sh = ss.insertSheet('__sinov__');
-  try {
-    const c = sh.getRange('A1');
-    c.setFormula('=SUM(1,2)');
-    SpreadsheetApp.flush();
-    return c.getValue() === 3 ? ',' : ';';
-  } catch (e) {
-    return ';';
-  } finally {
-    ss.deleteSheet(sh);
-  }
+
+/** BIR MARTA ishga tushiring: hisobotni quradi va har 5 daqiqalik avtomatik yangilashni yoqadi. */
+function ornatish() {
+  ScriptApp.getProjectTriggers()
+    .filter(t => t.getHandlerFunction() === 'hisobotniYangilash')
+    .forEach(t => ScriptApp.deleteTrigger(t));
+  ScriptApp.newTrigger('hisobotniYangilash').timeBased().everyMinutes(5).create();
+  hisobotniYangilash();
 }
 
-/** Formuladagi vergullarni (qo'shtirnoq ichidagilaridan tashqari) kerakli ajratuvchiga almashtiradi. */
-function fx_(f, sep) {
-  if (sep === ',') return f;
-  let out = '', inStr = false;
-  for (const ch of f) {
-    if (ch === '"') inStr = !inStr;
-    out += (!inStr && ch === ',') ? sep : ch;
-  }
-  return out;
-}
-
-/** "Hisobot" varag'ini o'chirib, qaytadan quradi. Muharrirda tanlab "Run" bosing. */
-function hisobotniQaytaQurish() {
+/** Hisobotni hozirning o'zida yangilash (qo'lda ham ishga tushirish mumkin). */
+function hisobotniYangilash() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
-  const old = ss.getSheetByName(SHEET_REPORT);
-  if (old) ss.deleteSheet(old);
-  buildReport_(ss);
-}
+  ensureSheets_();
+  const data = ss.getSheetByName(SHEET_ATTEMPTS).getDataRange().getValues().slice(1)
+    .filter(r => r[COL_ID - 1]);
 
-function buildReport_(ss) {
-  const sep = argSep_(ss);
-  const r = ss.insertSheet(SHEET_REPORT, 0);
-  const U = SHEET_ATTEMPTS;
-  r.getRange('A1').setValue("Test urinishlari — umumiy hisobot").setFontSize(14).setFontWeight('bold');
-  const kpis = [
-    ['Jami urinishlar', `=COUNTA(${U}!S2:S)`],
-    ['Yakunlangan', `=COUNTIF(${U}!B2:B,"Yakunlangan")`],
-    ['Yakunlanmagan (tashlab ketilgan)', `=COUNTIF(${U}!B2:B,"Boshlangan")`],
-    ['Noyob qurilmalar (taxminiy odamlar soni)', `=COUNTUNIQUE(${U}!R2:R)`],
-    ['Bugungi urinishlar', `=COUNTIFS(${U}!A2:A,">="&TODAY())`],
-    ['Bugungi noyob qurilmalar', `=IFERROR(COUNTUNIQUE(FILTER(${U}!R2:R,${U}!A2:A>=TODAY())),0)`],
-    ['Oxirgi 7 kun urinishlari', `=COUNTIFS(${U}!A2:A,">="&(TODAY()-6))`],
-    ["O'rtacha natija (%)", `=IFERROR(ROUND(AVERAGEIF(${U}!B2:B,"Yakunlangan",${U}!O2:O),1),0)`]
-  ];
-  kpis.forEach((row, i) => {
-    r.getRange(3 + i, 1).setValue(row[0]);
-    r.getRange(3 + i, 2).setFormula(fx_(row[1], sep));
+  const now = new Date();
+  const todayKey = Utilities.formatDate(now, TZ, 'yyyy-MM-dd');
+  const weekAgo = new Date(now.getTime() - 6 * 86400000);
+  const weekKey = Utilities.formatDate(weekAgo, TZ, 'yyyy-MM-dd');
+  const dayKey = d => d instanceof Date ? Utilities.formatDate(d, TZ, 'yyyy-MM-dd') : '';
+
+  let finished = 0, sumPct = 0, todayCnt = 0, weekCnt = 0;
+  const devices = new Set(), todayDevices = new Set();
+  const byDay = {}, bySubject = {}, byDir = {};
+
+  data.forEach(r => {
+    const dk = dayKey(r[0]);
+    const done = r[1] === 'Yakunlangan';
+    const pct = Number(r[14]);
+    devices.add(r[17]);
+    if (dk === todayKey) { todayCnt++; todayDevices.add(r[17]); }
+    if (dk >= weekKey) weekCnt++;
+    if (done && r[14] !== '') { finished++; sumPct += pct; }
+    else if (done) finished++;
+
+    const day = byDay[dk] = byDay[dk] || { n: 0, done: 0, dev: new Set(), sum: 0, cnt: 0 };
+    day.n++; day.dev.add(r[17]); if (done) day.done++;
+    if (done && r[14] !== '') { day.sum += pct; day.cnt++; }
+
+    const sk = [r[2], r[4], r[5], r[6], r[7], r[8]].join('\u0001');
+    const sub = bySubject[sk] = bySubject[sk] || { key: [r[2], r[4], r[5], r[6], r[7], r[8]], n: 0, done: 0, sum: 0, cnt: 0 };
+    sub.n++; if (done) sub.done++;
+    if (done && r[14] !== '') { sub.sum += pct; sub.cnt++; }
+
+    const dirk = [r[2], r[4], r[5], r[6], r[7]].join('\u0001');
+    const dir = byDir[dirk] = byDir[dirk] || { key: [r[2], r[4], r[5], r[6], r[7]], n: 0, dev: new Set() };
+    dir.n++; dir.dev.add(r[17]);
   });
-  r.getRange(3, 1, kpis.length, 1).setFontWeight('bold');
+  const avg = (s, c) => c ? Math.round(s / c * 10) / 10 : '';
+  const finishedWithPct = data.filter(r => r[1] === 'Yakunlangan' && r[14] !== '').length;
 
-  r.getRange('D2').setValue("Kunlar bo'yicha").setFontWeight('bold');
-  r.getRange('D3').setFormula(fx_(`=IFERROR(QUERY(${U}!A2:S,"select toDate(A), count(S), avg(O) where S is not null group by toDate(A) order by toDate(A) desc label toDate(A) 'Sana', count(S) 'Urinishlar', avg(O) 'O''rtacha %'",0),"Hozircha ma'lumot yo'q")`, sep));
+  let r = ss.getSheetByName(SHEET_REPORT);
+  if (!r) r = ss.insertSheet(SHEET_REPORT, 0);
+  r.clear();
 
-  r.getRange('H2').setValue("Fanlar bo'yicha").setFontWeight('bold');
-  r.getRange('H3').setFormula(fx_(`=IFERROR(QUERY(${U}!A2:S,"select G, I, count(S), avg(O) where S is not null group by G, I order by count(S) desc label G 'Yo''nalish', I 'Fan', count(S) 'Urinishlar', avg(O) 'O''rtacha %'",0),"Hozircha ma'lumot yo'q")`, sep));
+  r.getRange('A1').setValue("Test urinishlari — umumiy hisobot").setFontSize(14).setFontWeight('bold');
+  r.getRange('A2').setValue('Yangilangan: ' + Utilities.formatDate(now, TZ, 'dd.MM.yyyy HH:mm') + '  (har 5 daqiqada avtomatik yangilanadi)')
+    .setFontColor('#64748b');
 
-  r.getRange('M2').setValue("Yo'nalishlar bo'yicha").setFontWeight('bold');
-  r.getRange('M3').setFormula(fx_(`=IFERROR(QUERY(${U}!A2:S,"select C, E, F, G, count(S) where S is not null group by C, E, F, G order by count(S) desc label C 'O''quv yili', E 'Shakl', F 'Kurs', G 'Yo''nalish', count(S) 'Urinishlar'",0),"Hozircha ma'lumot yo'q")`, sep));
+  const kpis = [
+    ['Jami urinishlar', data.length],
+    ['Yakunlangan', finished],
+    ['Yakunlanmagan (tashlab ketilgan)', data.length - finished],
+    ['Noyob qurilmalar (taxminiy odamlar soni)', devices.size],
+    ['Bugungi urinishlar', todayCnt],
+    ['Bugungi noyob qurilmalar', todayDevices.size],
+    ['Oxirgi 7 kun urinishlari', weekCnt],
+    ["O'rtacha natija (%)", avg(sumPct, finishedWithPct)]
+  ];
+  r.getRange(4, 1, kpis.length, 2).setValues(kpis);
+  r.getRange(4, 1, kpis.length, 1).setFontWeight('bold');
+
+  let row = 4 + kpis.length + 2;
+  row = table_(r, row, "Kunlar bo'yicha",
+    ['Sana', 'Urinishlar', 'Yakunlangan', 'Noyob qurilmalar', "O'rtacha natija (%)"],
+    Object.keys(byDay).filter(k => k).sort().reverse()
+      .map(k => { const d = byDay[k]; return [k.split('-').reverse().join('.'), d.n, d.done, d.dev.size, avg(d.sum, d.cnt)]; }));
+
+  row = table_(r, row, "Yo'nalishlar bo'yicha",
+    ["O'quv yili", "Ta'lim shakli", 'Kurs', "Yo'nalish", 'Semestr', 'Urinishlar', 'Noyob qurilmalar'],
+    Object.values(byDir).sort((a, b) => b.n - a.n).map(d => d.key.concat([d.n, d.dev.size])));
+
+  table_(r, row, "Fanlar bo'yicha",
+    ["O'quv yili", "Ta'lim shakli", 'Kurs', "Yo'nalish", 'Semestr', 'Fan', 'Urinishlar', 'Yakunlangan', "O'rtacha natija (%)"],
+    Object.values(bySubject).sort((a, b) => b.n - a.n).map(d => d.key.concat([d.n, d.done, avg(d.sum, d.cnt)])));
 
   r.setColumnWidth(1, 300);
-  r.setColumnWidth(9, 260);
-  r.setFrozenRows(2);
+  r.setColumnWidths(2, 5, 120);
+  r.setColumnWidth(6, 280);
+}
+
+function table_(sheet, row, title, headers, rows) {
+  sheet.getRange(row, 1).setValue(title).setFontWeight('bold').setFontSize(12);
+  sheet.getRange(row + 1, 1, 1, headers.length).setValues([headers])
+    .setFontWeight('bold').setBackground('#1e3a8a').setFontColor('#ffffff');
+  if (rows.length) {
+    sheet.getRange(row + 2, 1, rows.length, headers.length).setValues(rows);
+    return row + 2 + rows.length + 2;
+  }
+  sheet.getRange(row + 2, 1).setValue("Hozircha ma'lumot yo'q").setFontColor('#64748b');
+  return row + 5;
 }
 
 function clean_(v, max) {
