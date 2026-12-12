@@ -265,6 +265,22 @@
             opacity: 0;
         }
 
+        .student-input {
+            background: var(--bg);
+            color: var(--text);
+            border: 1px solid var(--border);
+            transition: border-color .15s, box-shadow .15s;
+        }
+
+        .student-input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px var(--primary-glow);
+        }
+
+        .student-input.invalid {
+            border-color: var(--error);
+        }
+
         .menu-card {
             background: var(--card-solid);
             border: 1.5px solid var(--border);
@@ -483,6 +499,54 @@
                     </div>
                 </div>
                 <div class="space-y-3" id="year-buttons"></div>
+            </div>
+        </div>
+
+        <!-- Student Info Screen -->
+        <div id="student-screen" class="hidden screen">
+            <div class="rounded-3xl p-5 md:p-8 relative overflow-hidden"
+                style="background:var(--card-solid);border:1px solid var(--border);box-shadow:var(--shadow-lg);">
+                <div class="absolute top-0 left-0 w-full h-1" style="background:var(--primary);"></div>
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center"
+                        style="background:var(--primary-glow);">
+                        <i class="icon-user" style="font-size:20px;color:var(--primary);"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-lg md:text-xl font-extrabold" style="color:var(--text);">Talaba ma'lumotlari</h2>
+                        <p class="text-xs" style="color:var(--text-muted);">Davom etish uchun ma'lumotlaringizni kiriting</p>
+                    </div>
+                </div>
+                <form id="student-form" class="space-y-4" onsubmit="submitStudentForm(event)" novalidate>
+                    <div>
+                        <label for="st-lastname" class="block text-xs font-bold mb-1.5" style="color:var(--text-sec);">Familiya</label>
+                        <input id="st-lastname" type="text" autocomplete="family-name" maxlength="40" placeholder="Masalan: Karimov"
+                            class="student-input w-full px-4 py-3 rounded-xl text-sm font-semibold outline-none">
+                    </div>
+                    <div>
+                        <label for="st-firstname" class="block text-xs font-bold mb-1.5" style="color:var(--text-sec);">Ism</label>
+                        <input id="st-firstname" type="text" autocomplete="given-name" maxlength="40" placeholder="Masalan: Jasur"
+                            class="student-input w-full px-4 py-3 rounded-xl text-sm font-semibold outline-none">
+                    </div>
+                    <div>
+                        <label for="st-group" class="block text-xs font-bold mb-1.5" style="color:var(--text-sec);">Guruh</label>
+                        <input id="st-group" type="text" maxlength="20" placeholder="Masalan: KM-BT-25"
+                            class="student-input w-full px-4 py-3 rounded-xl text-sm font-semibold outline-none uppercase">
+                    </div>
+                    <p id="student-error" class="hidden text-xs font-semibold" style="color:var(--error);"></p>
+                    <button type="submit"
+                        class="w-full py-3.5 rounded-xl text-center transition-all active:scale-95 text-sm font-bold flex items-center justify-center gap-2 text-white"
+                        style="background:var(--primary);">
+                        Davom etish
+                        <i class="icon-arrow-right" style="font-size:16px;"></i>
+                    </button>
+                </form>
+                <button onclick="studentBack()"
+                    class="mt-3 w-full py-3.5 rounded-xl text-center transition-all active:scale-95 text-sm font-bold flex items-center justify-center gap-2"
+                    style="background:var(--bg);color:var(--text-sec);border:1px solid var(--border);">
+                    <i class="icon-arrow-left" style="font-size:16px;"></i>
+                    Orqaga qaytish
+                </button>
             </div>
         </div>
 
@@ -757,7 +821,8 @@
         }
 
         function attemptContext() {
-            const ctx = { year: currentYear, degree: navPath[0] || '', form: '', course: '', direction: '', semester: '' };
+            const ctx = { year: currentYear, degree: navPath[0] || '', form: '', course: '', direction: '', semester: '',
+                studentName: studentFullName(), studentGroup: student.group };
             navPath.forEach((key, i) => {
                 const lvl = getLevelName(i);
                 if (lvl === "Ta'lim shakli") ctx.form = key;
@@ -1032,7 +1097,7 @@
         }
 
         function hideAllScreens() {
-            ['year-screen', 'nav-screen', 'subjects-screen', 'mode-screen',
+            ['year-screen', 'student-screen', 'nav-screen', 'subjects-screen', 'mode-screen',
                 'variant-selection-screen', 'quiz-screen', 'result-screen'
             ].forEach(id => {
                 document.getElementById(id).classList.add('hidden');
@@ -1155,12 +1220,76 @@
 
         function navSelect(key) {
             navPath.push(key);
+            // Ta'lim darajasi tanlangach — talaba ma'lumotlari bosqichi
+            if (navPath.length === 1) { showStudentScreen(); return; }
             renderNav();
         }
 
         function navBack() {
             if (navPath.length === 0) { goBackToYear(); return; }
+            // Darajadan keyingi birinchi ro'yxatdan orqaga — talaba ma'lumotlariga qaytadi
+            if (navPath.length === 1) { showStudentScreen(); return; }
             navPath.pop();
+            renderNav();
+        }
+
+        // ===== Talaba ma'lumotlari =====
+        let student = loadStudent();
+
+        function loadStudent() {
+            try {
+                const s = JSON.parse(localStorage.getItem('km_student') || 'null');
+                if (s && s.firstName && s.lastName && s.group) return s;
+            } catch (e) {}
+            return { firstName: '', lastName: '', group: '' };
+        }
+
+        function normalizeName(str) {
+            return String(str || '').replace(/\s+/g, ' ').trim()
+                .split(' ').map(w => w ? w.charAt(0).toLocaleUpperCase('uz') + w.slice(1) : w).join(' ');
+        }
+
+        function studentFullName() {
+            return [student.lastName, student.firstName].filter(Boolean).join(' ');
+        }
+
+        function showStudentScreen() {
+            showScreen('student-screen');
+            updateHeader(true, studentBack, navSubtitle());
+            document.getElementById('st-lastname').value = student.lastName;
+            document.getElementById('st-firstname').value = student.firstName;
+            document.getElementById('st-group').value = student.group;
+            document.getElementById('student-error').classList.add('hidden');
+            document.querySelectorAll('.student-input').forEach(i => i.classList.remove('invalid'));
+        }
+
+        function studentBack() {
+            navPath.pop();
+            renderNav();
+        }
+
+        function submitStudentForm(e) {
+            if (e) e.preventDefault();
+            const ln = document.getElementById('st-lastname');
+            const fn = document.getElementById('st-firstname');
+            const gr = document.getElementById('st-group');
+            const lastName = normalizeName(ln.value);
+            const firstName = normalizeName(fn.value);
+            const group = String(gr.value || '').trim().replace(/\s+/g, '-').toUpperCase();
+            const nameOk = v => /^[A-Za-zА-Яа-яЁёЎўҚқҒғҲҳ'`‘’ʻʼ\- ]{2,40}$/.test(v);
+            const errors = [];
+            [ln, fn, gr].forEach(i => i.classList.remove('invalid'));
+            if (!nameOk(lastName)) { errors.push("Familiyani to'g'ri kiriting"); ln.classList.add('invalid'); }
+            if (!nameOk(firstName)) { errors.push("Ismni to'g'ri kiriting"); fn.classList.add('invalid'); }
+            if (!/^[A-Za-zА-Яа-яЁё0-9'\-_\/().]{2,20}$/.test(group)) { errors.push("Guruhni kiriting (masalan: KM-BT-25)"); gr.classList.add('invalid'); }
+            const errEl = document.getElementById('student-error');
+            if (errors.length) {
+                errEl.innerText = errors.join('. ') + '.';
+                errEl.classList.remove('hidden');
+                return;
+            }
+            student = { lastName, firstName, group };
+            try { localStorage.setItem('km_student', JSON.stringify(student)); } catch (x) {}
             renderNav();
         }
 
@@ -1757,6 +1886,9 @@
             else emoji.innerText = "📚";
             let summaryText = '';
             if (unanswered > 0) { summaryText = `${quizQuestions.length} ta savoldan <b>${correctTotal}</b> to'g'ri, <b>${wrongTotal}</b> noto'g'ri, <b>${unanswered}</b> javobsiz.`; } else { summaryText = `${quizQuestions.length} ta savoldan <b>${correctTotal}</b> tasiga to'g'ri javob berdingiz.`; }
+            if (studentFullName()) {
+                summaryText = `<span class="block mb-1 font-bold" style="color:var(--text);">${safeHtml(studentFullName())} · ${safeHtml(student.group)}</span>` + summaryText;
+            }
             document.getElementById('result-summary').innerHTML = summaryText;
             document.getElementById('stat-correct').innerText = correctTotal;
             document.getElementById('stat-wrong').innerText = wrongTotal + unanswered;
