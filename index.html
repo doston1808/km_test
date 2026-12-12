@@ -1267,8 +1267,14 @@
             return [student.lastName, student.firstName].filter(Boolean).join(' ');
         }
 
+        // Guruh namunasi ta'lim shakliga qarab: Kunduzgi — "101-BT-26", qolganlari — "KM101-BT-26"
+        function groupExample() {
+            return attemptContext().form === 'Kunduzgi' ? '101-BT-26' : 'KM101-BT-26';
+        }
+
         function showStudentScreen() {
             showScreen('student-screen');
+            document.getElementById('st-group').placeholder = 'Masalan: ' + groupExample();
             updateHeader(true, studentBack, navSubtitle());
             document.getElementById('st-lastname').value = student.lastName;
             document.getElementById('st-firstname').value = student.firstName;
@@ -1295,7 +1301,7 @@
             [ln, fn, gr].forEach(i => i.classList.remove('invalid'));
             if (!nameOk(lastName)) { errors.push("Familiyani to'g'ri kiriting"); ln.classList.add('invalid'); }
             if (!nameOk(firstName)) { errors.push("Ismni to'g'ri kiriting"); fn.classList.add('invalid'); }
-            if (!/^[A-Za-zА-Яа-яЁё0-9'\-_\/().]{2,20}$/.test(group)) { errors.push("Guruhni kiriting (masalan: KM101-BT-26)"); gr.classList.add('invalid'); }
+            if (!/^[A-Za-zА-Яа-яЁё0-9'\-_\/().]{2,20}$/.test(group)) { errors.push(`Guruhni kiriting (masalan: ${groupExample()})`); gr.classList.add('invalid'); }
             const errEl = document.getElementById('student-error');
             if (errors.length) {
                 errEl.innerText = errors.join('. ') + '.';
