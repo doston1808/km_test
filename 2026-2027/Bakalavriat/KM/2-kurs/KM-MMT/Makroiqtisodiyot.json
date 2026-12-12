@@ -1,0 +1,1602 @@
+[
+  {
+    "savol": "Makroiqtisodiyotda ochiq iqtisodiyotdagi yalpi xarajatlar tarkibini ifodalovchi model qaysi?",
+    "A": "Y = C + I + G + NX",
+    "B": "Y = C + S + T + EX",
+    "C": "M · V = P · Y + MS",
+    "D": "AD = AS + C + I − G",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy tadqiqotlarda keng qo‘llaniladigan “agregatlashtirish” usulining tub mohiyati nimada?",
+    "A": "Alohida ko‘rsatkichlarni umumlashtirib, yaxlit yagona miqdorga keltirish",
+    "B": "Murakkab iqtisodiy jarayonlarni mayda tarkibiy qismlarga bo‘lib o‘rganish",
+    "C": "Umumiy nazariy qoidalardan yakka iqtisodiy xulosalarni mantiqiy chiqarish",
+    "D": "Ikkinchi darajali omillarni e’tibordan soqit qilib mavhum tushuncha tuzish",
+    "javob": "A"
+  },
+  {
+    "savol": "Doiraviy aylanish modelida resurslar hamda tovar va xizmatlar oqimi nimani ifodalaydi?",
+    "A": "Jamiyat miqyosidagi yalpi taklif hajmini",
+    "B": "Barcha subyektlarning yalpi talab darajasini",
+    "C": "Davlat budjetining yillik xarajatlar qismini",
+    "D": "Mamlakatning to‘lov balansidagi sof qoldig‘ini",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy doiraviy aylanish modelida davlat qanday asosiy moliyaviy oqimlarni boshqaradi?",
+    "A": "Soliqlar yig‘adi hamda transfertlar va subsidiyalarni taqsimlaydi",
+    "B": "Faqat tovar va xizmatlarni bepul asosda butun aholiga taqdim etadi",
+    "C": "Tijorat banklariga kredit foiz stavkalarini qat’iy belgilab beradi",
+    "D": "Barcha resurslarni xorijiy bozorlarga mustaqil ravishda sotadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy modellarda endogen o‘zgaruvchilar ekzogen o‘zgaruvchilardan qanday farq qiladi?",
+    "A": "Modelning ichida hisoblanadi va boshqa o‘zgaruvchilar ta’sirida aniqlanadi",
+    "B": "Modelning tashqarisidan beriladi va oldindan ma’lum qiymat deb hisoblanadi",
+    "C": "Butun iqtisodiy davr mobaynida o‘zgarishsiz qoluvchi doimiy koeffitsiyentdir",
+    "D": "Faqatgina davlat statistik hisobotlaridan olinadigan empirik miqdorlardir",
+    "javob": "A"
+  },
+  {
+    "savol": "Pul-kredit siyosati orqali davlat iqtisodiyotga qanday vositalar yordamida ta’sir ko‘rsatadi?",
+    "A": "Pul massasi, foiz stavkalari va kredit shartlari vositasida",
+    "B": "Soliq stavkalari hamda davlat byudjeti xarajatlari yordamida",
+    "C": "Faqat import tovarlariga bojxona to‘lovlarini belgilash orqali",
+    "D": "Barcha korxonalar xodimlarining oylik maoshlarini o‘zgartirib",
+    "javob": "A"
+  },
+  {
+    "savol": "Milliy hisobchilik tizimining (MHT) milliy iqtisodiyotni tahlil qilishdagi asosiy vazifasi nimadan iborat?",
+    "A": "Mamlakat buxgalteriyasi vazifasini bajarib, makroiqtisodiy ko'rsatkichlarni xalqaro standartlar asosida hisoblash",
+    "B": "Alohida xususiy korxonalarning moliyaviy hisobotlarini qat'iy tekshirib, ichki soliq tushumlarini qayta taqsimlash",
+    "C": "Faqatgina davlat byudjeti xarajatlarini to'liq rejalashtirish orqali yillik inflyatsiya ko'rsatkichini pasaytirish",
+    "D": "Respublika bo'yicha barcha tovar va xizmatlarning bozor narxlarini markazlashgan tartibda doimiy muvofiqlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan YAIM ko'rsatkichini hisoblash jarayonida oraliq mahsulotlar hisobga olinmaydi?",
+    "A": "Bir mahsulot qiymatini bir necha bor hisobga olib, umumiy ishlab chiqarish hajmini sun'iy oshirmaslik maqsadida",
+    "B": "Oraliq mahsulotlar sifat ko'rsatkichlari bo'yicha xalqaro standartlar talablariga to'liq javob bermasligi sababli",
+    "C": "Bunday tovarlar milliy iqtisodiyotda hech qanday real foyda keltirmaydigan moddiy resurslar sanalganligi sababli",
+    "D": "Oraliq tovarlarning bozor narxini statistik idoralar tomonidan aniq baholash imkoniyati mavjud bo'lmagani uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "YAIMni xarajatlar usuli bo'yicha hisoblash formulasida investitsiya xarajatlari (I) tarkibiga nimalar kiradi?",
+    "A": "Mashinalarni sotib olish, ishlab chiqarish binolari qurilishi hamda tovar-moddiy zaxiralarining o'zgarishi",
+    "B": "Kundalik iste'mol mollari xaridi, maishiy xizmatlar to'lovi hamda davlat zayomlari bo'yicha olingan sof foizlar",
+    "C": "Davlat idoralari xodimlarining oylik maoshlari hamda pensiya va nafaqalarga yo'naltirilgan transfert to'lovlari",
+    "D": "Mamlakatning eksport va import operatsiyalari o'rtasidagi ijobiy yoki salbiy farq hisoblangan sof eksport hajmi",
+    "javob": "A"
+  },
+  {
+    "savol": "YAIMni daromadlar usuli orqali hisoblashda sof bilvosita soliqlar (Tn) qanday topiladi?",
+    "A": "Bilvosita soliqlar yig'indisidan davlat tomonidan berilgan barcha subsidiyalar miqdorini ayirish orqali",
+    "B": "To'g'ridan-to'g'ri soliqlar hajmidan korxonalarga ajratilgan barcha transfert to'lovlarini chegirish orqali",
+    "C": "Qo'shilgan qiymat solig'i va aksiz solig'i yig'indisiga tashqi savdo bojxona to'lovlarini qo'shish orqali",
+    "D": "Korporatsiyalardan olinadigan foyda solig'idan ish haqiga hisoblangan ijtimoiy ajratmalarni ayirish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Sof ichki mahsulot (SIM) va Sof milliy daromad (SMD) qanday hisoblab topiladi?",
+    "A": "Tegishlicha YAIM va YAMD ko'rsatkichlaridan asosiy kapitalning amortizatsiya summasini ayirish orqali",
+    "B": "Tegishlicha YAIM va YAMD ko'rsatkichlariga davlat transfert to'lovlari hajmini qo'shib hisoblash orqali",
+    "C": "Tegishlicha YAIM va YAMD qiymatidan chet el investitsiyalari va sof eksport summalarini ayirish orqali",
+    "D": "Tegishlicha YAIM va YAMD ko'rsatkichlarini amaldagi yalpi narxlar deflyatori indeksiga bo'lish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Nominal YAIM va Real YAIM o'rtasidagi asosiy tafovut nima bilan belgilanadi?",
+    "A": "Nominal YAIM joriy yil narxlarida, Real YAIM esa bazis yilning taqqoslama narxlarida hisoblanadi",
+    "B": "Nominal YAIM faqat moddiy ne'matlarni, Real YAIM esa faqat xizmat ko'rsatish sohalarini baholaydi",
+    "C": "Nominal YAIM xarajatlar usulida, Real YAIM esa faqat taqsimot (daromadlar) usulida hisoblab topiladi",
+    "D": "Nominal YAIM davlat sektorini, Real YAIM esa xususiy biznes va korporatsiyalar tarmog'ini o'lchaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy siklning pasayish quyi nuqtasi qanday jarayon boshlanishi bilan xarakterlanadi?",
+    "A": "Ishlab chiqarish va bandlik eng quyi darajaga tushib, turg'unlik davri boshlanadi",
+    "B": "Yalpi talab keskin ortib, barcha korxonalarda yangi quvvatlar ishga tushiriladi",
+    "C": "Ishchi kuchiga talab haddan ziyod ko'payib, ish haqi stavkalari tez sur'atda o'sadi",
+    "D": "Tarkibiy qayta qurish yakunlanib, to'liq bandlik darajasiga bir kunda erishiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi guruh olimlarining fikricha, iqtisodiy tebranishlarning asosiy sababi nima hisoblanadi?",
+    "A": "Texnika va texnologiyalarda ro'y beradigan uzluksiz o'zgarishlar",
+    "B": "Davlat tomonidan pul emissiyasining muttasil ravishda o'zgarishi",
+    "C": "Kutilmagan siyosiy to'qnashuvlar hamda tabiiy ofatlarning ta'siri",
+    "D": "Mehnat resurslarining mintaqalar bo'ylab notekis taqsimlanishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Barcha iqtisodchilar yakdillik bilan ishlab chiqarish va bandlikni nima bilan bog'laydilar?",
+    "A": "Yalpi talab hamda iqtisodiyotdagi yalpi xarajatlar miqdoriga",
+    "B": "Davlat byudjetidagi ichki va tashqi qarzlar ko'rsatkichiga",
+    "C": "Tijorat banklarining foiz stavkalari va kredit siyosatiga",
+    "D": "Mehnat resurslarining umumiy soni va ularning malakasiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy faol aholi (ishchi kuchi) tarkibiga kimlar kiritiladi?",
+    "A": "Mehnatga layoqatli yoshdagi ishlayotgan va ishsiz yurgan aholining umumiy soni",
+    "B": "Faqat ishlab chiqarish korxonalarida rasman mehnat faoliyatini yuritayotganlar",
+    "C": "Mamlakat hududidagi pensiya yoshiga yetmagan barcha fuqarolarning jami miqdori",
+    "D": "Barcha ta'lim muassasalarida tahsil olayotgan va kasb o'rganayotgan yoshlarning bari",
+    "javob": "A"
+  },
+  {
+    "savol": "Tarkibiy ishsizlikning asosiy yuzaga kelish sababi nima bilan izohlanadi?",
+    "A": "Ishlab chiqarish strukturasi o'zgarishi natijasida talab tarkibining o'zgarishi",
+    "B": "Iqtisodiyotda pul massasining ko'payishi oqibatida inflatsiya darajasi o'sishi",
+    "C": "Aholining yashash joyini ixtiyoriy ravishda boshqa yangi hududlarga ko'chirishi",
+    "D": "Mavsumiy omillar tufayli qishloq xo'jaligida ish o'rinlarining vaqtincha yopilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Friktsion ishsizlik bilan tarkibiy ishsizlikning asosiy farqi nimalarda namoyon bo'ladi?",
+    "A": "Birinchisida mavjud malaka bilan tez ish topiladi, ikkinchisida esa qayta o'qish zarur",
+    "B": "Birinchisi butunlay yo'qotib bo'lmaydigan holat, ikkinchisi faqat inqiroz paytida bo'ladi",
+    "C": "Birinchisi davlat aralashuvi bilan tugatiladi, ikkinchisi esa o'z-o'zidan barham topadi",
+    "D": "Birinchisida ish haqi darajasi kamayadi, ikkinchisida esa kasbiy daromadlar ko'tariladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan dastlabki 1 foizlik YAIM o'sishi davriy ishsizlikni qisqartirmasligi mumkin?",
+    "A": "O'sish resurs unumdorligi hisobiga erishilib, aholi soni ham ko'payishi sababli",
+    "B": "Bunday o'sish faqat davlatning tashqi qarzlari evaziga ta'minlanishi sababli",
+    "C": "Narxlar darajasining keskin tushib ketishi korxonalarni qisqartirishi sababli",
+    "D": "Tarkibiy ishsizlik ko'rsatkichining avtomatik tarzda nolga tenglashishi sababli",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiyotda qo‘llaniladigan «70-miqdor qoidasi» qanday iqtisodiy ko‘rsatkichni aniqlash imkonini beradi?",
+    "A": "Baholar barqaror o‘sganda ularning darajasi necha yilda ikki baravarga oshishini",
+    "B": "Ishlab chiqarish sur’ati oshganda real daromad necha yilda ikki hissa o‘sishini",
+    "C": "Davlat qarzining hajmi barqaror o‘sganda necha yilda ikki baravarga oshishini",
+    "D": "Ishsizlik darajasi oshganda yalpi mahsulot necha yilda ikki hissa tushishini",
+    "javob": "A"
+  },
+  {
+    "savol": "Yillik inflyatsiya darajasi 7 foizga teng bo‘lsa, «70-miqdor qoidasi»ga ko‘ra narxlar necha yilda ikki marta oshadi?",
+    "A": "10 yil muddatda",
+    "B": "14 yil muddatda",
+    "C": "12 yil muddatda",
+    "D": "15 yil muddatda",
+    "javob": "A"
+  },
+  {
+    "savol": "Talab inflyatsiyasi qanday iqtisodiy vaziyatda vujudga kelishi va qanday qisqa ibora bilan izohlanishi mumkin?",
+    "A": "Ishlab chiqarish to‘liq bandlikda talabni qondirolmay, ortiqcha pullar kam tovarlarni quvganda",
+    "B": "Korxonalarning xarajatlari o‘sib ketgan sharoitda, tovarlar taklifi me’yoridan kamayib ketganda",
+    "C": "Aholining real daromadlari qisqarib ketgan paytda, ishlab chiqaruvchilar narxni atay tushirganda",
+    "D": "Tashqi savdo aylanmasida import keskin oshib, ichki bozordagi tovarlar tannarxi oshib borganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyot pasayish holatida bo‘lganda mamlakatda jami talab oshsa, nima sababdan narxlar deyarli o‘zgarmaydi?",
+    "A": "Bo‘sh turgan mehnat va xomashyo resurslarini o‘zgarmas bahoda jalb qilish mumkinligi sababli",
+    "B": "Davlat narxlarga qat’iy ma’muriy cheklov o‘rnatib barcha tariflarni birdek belgilab qo‘yishi",
+    "C": "Korxonalar raqobatda yutish uchun o‘z mahsulot foyda normasini o‘zlari pasaytirishi sababli",
+    "D": "Ishlab chiqarish unumdorligi keskin oshishi tufayli tovar tannarxi barcha tomondan kamayishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodchi olimlarning fikriga ko‘ra, taklif inflyatsiyasi qanday mexanizm orqali o‘z-o‘zini cheklaydi?",
+    "A": "Ishlab chiqarish pasayishi ishsizlikni oshirib, nominal ish haqining sekin pasayishiga olib kelishi orqali",
+    "B": "Tovarlar taklifining haddan ziyod ko‘payishi ularning bozor narxlarini majburiy tarzda arzonlashtirishi bilan",
+    "C": "Davlat tomonidan soliq stavkalari kamaytirilishi korxonalarning sof rentabelligini barqaror saqlab qolishi bilan",
+    "D": "Yangi ilg‘or texnologiyalar joriy etilishi natijasida barcha mehnat xarajatlarining keskin tejab qolinishi bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Kutilayotgan inflyatsiya sharoitida qo‘llaniladigan Fisher tenglamasining oddiy ko‘rinishi qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "i = r + πkut",
+    "B": "i = r - πkut",
+    "C": "r = i + πkut",
+    "D": "r = i × πkut",
+    "javob": "A"
+  },
+  {
+    "savol": "π = πkut + f((Yh - Yp) / Yp) + ε tenglamasida «ε» (epsilon) belgisi nimani ifodalaydi?",
+    "A": "Tashqi baho shokini (taklif inflyatsiyasini)",
+    "B": "Fillips egri chizig‘ining og‘ish burchagini",
+    "C": "Haqiqiy inflyatsiya darajasining ko‘lamini",
+    "D": "Tabiiy ishsizlik darajasining og‘ish holatini",
+    "javob": "A"
+  },
+  {
+    "savol": "Pulning miqdoriy nazariyasi tenglamasiga (MV = PY) ko'ra baholar darajasi va yalpi talab o'rtasidagi bog'liqlik qanday?",
+    "A": "Pul massasi va uning aylanish tezligi o'zgarmas bo'lganda ular o'rtasida teskari bog'liqlik mavjud.",
+    "B": "Muomaladagi pul miqdori doimiy o'sib borganda ular o'rtasida mutanosib to'g'ri bog'liqlik mavjud.",
+    "C": "Ishlab chiqarish resurslari to'liq band bo'lgan sharoitda ular o'rtasida neytral munosabat mavjud.",
+    "D": "Tashqi savdo aylanmasi hajmi pasayib ketganda ular o'rtasida bevosita proporsional aloqa mavjud.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysilari yalpi talabning baho omillari guruhiga to'liq va to'g'ri kiritilgan?",
+    "A": "Foiz stavkasi samarasi, boylik samarasi hamda import xaridlar samarasi",
+    "B": "Texnologiyalar darajasi, subsidiyalar miqdori va zaxira quvvatlar hajmi",
+    "C": "Ish haqi stavkalari, resurslar tannarxi hamda davlat xarajatlari hajmi",
+    "D": "Valyuta kurslari o'zgarishi, aholi daromadi va korxona soliqlari stavkasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Narxlar darajasi oshganda boylik samarasi (real kassa qoldiqlari samarasi) qanday oqibatga olib keladi?",
+    "A": "Moliyaviy aktivlarning real xarid qobiliyati pasayib, iste'mol xarajatlari va yalpi talab qisqaradi.",
+    "B": "Jamg'arilgan naqd pullarning real qiymati oshib, aholining joriy iste'mol xarajatlari ko'payadi.",
+    "C": "Bank depozitlarining foiz daromadlari keskin ko'tarilib, korxonalarning investitsion faolligi ortadi.",
+    "D": "Qimmatli qog'ozlar bozorida obligatsiyalar kursi pasayib, chet el investitsiyalari oqimi kuchayadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy nazariyada yalpi taklif (AS) tushunchasi qanday iqtisodiy mazmunni anglatadi?",
+    "A": "Muayyan baholar darajasida ishlab chiqarilishi va taklif qilinishi mumkin bo'lgan tovarlarning real hajmi",
+    "B": "Muayyan davrda davlat xaridlari doirasida bozorga chiqarilgan barcha moddiy ne'matlarning umumiy qiymati",
+    "C": "Mamlakatdagi korxonalarning to'liq quvvatda ishlash sharoitida rejalashtirgan maksimal xarajatlari miqdori",
+    "D": "Korxonalar tomonidan xorijiy bozorlarga sotish uchun yetkazib beriladigan tayyor tovarlarning yig'indisi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bahodan boshqa omillar ta'sirida yalpi taklif egri chizig'i AS1 dan AS2 ga (chapga) siljisa, qanday holat yuz beradi?",
+    "A": "Ishlab chiqarish hajmi kamayadi va baholar darajasi ko'tariladi, ya'ni stagflyatsiya ro'y beradi.",
+    "B": "Ishlab chiqarish hajmi ko'payadi va narxlar darajasi pasayadi, ya'ni iqtisodiy o'sish ro'y beradi.",
+    "C": "Bozorlarda narxlar va ishlab chiqarish hajmi bir xil nisbatda o'sib, deflyatsiya holati kuzatiladi.",
+    "D": "Ishsizlik darajasi keskin pasayib, ishlab chiqarish hajmi o'zining potensial darajasiga yetadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "AD-AS modelida makroiqtisodiy muvozanat holati qanday nuqtada vujudga keladi?",
+    "A": "Yalpi talab va yalpi taklif egri chiziqlari o'zaro kesishib, jami talab jami taklifga tenglashgan nuqtada",
+    "B": "Ishlab chiqarish hajmi o'zining eng yuqori ko'rsatkichiga yetib, davlat byudjeti profitsitga erishganda",
+    "C": "Bank tizimida foiz stavkalari nolga tenglashib, barcha jamg'armalar investitsiyalarga to'liq aylanganda",
+    "D": "Tashqi savdo aylanmasida import tovarlar hajmi eksport ko'rsatkichlaridan to'liq ustun bo'lib chiqqanda",
+    "javob": "A"
+  },
+  {
+    "savol": "Yalpi taklifning gorizontal (Keyns) kesmasida yalpi talabning oshishi yoki kamayishi qanday oqibatga ega?",
+    "A": "Ishlab chiqarish hajmining o'zgarishiga olib keladi, lekin baholar darajasi butunlay o'zgarmaydi.",
+    "B": "Baholar darajasining oshishi yoki kamayishiga sabab bo'ladi, ammo ishlab chiqarish o'zgarmaydi.",
+    "C": "Har doim stagflyatsiya holatini vujudga keltiradi va ishsizlik darajasini keskin oshirib yuboradi.",
+    "D": "To'liq bandlikni ta'minlaydi hamda iqtisodiyotdagi resurslar tannarxini ikki baravarga ko'taradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "J.M. Keynsning 'asosiy psixologik qonuni'ga ko'ra daromadlar o'sganda iste'mol xarajatlari qanday o'zgaradi?",
+    "A": "Daromad o'sishi bilan oshadi, lekin daromad o'sgan darajada emas",
+    "B": "Daromad o'sishi bilan kamayadi, barcha ortiqcha mablag' tejaladi",
+    "C": "Daromad o'sish sur'atiga mutanosib ravishda teng miqdorda o'sadi",
+    "D": "Daromad o'zgarganda ham avtonom xarajatlar darajasida to'xtaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday sharoitda korxonalar tomonidan loyihalarga investitsiya kiritish iqtisodiy jihatdan foydali hisoblanadi?",
+    "A": "Kutilayotgan sof foyda normasi real foiz stavkasidan yuqori bo'lganda",
+    "B": "Moliya bozoridagi real foiz stavkasi sof foyda normasidan yuqori bo'lsa",
+    "C": "Bozordagi barcha investitsiya tovarlarining bahosi uzluksiz oshganda",
+    "D": "Korxonaga to'lanadigan davlat soliqlari stavkalari keskin oshirilganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda bo'sag'aviy daromad holati vujudga kelganda qanday tenglik kuzatiladi?",
+    "A": "Tasarrufdagi daromad va iste'mol miqdori tenglashib, jamg'arish hajmi nolga teng bo'ladi",
+    "B": "Jamg'arish miqdori iste'mol xarajatidan oshib ketib, avtonom sarf-xarajatlar to'xtaydi",
+    "C": "Uy xo'jaliklari daromadi to'liq soliqqa yo'naltirilib, barcha turdagi qarzlar yopiladi",
+    "D": "Iste'mol xarajatlari daromaddan keskin oshib ketib, olingan qarz miqdori maksimallashadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iste'molga chegaralangan moyillik (MPC) va jamg'arishga chegaralangan moyillik (MPS) yig'indisi nimaga teng?",
+    "A": "Har doim 1 ga yoki 100 foizga teng bo'ladi",
+    "B": "Har doim 0 ga yoki nol foizga teng bo'ladi",
+    "C": "Har doim 2 ga yoki 200 foizga teng bo'ladi",
+    "D": "Har doim 0,5 yoki ellik foizga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "I = e - dR avtonom investitsiya funksiyasida 'e' parametri qaysi ko'rsatkichni bildiradi?",
+    "A": "Foiz stavkasi 0 ga teng bo'lgandagi investitsiya xarajatlarining maksimal hajmini",
+    "B": "Real foiz stavkasi o'zgarishining investitsiyalarga bo'lgan sezgirlik koeffitsiyentini",
+    "C": "Investitsiyalash jarayonida investorlar tomonidan kutilayotgan sof foyda me'yorini",
+    "D": "Uy xo'jaliklarining daromadga bog'liq bo'lmagan barcha avtonom iste'mol xarajatlarini",
+    "javob": "A"
+  },
+  {
+    "savol": "Akselerator modelini hisobga olgan holdagi investitsiya funksiyasi qaysi ko'rinishda yoziladi?",
+    "A": "I = e - dR + γY",
+    "B": "I = e + dR - γY",
+    "C": "I = e - dR - γY",
+    "D": "I = e + dR + γY",
+    "javob": "A"
+  },
+  {
+    "savol": "Importga chegaralangan moyillik (m') qanday iqtisodiy munosabat orqali aniqlanadi?",
+    "A": "Import xarajatlaridagi oʻzgarishni daromadlarning oʻzgarish miqdoriga boʻlish orqali",
+    "B": "Avtonom xarajatlar hajmini yalpi ichki mahsulotning umumiy qiymatiga koʻpaytirish orqali",
+    "C": "Yalpi daromadlar oʻzgarishini umumiy isteʼmol xarajatlaridagi farqqa nisbati orqali",
+    "D": "Eksport tushumlarini mamlakatdagi tovar-moddiy zaxiralarning umumiy qiymatiga boʻlish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Milliy daromad (Y) oʻsishi bilan sof eksport (Xp) oʻrtasidagi teskari bogʻliqlik nima bilan izohlanadi?",
+    "A": "Daromad oshishi import xarajatlarini koʻpaytiradi, eksport esa ichki daromadga bogʻliq emas",
+    "B": "Daromad ortishi bilan milliy tovarlar tannarxi arzonlashib chet el tovarlariga talab yoʻqoladi",
+    "C": "Daromadlarning oʻsishi avtonom investitsiyalar hajmini pasaytirib, umumiy talabni qisqartiradi",
+    "D": "Daromad oshgan sari davlat tomonidan import bojxona toʻlovlari keskin kamaytirib boriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Isteʼmolga chegaralangan moyillik MPC = 0,75 boʻlganda, avtonom xarajatlar multiplikatori qiymati qanchaga teng boʻladi?",
+    "A": "Multiplikator m = 1 / (1 − 0,75) = 4 ga teng boʻladi",
+    "B": "Multiplikator m = 1 / (1 − 0,75) = 2 ga teng boʻladi",
+    "C": "Multiplikator m = 1 / (1 − 0,75) = 5 ga teng boʻladi",
+    "D": "Multiplikator m = 1 / (1 − 0,75) = 3 ga teng boʻladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda retsession uzilish holati qanday vaziyatda vujudga keladi?",
+    "A": "Haqiqiy ishlab chiqarish hajmi potensial ishlab chiqarish hajmidan kam boʻlgan sharoitda",
+    "B": "Yalpi talab hajmi qisqa muddatda yalpi taklif imkoniyatlaridan keskin oshib ketganida",
+    "C": "Iqtisodiyotda toʻliq bandlik taʼminlanib, umumiy narxlar darajasi toʻxtovsiz koʻtarilganda",
+    "D": "Avtonom isteʼmol xarajatlarining keskin oʻsishi tovar zaxiralarini butunlay tugatganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Keyns nazariyasida investorlarni investitsiya qilishga undovchi asosiy harakatlantiruvchi omillar qaysilar?",
+    "A": "Bozordagi real foiz stavkasi bilan birga kutilayotgan sof foyda normasi",
+    "B": "Korxonalardagi ishchilar soni hamda ularga to'lanadigan ish haqi miqdori",
+    "C": "Davlat tomonidan kiritilgan bojxona to'lovlari va ishlab chiqarish kvotasi",
+    "D": "Muomaladagi naqd pul massasi hamda narx indekslarining o'rtacha darajasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Keyns xochida haqiqiy ishlab chiqarish muvozanat darajasidan kam bo'lsa (Y2 < Y0), muvozanat qanday tiklanadi?",
+    "A": "AD > AS bo'lib zaxiralar kamayadi, firmalar ishlab chiqarishni Y0 gacha oshiradi",
+    "B": "AD < AS bo'lib zaxiralar to'planadi, firmalar ishlab chiqarishni yanada qisqartiradi",
+    "C": "Davlat investitsiyalari to'xtatilib, barcha zaxiralar majburiy tarzda utilizatsiya qilinadi",
+    "D": "Narxlar keskin tushirilib, aholining real ixtiyordagi daromadlari nolgacha pasaytiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qisqa muddatli davrga mo'ljallangan Keyns modeli klassik modeldan qaysi muhim xususiyati bilan farq qiladi?",
+    "A": "Bozor baholari darajasi hamda ish haqi miqdorining qat'iy (o'zgarmas) deb qabul qilinishi",
+    "B": "Pul massasining ishlab chiqarish hajmiga hech qanday real ta'sir ko'rsatmasligi qoidasi",
+    "C": "Iqtisodiyotda doimo to'liq bandlik mavjud bo'lib ishsizlikning mutlaqo ro'y bermasligi",
+    "D": "Investitsiyalar miqdorining faqatgina foiz stavkasi darajasiga to'liq bog'liq deb qaralishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat byudjetiga to'lovlar (soliqlar, yig'imlar) qanday ikkiyoqlama xususiyatga ega hisoblanadi?",
+    "A": "To'lovchilarning xarajati bo'lib, davlat byudjetida davlat daromadi hisoblanadi",
+    "B": "Banklarning sof foydasi bo'lib, korxonalarda aylanma aktiv sifatida saqlanadi",
+    "C": "Aholining ixtiyoriy badali bo'lib, davlat xazinasida qarz majburiyati bo'ladi",
+    "D": "Xususiy mulk egalarining aktivi bo'lib, kelgusida foiz bilan qaytarib beriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat byudjeti xarajatlarining ikkiyoqlama xarakteri o'zida qanday munosabatni aks ettiradi?",
+    "A": "Davlatning xarajati va sub'ektlarning qaytarilmaydigan daromadiga aylanishini",
+    "B": "Hukumatning sof daromadi hamda tijorat banklarining investitsiya xarajatlarini",
+    "C": "Markaziy bankning zaxiralari va aholining qaytariladigan muddatli qarzlarini",
+    "D": "Xalqaro tashkilotlar granti va mahalliy korxonalarning to'langan soliqlarini",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat byudjetining nazorat funktsiyasiga xos bo'lgan uchta asosiy xususiyat qaysi javobda keltirilgan?",
+    "A": "Umumiylik (universallik), yuqori markazlashganlik hamda kuchli majburiylik (imperativlik)",
+    "B": "Xususiylik (differentsiallik), tarqoqlik va ixtiyoriylik tamoyiliga asoslangan munosabat",
+    "C": "Cheklanganlik, faqat tijorat banklariga bo'ysunish hamda maslahat berish xususiyatlari",
+    "D": "Doimiylik, nodavlat tashkilotlar tomonidan tasdiqlanish va moliyaviy erkinlik tizimi",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnga binoan byudjet taqchilligi darajasi odatda YaIMning necha foizidan oshmasligi maqsadga muvofiq?",
+    "A": "Odatda YaIMning 2—3 foizidan oshmasligi lozim",
+    "B": "Odatda YaIMning 7—8 foizidan oshmasligi lozim",
+    "C": "Odatda YaIMning 5—6 foizidan oshmasligi lozim",
+    "D": "Odatda YaIMning 9—10 foizidan oshmasligi lozim",
+    "javob": "A"
+  },
+  {
+    "savol": "Byudjet taqchilligini moliyalashtirishning ichki manbalari tarkibiga qaysi vosita kiradi?",
+    "A": "Milliy valyutada kredit tashkilotlaridan olingan kreditlar va davlat zayomlari",
+    "B": "Xorijiy davlatlar va xalqaro tashkilotlar bergan chet el valyutasidagi qarzlar",
+    "C": "Xorijiy banklar konsortsiumi tomonidan taqdim etilgan maqsadli kredit liniyasi",
+    "D": "Xalqaro valyuta jamg'armasining to'lov balansini qo'llab-quvvatlash transfertlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat o'z qarz majburiyatlarini Markaziy bankda hisobga olishi qanday iqtisodiy oqibatga olib keladi?",
+    "A": "Tovarlar hajmi bilan bog'liq bo'lmagan pul chiqarilishiga va to'g'ridan-to'g'ri inflyatsiyaga sabab bo'ladi",
+    "B": "Milliy valyuta qadrining keskin oshishiga hamda tovarlar ishlab chiqarish tannarxining pasayishiga",
+    "C": "Davlat byudjeti profitsitga erishishiga va kredit foiz stavkalarining nol darajagacha tushishiga",
+    "D": "Mamlakat oltin-valyuta zaxiralarining to'xtovsiz ko'payishiga hamda tashqi qarzning yo'qolishiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashqi qarz to'lovlari eksport tushumining necha foizidan oshib ketishi mamlakat kredit reytingini pasaytirib yuboradi?",
+    "A": "Eksportdan tushadigan yillik tushumlarning 20-25 foizidan oshib ketishi xavfli daraja hisoblanadi",
+    "B": "Eksportdan tushadigan yillik tushumlarning 5-10 foizlik darajasidan oshib ketishi xavfli hisoblanadi",
+    "C": "Eksportdan tushadigan yillik tushumlarning 40-50 foizlik darajasidan oshib ketishi xavfli hisoblanadi",
+    "D": "Eksportdan tushadigan yillik tushumlarning 60-70 foizlik darajasidan oshib ketishi xavfli hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ochiq iqtisodiyot sharoitida davlat xarajatlari multiplikatori formulasini aniqlang.",
+    "A": "1 / (1 − b(1 − t) + m′) ifodasi boʻlib, bu yerda m′ importga chegaralangan moyillik darajasini koʻrsatadi.",
+    "B": "1 / (1 − b(1 + t) − m′) ifodasi boʻlib, bu yerda m′ eksportga chegaralangan moyillik darajasini koʻrsatadi.",
+    "C": "−b / (1 − b(1 − t) + m′) ifodasi boʻlib, bu yerda m′ milliy daromadning avtonom oʻzgarish darajasini koʻrsatadi.",
+    "D": "b / (1 − b − t + m′) ifodasi boʻlib, bu yerda m′ umumiy ishlab chiqarish xarajatlari koʻrsatkichini bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda pasayish yoki turg'unlik yuz berganda qanday fiskal siyosat qo'llaniladi?",
+    "A": "Davlat xarajatlarini oshirish va soliqlarni kamaytirishga qaratilgan rag'batlantiruvchi fiskal ekspansiya siyosati yuritiladi.",
+    "B": "Davlat xarajatlarini qisqartirish va soliqlarni ko'paytirishga qaratilgan cheklovchi fiskal restriksiya siyosati yuritiladi.",
+    "C": "Qat'iy pul-kredit nazoratini o'rnatish orqali investitsiya talabini sun'iy ravishda pasaytirish choralari majmui qo'llanadi.",
+    "D": "Faqat tashqi davlat qarzlarini qaytarish va byudjet zaxiralarini Markaziy bank depozitlarida muzlatib qo'yish ta'minlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yopiq iqtisodiyotda soliqlar hisobga olinmagan holatda davlat xarajatlari multiplikatori qanday aniqlanadi?",
+    "A": "m = 1 / (1 − b) formulasi orqali hisoblanadi (bu yerda b — iste'molga chegaralangan moyillik).",
+    "B": "m = −b / (1 − b) ko'rinishidagi formula orqali hisoblanadi (bu yerda b — jamg'arish koeffitsiyenti).",
+    "C": "m = (1 − b) / b nisbati orqali topiladi (bu yerda b — soliq tushumlarining chegaraviy ulushi hisoblanadi).",
+    "D": "m = 1 / (1 + b) tenglamasi orqali aniqlanadi (bu yerda b — importga chegaralangan moyillik darajasidir).",
+    "javob": "A"
+  },
+  {
+    "savol": "Yopiq iqtisodiyotda soliq stavkasi (t) hisobga olinganda xarajatlar multiplikatori qaysi formulaga teng?",
+    "A": "1 / (1 − b(1 − t)) formulasi orqali ifodalanadi.",
+    "B": "−b / (1 − b(1 − t)) formulasi orqali ifodalanadi.",
+    "C": "1 / (1 − b + t) nisbati yordamida ifodalanadi.",
+    "D": "(1 − t) / (1 − b) modeli vositasida hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yopiq iqtisodiyotda soliqlar daromadga bog'liq bo'lmaganda soliq multiplikatori qanday ifodalanadi?",
+    "A": "ΔY / ΔT = −b / (1 − b) ko'rinishida ifodalanadi.",
+    "B": "ΔY / ΔT = 1 / (1 − b) tengligi orqali aniqlanadi.",
+    "C": "ΔY / ΔT = −(1 − b) / b nisbati bilan hisoblanadi.",
+    "D": "ΔY / ΔT = b / (1 − b(1 − t)) tarzida belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Diskret fiskal siyosatning eng asosiy kamchiligi va cheklovi nima bilan bog'liq hisoblanadi?",
+    "A": "Muammoni aniqlash, tegishli qaror qabul qilish va uni hayotga tatbiq etish o'rtasidagi vaqt oraliqlari (laglar) bilan.",
+    "B": "Ushbu chora-tadbirlar doirasida faqat qat'iy ma'muriy buyruqbozlik vositalaridan keng foydalanilishi muammosi bilan.",
+    "C": "Uning faqat ochiq iqtisodiyot sharoitidagina ijobiy natija berib, yopiq iqtisodiyotda hech qachon ishlamasligi bilan.",
+    "D": "Bunday siyosat yuritilganda Markaziy bank mustaqilligi to'liq yo'qotilishi hamda milliy valyuta qadrsizlanishi bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Klassik iqtisodiy nazariyada 'pulning neytralligi' deganda qanday jarayon tushuniladi?",
+    "A": "Muomaladagi pul massasining o‘zgarishi faqatgina tovarlar baholar darajasiga ta’sir etishi",
+    "B": "Pul massasining ortishi real ishlab chiqarish hajmining proporsional oshishiga olib kelishi",
+    "C": "Pul miqdorining tebranishi natijasida banklararo real foiz stavkasining o‘zgarib turishi",
+    "D": "Pul taklifining o‘zgarishi iqtisodiyotdagi ishsizlik darajasiga to‘g‘ridan-to‘g‘ri ta’siri",
+    "javob": "A"
+  },
+  {
+    "savol": "Pul bozorida foiz stavkasi o‘zgarmas bo‘lgan holda real daromad oshsa, pulga talab egri chizig‘i qanday o‘zgaradi?",
+    "A": "Pulga talab egri chizig‘i grafikda o‘ngga (yuqoriga) siljish holatida namoyon bo‘ladi",
+    "B": "Pulga talab egri chizig‘i grafikda chapga (pastga) siljish holatida namoyon bo‘ladi",
+    "C": "Pulga talab egri chizig‘i vertikal o‘q bo‘ylab mutlaq o‘zgarmas holatda qolaveradi",
+    "D": "Pulga talab egri chizig‘i gorizontal chiziqqa aylanib, nol nuqtasiga qarab intiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kengaytirilgan modelda pul multiplikatori (m) qaysi formula bilan ifodalanadi?",
+    "A": "m = (Cr + 1) / (Cr + rr) formulasi orqali ifodalanadi",
+    "B": "m = (Cr + rr) / (Cr + 1) formulasi orqali ifodalanadi",
+    "C": "m = (Cr · rr) / (Cr + 1) formulasi orqali ifodalanadi",
+    "D": "m = (Cr - 1) / (Cr - rr) formulasi orqali ifodalanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy iqtisodiyotda barcha turdagi hisob-kitoblar va to'lovlar qaysi uchta asosiy usulda amalga oshiriladi?",
+    "A": "Naqd pullar, bank hisobvaraqlaridagi yozuvlar hamda veksellar yoki qarz majburiyatlari vositasida.",
+    "B": "Markaziy bank cheklari, tovar kreditlari hamda korxonalarning xalqaro obligatsiyalari vositasida.",
+    "C": "Xalqaro zaxira aktivlari, barter shartnomalari hamda tijorat banklarining depozitlari vositasida.",
+    "D": "Qog'oz banknotlar, davlat investitsiya sertifikatlari hamda chet el konvertirlanadigan valyutasi vositasida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Keynsning likvidlikning afzalligi nazariyasida spekulyativ talab qaysi ko'rsatkichlar bog'liqligiga asoslanadi?",
+    "A": "Bozordagi foiz stavkasi bilan obligatsiyalar kursi o'rtasidagi teskari bog'liqlikka.",
+    "B": "Aholi real daromadlari darajasi bilan umumiy tovarlar narxi o'rtasidagi to'g'ri nisbatga.",
+    "C": "Muomaladagi pul miqdori bilan Markaziy bank zaxira normasi o'rtasidagi mutanosiblikka.",
+    "D": "Kreditlar bo'yicha talab bilan tijorat banklari depozitlari o'rtasidagi chiziqli aloqaga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Likvidlikning afzalligi nazariyasiga ko'ra naqd pulni qo'lda saqlashning muqobil xarajati nima hisoblanadi?",
+    "A": "Naqd pulsiz foiz keltiruvchi aktivlarga qo'yilganda olinishi mumkin bo'lgan foiz miqdori.",
+    "B": "Bozorda narxlar oshishi natijasida kelib chiqadigan jami inflyatsion yo'qotishlar summasi.",
+    "C": "Bank depozitlariga pul qo'yish jarayonida sarflanadigan vaqt va komissiya xarajatlari.",
+    "D": "Qimmatli qog'ozlar savdosi paytida vujudga keladigan barcha turdagi tranzaksion to'lovlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahsulotlar bozorida muvozanat narxlar tengligiga asoslansa, pul bozorida muvozanat tengligini nima belgilaydi?",
+    "A": "Bozorda erkin shakllanuvchi va o'zgarib turuvchi foiz stavkasi.",
+    "B": "Markaziy bank tomonidan qat'iy o'rnatilgan inflyatsiya darajasi.",
+    "C": "Aholi jamg'armalari va investitsiyalar hajmining umumiy yig'indisi.",
+    "D": "Muomaladagi naqd pullarning tijorat banklari aktivlaridagi ulushi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uolter Bejot tomonidan ilgari surilgan «oxirgi chora kreditori» (lender of last resort) tamoyiliga ko'ra Markaziy bank qanday yo'l tutishi kerak?",
+    "A": "Moliyaviy inqiroz paytida to'lovga qobil banklarga yaxshi garov evaziga va yuqori foiz stavkasida likvidlik berishi kerak",
+    "B": "Inqiroz holatiga tushgan barcha banklarga garovsiz hamda nol stavkada uzoq muddatli qarz resurslarini taqdim etishi shart",
+    "C": "Bank tizimidagi likvidlik tanqisligini to'xtatish uchun faqat davlatga tegishli tijorat banklarini to'liq subsidiyalaydi",
+    "D": "Qarz yuki keskin ortgan muammoli banklarning majburiyatlarini o'z hisobidan to'lab, ularni to'liq natsionalizatsiya qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kennet Rogoff tomonidan taklif etilgan «konservativ markaziy bankir» konsepsiyasining asosiy mazmuni nimadan iborat?",
+    "A": "Inflyatsiyaga nisbatan jamiyatning o'rtacha qarashlariga qaraganda qat'iyroq munosabatda bo'ladigan mustaqil rahbarni tayinlash",
+    "B": "Hukumatning har qanday fiskal qarorlarini to'liq ma'qullaydigan va iqtisodiy o'sishni har doim birinchi o'ringa qo'yuvchi rahbar",
+    "C": "Bank tizimidagi mavjud muammolarni faqatgina monetar ekspansiya orqali hal qilishga intiladigan tajribali mutaxassisni jalb etish",
+    "D": "Foiz stavkalarini doimiy ravishda past darajada ushlab turish orqali qimmatli qog'ozlar bozorini har tomonlama qo'llab-quvvatlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Pul-kredit siyosatida oraliq maqsad sifatida tanlanadigan ko'rsatkich qaysi asosiy mezonlarga javob berishi lozim?",
+    "A": "Tez va aniq o'lchanishi, Markaziy bank tomonidan nazorat qilinishi va yakuniy maqsad bilan barqaror bog'liqligi",
+    "B": "Yalpi talabga bevosita ta'sir ko'rsatmasligi, davlat byudjetiga bog'liq bo'lishi va tashqi savdoni cheklashi zarurligi",
+    "C": "Qisqa muddatda o'zgarmasdan qat'iy saqlanishi, faqat tijorat banklari orqali boshqarilishi va erkin suzuvchanligi",
+    "D": "Aholi daromadlariga bog'liq bo'lmasligi, xalqaro moliya tashkilotlari tomonidan har kuni tasdiqlanishi shartligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Uilyam Pul (William Poole, 1970) tahliliga binoan, qaysi holatda foiz stavkasini targetlash pul massasini targetlashdan afzal hisoblanadi?",
+    "A": "Iqtisodiyotdagi asosiy beqarorlik va shoklar pul bozorida, ya'ni pulga bo'lgan talabda yuzaga kelganida",
+    "B": "Iqtisodiyotdagi asosiy beqarorlik va kutilmagan tebranishlar tovarlar va xizmatlar bozorida kuzatilganida",
+    "C": "Davlatning tashqi qarzi haddan tashqari ko'payib, davlat byudjeti daromadlari keskin darajada pasayganida",
+    "D": "Milliy valyutaning nominal ayirboshlash kursi xorijiy yetakchi valyutalarga nisbatan ancha mustahkamlanganida",
+    "javob": "A"
+  },
+  {
+    "savol": "Markaziy bank tomonidan majburiy zaxira talablari normativining oshirilishi qanday oqibatga olib keladi?",
+    "A": "Banklarning kredit berish resurslarini va pul multiplikatorini qisqartirib, pul massasi o'sishini jilovlaydi",
+    "B": "Banklarning kreditlash salohiyatini kengaytirib, muomaladagi umumiy pul massasining tezkor o'sishini ta'minlaydi",
+    "C": "Tijorat banklarining sof daromadini ko'paytirib, banklararo kredit foiz stavkalarining pasayishiga olib keladi",
+    "D": "Xorijiy valyutadagi depozitlar jozibadorligini oshirib, milliy iqtisodiyotdagi dollarlashuvni kuchaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Teylor qoidasiga (i = r + π + 0,5 × (π – π*) + 0,5 × ((Y – Y*)/Y*)) ko'ra, agar inflyatsiya o'z targetidan 1 foiz punktga oshsa, Teylor tamoyiliga muvofiq nominal stavka qanday o'zgarishi kerak?",
+    "A": "Teylor tamoyiliga muvofiq nominal foiz stavkasi 1,5 foiz punktga oshirilishi lozim",
+    "B": "Teylor tamoyiliga muvofiq nominal foiz stavkasi 0,5 foiz punktga pasaytirilishi shart",
+    "C": "Pul bozorida barqarorlikni ta'minlash uchun nominal stavka 1,0 punktga oshiriladi",
+    "D": "Iqtisodiy o'sish sur'atini saqlab qolish uchun asosiy stavka o'zgarishsiz qoldiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlilda qo‘llaniladigan «70 qoidasi»ga binoan, agar mamlakat YaIMi yiliga o‘rtacha 2 foizdan o‘ssa, u necha yilda 2 barobar ko‘payadi?",
+    "A": "35 yil davomida",
+    "B": "70 yil davomida",
+    "C": "140 yil muddatda",
+    "D": "28 yil muddatda",
+    "javob": "A"
+  },
+  {
+    "savol": "Harrod–Domar modeliga muvofiq jamg‘arish normasi s = 0,30 va kapital sig‘imi v = 3 bo‘lganda iqtisodiy o‘sish sur’ati (g) necha foizni tashkil etadi?",
+    "A": "10,0 foizga teng bo‘ladi",
+    "B": "90,0 foizga teng bo‘ladi",
+    "C": "7,50 foizga teng bo‘ladi",
+    "D": "1,00 foizga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Solou modelida samarali ishchi boshiga kapital harakati dinamikasi qaysi tenglama orqali ifodalanadi?",
+    "A": "Δk = s·f(k) – (δ + n + g)·k",
+    "B": "Δk = s·f(k) + (δ + n + g)·k",
+    "C": "Δk = f(k) – s·(δ + n + g)·k",
+    "D": "Δk = s·Y – (δ – n – g)·k",
+    "javob": "A"
+  },
+  {
+    "savol": "Solou modeliga ko‘ra «shartli konvergensiya» g‘oyasining asosiy mohiyati nimadan iborat?",
+    "A": "Jamg‘arish va texnologiyalari o‘xshash mamlakatlarda kam kapitalli davlatlar ko‘p kapitallilarga nisbatan tezroq o‘sadi",
+    "B": "Har qanday sharoitda barcha qashshoq mamlakatlar boy mamlakatlar darajasiga bir xil vaqt oralig‘ida yetib oladi",
+    "C": "Kapital zaxirasi katta bo‘lgan mamlakatlar kamayuvchi unumdorlik tufayli o‘z o‘sishini butunlay to‘xtatib qo‘yadi",
+    "D": "Xalqaro savdo munosabatlarida qatnashmaydigan yopiq iqtisodiyotlar har doim ochiq iqtisodiyotlardan ustun o‘sadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Endogen o‘sish nazariyasining Solou neoklassik modelidan eng asosiy farqi va afzalligi nimada?",
+    "A": "Texnologik taraqqiyot va bilimlarning shakllanishini modelning ichki iqtisodiy jarayoni sifatida tushuntiradi",
+    "B": "Ishlab chiqarish jarayonida kapitalning kamayuvchi unumdorlik qonuniyatiga qat’iy tayanishi bilan ajraladi",
+    "C": "Iqtisodiy o‘sishda inson kapitali va ta’lim sohasining ahamiyatini hisobga olmay, moddiy omillarga tayanadi",
+    "D": "Barqaror o‘sishga erishishda bozor muvozanatini rad etib, narxlarni davlat tomonidan qat’iy belgilashni taklif qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Growth accounting usulida texnologik taraqqiyot sur’ati (Solou qoldig‘i) qanday formula vositasida topiladi?",
+    "A": "ΔA/A = ΔY/Y – α·(ΔK/K) – (1 – α)·(ΔL/L)",
+    "B": "ΔA/A = ΔY/Y + α·(ΔK/K) + (1 – α)·(ΔL/L)",
+    "C": "ΔA/A = α·(ΔK/K) – (1 – α)·(ΔL/L) – ΔY/Y",
+    "D": "ΔA/A = ΔY/Y / [α·(ΔK/K) + (1 – α)·(ΔL/L)]",
+    "javob": "A"
+  },
+  {
+    "savol": "D. Asemoglu va J. Robinson tadqiqotlariga ko‘ra, uzoq muddatli barqaror iqtisodiy o‘sishni ta’minlovchi institutlar qanday nomlanadi?",
+    "A": "Mulk huquqini himoya qiluvchi va imkoniyatlarni keng qatlamga beruvchi inklyuziv institutlar",
+    "B": "Resurslarni faqat kichik bir imtiyozli guruh manfaati uchun taqsimlovchi ekstraktiv institutlar",
+    "C": "Barcha iqtisodiy faoliyatni faqat markazlashtirilgan davlat rejasi orqali boshqaruvchi tuzilmalar",
+    "D": "Bozor munosabatlarida erkin narx shakllanishini cheklovchi proteksionistik muassasalar",
+    "javob": "A"
+  },
+  {
+    "savol": "David Rikardoning nisbiy ustunlik nazariyasining markaziy iqtisodiy g‘oyasi nimalardan iborat?",
+    "A": "Tovar ishlab chiqarishdagi imkoniyatlar narxlarining o‘zaro farqlanishiga asoslanadi",
+    "B": "Ikkala tovar bo‘yicha ham mutlaq ustunlikka ega bo‘lish shartligiga tayanib qoladi",
+    "C": "Mamlakatning faqat yuqori texnologiyali mahsulotlarni yaratishiga qaratilgan bo‘ladi",
+    "D": "Ishlab chiqarish xarajatlarini faqatgina foydalanilgan kapital miqdori orqali o‘lchaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Xalqaro savdoda «savdo shartlari» (terms of trade) iqtisodiy ko‘rsatkichi qanday aniqlanadi?",
+    "A": "Mamlakat eksport narxlari indeksining import narxlari indeksiga nisbati orqali",
+    "B": "Yillik jami import tovarlari hajmining eksport tovarlari hajmiga nisbati orqali",
+    "C": "Bojxona to‘lovlari summasining mamlakat yalpi ichki mahsulotiga nisbati orqali",
+    "D": "Sof investitsiyalar hajmining davlat tashqi qarzining umumiy miqdoriga nisbati orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Pol Krugman tomonidan ilgari surilgan Yangi savdo nazariyasining asosiy poydevori nima hisoblanadi?",
+    "A": "Ishlab chiqarish miqyosi iqtisodi hamda monopolistik raqobat sharoitidagi savdo",
+    "B": "Mamlakatlar o‘rtasida faqat tabiiy iqlimiy omillar bo‘yicha yuzaga keladigan tafovut",
+    "C": "Davlat tomonidan tashqi savdoga o‘rnatiladigan qat’iy proteksionistik taqiqlar",
+    "D": "Ishlab chiqarish omillarining davlatlar o‘rtasida mutlaqo harakatsiz bo‘lib qolishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashqi savdoda nomoddiy (notarif) to‘siqlarga quyidagilarning qaysi biri misol bo‘la oladi?",
+    "A": "Sanitariya-fitosanitariya qoidalari va murakkab texnik sertifikatsiya talablari",
+    "B": "Tovar bojxona qiymatiga nisbatan foiz hisobida undiriladigan adolorem to‘lovlari",
+    "C": "Tovarning har bir donasi uchun undiriladigan belgilangan qat’iy bojxona to‘lovi",
+    "D": "Eksportchi korxonalarga davlat byudjetidan qaytarilmaydigan to‘g‘ridan-to‘g‘ri dotatsiya",
+    "javob": "A"
+  },
+  {
+    "savol": "Proteksionizm foydasiga keltiriladigan «yosh tarmoqlarni himoya qilish» argumentining maqsadi nima?",
+    "A": "Yangi tarmoqlar tajriba to‘plab xalqaro miqyosda raqobatbardosh bo‘lguncha vaqtincha himoyalash",
+    "B": "Samarasiz ishlayotgan korxonalarga davlat byudjetidan doimiy moliyaviy dotatsiyalar ajratish",
+    "C": "Mamlakatning barcha iqtisodiy sohalarida xorijiy kapital ishtirokini butunlay taqiqlash",
+    "D": "Eski texnologiyalarga asoslangan monopol korxonalarni har qanday raqobatdan butunlay asrash",
+    "javob": "A"
+  },
+  {
+    "savol": "A mamlakatida 1 birlik mahsulot ishlab chiqarishga 4 soat, B mamlakatida 8 soat mehnat ketadi. Bunda qanday ustunlik mavjud?",
+    "A": "A mamlakati ushbu mahsulotni ishlab chiqarish bo‘yicha mutlaq ustunlikka egadir",
+    "B": "B mamlakati ushbu mahsulotni ishlab chiqarish bo‘yicha mutlaq ustunlikka egadir",
+    "C": "Ikkala mamlakat ham bir xil darajadagi mutlaq ustunlikka ega bo‘lib hisoblanadi",
+    "D": "Ushbu ma’lumotlar asosida mutlaq ustunlik mavjudligini aniqlash mutlaqo imkonsiz",
+    "javob": "A"
+  },
+  {
+    "savol": "Kichik mamlakatda jahon narxi 50 pul birligiga teng tovar importiga 10 foizlik adolorem boj joriy etildi. Yangi ichki narx qancha bo‘ladi?",
+    "A": "Ichki narx 55 pul birligiga teng bo‘ladi",
+    "B": "Ichki narx 60 pul birligiga teng bo‘ladi",
+    "C": "Ichki narx 50 pul birligiga teng bo‘ladi",
+    "D": "Ichki narx 45 pul birligiga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Xalqaro amaliyotga ko‘ra to‘g‘ridan-to‘g‘ri xorijiy investitsiya (FDI) sifatida qanday ulush e’tirof etiladi?",
+    "A": "Investor korxonaning ovoz beruvchi aksiyalarining kamida 10 foiziga ega bo‘lganda",
+    "B": "Investor kompaniyaning jami aksiyalar paketining kamida 50 foiziga egalik qilsa",
+    "C": "Xorijiy investor faqat davlat obligatsiyalarini 3 yildan ortiq muddatga sotib olsa",
+    "D": "Investor qisqa muddatli foyda olish maqsadida aksiyalarning 5 foizini xarid qilsa",
+    "javob": "A"
+  },
+  {
+    "savol": "To‘lov balansining asosiy ayniyati qaysi tenglama orqali to‘g‘ri ifodalangan?",
+    "A": "Joriy hisob + Kapital va moliyaviy hisob + Xatolar va qoldiqlar = 0",
+    "B": "Joriy hisob − Kapital va moliyaviy hisob + Xatolar va qoldiqlar = 0",
+    "C": "Joriy hisob + Kapital va moliyaviy hisob = Rezerv aktivlar hajmi",
+    "D": "Joriy hisob + Savdo balansi = Xatolar va qoldiqlar yig‘indisiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Xarid qobiliyati pariteti nazariyasining qisqa muddatda to‘liq ishlamasligiga asosiy sabab nima?",
+    "A": "Transport xarajatlari, savdo to‘siqlari va ichki narxlarning qattiqligi",
+    "B": "Markaziy banklar tomonidan pul bazasining doimiy ravishda qisqartirib borilishi",
+    "C": "Jahon bozorlarida qimmatbaho qog‘ozlar oldi-sotdisining butunlay mavjud emasligi",
+    "D": "Xalqaro savdo amaliyotida faqatgina to‘g‘ridan-to‘g‘ri kotirovkadan foydalanilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ochiq foiz stavkalari pariteti tenglamasiga (i = i* + (Eᵉ − E) / E) ko‘ra, milliy foiz stavkasi xorijiy stavkadan yuqori bo‘lsa (i &gt; i*), bozor nimani kutadi?",
+    "A": "Kelgusida milliy valyuta kursining ma’lum foizga qadrsizlanishini (pasayishini)",
+    "B": "Kelgusida milliy valyutaning keskin sur’atda mustahkamlanib borish tendensiyasini",
+    "C": "Xorijiy davlatda kutilmaganda juda yuqori deflyatsiya jarayoni yuzaga kelishini",
+    "D": "Ikkala mamlakat o‘rtasida tovar va xizmatlar savdo balansining to‘liq tenglashuvini",
+    "javob": "A"
+  },
+  {
+    "savol": "Xomashyo eksporti keskin oshgan mamlakatda 'kasallik gollandiyasi' (Dutch disease) qanday yuzaga keladi?",
+    "A": "Valyuta oqimi milliy valyutani mustahkamlab, boshqa sanoat tarmoqlari raqobatini pasaytiradi",
+    "B": "Valyuta zaxiralari kamayishi natijasida tashqi qarzni o‘z vaqtida to‘lash imkoni qolmaydi",
+    "C": "Xomashyo narxining tushishi natijasida mamlakatda byudjet defitsiti yuzaga kela boshlaydi",
+    "D": "Milliy valyuta keskin devalvatsiyaga uchrab, import tovarlar narxi tezkor tarzda oshadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Markaziy bank tomonidan o‘tkaziladigan sterilizatsiya qilingan intervensiya nimani anglatadi?",
+    "A": "Valyuta operatsiyalari natijasida o‘zgargan pul bazasini ochiq bozor operatsiyalari bilan neytrallashni",
+    "B": "Valyuta sotish orqali mamlakatdagi umumiy pul taklifini doimiy va qaytmas tarzda kamaytirishni",
+    "C": "Faqatgina tijorat banklariga beriladigan qayta moliyalash kreditlari miqdorini oshirishni",
+    "D": "Oltin-valyuta zaxiralarini ko‘paytirish orqali davlat byudjeti xarajatlarini to‘liq qoplashni",
+    "javob": "A"
+  },
+  {
+    "savol": "Mundell–Fleming modeli qanday iqtisodiy shart-sharoit va muddatli tahlilga mo‘ljallangan?",
+    "A": "Narxlar qat’iy deb hisoblanadigan kichik ochiq iqtisodiyot qisqa muddatli tahliliga",
+    "B": "Narxlar to‘liq moslashuvchan bo‘lgan kichik yopiq iqtisodiyot uzoq muddatli modeliga",
+    "C": "Jahon foiz stavkasini mustaqil belgilovchi yirik yopiq bozorning o‘rta muddatiga",
+    "D": "Tovar narxlari keskin o‘zgaruvchan bo‘lgan har qanday yirik ochiq iqtisodiyotga",
+    "javob": "A"
+  },
+  {
+    "savol": "Mundell–Fleming modelida tovarlar bozori (IS egri chizig‘i) muvozanat tenglamasi to‘g‘ri ifodalangan qatorni toping.",
+    "A": "Y = C(Y – T) + I(i) + G + NX(e, Y)",
+    "B": "M / P = L(i, Y) + NX(e, Y) – C(T)",
+    "C": "Y = C(Y) + I(i, e) – G + (X – M) / P",
+    "D": "BP = (S – I) + (T – G) + L(i, Y)",
+    "javob": "A"
+  },
+  {
+    "savol": "Sof eksport (NX) ko‘rsatkichi milliy valyuta kursi (e) va milliy daromad (Y) ga nisbatan qanday bog‘liqlikka ega?",
+    "A": "Valyuta kursiga ham, milliy daromad o‘zgarishiga ham teskari bog‘liq",
+    "B": "Valyuta kursiga ham, milliy daromad o‘zgarishiga ham to‘g‘ridan-to‘g‘ri bog‘liq",
+    "C": "Valyuta kursiga to‘g‘ri, ammo milliy daromad o‘zgarishiga teskari bog‘liq",
+    "D": "Valyuta kursiga teskari, ammo milliy daromad o‘zgarishiga mutlaqo bog‘liq emas",
+    "javob": "A"
+  },
+  {
+    "savol": "Ochiq iqtisodiyotda jamg‘arma S = 10 mlrd, investitsiya I = 9 mlrd va sof eksport NX = 2 mlrd bo‘lsa, byudjet holati (T – G) qanday bo‘ladi?",
+    "A": "1 mlrd miqdorida byudjet profitsiti mavjud",
+    "B": "1 mlrd miqdorida byudjet taqchilligi mavjud",
+    "C": "3 mlrd miqdorida byudjet taqchilligi mavjud",
+    "D": "Byudjet to‘liq muvozanatlashgan, ya’ni 0 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiyotdagi «impossible trinity» (uchlik talabi) tamoyiliga ko‘ra, bir vaqtning o‘zida qaysi maqsadlarga erishib bo‘lmaydi?",
+    "A": "Valyuta kursi barqarorligi, erkin kapital harakati va mustaqil pul-kredit siyosati",
+    "B": "Iqtisodiy o‘sish sur’ati, past inflyatsiya darajasi hamda to‘liq bandlik holati",
+    "C": "Byudjet profitsiti, yuqori soliq tushumlari hamda past davlat qarzining hajmi",
+    "D": "Erkin savdo munosabatlari, past boj tariflari hamda import o‘rnini bosish siyosati",
+    "javob": "A"
+  },
+  {
+    "savol": "R. Mundellning optimal valyuta maydoni nazariyasiga ko‘ra, yagona valyutaga birlashuvchi mamlakatlarga qaysi xususiyat zarur?",
+    "A": "Hududlararo ishchi kuchi mobilligi va iqtisodiy shoklarning simmetrikligi",
+    "B": "Aholining yagona tilda so‘zlashishi va geografik chegaralarning mavjud emasligi",
+    "C": "Tashqi savdo aloqalarining to‘liq faqat bir xil xomashyo eksportiga bog‘langanligi",
+    "D": "Barcha a’zo davlatlarda pul-kredit emissiyasi huquqining to‘liq saqlanib qolinishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Optimal valyuta maydonida shoklar «asimmetrik» bo‘lgan taqdirda umumiy valyuta zonasida qanday muammo yuzaga keladi?",
+    "A": "Yagona foiz stavkasi va umumiy kurs barcha a’zo mamlakatlar manfaatlariga birdek mos kelmaydi",
+    "B": "Barcha a’zo mamlakatlarda bir vaqtning o‘zida o‘ta yuqori deflyatsiya jarayoni yuzaga keladi",
+    "C": "Mehnat resurslari avtomatik ravishda inqirozga uchragan davlat tomon oqib kela boshlaydi",
+    "D": "Ichki savdoda bojxona to‘lovlarini zudlik bilan qayta joriy qilish zarurati paydo bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiyot fanining tadqiqot predmeti nimalarni o‘rganishga qaratilgan?",
+    "A": "Milliy iqtisodiyot miqyosidagi jarayonlar va sabab-oqibat munosabatlarini",
+    "B": "Alohida korxonalarning xarajatlari hamda foydani maksimallashtirish yo‘lini",
+    "C": "Yakka iste’molchilarning bozor sharoitidagi xatti-harakatlari va tanlovini",
+    "D": "Muayyan tovar bozoridagi talab va taklifning narx bo‘yicha elastikligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiyot fanining asosiy o‘rganish obyekti qanday ta’riflanadi?",
+    "A": "Barcha tarmoqlar, bozorlar va subyektlarni birlashtiruvchi milliy iqtisodiyot",
+    "B": "Raqobat sharoitida tovarlar ishlab chiqaruvchi alohida yirik monopol korxona",
+    "C": "Faqatgina davlat tasarrufiga tegishli bo‘lgan byudjet tashkilotlari tizimi",
+    "D": "Iste’mol savatchasini shakllantiruvchi yakkaxon xonadonlar iqtisodiy xulqi",
+    "javob": "A"
+  },
+  {
+    "savol": "“Makroiqtisodiyot” atamasi 1933-yilda birinchi bo‘lib qaysi iqtisodchi tomonidan fanga kiritilgan?",
+    "A": "Norvegiyalik mashhur iqtisodchi olim Ragnar Frish tomonidan fanga kiritilgan",
+    "B": "Ingliz iqtisodchisi va davlat arbobi Jon Meynard Keyns tomonidan kiritilgan",
+    "C": "Klassik iqtisodiyot nazariyasi asoschisi Adam Smit tomonidan joriy etilgan",
+    "D": "Tarmoqlararo balans modelini ishlab chiqqan Vasiliy Leontev tomonidan yozilgan",
+    "javob": "A"
+  },
+  {
+    "savol": "Jon Meynard Keyns nima sababdan zamonaviy makroiqtisodiyot fanining asoschisi hisoblanadi?",
+    "A": "Inqiroz, ishsizlik va davlatning iqtisodiyotga faol aralashuvini tizimli asoslagani uchun",
+    "B": "Bozor mexanizmlarining to‘liq erkinligi va o‘z-o‘zini tartibga solish g‘oyasini yoqlagani uchun",
+    "C": "Alohida tovar bozorlaridagi talab va taklif muvozanatining shakllanishini o‘rganganligi uchun",
+    "D": "Faqat pul massasining muomaladagi o‘zgarishi inflyatsiyani belgilashini isbotlaganligi uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy tahlilda ilmiy mavhumlashtirish usulining asosiy vazifasi nimadan iborat?",
+    "A": "Muhim omillarni ajratib olib, ikkinchi darajalilarini vaqtincha e’tibordan chetda qoldirish",
+    "B": "Murakkab iqtisodiy hodisalarni alohida mayda qismlarga bo‘lib chuqur o‘rganib chiqish",
+    "C": "Alohida xususiy xulosalardan umumiy iqtisodiy qonuniyatlarga qarab mantiqiy xulosa chiqarish",
+    "D": "Iqtisodiy jarayonlarni faqatgina matematik tenglamalar orqali aks ettirib umumlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiyotda agregatlashtirish tushunchasining asl mazmuni qanday ifodalanadi?",
+    "A": "Alohida iqtisodiy ko‘rsatkichlarni umumlashtirib, yaxlit yagona miqdorga keltirishdir",
+    "B": "Yirik davlat korxonalarini kichik xususiy subyektlarga bo‘lib xususiylashtirishdir",
+    "C": "Iqtisodiyotdagi barcha xususiy mulk shakllarini davlat nazorati ostiga birlashtirishdir",
+    "D": "Bozor mexanizmlarini chetlab o‘tib tovarlarga qat’iy davlat narxlarini o‘rnatishdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlatning pul-kredit siyosati doirasida qaysi iqtisodiy richaglardan foydalaniladi?",
+    "A": "Muomaladagi pul massasi, foiz stavkalari va kredit shartlarini tartibga solish",
+    "B": "Faqatgina jismoniy shaxslardan olinadigan daromad solig‘i stavkalarini o‘zgartirish",
+    "C": "Ichki ishlab chiqaruvchilarga davlat byudjetidan to‘g‘ridan-to‘g‘ri dotatsiya ajratish",
+    "D": "Import qilinadigan iste’mol mollariga yuqori bojxona to‘lovlarini belgilash",
+    "javob": "A"
+  },
+  {
+    "savol": "Milliy iqtisodiyotda qo'shilgan qiymat ko'rsatkichi qanday tartibda hisoblab topiladi?",
+    "A": "Tovarlar va xizmatlarning sotish bahosidan xomashyo va materiallarni sotib olish xarajatlarini ayirish orqali.",
+    "B": "Mahsulotning yakuniy sotish narxiga uning tannarxini va to'langan barcha bilvosita soliqlarni qo'shish orqali.",
+    "C": "Korxonaning sof foyda miqdoridan barcha yollanma ishchilarning nominal ish haqi xarajatlarini ayirish orqali.",
+    "D": "Yaratilgan yalpi mahsulot hajmidan ishlab chiqarish jarayonida hisoblangan amortizatsiya ajratmasini ayirish orqali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy ko'rsatkichlar tahlilida sof bilvosita soliqlar (Tn) qanday tartibda hisoblanadi?",
+    "A": "Bilvosita soliqlar (QQS, aksiz, bojxona bojlari) hajmidan berilgan subsidiyalar miqdorini ayirish orqali.",
+    "B": "Aholidan undiriladigan daromad solig'i hajmidan korxonalarga ajratilgan barcha transfert to'lovlarini ayirish orqali.",
+    "C": "Davlatning barcha soliq tushumlariga ishlab chiqaruvchilarga to'langan dotatsiya mablag'larini qo'shish orqali.",
+    "D": "Bojxona to'lovlari summasidan korporatsiyalarning taqsimlanmagan yillik sof foydasi miqdorini chegirib tashlash orqali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yopiq iqtisodiyotda davlat aralashuvi mavjud bo'lmaganda (Xn = 0, G = 0) qaysi makroiqtisodiy ayniyat hosil bo'ladi?",
+    "A": "Milliy iqtisodiyotdagi yalpi investitsiyalar hajmining jami jamg'armalar hajmiga tengligi (I = S).",
+    "B": "Uy xo'jaliklarining barcha iste'mol xarajatlarining sof foyda ko'rsatkichiga to'liq tengligi (C = R).",
+    "C": "Davlat byudjetidagi sof soliq tushumlarining investitsiya xarajatlariga mutlaq mos kelishi (T = I).",
+    "D": "Yalpi ichki mahsulot hajmining mamlakatdagi to'liq amortizatsiya ajratmasiga tengligi (YAIM = A).",
+    "javob": "A"
+  },
+  {
+    "savol": "Keynschilar fikriga ko'ra, S = I makroiqtisodiy ayniyatiga erishishning asosiy xususiyati nimada?",
+    "A": "Bozor mexanizmlari orqali tasodifan erishiladi, shu sababli davlat iqtisodiy siyosati zarur hisoblanadi.",
+    "B": "Erkin raqobat va bozor narxlarining moslashuvi natijasida bu tenglik har doim avtomatik ta'minlanadi.",
+    "C": "Faqatgina tashqi savdo balansi ijobiy bo'lgan sharoitda xususiy sektor sa'y-harakatlari bilan ta'minlanadi.",
+    "D": "Ushbu holatga faqat davlatning to'liq rejaviy iqtisodiyoti va narxlarni qat'iy belgilashi orqali erishiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "YAIM deflyatori (Paashe indeksi) qanday formula yordamida hisoblab topiladi?",
+    "A": "Deflyator = (Σ Q₁¹ P₁¹ / Σ Q₁¹ P₁⁰) · 100 formulasi orqali joriy yil tovarlar to'plami asosida.",
+    "B": "Deflyator = (Σ Q₁⁰ P₁¹ / Σ Q₁⁰ P₁⁰) · 100 formulasi orqali bazis yili tovarlar to'plami asosida.",
+    "C": "Deflyator = (Σ Q₁¹ P₁⁰ / Σ Q₁⁰ P₁¹) · 100 formulasi orqali nisbiy o'zgarishlar miqdori asosida.",
+    "D": "Deflyator = (Σ Q₁⁰ P₁⁰ / Σ Q₁¹ P₁¹) · 100 formulasi orqali mahsulotlarning natural hajmi asosida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iste'mol narxlari indeksining (Laspeyres indeksi) asosiy kamchiligi nimadan iborat?",
+    "A": "Bozor savati o'zgarmas bo'lganligi sababli tovarlar sifati va tarkib o'zgarishini hisobga olmay, narxni oshirib ko'rsatadi.",
+    "B": "Bozor savatiga faqat sanoat mahsulotlari kiritilganligi sababli aholi iste'moli darajasini sun'iy ravishda pasaytiradi.",
+    "C": "Joriy yilda yangi ishlab chiqarilgan tovarlar hajmini doimiy ravishda ikki barobar hisobga olib xatolik yuzaga keltiradi.",
+    "D": "Hisoblash jarayonida faqatgina xorijdan import qilinadigan tovarlar narxlarining o'sish dinamikasini aks ettiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Real YAIM ko'rsatkichining nominal YAIM ko'rsatkichidan farqli jihati nimada ifodalanadi?",
+    "A": "Real YAIM doimiy bazis narxlarda baholanadi va faqat mahsulotning jismoniy hajmi o'sishi hisobiga o'zgaradi.",
+    "B": "Real YAIM joriy bozor narxlarida baholanadi va narx darajasi o'zgarishlarining ta'sirini to'liq o'zida aks ettiradi.",
+    "C": "Real YAIM faqat moddiy ishlab chiqarish sohalarida yaratilgan tovarlarning bozor qiymatini qamrab oladi.",
+    "D": "Real YAIM tarkibiga faqat tashqi bozorga eksport qilish uchun mo'ljallangan yakuniy mahsulotlar kiritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tsiklning birinchi bosqichi hisoblangan «cho'qqi» fazasiga xos bo'lgan holat qaysi?",
+    "A": "Resurslardan to'la foydalanish va tovarlar bahosining o'sishi",
+    "B": "Yalpi talabning keskin pasayishi va ishsizlikning kuchayishi",
+    "C": "Ishlab chiqarish sur'atining so'nishi hamda deflyatsiya holati",
+    "D": "Ishchi kuchiga bo'lgan ehtiyojning butunlay to'xtab qolishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tebranishlarning pasayish quyi nuqtasi qanday xarakterli belgiga ega?",
+    "A": "Ishlab chiqarish eng quyi darajaga tushadi va turg'unlik boshlanadi",
+    "B": "Ishchi kuchiga talab eng yuqori darajaga chiqib, inflatsiya ortadi",
+    "C": "Yalpi taklif ko'lami maksimal darajaga yetadi hamda eksport oshadi",
+    "D": "Potensial yalpi mahsulot hajmi real mahsulot bilan tenglashadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy davrning ko'tarilish bosqichida qanday jarayonlar ro'y beradi?",
+    "A": "Ishlab chiqarish va bandlik oshib, to'liq quvvatga erishiladi",
+    "B": "Yalpi talab hajmi keskin qisqarib, ishlab chiqarish sekinlashadi",
+    "C": "Tarkibiy ishsizlik kuchayib, asosiy kapitaldan voz kechiladi",
+    "D": "Pul massasi muomaladan qaytarib olinib, baholar pasaytiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy tahlilda «ishchi kuchi» (iqtisodiy faol aholi) deganda kimlar tushuniladi?",
+    "A": "Mehnatga layoqatli ishlayotgan va ishsiz aholining umumiy soni",
+    "B": "Faqatgina ishlab chiqarish korxonalarida band bo'lgan barcha xodimlar",
+    "C": "Mamlakatdagi barcha balog'at yoshiga yetgan fuqarolarning jami soni",
+    "D": "O'quv yurtlarini tamomlab, o'z mutaxassisligi bo'yicha ishlayotganlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Friktsion ishsizlik bilan tarkibiy ishsizlik o'rtasidagi asosiy farq nimadan iborat?",
+    "A": "Friktsionda ish tez topiladi, tarkibiyda esa yangi malaka talab etiladi",
+    "B": "Friktsion faqat inqirozda yuz beradi, tarkibiy esa doimiy mavjud bo'ladi",
+    "C": "Friktsion ishsizlikni davlat nazorat qiladi, tarkibiyni esa erkin bozor",
+    "D": "Friktsionda ish haqi oshadi, tarkibiyda esa yalpi xarajatlar pasayadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishsizlik darajasini foiz hisobida aniqlash uchun qaysi formuladan foydalaniladi?",
+    "A": "(Ishsizlar soni / ishchi kuchi soni) × 100 ko'rinishidagi formula",
+    "B": "(Ishsizlar soni / jami aholi soni) × 100 ko'rinishidagi formula",
+    "C": "(Bandlar soni / ishchi kuchi soni) × 100 ko'rinishidagi formula",
+    "D": "(Ish qidiruvchilar / band bo'lganlar) × 100 ko'rinishidagi formula",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda «potensial YAIM» ko'rsatkichi nimani ifodalaydi?",
+    "A": "Mavjud resurslardan to'liq foydalanilganda mumkin bo'lgan mahsulot hajmi",
+    "B": "Retsessiya davrida ishlab chiqarilgan barcha yakuniy tovarlarning qiymati",
+    "C": "Mamlakatda ishsizlik butunlay mavjud bo'lmaganda yaratiladigan daromad",
+    "D": "Kelgusi o'n yil uchun rejalashtirilgan davlat byudjeti xarajatlari hajmi",
+    "javob": "A"
+  },
+  {
+    "savol": "Neoklassik yondashuv vakillari inflyatsiyaning asosiy manbai deb nimani hisoblaydilar?",
+    "A": "ishlab chiqarishning haddan ziyod o'sishi va ishlab chiqarish xarajatlari ortishini",
+    "B": "aholi daromadlari pasayishi natijasida tovarlarga bo'lgan yalpi taklif cheklanishini",
+    "C": "davlatning bank foiz stavkalarini qat'iy ma'muriy tartibga solish mexanizmlarini",
+    "D": "tashqi savdo aylanmasida import tovarlar ulushining eksportdan keskin oshishini",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy modellarda inflyatsiya darajasini ifodalovchi π = (P - P₋₁) / P₋₁ formulasidagi P nimani anglatadi?",
+    "A": "joriy yilning narxlar indeksini",
+    "B": "o'tgan yilning narxlar indeksini",
+    "C": "rejalashtirilgan narxlar darajasini",
+    "D": "bazis yilidagi inflyatsiya sur'atini",
+    "javob": "A"
+  },
+  {
+    "savol": "«70-miqdor qoidasi»ga ko'ra, agar yillik inflyatsiya sur'ati 7% ga teng bo'lsa, baholar darajasi necha yildan so'ng ikki baravarga oshadi?",
+    "A": "10 yil muddat o'tgach",
+    "B": "14 yil muddat o'tgach",
+    "C": "7 yil muddat o'tgach",
+    "D": "5 yil muddat o'tgach",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy pasayish sharoitida yalpi talab oshsa, nima sababdan tovarlar narxlari deyarli o'zgarmasdan qoladi?",
+    "A": "bo'sh turgan mehnat va xomashyo resurslarini mavjud o'zgarmas bahoda ishga tushirish mumkinligi sababli",
+    "B": "davlat tomonidan strategik tovarlar va kundalik xizmatlar bahosi qat'iy ma'muriy nazorat qilingani tufayli",
+    "C": "ishlab chiqaruvchilar ortiqcha talabni faqat zaxiradagi tayyor mahsulotlarni sotish hisobiga qoplagani uchun",
+    "D": "import mahsulotlari oqimining tez sur'atlarda kuchayishi ichki bozorda muvozanatni saqlab turgani sababli",
+    "javob": "A"
+  },
+  {
+    "savol": "Jami taklif qisqarishi va taklif inflyatsiyasi vujudga kelishining bevosita asosiy omili nima?",
+    "A": "nominal ish haqi, xomashyo va yoqilg'i narxlari oshishi oqibatida mahsulot tannarxining ko'payishi",
+    "B": "davlat byudjeti defitsitini qoplash maqsadida qo'shimcha emissiya qilingan pul massasining ko'payishi",
+    "C": "aholining real daromadlari keskin ko'tarilib borishi natijasida tovarlarga talab hajmining kengayishi",
+    "D": "tijorat banklarining investitsion kreditlar bo'yicha foiz stavkalarini pasaytirib yuborishi holati",
+    "javob": "A"
+  },
+  {
+    "savol": "Giperinflyatsiya avj olgan davrda pul o'zining qaysi asosiy iqtisodiy funksiyalarini to'liq bajara olmay qoladi?",
+    "A": "qiymat o'lchovi va muomala vositasi funksiyalarini",
+    "B": "kreditlash vositasi hamda jahon puli vazifalarini",
+    "C": "davlat byudjeti daromadlarini shakllantirish rolin",
+    "D": "korxonalar o'rtasidagi hisob-kitob qilish vositasin",
+    "javob": "A"
+  },
+  {
+    "savol": "Fillips egri chizig'ining π = π_kut + f((Yh - Yp) / Yp) + ε tenglamasida ε (epsilon) parametri nimani ifodalaydi?",
+    "A": "tashqi baho shoklarini (taklif inflyatsiyasini)",
+    "B": "davriy ishsizlik darajasining o'zgarish sur'atini",
+    "C": "kutilayotgan inflyatsiyaning chegara koeffitsiyentini",
+    "D": "potensial yalpi ichki mahsulotning haqiqiy uzilishini",
+    "javob": "A"
+  },
+  {
+    "savol": "Boylik samarasi (real kassa qoldiqlari samarasi) qanday mexanizm orqali yuzaga keladi?",
+    "A": "Narxlar oshishi aholi jamg'armalarining xarid qobiliyatini pasaytirib, iste'molni qisqartiradi",
+    "B": "Narxlar oshishi moliyaviy aktivlar qiymatini oshiradi, bu esa iste'mol xarajatlarini ko'paytiradi",
+    "C": "Narxlar pasayishi pul qoldiqlarining qadrsizlanishiga sabab bo'lib, xarid hajmini cheklab qo'yadi",
+    "D": "Narxlar pasayishi qimmatli qog'ozlar daromadliligini yo'qotib, obligatsiyalar bozorini to'xtatadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri yalpi talabning iste'mol xarajatlariga ta'sir qiluvchi bahodan tashqari omili hisoblanadi?",
+    "A": "Iste'molchilarning kelajakdagi kutishlari va ularning qarzlari miqdorining o'zgarishi",
+    "B": "Ishlab chiqarish quvvatlariga kiritilayotgan yangi texnologiyalarning joriy etilishi",
+    "C": "Korxonalardan undiriladigan foyda solig'i stavkalarining davlat tomonidan pasaytirilishi",
+    "D": "Tabiiy resurslar bozorida xomashyo narxlarining ommaviy tarzda qimmatlashib borishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Pul taklifi (M) va pulning aylanish tezligi (V) oshishi AD egri chizig'iga qanday ta'sir ko'rsatadi?",
+    "A": "Yalpi talab hajmini ko'paytiradi va AD egri chizig'ining o'ng tomonga siljishini ta'minlaydi",
+    "B": "Yalpi talab hajmini kamaytiradi va AD egri chizig'ining chap tomonga siljishini keltirib chiqaradi",
+    "C": "Faqatgina narxlar darajasini tushiradi va AD egri chizig'ini mutlaqo o'zgarmas holatda ushlab turadi",
+    "D": "Real ishlab chiqarish hajmini to'xtatadi va AD egri chizig'ining vertikal holatga o'tishiga sabab bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Milliy valyuta kursining ma'lum miqdorda pasayishi AD egri chizig'iga qanday ta'sir etadi?",
+    "A": "Eksport ortib, import pasayishi hisobiga sof eksport ko'payadi va AD egri chizig'i o'ngga siljiydi",
+    "B": "Eksport kamayib, import oshishi hisobiga sof eksport tushadi va AD egri chizig'i chapga siljiydi",
+    "C": "Tashqi savdo aylanmasi butunlay to'xtaydi va AD egri chizig'i o'zining dastlabki nuqtasiga qaytadi",
+    "D": "Ichki tovarlar bahosi keskin pasayishi natijasida AD egri chizig'i qisqa muddatda chapga siljiydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yalpi taklif (AS) egri chizig'i tuzilish jihatidan qaysi uch qismdan iborat?",
+    "A": "Gorizontal (Keyns), ko'tarilib boruvchi (oraliq) hamda vertikal (klassik) kesmalardan",
+    "B": "To'g'ri chiziqli, egri chiziqli hamda parabolik ko'rinishga ega bo'lgan turli kesmalardan",
+    "C": "Monopolistik, oligopolistik hamda sof raqobatlashgan bozorlarni ifodalovchi kesmalardan",
+    "D": "Inflyatsion, deflyatsion hamda turg'unlik davrlarini o'z ichiga olgan maxsus kesmalardan",
+    "javob": "A"
+  },
+  {
+    "savol": "Yalpi taklif egri chizig'ining Keyns (gorizontal) kesmasi qanday iqtisodiy holatni aks ettiradi?",
+    "A": "Iqtisodiyot pasayish bosqichida bo'lib, katta miqdordagi resurslar to'liq band bo'lmagan holatni",
+    "B": "Iqtisodiyot o'zining maksimal potensial darajasida to'liq quvvat bilan faoliyat yuritayotgan holatni",
+    "C": "Ishlab chiqarish omillari yetishmovchiligi tufayli baholar surunkali oshib borayotgan holatni",
+    "D": "Barcha tarmoqlarda tabiiy ishsizlik darajasi nolga tenglashgan mutlaq muvozanatli holatni",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer bahosi pasaysa, korxonalardan olinadigan soliqlar kamaysa va sarf-xarajatlar qisqarsa, iqtisodiyotda qanday holat yuz beradi?",
+    "A": "Yalpi taklif egri chizig'i o'ngga siljiydi, narxlar pasayadi va ishlab chiqarish hajmi oshadi",
+    "B": "Yalpi taklif egri chizig'i chapga siljiydi, narxlar ko'tariladi va ishlab chiqarish hajmi tushadi",
+    "C": "Yalpi talab egri chizig'i chapga siljiydi, narxlar o'zgarmaydi va turg'unlik holati kuchayadi",
+    "D": "Yalpi talab va taklif o'zgarmasdan qoladi, ammo mamlakatda talab inflyatsiyasi paydo bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iste'mol grafigida haqiqiy iste'mol to'g'ri chizig'ining vertikal o'qni kesib o'tish nuqtasi (a nuqta) nimani ifodalaydi?",
+    "A": "Daromad umuman bo'lmaganda amalga oshiriladigan avtonom iste'molni",
+    "B": "Daromadning qarz to'lashga yo'naltiriladigan majburiy minimal qismini",
+    "C": "Uy xo'jaliklari tomonidan to'plangan maksimal jamg'armalar miqdorini",
+    "D": "Iste'mol xarajatlarining bo'sag'aviy daromadga tenglashgan holatini",
+    "javob": "A"
+  },
+  {
+    "savol": "Iste'molga o'rtacha moyillik (APC) va jamg'arishga o'rtacha moyillik (APS) ko'rsatkichlarining yig'indisi qanchaga teng bo'ladi?",
+    "A": "1 ga (yoki 100 foizga)",
+    "B": "0 ga (yoki 0 foizga)",
+    "C": "2 ga (yoki 200 foizga)",
+    "D": "0,5 ga (yoki 50 foizga)",
+    "javob": "A"
+  },
+  {
+    "savol": "Kutilayotgan sof foyda normasi (KSFN) bilan investitsiya xarajatlari o'rtasida qanday bog'liqlik mavjud?",
+    "A": "Ular o'rtasida to'g'ri mutanosib bog'liqlik mavjud",
+    "B": "Ular o'rtasida teskari proporsional bog'liqlik bor",
+    "C": "Ular o'rtasida hech qanday funksional aloqa yo'qdir",
+    "D": "Ular faqat inflyatsiya orqali bilvosita bog'lanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy nazariyada 'bo'sag'aviy daromad' tushunchasi qanday holatni ifodalaydi?",
+    "A": "Uy xo'jaliklari tasarrufidagi daromad miqdori joriy iste'mol xarajatlariga to'liq tenglashgan holatni",
+    "B": "Uy xo'jaliklari jamg'arishining maksimal darajaga erishib, iste'mol hajmidan oshib ketgan holatini",
+    "C": "Iste'mol xarajatlari daromaddan oshib, qarz majburiyatlari hisobiga hayot kechirish holatini",
+    "D": "Avtonom iste'mol miqdori nol darajaga tushib, jamg'arish dinamikasi to'xtab qolgan iqtisodiy holatni",
+    "javob": "A"
+  },
+  {
+    "savol": "C = a + b·Yd ko'rinishidagi iste'mol funksiyasida 'b' koeffitsiyenti qanday iqtisodiy mazmunga ega?",
+    "A": "Iste'mol xarajatlarining tasarrufdagi daromad o'zgarishiga ta'sirchanligini ifodalovchi moyillik",
+    "B": "Tasarrufdagi daromad nolga teng bo'lganda amalga oshiriladigan majburiy iste'mol xarajatlari",
+    "C": "Davlat tomonidan soliqlar ko'rinishida ushlab qolinadigan yalpi milliy mahsulotning ulushi",
+    "D": "Ixtiyordagi daromadning to'liq hajmda jamg'arishga yo'naltirilgan o'rtacha salmoq ko'rsatkichi",
+    "javob": "A"
+  },
+  {
+    "savol": "Daromaddan tashqari omillardan soliqlarning o'zgarishi iste'mol va jamg'arish grafiklariga qanday ta'sir ko'rsatadi?",
+    "A": "Ixtiyordagi daromad hajmini o'zgartirgani sababli ikkala grafikni ham bir tomonga qarab siljitadi",
+    "B": "Ixtiyordagi daromad hajmiga ta'sir etmagan holda grafiklar burchak koeffitsiyentini o'zgartiradi",
+    "C": "Iste'mol va jamg'arish o'rtasidagi teskari mutanosiblik tufayli grafiklarni qarama-qarshi suradi",
+    "D": "Faqat jamg'arish grafigini vertikal siljitib, iste'mol grafigini mutlaqo o'zgarishsiz qoldiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Uy xo'jaliklarining to'plagan mulki, narxlar darajasi va qarz hajmining o'zgarishi iste'mol va jamg'arish grafiklarini qay tarzda siljitadi?",
+    "A": "Mavjud daromad taqsimotini o'zgartirib, iste'mol va jamg'arish grafiklarini o'zaro teskari tomonga siljitadi",
+    "B": "Iqtisodiyotdagi barcha oqimlarni bir xil darajada faollashtirib, grafiklarni faqat o'ng tomonga siljitadi",
+    "C": "Avtonom xarajatlar darajasiga ta'sir ko'rsatmasdan, faqat bissektrisa chizig'ining qiyaligini o'zgartiradi",
+    "D": "Ushbu omillar faqat foiz stavkasiga bog'liq bo'lganligi bois grafiklar holatiga hech qanday ta'sir etmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Klassik dixotomiya konseptsiyasining asosiy mazmun-mohiyati qaysi bandda to'g'ri ifodalangan?",
+    "A": "Iqtisodiyotdagi real hamda nominal sektorlarning alohida amal qilishi",
+    "B": "Iste'mol va investitsiya xarajatlarining bir-birini doimiy qoplab borishi",
+    "C": "Davlat byudjeti daromadlari bilan xarajatlarining mutlaq tenglashuvi",
+    "D": "Eksport va import ko'rsatkichlarining avtomatik tarzda muvozanatlashuvi",
+    "javob": "A"
+  },
+  {
+    "savol": "Keyns nazariyasida investorlarni yangi kapital qo'yilmalar kiritishga undovchi asosiy omillar qaysilar?",
+    "A": "Kutilayotgan sof foyda normasi hamda amaldagi bozor foiz stavkasi",
+    "B": "Import tariflari miqdori hamda tovar-moddiy zaxiralar umumiy hajmi",
+    "C": "Iste'molga chegaralangan moyillik hamda davlat qarzlari salmog'i",
+    "D": "Aholi jon boshiga to'g'ri keladigan daromad hamda inflyatsiya darajasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan sof eksport (Xp = g - m'Y) funksiyasida daromad oldiga minus ishorasi qo'yiladi?",
+    "A": "Milliy daromad o'sishi bilan mamlakatda import xarajatlari muttasil oshib boradi",
+    "B": "Milliy daromad kamayishi natijasida tashqi bozorga tovarlar chiqarish to'xtaydi",
+    "C": "Milliy daromad oshgani sayin xorijiy davlatlar talabi mutlaqo pasayib ketadi",
+    "D": "Milliy daromad o'zgarishi avtonom eksport miqdorini bevosita nolga tenglashtiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "'Keyns xochi' modelida ishlab chiqarishning haqiqiy hajmi muvozanat darajasidan yuqori (Y1 > Y0) bo'lsa, nima yuz beradi?",
+    "A": "AD < AS bo'lib, tovar zaxiralari to'planadi va firmalar ishlab chiqarishni qisqartiradi",
+    "B": "AD > AS bo'lib, tovar yetishmovchiligi vujudga keladi va narxlar keskin ko'tariladi",
+    "C": "AD = AS saqlanib, jamg'armalar nolga tenglashadi va bandlik darajasi to'xtovsiz oshadi",
+    "D": "AD < AS bo'lib, zaxiralar kamayadi hamda korxonalar qo'shimcha ishchilarni yollaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iste'molga chegaralangan moyillik MPC = 0,75 bo'lgan sharoitda avtonom xarajatlar multiplikatori (m) nechaga teng bo'ladi?",
+    "A": "4 ga teng bo'ladi",
+    "B": "5 ga teng bo'ladi",
+    "C": "3 ga teng bo'ladi",
+    "D": "2 ga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda 'retsession uzilish' qanday makroiqtisodiy holatni anglatadi?",
+    "A": "Haqiqiy ishlab chiqarish hajmi potensial hajmdan kam bo'lib, yalpi xarajatlar yetishmasligini",
+    "B": "Haqiqiy ishlab chiqarish hajmi potensial hajmdan ortiq bo'lib, yalpi talab oshib ketishini",
+    "C": "Jami talab taklifga to'liq tenglashib, tabiiy ishsizlik darajasi butunlay yo'qolishini",
+    "D": "Byudjet profitsiti hisobiga davlatning barcha tashqi qarzlari to'liq to'lab yopilishini",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotdagi retsession uzilishni bartaraf etish va potensial hajmga erishish uchun qanday chora ko'rilishi lozim?",
+    "A": "Jami talabni rag'batlantirish orqali rejalashtirilgan xarajatlar chizig'ini yuqoriga surish",
+    "B": "Davlat xarajatlarini keskin qisqartirish orqali muomaladagi ortiqcha pul massasini olish",
+    "C": "Importga bo'lgan cheklovlarni bekor qilib, tovar-moddiy zaxiralarini majburiy qisqartirish",
+    "D": "Soliq stavkalarini muttasil oshirish orqali uy xo'jaliklari iste'mol faolligini pasaytirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat byudjetining daromadlari xarajatlaridan ko'p bo'lgan holat iqtisodiy jihatdan qanday nomlanadi?",
+    "A": "Profitsitli byudjet holati",
+    "B": "Defitsitli byudjet holati",
+    "C": "Stagflyatsiya byudjet holi",
+    "D": "Subvensiyalashgan byudjet",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashqi qarz bo'yicha to'lovlar eksport tushumining necha foizidan oshsa, mamlakat kredit reytingi pasayadi?",
+    "A": "20-25% dan oshib ketsa",
+    "B": "5-10% dan oshib ketsa",
+    "C": "40-50% dan oshib ketsa",
+    "D": "60-70% dan oshib ketsa",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat byudjeti o'z mohiyatiga ko'ra qanday asosiy iqtisodiy funktsiyalarni bajaradi?",
+    "A": "Taqsimlash hamda davlat moliyaviy nazorati funktsiyalarini bajaradi",
+    "B": "Faqat emissiya qilish hamda xalqaro investitsiyalarni jalb etishni",
+    "C": "Faqat tijorat banklarini kreditlash va ularni qayta moliyalashni",
+    "D": "Valyuta kursini belgilash hamda tashqi savdo balansini boshqarishni",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy faollik pasayishi oqibatida soliqlar kamayishi va xarajatlar oshishidan yuzaga keladigan taqchillik nima deyiladi?",
+    "A": "Davriy taqchillik deb baholanadi",
+    "B": "Tarkibiy taqchillik deb ataladi",
+    "C": "Doimiy profitsit deb hisoblanadi",
+    "D": "Kredit defolti deb nomlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Byudjet taqchilligini qoplashda matnga binoan qaysi usuldan foydalanish maqsadga muvofiq emas?",
+    "A": "Milliy pul birligi belgilarini zarb etuvchi uskunani ishga solish (emissiya)",
+    "B": "Davlat qimmatbaho qog'ozlarini chiqarish va moliyaviy bozorga joylashtirish",
+    "C": "Eng ko'p samara keltiradigan sohalarga byudjet investitsiyalarini yo'naltirish",
+    "D": "Hukumat tomonidan davlat kreditining turli xil shakllaridan unumli foydalanish",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlatning qarziy majburiyatlari muddatiga ko'ra qanday guruhlarga tasniflanadi?",
+    "A": "Qisqa muddatli (1 yilgacha), o'rta muddatli (1-5 yil) va uzoq muddatli (5 yildan yuqori)",
+    "B": "Joriy muddatli (6 oygacha), mavsumiy muddatli (1-3 yil) va muddatsiz davlat zayomlari",
+    "C": "Tezkor muddatli (3 oygacha), o'rta muddatli (3-7 yil) va strategik (10 yildan ortiq)",
+    "D": "Faqat bir oylik qisqa qarzlar, bir yillik o'rta qarzlar va o'n yillik kafolatlangan qarzlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Soliqqa tortish hisobga olinmagan yopiq iqtisodiyotda xarajatlar multiplikatori qaysi formula bilan ifodalanadi?",
+    "A": "1 / (1 - b)",
+    "B": "-b / (1 - b)",
+    "C": "b / (1 - b)",
+    "D": "1 / (1 + b)",
+    "javob": "A"
+  },
+  {
+    "savol": "Chegaraviy soliq stavkasi (t) hisobga olingan yopiq iqtisodiyotda xarajatlar multiplikatori qanday ko'rinishga ega?",
+    "A": "1 / [1 - b(1 - t)]",
+    "B": "-b / [1 - b(1 - t)]",
+    "C": "(1 - t) / (1 - b)",
+    "D": "b / [1 - b(1 + t)]",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri rivojlangan mamlakatlarda o'rnatilgan avtomatik barqarorlashtirgichlar safiga kiradi?",
+    "A": "Progressiv soliq tizimi va davlat transfert to'lovlari tizimi",
+    "B": "Markaziy bankning majburiy zahira talablari va diskont stavkasi",
+    "C": "Davlat obligatsiyalarining birlamchi fond bozoridagi emissiyasi",
+    "D": "Eksport va import operatsiyalari uchun belgilangan bojxona boji",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy pasayish davrida nodiskret fiskal siyosat mexanizmi qanday avtomatik o'zgarishni yuzaga keltiradi?",
+    "A": "Daromadlar kamayishi bilan soliq tushumlari qisqaradi va ishsizlik kabi transfert to'lovlari ortadi",
+    "B": "Aholi jon boshiga to'g'ri keladigan soliq stavkalari oshiriladi va ijtimoiy yordamlar bekor qilinadi",
+    "C": "Davlat o'zining barcha strategik xarajatlarini to'xtatadi va xususiy investitsiyalarni cheklaydi",
+    "D": "Iqtisodiyotdagi ortiqcha talabni cheklash maqsadida transfert to'lovlari butunlay qisqartiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Oliver-Tanzi samarasi qaysi jarayon oqibatida vujudga keladi va qanday natijaga olib keladi?",
+    "A": "Inflyatsiya davrida soliq to'lovchilar to'lovlarni atayin kechiktirishi tufayli byudjet kamomadi ortadi",
+    "B": "Soliq stavkalari kamaytirilganda davlat byudjetiga tushumlar avtomatik tarzda ko'payib boradi",
+    "C": "Davlat zayomlari chiqarilganda foiz stavkalari pasayib, xususiy investitsiyalar hajmi oshib ketadi",
+    "D": "Byudjet profitsiti paydo bo'lganda tashqi davlat qarzlarini to'lash jarayoni tezlashib ketadi",
+    "javob": "A"
+  },
+  {
+    "savol": "To'liq bandlikni ta'minlagan diskret fiskal siyosat yuritilganda yuzaga keladigan taqchillik nima deb ataladi?",
+    "A": "Byudjetning tarkibiy (strukturali) taqchilligi",
+    "B": "Iqtisodiyotning davriy (siklik) taqchilligi",
+    "C": "Kassa uzilishi oqibatidagi qisqa taqchillik",
+    "D": "Tashqi savdo hisobidagi surunkali taqchillik",
+    "javob": "A"
+  },
+  {
+    "savol": "Eng sodda yopiq iqtisodiyot modelida soliq multiplikatori (mt) qaysi formula orqali ifodalanadi?",
+    "A": "mt = −b / (1 − b) (bu yerda har doim manfiy ishora soliq o'zgarishi teskari ta'sirini ko'rsatadi).",
+    "B": "mt = 1 / (1 − b) (bu yerda har doim musbat ishora soliq o'zgarishi to'g'ri ta'sirini ko'rsatadi).",
+    "C": "mt = −(1 − b) / b (bu yerda jamg'arishga bo'lgan chegaraviy moyillikning nisbati aks ettiriladi).",
+    "D": "mt = −b / (1 + b) (bu yerda iste'mol xarajatlarining umumiy o'sish dinamikasi ifodalanadi).",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlilda pul massasini agregatlarga ajratishda qaysi asosiy tamoyilga tayaniladi?",
+    "A": "Moliyaviy aktivlarning likvidlilik darajasining pasayib borishiga;",
+    "B": "Moliya bozoridagi qimmatli qog'ozlar daromadliligining oshishiga;",
+    "C": "Markaziy bank tomonidan emissiya qilingan yillik pul hajmiga;",
+    "D": "Tijorat banklarining uzoq muddatli majburiyatlari ulushining o'sishiga;",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi holatlarning qaysi biri mamlakatdagi umumiy pul taklifining ko'payishiga olib keladi?",
+    "A": "Markaziy bank tomonidan majburiy zahiralash normasining pasaytirilishi;",
+    "B": "Tijorat banklari tomonidan ortiqcha zaxiralar hajmining oshirib borilishi;",
+    "C": "Aholi tomonidan naqd pullarning depozitlarga nisbatan ulushining oshishi;",
+    "D": "Markaziy bankning ochiq bozorda davlat qimmatli qog'ozlarini sotishi;",
+    "javob": "A"
+  },
+  {
+    "savol": "Hozirgi zamon iqtisodiyotida toʻlovlarni amalga oshirishning qaysi uchta asosiy yoʻli mavjud?",
+    "A": "Naqd pul toʻlovi, bankdagi hisobvaraqlardagi yozuv va qarz majburiyatlari",
+    "B": "Naqd xorijiy valyuta, xalqaro oltin zaxiralari va davlat subsidiyalari",
+    "C": "Natural mahsulot ayirboshlash, omonat sertifikatlari va barter bitimlari",
+    "D": "Elektron toʻlov kartalari, investitsiya fondlari va davlat grant mablagʻi",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy tahlillarda keng qoʻllaniladigan M1 pul agregati qanday shakllantiriladi?",
+    "A": "M0 agregatiga muddatsiz depozitlar, yoʻl cheklari va boshqalarni qoʻshish orqali",
+    "B": "M0 agregatiga barcha muddatli omonatlar va qimmatli qogʻozlarni qoʻshish orqali",
+    "C": "M2 agregatidan barcha bank depozitlari va xususiy veksellarni ayirish orqali",
+    "D": "M3 agregatidan muddatsiz hisobvaraqlarni va obligatsiyalarni chegirib tashlab",
+    "javob": "A"
+  },
+  {
+    "savol": "Klassik nazariyadagi 'pulning neytralligi' qoidasining asosiy mohiyati nimadan iborat?",
+    "A": "Pul massasining oʻzgarishi real ishlab chiqarish hajmiga emas, asosan baholar darajasiga taʼsir etadi",
+    "B": "Pul massasining koʻpayishi real YAIM hajmining mutanosib ravishda barqaror oʻsib borishini taʼminlaydi",
+    "C": "Pul emissiyasining oshishi real iqtisodiy faollikni oshirib, mahsulot ishlab chiqarishni koʻpaytiradi",
+    "D": "Pul miqdorining tebranishi tovarlar narxiga mutlaqo taʼsir etmay, faqatgina ishsizlik hajmini belgilaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Pul bozorida daromadlar darajasi Y1 dan Y2 ga oshganda grafikda va muvozanatda qanday oʻzgarish roʻy beradi?",
+    "A": "Pulga talab egri chizigʻi oʻngga siljiydi va muvozanat foiz stavkasi koʻtariladi",
+    "B": "Pulga talab egri chizigʻi chapga siljiydi va muvozanat foiz stavkasi pasayadi",
+    "C": "Pul taklifi chizigʻi chapga siljiydi va muvozanat foiz stavkasi pasayib ketadi",
+    "D": "Pul taklifi chizigʻi oʻngga siljiydi va muvozanat foiz stavkasi oʻzgarmay qoladi",
+    "javob": "A"
+  },
+  {
+    "savol": "U. Bejot tamoyiliga ko‘ra, markaziy bank inqiroz davrida «oxirgi chora kreditori» sifatida qanday yo‘l tutishi zarur?",
+    "A": "To‘lovga qobil banklarga sifatli garov evaziga va jarima stavkasida likvidlik berishi kerak",
+    "B": "Barcha muammoli tijorat banklariga tekinga va imtiyozli asosda uzoq muddatli ssuda ajratadi",
+    "C": "Bank tizimidagi depozit stavkalarini sun’iy cheklab, naqd pul emissiyasini butkul to‘xtatadi",
+    "D": "Banklararo pul bozorini vaqtincha yopib, barcha bank aktivlarini davlat tasarrufiga oladi",
+    "javob": "A"
+  },
+  {
+    "savol": "A. Alesina va L. Sammers (1993) o‘tkazgan empirik tadqiqotlar markaziy bank mustaqilligi bo‘yicha qanday asosiy xulosani bergan?",
+    "A": "Mustaqilligi yuqori bo‘lgan mamlakatlarda inflyatsiya past bo‘lib, o‘sish sur’ati pasaymaydi",
+    "B": "Mustaqil markaziy banklar har doim uzoq muddatli iqtisodiy turg‘unlik va ishsizlikka eltadi",
+    "C": "Mustaqillik faqat byudjet taqchilligi nolga teng bo‘lgan davlatlardagina natija ko‘rsatadi",
+    "D": "Markaziy bank mustaqilligi iqtisodiyotdagi real foiz stavkalarini mutlaq nolga tenglashtiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "U. Pul (William Poole, 1970) tahliliga ko‘ra, agar iqtisodiyotdagi asosiy beqarorlik tovarlar bozoridan (yalpi talab shoklari) kelib chiqsa, qaysi ko‘rsatkichni targetlash maqsadga muvofiq?",
+    "A": "Pul massasini (agregatlarni) targetlash",
+    "B": "Banklararo nominal foiz stavkasini targetlash",
+    "C": "Milliy valyutaning nominal almashuv kursini",
+    "D": "Ipoteka kreditlari bo‘yicha o‘rtacha foizni",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababli rivojlangan mamlakatlarda majburiy zaxira talablari pul taklifini kundalik boshqarish vositasi sifatida deyarli ishlatilmaydi?",
+    "A": "Normativning kichik o‘zgarishi ham pul massasiga o‘ta qo‘pol va keskin ta’sir qiladi",
+    "B": "Ushbu vosita banklararo kredit foiz stavkalariga mutlaqo hech qanday ta’sir etmaydi",
+    "C": "Tijorat banklari majburiy zaxira talablarini bajarishdan qonunan to‘liq ozod qilingan",
+    "D": "Zaxira talablari faqat valyuta kursi erkin suzuvchi bo‘lmagan sharoitda samara beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Teylor qoidasi quyidagicha berilgan: i = r + π + 0,5·(π – π*) + 0,5·(Y – Y*)/Y*. Agar neytral real stavka r = 4%, joriy inflyatsiya π = 7%, maqsadli inflyatsiya π* = 5% va YaIM tafovuti +1% bo‘lsa, tavsiya etiladigan nominal asosiy stavka (i) qanday bo‘ladi?",
+    "A": "12,5 foiz",
+    "B": "11,0 foiz",
+    "C": "14,0 foiz",
+    "D": "13,5 foiz",
+    "javob": "A"
+  },
+  {
+    "savol": "Markaziy bankning «miqdoriy yumshatish» (quantitative easing) deb ataluvchi nostandart siyosatining mazmuni nima?",
+    "A": "Obligatsiyalarni keng ko‘lamda sotib olib, uzoq muddatli foizlarni pasaytirish va bozorga likvidlik berish",
+    "B": "Qisqa muddatli banklararo foiz stavkasini 10 foizdan yuqori darajada qat’iy belgilab qo‘yish",
+    "C": "Barcha xorijiy valyuta operatsiyalarini vaqtincha to‘xtatib, naqd hisob-kitoblarga qat’iy limit kiritish",
+    "D": "Tijorat banklarining majburiy zaxira normativlarini bir vaqtning o‘zida ikki barobarga oshirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiyotda iqtisodiy o‘sish tushunchasi mazmuni jihatidan qaysi jarayonni ifodalaydi?",
+    "A": "Mamlakatda real YaIM yoki aholi jon boshiga real YaIMning uzoq muddatli uzluksiz ortishi",
+    "B": "Mamlakatda nominal YaIM va tovarlar umumiy narx darajasining qisqa muddatli tez o‘sishi",
+    "C": "Mamlakatda davlat byudjeti xarajatlari va sof eksport hajmining vaqtinchalik kengayishi",
+    "D": "Mamlakatda muomaladagi pul massasi va bank aktivlari umumiy hajmining keskin ko‘payishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Harrod–Domar modeliga muvofiq, iqtisodiyotda jamg‘arish normasi (s) 24 foiz va kapital sig‘imi (v) 4 ga teng bo‘lsa, iqtisodiy o‘sish sur’ati (g) necha foizni tashkil etadi?",
+    "A": "Yillik 6,0 foizni tashkil qiladi",
+    "B": "Yillik 8,0 foizni tashkil qiladi",
+    "C": "Yillik 4,5 foizni tashkil qiladi",
+    "D": "Yillik 9,6 foizni tashkil qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Harrod–Domar o‘sish modelining asosiy kamchiligi va nazariy cheklovi nimada namoyon bo‘ladi?",
+    "A": "Muvozanatli o‘sishning beqarorligi hamda kapital va mehnat o‘rtasida o‘rin almashinuvning mavjud emasligida",
+    "B": "Ishlab chiqarish jarayonida kapital unumdorligining doimiy ravishda kamayib borishi nazarda tutilganligida",
+    "C": "Iqtisodiyotdagi uzoq muddatli o‘sish sur’ati faqat texnologik yangiliklar sur’atiga bog‘liq deb olinganligida",
+    "D": "Jamg‘arish va investitsiyalar hajmining davlat monetar siyosati vositasida qat’iy tartibga solinganligida",
+    "javob": "A"
+  },
+  {
+    "savol": "Solou modelida texnologik taraqqiyot hisobga olinganda samarali ishchi boshiga to‘g‘ri keladigan kapital miqdori (k) qanday ifodalanadi (bu yerda K – umumiy kapital, L – mehnat, A – texnologiya darajasi)?",
+    "A": "k = K / (A · L) formulasi orqali aniqlanadi",
+    "B": "k = (K · A) / L formulasi orqali aniqlanadi",
+    "C": "k = (K · L) / A formulasi orqali aniqlanadi",
+    "D": "k = K / (L + A) formulasi orqali aniqlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Solou modelida iqtisodiyotning turg‘un holatida (steady state) kapital harakati tenglamasi qaysi shart bajarilganda yuzaga keladi?",
+    "A": "s · f(k) = (δ + n + g) · k sharti bajarilganda",
+    "B": "s · f(k) &gt; (δ + n + g) · k sharti bajarilganda",
+    "C": "f(k) = s · (δ + n + g) · k sharti bajarilganda",
+    "D": "s · f(k) = (δ – n – g) · k sharti bajarilganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Solou modeliga ko‘ra, iqtisodiyot turg‘un holatga (steady state) erishgach, aholi jon boshiga real YaIMning uzoq muddatli o‘sish sur’ati qaysi omilga bog‘liq bo‘ladi?",
+    "A": "Faqatgina ekzogen tarzda berilgan texnologik taraqqiyot sur’atiga bog‘liq bo‘ladi",
+    "B": "Faqatgina mamlakatdagi umumiy jamg‘arish normasining muntazam ortib borishiga",
+    "C": "Faqatgina aholi soni va mehnat resurslarining yillik tabiiy ko‘payish sur’atiga",
+    "D": "Faqatgina amortizatsiya ajratmalarining qisqarishi va kapital eskirish darajasiga",
+    "javob": "A"
+  },
+  {
+    "savol": "N. Mankiw, D. Romer va D. Vayl tomonidan Solou modeliga qanday muhim kengaytma kiritildi?",
+    "A": "Ishlab chiqarish funksiyasiga moddiy kapital bilan birga alohida inson kapitali (H) omili qo‘shildi",
+    "B": "Modelga davlat byudjeti xarajatlari va soliq stavkalarining marjinal ta’siri alohida kiritildi",
+    "C": "Kapital va mehnat omillarining o‘rnini bosuvchi tashqi qarzlar mexanizmi to‘liq aks ettirildi",
+    "D": "Bozor muvozanati tushunchasi bekor qilinib, qat’iy belgilangan narxlar tizimi kiritildi",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroiqtisodiy nuqtai nazardan sof eksport (NX) ko‘rsatkichi qanday formula yordamida aniqlanadi?",
+    "A": "Eksport va import hajmlari ayirmasi (NX = X – M)",
+    "B": "Eksport va import hajmlari yig‘indisi (NX = X + M)",
+    "C": "Eksport hajmining import hajmiga nisbati (NX = X / M)",
+    "D": "Yalpi ichki mahsulotdan eksport ayirmasi (NX = Y – X)",
+    "javob": "A"
+  },
+  {
+    "savol": "Mamlakat A 1 dona mashina ishlab chiqarish uchun 8 soat, 1 t paxta uchun 4 soat sarflaydi. Mamlakat B esa mashinaga 6 soat, paxtaga 6 soat sarflaydi. Rikardo modeliga ko‘ra qaysi xulosa to‘g‘ri?",
+    "A": "Mamlakat A paxta yetishtirishda, mamlakat B mashina ishlab chiqarishda nisbiy ustunlikka ega",
+    "B": "Mamlakat A mashina ishlab chiqarishda, mamlakat B paxta yetishtirishda nisbiy ustunlikka ega",
+    "C": "Mamlakat A ikkala tovar bo‘yicha ham mutlaq hamda nisbiy ustunlikka to‘liq egalik qilmoqda",
+    "D": "Mamlakat B ikkala tovar bo‘yicha ham nisbiy ustunlikka ega bo‘lib, savdodan manfaat ko‘rmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Stolper–Samuelson teoremasiga ko‘ra erkin savdo boshlanishi mamlakat ichidagi daromadlar taqsimotiga qanday ta’sir ko‘rsatadi?",
+    "A": "Eksport tovarida jadal ishlatiladigan omilning real daromadi ortadi, boshqa omil daromadi esa kamayadi",
+    "B": "Barcha ishlab chiqarish omillari egalarining daromadlari teng foizda va bir vaqtning o‘zida qisqaradi",
+    "C": "Faqat import o‘rnini bosuvchi tarmoqdagi omil egalarining real daromadlari keskin o‘sishi ta’minlanadi",
+    "D": "Daromadlar taqsimotiga hech qanday ta’sir qilmaydi, chunki resurs narxlari xalqaro miqyosda qotib qoladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Adolorem boj (tarifi) boshqa boj turlaridan qanday xususiyati bilan ajralib turadi?",
+    "A": "Import qilinayotgan tovar umumiy qiymatiga nisbatan ma’lum bir foiz hisobida undirilishi bilan",
+    "B": "Import tovarining har bir jismoniy birligi yoki vazni uchun qat’iy belgilangan pul summasi bilan",
+    "C": "Faqat mamlakat hududidan tranzit orqali o‘tuvchi yuklar uchun to‘lanadigan xizmat to‘lovi bilan",
+    "D": "Mamlakat ichki bozorida tovar yetishmovchiligi yuz berganda xorijiy firmalarga to‘lanadigan pul bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Proteksionizm foydasiga keltiriladigan «yosh tarmoqlarni himoya qilish» (infant industry) argumentining mazmuni nima?",
+    "A": "Yangi tarmoqlar xalqaro miqyosda raqobatbardosh bo‘lgunga qadar ularni vaqtincha himoya qilish",
+    "B": "Mamlakatdagi barcha an’anaviy sohalarni doimiy ravishda davlat subsidiyalari bilan ta’minlash",
+    "C": "Iste’molchilarning tovarlarni xarid qilish qobiliyatini saqlash maqsadida narxlarni muzlatish",
+    "D": "Yangi tashkil etilgan xususiy firmalardan olinadigan barcha turdagi soliqlarni bekor qilish",
+    "javob": "A"
+  },
+  {
+    "savol": "Eksport subsidiyalari xalqaro savdoda qanday salbiy oqibatlarga olib kelishi mumkin?",
+    "A": "Tovarlarning jahon bozorida sun’iy arzon narxlarda sotilishiga (dempingga) sabab bo‘lishi mumkin",
+    "B": "Eksportyor mamlakat byudjet daromadlarining haddan tashqari ko‘payib ketishiga sabab bo‘ladi",
+    "C": "Mahalliy iste’molchilar uchun tovarlarning bozor narxi keskin tushib ketishiga turtki bo‘ladi",
+    "D": "Barcha import qiluvchi davlatlarda mahalliy sanoat tarmoqlarining jadal ravishda kengayishiga",
+    "javob": "A"
+  },
+  {
+    "savol": "To'lov balansini shakllantirishda rezidentlik maqomini belgilashning asosiy mezoni nima hisoblanadi?",
+    "A": "Mamlakat hududida bir yildan ortiq yashash yoki unda iqtisodiy faoliyat yuritish holati",
+    "B": "Fuqarolik pasportiga egalik qilish hamda milliy tildan erkin foydalanish qobiliyati",
+    "C": "Mulkchilik huquqining to'liq davlat ro'yxatidan o'tganligi va soliq to'lash intizomi",
+    "D": "Mamlakat hududida kamida besh yil davomida uzluksiz mehnat faoliyati bilan bandlik",
+    "javob": "A"
+  },
+  {
+    "savol": "To'lov balansining asosiy ayniyati to'g'ri ifodalangan javobni ko'rsating.",
+    "A": "Joriy hisob + Kapital va moliyaviy hisob + Xatolar va qoldiqlar = 0 tengligi bajariladi",
+    "B": "Joriy hisob – Kapital va moliyaviy hisob + Zaxira aktivlari = 1 tengligi orqali topiladi",
+    "C": "Savdo balansi + Xizmatlar balansi – Davlat byudjeti xarajatlari = 0 ko'rinishida yoziladi",
+    "D": "Joriy hisob + Xatolar va qoldiqlar – Milliy daromad ko'rsatkichi = 0 holatida tenglashadi",
+    "javob": "A"
+  },
+  {
+    "savol": "X – M = (S – I) + (T – G) makroiqtisodiy ayniyatiga binoan, joriy hisob taqchilligi qanday sharoitda yuzaga keladi?",
+    "A": "Ichki investitsiyalar jamg'armadan yuqori bo'lganda yoki davlat byudjetida kamomad paydo bo'lsa",
+    "B": "Xususiy jamg'armalar investitsiyalardan yuqori bo'lib, byudjetda profitsit qayd etilganda",
+    "C": "Davlatning soliq tushumlari xarajatlaridan sezilarli oshib, savdo balansida profitsit bo'lsa",
+    "D": "Mamlakatda sof eksport hajmi oshib, milliy iqtisodiyotda iste'mol me'yori keskin pasayganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Real valyuta kursi formulasi (RER = e × P* / P) bo'yicha RER ko'rsatkichining pasayishi qanday oqibatga olib keladi?",
+    "A": "Milliy tovarlar xorijiy tovarlarga nisbatan arzonlashadi va ularning raqobatbardoshligi oshadi",
+    "B": "Milliy tovarlar nisbatan qimmatlashadi va mamlakat eksportchilari uchun qiyinchilik tug'iladi",
+    "C": "Xorijdan tovarlarni olib kirish juda foydali bo'lib qoladi hamda mamlakat importi rag'batlanadi",
+    "D": "Tashqi savdo aylanmasida tovarlar eksporti mutlaq to'xtaydi va savdo taqchilligi chuqurlashadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Absolyut xarid qobiliyati pariteti (PPP) nazariyasining bosh mezoni nimadan iborat?",
+    "A": "Bir xil tovar turli mamlakatlarda yagona valyutaga aylantirilganda bir xil narxga ega bo'ladi",
+    "B": "Barcha mamlakatlardagi nominal foiz stavkalari mutlaq teng darajaga yetib barqarorlashadi",
+    "C": "Kapital oqimlari faqat past soliq stavkalariga ega bo'lgan davlatlar tomon erkin harakatlanadi",
+    "D": "Eksport va import tovarlari hajmi mamlakatlarning yalpi ichki mahsulotiga doimiy mutanosib bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Valyuta kursining inflyatsiyaga o'tish darajasi (pass-through effekti) yuqori bo'lishi nimani anglatadi?",
+    "A": "Valyuta kursining pasayishi ichki iste'mol narxlarining tez va sezilarli oshishiga sabab bo'ladi",
+    "B": "Milliy valyuta qadrsizlanishi ichki bozordagi tovarlar tannarxiga mutlaqo hech qanday ta'sir etmaydi",
+    "C": "Valyuta kursining o'zgarishi faqatgina xizmatlar sohasidagi narxlar pasayishiga olib keladi",
+    "D": "Import tovarlari narxining ko'tarilishi natijasida aholining real daromadlari avtomatik ortadi",
+    "javob": "A"
+  },
+  {
+    "savol": "P. Krugman (1979) tomonidan ilgari surilgan valyuta inqirozlarining birinchi nasl modelining negizida nima yotadi?",
+    "A": "Hukumatning kengaytiruvchi fiskal siyosati va markaziy bank zaxiralarining bosqichma-bosqich tugashi",
+    "B": "Bozor ishtirokchilarining o'z-o'zini ta'minlovchi salbiy kutilmalari va kursga spekulyativ hujumi",
+    "C": "Tijorat banklari va korxonalarning haddan tashqari ko'p xorijiy qarz olishi oqibatidagi to'lov inqirozi",
+    "D": "Xalqaro tashkilotlar tomonidan mamlakatga kiritilgan iqtisodiy cheklovlar va eksport taqiqlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Mundell–Fleming modelida kichik ochiq iqtisodiyot qanday muhim boshlang'ich shart bilan tavsiflanadi?",
+    "A": "Mamlakat jahon foiz stavkasi va jahon narx darajasiga o'z ta'sirini ko'rsata olmaydi",
+    "B": "Ichki tovar bozorida to'liq bandlik va mutlaq moslashuvchan narxlar qaror topgan bo'ladi",
+    "C": "Milliy valyuta kursi faqat davlatning ma'muriy buyruqlari asosida qat'iy belgilanadi",
+    "D": "Tashqi savdo aylanmasida davlat monopoliyasi va to'liq yopiq kapital hisobi mavjuddir",
+    "javob": "A"
+  },
+  {
+    "savol": "Kapitalning xalqaro harakati mutlaq mukammal bo'lgan holatda to'lov balansi (BP) egri chizig'i qanday grafik shaklga ega bo'ladi?",
+    "A": "Ichki foiz stavkasi jahon stavkasiga teng bo'lgan holatdagi gorizontal chiziq",
+    "B": "Milliy daromad o'sishi bilan foiz stavkasi ham o'sadigan tik musbat chiziq",
+    "C": "Valyuta kursi tebranishini aks ettiruvchi vertikal yo'nalgan to'g'ri chiziq",
+    "D": "Import hajmining o'zgarishiga bog'liq ravishda pastga yo'nalgan egri chiziq",
+    "javob": "A"
+  },
+  {
+    "savol": "Suzuvchi valyuta kursi va kapitalning mukammal harakati sharoitida pul taklifining oshirilishi qanday zanjirli oqibatga olib keladi?",
+    "A": "Foiz pasayadi, kapital chiqadi, valyuta arzonlashib, sof eksport va daromad oshadi",
+    "B": "Foiz ko'tariladi, chet el kapitali kiradi, valyuta qimmatlashib, import qisqaradi",
+    "C": "Valyuta kursi mustahkamlanadi, ichki narxlar pasayadi, natijada investitsiya ortadi",
+    "D": "Kapital oqimi to'xtaydi, davlat xarajatlari qisqaradi va joriy hisob profitsiti tushadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Impossible trinity doirasida valyuta kengashi yoki yagona valyuta tizimini tanlagan davlat nimadan voz kechadi?",
+    "A": "Ichki maqsadlarga yo'naltirilgan mustaqil pul-kredit siyosatini yuritishdan",
+    "B": "Xalqaro moliya bozorlariga erkin kapital kirib-chiqishini ta'minlashdan",
+    "C": "Valyuta kursining xorijiy valyutalarga nisbatan barqarorligini ta'minlashdan",
+    "D": "Bojxona to'lovlarini bekor qilib xalqaro savdo hajmini kengaytirishdan",
+    "javob": "A"
+  },
+  {
+    "savol": "Xalqaro moliya amaliyotida 'to'xtab qolish' (sudden stop) hodisasi qanday jarayon bilan izohlanadi?",
+    "A": "Mamlakatga xorijiy kapital oqimining to'satdan to'xtashi yoki teskarisiga chiqib ketishi",
+    "B": "Markaziy bank tomonidan valyuta intervensiyalarining butunlay to'xtatib qo'yilishi",
+    "C": "Tashqi savdo aylanmasida import tovarlarini xarid qilish jarayonining uzilib qolishi",
+    "D": "Davlat byudjetidan ijtimoiy to'lovlar va pensiyalarni moliyalashtirishning to'xtashi",
+    "javob": "A"
+  },
+  {
+    "savol": "Optimal valyuta maydoni nazariyasiga ko'ra mamlakatlarning yagona valyutaga birlashishi uchun qaysi shart muhim hisoblanadi?",
+    "A": "Ishchi kuchining yuqori harakatchanligi va makroiqtisodiy shoklarning simmetrikligi",
+    "B": "Aholining yagona tilda so'zlashishi hamda bir xil soliq qonunchiligiga egaligi",
+    "C": "Davlat qarzi darajasining YaIMga nisbatan nolga teng bo'lishi va profitsit mavjudligi",
+    "D": "Iqtisodiyotda xususiy mulk ulushining to'liq ustunligi va erkin narxlar mavjudligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday iqtisodiy tuzilishga ega davlatlar uchun suzuvchi valyuta kursi rejimini tanlash ko'proq tavsiya etiladi?",
+    "A": "Ochiqlik darajasi yuqori va ichki moliyaviy bozorlari chuqur rivojlangan mamlakatlar",
+    "B": "Faqat bitta xomashyo turini eksport qiluvchi va moliyaviy tizimi zaif iqtisodiyotlar",
+    "C": "Valyuta zaxiralariga ega bo'lmagan va tashqi qarzga qattiq bog'langan davlatlar",
+    "D": "Ichki tovar bozorida barcha narxlar davlat tomonidan boshqariladigan iqtisodiyotlar",
+    "javob": "A"
+  }
+]

@@ -1,0 +1,1514 @@
+[
+  {
+    "savol": "Geodezik o'lchashlar kontekstida \"o'lchash\" atamasi qanday ta'riflanadi?",
+    "A": "Biror X kattalikni o'lchov birligi sifatida qabul qilingan bir jinsli kattalik bilan taqqoslashga aytiladi.",
+    "B": "Ob'ektlarning gorizontal va vertikal koordinatalarini, shuningdek, ularning balandligini aniqlash jarayonidir.",
+    "C": "Jismoniy kattaliklarning qiymatlarini aniqroq o'lchov asboblaridan foydalangan holda hisoblash usuli.",
+    "D": "Kattaliklar orasidagi farqlarni va ularning nisbatlarini ilmiy asosda tahlil qilishga qaratilgan amaliyot.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geodezik ishlarda \"ortiqcha o'lchashlar\" (redundant measurements)ning asosiy ahamiyati nimada?",
+    "A": "Ular o'lchashlarning o'xshashligini nazorat qilish va natijalarni baholash imkonini beradi, ishonchliroq qiymat olishga yordam beradi.",
+    "B": "Ortiqcha o'lchashlar asosan tasodifiy xatoliklarning ta'sirini butunlay yo'q qilish uchun qo'llaniladi.",
+    "C": "Faqat geodezik o'lchashlarda va faqat gorizontal burchaklarni aniqlashda zaruriy hisoblanadi.",
+    "D": "O'lchov jarayonini murakkablashtiradi va umumiy ish yukini sezilarli darajada oshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Muntazam xatoliklar\" (systematic errors)ning asosiy xususiyati nimada?",
+    "A": "Xatoliklar qatorida bir xil ishora va qiymatlar bilan takrorlanadigan xatoliklarga aytiladi va ularning manbalari ma'lum qonuniyatlarga bo'ysunadi.",
+    "B": "Barcha o'lchashlarda doimiy ravishda yuzaga keladigan va ularning qiymati mutlaqo oldindan aytib bo'lmaydigan xatoliklar.",
+    "C": "O'lchov asbobining noto'g'ri sozlanishi natijasida faqat bir marta yuzaga keladigan va keyinchalik o'z-o'zidan tuzatiladigan xatolik.",
+    "D": "O'lchash sharoitlaridagi kichik o'zgarishlar natijasida paydo bo'ladigan va faqat tasodifiy omillarga bog'liq bo'lgan xatolik.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Tasodifiy xatoliklar\" (random errors) qanday xarakterlanadi?",
+    "A": "Xatolar qatorida turli ishora va qiymatda uchraydigan hamda qiymati ma`lum chekdan oshmaydigan xatolikka aytiladi.",
+    "B": "O'lchov natijasining haqiqiy qiymatdan doimiy ravishda bir tomonga og'ishini ifodalovchi xatoliklardir.",
+    "C": "Asosan o'lchovchi shaxsning tajribasizligi yoki ehtiyotsizligi natijasida yuzaga keladigan, katta mutlaq qiymatga ega xatoliklar.",
+    "D": "O'lchash jarayonida faqat bir marta yuzaga keladigan va keyingi o'lchashlarda takrorlanmaydigan xatolik.",
+    "javob": "A"
+  },
+  {
+    "savol": "K.F. Gauss tomonidan tavsiya etilgan \"o`rta kvadratik xatolik\" (mean square error, m) qaysi formula bilan hisoblanadi?",
+    "A": "m = √([Δ²]/n), bu yerda [Δ²] — haqiqiy xatoliklar kvadratlari yig'indisi, n — o'lchashlar soni.",
+    "B": "m = [|Δ|]/n, bu tasodifiy xatoliklarning absolyut qiymatlarining arifmetik o'rtachasini ifodalaydi.",
+    "C": "m = 0.674r, bu yerda r — ehtimoliy xatolik bo'lib, o'lchash aniqligini aniqlaydi.",
+    "D": "m = l - X, bu o'lchangan qiymat va haqiqiy qiymat orasidagi mutlaq farqni belgilaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'lchash aniqligini baholash uchun keltirilgan mezonlar orasida eng ishonchli deb qaysi biri hisoblanadi?",
+    "A": "O`rta kvadratik xatolik (m) eng ishonchli mezon bo`lib, u bajarilgan o`lchash sifatini aniq belgilaydi.",
+    "B": "O`rtacha xatolik (θ) tasodifiy xatoliklarning mutlaq qiymatlarini aks ettirib, eng ishonchli hisoblanadi.",
+    "C": "Ehtimoliy xatolik (r) qiymati eng ko'p qo'llaniladi, chunki u katta va kichik xatoliklarning teng uchrashi ehtimolini beradi.",
+    "D": "Nisbiy xatolik (ΔL/L) o'lchash sifatini baholashda eng qulay mezon, chunki u foizlarda ifodalanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Nisbiy xatolik\" (relative error) nima va u odatda qanday ifodalanadi?",
+    "A": "Absolyut xatolikning o`lchangan miqdorning o`rtacha qiymatiga nisbati bo`lib, ko`pincha foizlarda yoki kasr shaklida ifodalanadi.",
+    "B": "O'lchov natijalari orasidagi eng katta farqni o'lchovlar soniga bo'lish orqali topiladigan xatolikdir.",
+    "C": "O'lchov sharoitlari o'zgarganda yuzaga keladigan xatolik bo'lib, uning qiymati doimiy ravishda o'zgarib turadi.",
+    "D": "O'lchash jarayonida asbobning noto'g'ri ishlashi natijasida kelib chiqadigan, faqat mutlaq qiymatlarda beriladigan xatolik.",
+    "javob": "A"
+  },
+  {
+    "savol": "GNSS texnologiyasining an'anaviy geodezik o'lchashlarga nisbatan asosiy afzalligi nimadan iborat?",
+    "A": "Nuqtalar orasida bevosita koʻrish chizig'ini tashkil qilish har doim ham talab etilmasligi katta qulaylik yaratadi.",
+    "B": "Faqatgina juda kichik hududlardagi nuqtalarni oʻta aniq koordinatalash uchun ishlatiladi va katta masofalarga yaramaydi.",
+    "C": "Baland binolar, zich daraxtzorlar va tunnel kabi joylarda sun'iy yoʻldosh signallarini yaxshiroq qabul qiladi.",
+    "D": "Sun'iy yoʻldosh signallaridan foydalanmasdan, yer yuzasidagi tayanch nuqtalarga bogʻlanib ishlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy geodezik asboblarining muhim xususiyatlaridan biri ularning raqamli ma'lumotlar bilan ishlash imkoniyatidir. Bu nimani anglatadi?",
+    "A": "Oʻlchash natijalari displeyda ko'rsatilib, ichki xotirada saqlanishi va kompyuterga uzatilishi mumkin.",
+    "B": "Ma'lumotlar faqat operatorning shaxsiy daftariga yoziladi va elektron tarzda saqlanmaydi.",
+    "C": "Ular faqatgina bir turdagi ma'lumotni saqlashga moʻljallangan, boshqa formatlar qabul qilinmaydi.",
+    "D": "Raqamli ma'lumotlar faqat asbob ichida qayta ishlanadi, tashqariga uzatish imkoniyati cheklangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab obyektlarni kontaktsiz oʻlchash imkoniyati lazerli skanerlashning qaysi afzalligini ta'minlaydi?",
+    "A": "Operator xavfli yoki kirish qiyin boʻlgan joyga bevosita kirmasdan, obyektning geometrik holati haqida ma'lumot oladi.",
+    "B": "Faqat yorugʻlik yetarli boʻlgan joylarda oʻlchashni amalga oshiradi, qorongʻi joylarda samarali emas.",
+    "C": "Bu asbob faqatgina burchak va masofa oʻlchash uchun moʻljallangan, obyektning shaklini aniqlamaydi.",
+    "D": "Kichik hajmdagi ma'lumotlarni tezkor olishga yordam beradi, lekin katta hajmdagi maʼlumotlarni qayd qilmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dala va kameral ishlarning raqamli bogʻlanishi zamonaviy geodeziyada nimani anglatadi?",
+    "A": "Oʻlchangan ma'lumotlarni asbob xotirasidan kompyuterga uzatish orqali geodezik planlar, modellar tayyorlash.",
+    "B": "Faqatgina dala oʻlchashlari asosida xulosa chiqarish, kameral ishlar butunlay istisno etiladi.",
+    "C": "Ma'lumotlarni qoʻlda qayta yozish orqali dala va kameral ishlar orasidagi bogʻliqlikni taʼminlash.",
+    "D": "Bu faqat kichik hajmdagi ma'lumotlarni qayta ishlashga moʻljallangan, katta loyihalarga yaramaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy geodezik texnologiyalarning iqtisodiy samaradorligini baholashda faqat asbobning xarid qiymatini hisobga olish nega notoʻgʻri?",
+    "A": "Dala ishlariga sarflanadigan vaqt, ishchilar soni, ma'lumotlarni qayta ishlash tezligi kabi omillar ham hisobga olinadi.",
+    "B": "Chunki asbobning narxi uning funksional imkoniyatlariga mutlaqo bogʻliq emas, faqat ishlab chiqaruvchiga bogʻliq.",
+    "C": "Asosan asbobning texnik xizmat koʻrsatish xarajatlari uni baholashdagi yagona mezon hisoblanadi.",
+    "D": "Xarid qiymati eng muhim koʻrsatkich boʻlib, boshqa omillar ahamiyatga ega emasdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy geodezik texnologiyalarning kelajakdagi rivojlanish tendensiyalari qaysi yoʻnalishlarda kutilmoqda?",
+    "A": "Avtomatlashtirish darajasi oshishi, sun'iy intellekt, robotlashtirilgan taxeometrlar va mobil skanerlarning integratsiyasi.",
+    "B": "Asosan qoʻlda oʻlchash usullariga qaytish, raqamli texnologiyalardan bosqichma-bosqich voz kechish.",
+    "C": "Faqat burchak va masofa oʻlchash aniqligini oshirish, boshqa funksiyalarni rivojlantirmaslik.",
+    "D": "Ma'lumotlarni qayta ishlashni sekinlashtirish va ularni alohida tizimlarda saqlashga ustunlik berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirlarning aniqligi bo'yicha tasniflanishiga ko'ra, yuqori aniqlikdagi nivelirlar qaysi sinflarga tegishli hisoblanadi?",
+    "A": "N-0,5-I va N-0,5-II sinf nivelirlash, ular yuqori aniqlikdagi asboblar toifasiga kiradi.",
+    "B": "N-3, N-3K, N-3KL-III sinf nivelirlash, asosan o'rta darajadagi aniqlikni ta'minlaydi.",
+    "C": "N-10, N-10K texnik nivelirlash asboblari, pastroq aniqlikka ega bo'lgan turlarga kiradi.",
+    "D": "Ular N-1, N-2, N-4 sinflariga mansub bo'lib, eng yuqori aniqlikni ta'minlovchi asboblardir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Konstruksiyasiga ko'ra nivelirlar qanday asosiy turlarga bo'linadi, bu ularning gorizontal holatga keltirish mexanizmlariga bog'liqdir?",
+    "A": "Ko'rish o'qi va adilak yordamida gorizontal holga keltiriladigan hamda o'zi o'rnatiladigan (kompensatorli) turlarga bo'linadi.",
+    "B": "Faqatgina optik tizimga ega bo'lgan va elektron displeyli, raqamli natijalarni aks ettiruvchi nivelirlarga ajratiladi.",
+    "C": "Mexanik harakatga asoslangan va gidravlik tizimli nivelirlarga, ularning ishlash prinsipi bo'yicha tasniflanadi.",
+    "D": "Harbiy maqsadlar uchun mo'ljallangan va fuqarolik ishlari uchun ishlab chiqarilgan nivelirlar deb ajratiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik nivelirlashda ko'pincha qaysi aniqlik sinfiga mansub nivelirlar qo'llaniladi, bu ularning amaliyotda keng tarqalganligini ko'rsatadi?",
+    "A": "Aniq N-3 va N-3K nivelirlari, chunki ular texnik nivelirlash uchun eng maqbul hisoblanadi.",
+    "B": "Yuqori aniqlikdagi N-0,5-I va N-0,5-II nivelirlari, lekin ular asosan maxsus ishlarda ishlatiladi.",
+    "C": "Texnikaviy N-10 va N-10K nivelirlari, ammo ularning aniqligi texnik nivelirlash uchun yetarli emas.",
+    "D": "Universal N-4 va N-5 nivelirlari, bu turlar hamda ularning qo'llanilishi kam uchraydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirni shtativga o'rnatgandan so'ng, doiraviy adilak pufakchasini markazga keltirishning dastlabki bosqichi nimadan iborat?",
+    "A": "Trubani ikki ko'targich vintlarga parallel qo'yish va ularni qarama-qarshi tomonga burash orqali pufakchani markazga keltirish.",
+    "B": "Uchinchi vintni to'g'ridan-to'g'ri burash orqali pufakchani markazga keltirishga harakat qilish.",
+    "C": "Asbobning yuqori qismini 180° ga burish va pufakchani tekshirish, keyin sozlashga kirishish.",
+    "D": "Kremal'era vintini burash orqali reykaning aniq tasvirini hosil qilish va shu bilan pufakchani sozlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iplar to'rining gorizontal ipiga oid geometrik shartga ko'ra, u nivelir aylanish o'qiga nisbatan qanday holatda bo'lishi kerak?",
+    "A": "Nivelir aylanish o'qiga perpendikulyar bo'lishi shart, bu aniq o'lchovlar uchun fundamentaldir.",
+    "B": "Nivelir aylanish o'qiga parallel holatda bo'lishi kerak, aks holda o'lchovlar xato bo'lib chiqadi.",
+    "C": "Nivelir aylanish o'qiga ma'lum bir burchak ostida, masalan, 30 gradusda joylashishi zarur.",
+    "D": "Nivelir aylanish o'qi bilan 45 graduslik burchak hosil qilishi kerak, bu optik aniqlikni oshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nuqtaning balandligini aniqlash formulasi H_B = H_A + h ga ko'ra, H_B nimani anglatadi?",
+    "A": "H_B B nuqtaning aniqlanadigan balandligini, ya'ni uning absolyut qiymatini ifodalaydi.",
+    "B": "H_B A nuqtaning ma'lum balandligini, ya'ni boshlang'ich nuqtaning absolyut balandligini bildiradi.",
+    "C": "H_B A va B nuqtalar orasidagi gorizontal masofani, ularning yuzadagi o'zaro joylashuvini ko'rsatadi.",
+    "D": "H_B nivelir asbobining yer yuzasidan balandligini, uning o'rnatilish nuqtasiga bog'liqligini ko'rsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik nivelirlashda qo'llaniladigan ikki tomonli yaxlit reykalarning uzunligi, qalinligi va kengligi bo'yicha standart o'lchamlari qanday?",
+    "A": "Uzlunligi 3000 mm, qalinligi 2-3 sm, kengligi 8-10 sm bo'lib, ular chidamli yog'ochdan yasaladi.",
+    "B": "Uzlunligi 2000 mm, qalinligi 1-2 sm, kengligi 5-7 sm bo'lib, asosan metall qotishmalardan iboratdir.",
+    "C": "Uzlunligi 4000 mm, qalinligi 3-4 sm, kengligi 10-12 sm bo'lib, ular faqat yig'iladigan konstruktsiyaga ega.",
+    "D": "Uzlunligi 1500 mm, qalinligi 0.5-1 sm, kengligi 3-5 sm bo'lib, ular faqat ichki ishlarda qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geometrik nivelirlashning asosiy mohiyati nimadan iborat?",
+    "A": "Joydagi nuqtalar orasidagi balandliklar farqini nivelirning gorizontal koʻrish chizig'i yordamida aniqlash usuli.",
+    "B": "Nuqtalarning koordinatalarini va ularning planli oʻrnini aniqlashda teodolit asbobidan foydalanish jarayoni bilan bog'liq usul.",
+    "C": "Yer yuzasidagi obyektlarning magnit maydoniga nisbatan ogʻishini oʻlchashga asoslangan aniqlash metodikasi hisoblanadi.",
+    "D": "Asbobning optik tizimi orqali masofalarni oʻlchash va burchaklarni aniqlash uchun lazer skanerlardan foydalanish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geometrik nivelirlashning asosiy vazifalaridan biri nima?",
+    "A": "Nuqtalar orasidagi balandliklar farqini aniqlash va yer yuzasi relyefini chuqur oʻrganishdir.",
+    "B": "Ob'ektlarning gorizontal tekislikdagi oʻrnini va ularning yoʻnalish burchaklarini mutlaq aniqlikda belgilash.",
+    "C": "Suv oqimining tezligini, shuningdek, tuproqning namlik darajasini aniqlash uchun maxsus asboblar bilan oʻlchash.",
+    "D": "Qurilish materiallarining mustahkamlik darajasini sinash va ularning fizik-mexanik xususiyatlarini aniqlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geometrik nivelirlashda \"Balandlik\" tushunchasi nimani anglatadi?",
+    "A": "Bu nuqtaning qabul qilingan balandlik sathiga nisbatan vertikal holatini ifodalovchi kattalikdir.",
+    "B": "Bu har bir nuqtaning geografik koordinatalarini ifodalovchi, xarita ustidagi o'rnidir.",
+    "C": "Bu asbobning oʻlchash moslamasi joylashgan tekislikdagi gorizontal masofani koʻrsatadi.",
+    "D": "Bu asbobning shkalasi boʻyicha olingan oʻlchov birligini ifodalovchi fizik miqdor hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirning geometrik shartlaridan biri boʻlgan koʻrish oʻqi silindrik adilak o'qiga parallel boʻlishi qanday ahamiyatga ega?",
+    "A": "Bu shart bajarilmasa, reyka boʻyicha olingan sanoqlarga jiddiy xatoliklar kirishi mumkin, oʻlchash aniqligi pasayadi.",
+    "B": "Bu shart asbobning gorizontal aylanish burchagini toʻgʻri aniqlash uchun zarurdir, lekin sanoqlarga ta'sir qilmaydi.",
+    "C": "Bu shart faqat optik linzalar tizimining fokus masofasini aniqlashda muhim, u bilan birga ishlaydi.",
+    "D": "Bu shart asbobning tashqi qoplami va ichki mexanizmlari orasidagi masofani belgilaydi, uning aniqligi past.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geometrik nivelirlashda balandliklar farqi nimani ifodalaydi?",
+    "A": "Bu ikki nuqtaning balandliklari orasidagi vertikal masofani koʻrsatuvchi kattalikdir.",
+    "B": "Bu asbobning gorizontal aylanish oʻqi va yer yuzasi orasidagi burchakni bildiradi.",
+    "C": "Bu nivelir stansiyasidan reykagacha boʻlgan gorizontal masofani uzunlik birligida koʻrsatadi.",
+    "D": "Bu asbobning linza tizimidagi optik xatolikni ifodalovchi texnik parametr hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qiya turgan reyka nivelirlash natijalariga qanday ta'sir koʻrsatadi?",
+    "A": "Qiya turgan reyka noto'g'ri sanoq olishga sabab boʻladi, bu esa oʻlchov aniqligini sezilarli darajada kamaytiradi.",
+    "B": "Reykaning qiya turishi sanoqlarga mutlaqo ta'sir qilmaydi, faqat vizual estetik jihatdan noqulaylik tugʻdiradi.",
+    "C": "Qiya turgan reyka oʻlchash vaqtini qisqartirishga yordam beradi, lekin faqat tajribali mutaxassislar uchun.",
+    "D": "Reykaning qiya turishi shamolli ob-havoda asbobning barqarorligini oshiradi, natijalarga ijobiy ta'sir koʻrsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Konchilik ishlarida geometrik nivelirlashning asosiy vazifasi qaysi?",
+    "A": "Karyer elementlarining balandliklarini nazorat qilish va ularning oʻzgarishini muntazam kuzatib borishdir.",
+    "B": "Tuproq tarkibini tahlil qilish va foydali qazilmalarning joylashishini geologik jihatdan baholash.",
+    "C": "Shaxtalardagi havo tarkibini tahlil qilish va ishchi xavfsizligini ta'minlash boʻyicha choralarni nazorat qilish.",
+    "D": "Konchilik uskunasining texnik holatini baholash va uning ish samaradorligini oshirish boʻyicha tavsiyalar berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Trassani nivelirlash natijalarini matematik ishlab chiqish deganda nima tushuniladi?",
+    "A": "Trassa nivelirlash natijalarini matematik ishlab chiqish — bu dala sanoqlarini tartibga keltirish, ularning toʻgʻriligini tekshirish va balandliklarni hisoblash jarayonidir.",
+    "B": "Bu faqat dala oʻlchovlarini jurnalga yozish va ularni buyurtmachiga taqdim etish jarayonidir, boshqa narsalar yoʻq.",
+    "C": "U faqat yigʻilgan maʼlumotlarni vizual koʻzdan kechirishni oʻz ichiga oladi, murakkab tahlil qilinmaydi.",
+    "D": "Bu dala ishlarining dastlabki bosqichi boʻlib, asboblar sozlanadi va kuzatuvlar uchun tayyorlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Trassa nivelirlashida dala oʻlchash materiallarini matematik ishlab chiqishning birinchi vazifasi qaysi?",
+    "A": "Dala jurnalidagi sanoqlarni tekshirish va nivelirlash stansiyalarining toʻgʻri ketma-ketligini aniqlash.",
+    "B": "Barcha nuqtalarning yakuniy balandliklarini dastlabki tekshiruvlarsiz darhol hisoblab chiqish.",
+    "C": "Nivelirlash yoʻlining umumiy bogʻlanmasligini aniqlash va uni stansiyalar orasida taqsimlash.",
+    "D": "Xom, tekshirilmagan dala oʻlchovlari asosida boʻylama profilni toʻgʻridan-toʻgʻri chizish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirlash jarayonida \"bogʻlovchi nuqtalar\" nimaga xizmat qiladi?",
+    "A": "Ular ikki qoʻshni stansiyani bogʻlashga xizmat qiladigan nuqtalar boʻlib, nivelirlash yoʻlining uzluksizligini taʼminlaydi.",
+    "B": "Ular asosan qurilish maydonchalarining chegaralarini belgilash uchun ishlatiladi, balandlikni uzatishga bogʻliq emas.",
+    "C": "Ular relyefning eng baland va eng past nuqtalarini ifodalaydi, ayniqsa kontur xaritalarini yaratish uchun.",
+    "D": "Ular asbobni oʻrnatish uchun ishlatiladigan va har bir stansiyadan keyin tashlab yuboriladigan vaqtinchalik belgilar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirlash natijalarini matematik ishlab chiqishda oraliq va plyus nuqtalar nima uchun muhim?",
+    "A": "Ular, ayniqsa relyef oʻzgarishlari sezilarli boʻlgan joylarda, trassa profilining shaklini aniq ifodalash uchun juda muhimdir.",
+    "B": "Ular butun nivelirlash loyihasi uchun umumiy tayanch reperlarini oʻrnatishda asosiy vazifani bajaradi.",
+    "C": "Ular faqat turli nivelirlash trassalarini bogʻlash uchun ishlatiladi va profil aniqligiga taʼsir qilmaydi.",
+    "D": "Ular trassa boʻylab tuproq tarkibi haqida maʼlumot beradi, bu balandlik maʼlumotlaridan alohida hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliy materialda qurilish maydoni relyef kesimi balandligi necha metr qilib qabul qilingan?",
+    "A": "Kesim balandligi 0,25 m ga teng",
+    "B": "Kesim balandligi 0,50 m ga teng",
+    "C": "Kesim balandligi 1,00 m ga teng",
+    "D": "Kesim balandligi 0,10 m ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Maydonning loyihaviy otmetkasini (𝐻𝐿) hisoblash uchun qaysi to‘g‘ri formuladan foydalaniladi?",
+    "A": "𝐻𝐿 = (∑𝐻1 + 2∑𝐻2 + 3∑𝐻3 + 4∑𝐻4) / (4𝑛) ko‘rinishidagi formuladan",
+    "B": "𝐻𝐿 = (∑𝐻1 + ∑𝐻2 + ∑𝐻3 + ∑𝐻4) / (4𝑛) ko‘rinishidagi formuladan",
+    "C": "𝐻𝐿 = (4∑𝐻1 + 3∑𝐻2 + 2∑𝐻3 + ∑𝐻4) / (4𝑛) ko‘rinishidagi formuladan",
+    "D": "𝐻𝐿 = (∑𝐻1 + 2∑𝐻2 + 2∑𝐻3 + 4∑𝐻4) / (2𝑛) ko‘rinishidagi formuladan",
+    "javob": "A"
+  },
+  {
+    "savol": "Loyihaviy otmetka formulasidagi ∑𝐻3 ko‘rsatkichi qanday ma’noni anglatadi?",
+    "A": "Uchta kvadratga tegishli bo‘lgan umumiy uchlar otmetkalari yig‘indisini",
+    "B": "Uchinchi kvadrat burchaklarining haqiqiy otmetkalari umumiy yig‘indisini",
+    "C": "Har bir kvadratning faqat uchta uchidagi balandlik qiymatlari yig‘indisini",
+    "D": "Rejadagi dastlabki uchta qatorda joylashgan nuqtalar otmetkalari yig‘indisini",
+    "javob": "A"
+  },
+  {
+    "savol": "Nol nuqtasigacha bo‘lgan masofa (𝑙1) qaysi hisoblash ifodasi orqali topiladi?",
+    "A": "𝑙1 = [𝑑 / (|ℎ1| + |ℎ2|)] ⋅ |ℎ1| formulasi orqali topiladi",
+    "B": "𝑙1 = [𝑑 / (|ℎ1| − |ℎ2|)] ⋅ |ℎ1| formulasi orqali topiladi",
+    "C": "𝑙1 = [𝑑 / (|ℎ1| + |ℎ2|)] ⋅ |ℎ2| formulasi orqali topiladi",
+    "D": "𝑙1 = [𝑑 ⋅ (|ℎ1| + |ℎ2|)] / |ℎ1| formulasi orqali topiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer ishlari kartogrammasidagi nol ishlari chizig‘i qanday vazifani bajaradi?",
+    "A": "Maydonda ko‘tarma va o‘yilma hududlarini bir-biridan ajratadi",
+    "B": "Kvadrat kataklarning chegaraviy tomonlarini bir-biridan ajratadi",
+    "C": "Topografik planda qiyalik yo‘nalishini aniq ko‘rsatib beradi",
+    "D": "Balandlik otmetkalari bir xil bo‘lgan nuqtalarni o‘zaro ulaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir xil ishorali ish otmetkalariga ega bo‘lgan to‘liq kvadrat uchun hajm qanday topiladi?",
+    "A": "𝑉𝑘𝑣 = 𝑑² ⋅ [(ℎ1 + ℎ2 + ℎ3 + ℎ4) / 4] formulasi yordamida aniqlanadi",
+    "B": "𝑉𝑘𝑣 = 𝑑² ⋅ [(ℎ1 + ℎ2 + ℎ3 + ℎ4) / 2] formulasi yordamida aniqlanadi",
+    "C": "𝑉𝑘𝑣 = 𝑑 ⋅ [(ℎ1 + ℎ2 + ℎ3 + ℎ4) / 4] formulasi yordamida aniqlanadi",
+    "D": "𝑉𝑘𝑣 = 𝑑² ⋅ (ℎ1 + ℎ2 + ℎ3 + ℎ4) formulasi yordamida aniqlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Geodeziya fani nimani oʻrganadi va uning ahamiyati nimadan iborat?",
+    "A": "Yer yuzasining shakli, oʻlchamlari va uning ayrim qismlarini tekislikda yoki xaritada tasvirlash usullarini oʻrganuvchi fan.",
+    "B": "Kosmik jismlar harakati, ularning oʻzaro taʼsiri hamda koinot qonuniyatlarini tahlil qiluvchi soha.",
+    "C": "Atmosfera bosimi, harorat oʻzgarishlari, shamol tezligi kabi iqlimiy omillarni oʻlchash fanidir.",
+    "D": "Yer osti boyliklari, foydali qazilmalarni qidirish, ularni qazib olish usullarini oʻrganuvchi texnologiya.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirlash jarayonining asosiy maqsadi nimadan iborat?",
+    "A": "Yer yuzasidagi nuqtalarning bir-biriga yoki shartli boshlangʻich sathga nisbatan balandliklar farqini aniqlash.",
+    "B": "Yer osti suvlarining sathi, ularning harakati hamda tarkibini oʻrganish va tahlil qilishni taʼminlash.",
+    "C": "Geologik togʻ jinslarining xususiyatlari, yoshi hamda tuzilishini belgilashga qaratilgan amaliyot.",
+    "D": "Yer qobigʻidagi tektonik plitalarning harakatlanish tezligini oʻlchash va seysmik faollikni kuzatish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer yuzasining nisbatan tekis va ochiq maydonlarini suratga olishda eng koʻp qoʻllaniladigan nivelirlash usuli qaysi?",
+    "A": "Geometrik nivelirlash usuli, u nivelir asbobi va nivelir reykalari yordamida amalga oshiriladi.",
+    "B": "Trigonometrik nivelirlash usuli, u asosan balandliklar farqini burchaklar orqali hisoblashga asoslanadi.",
+    "C": "Fizik nivelirlash usuli (gidrostatik yoki barometrik), u bosim oʻzgarishlaridan foydalanib ishlaydi.",
+    "D": "GNSS-nivelirlash usuli, u sunʼiy yoʻldosh signallari yordamida balandliklarni yuqori aniqlikda aniqlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvadratlar usuli qanday turdagi maydonlarni nivelirlash uchun keng qoʻllaniladi?",
+    "A": "Nisbatan tekis va katta boʻlmagan maydonlarni (0,5-5 gektar atrofida) nivelirlash uchun juda mos keladi.",
+    "B": "Murakkab relyefli, juda katta (10 gektardan ortiq) maydonlarni nivelirlash uchun foydalaniladi.",
+    "C": "Suv osti hududlari yoki oʻrmonli joylarni nivelirlashda eng samarali yechim hisoblanadi.",
+    "D": "Shahar ichidagi zich qurilgan joylarni, tor koʻchalarni aniqlik bilan nivelirlash uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvadratlar usulida nivelirlashda kvadratlar toʻrining tomon uzunligi nimaga qarab tanlanadi?",
+    "A": "Maydonning relyef murakkabligiga va talab qilinadigan aniqlikka qarab, oʻlchamlar belgilanadi.",
+    "B": "Nivelir asbobining turi va reykaning uzunligiga asosan, mutaxassisning shaxsiy tajribasiga binoan.",
+    "C": "Ob'ektning umumiy qiymati va qurilish byudjetiga, shuningdek, ishni bajarish muddatiga bogʻliq.",
+    "D": "Quyoshning balandligi, havo harorati, shamol yoʻnalishi kabi ob-havo sharoitlariga koʻra.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirlash hisob-kitobining toʻgʻriligini tekshirish uchun qanday nazorat shartidan foydalaniladi?",
+    "A": "Bitta stansiyadan turib olingan barcha oldingi oʻqishlar yigʻindisi bilan orqa oʻqishlar yigʻindisi orasidagi farq umumiy balandliklar farqiga (ΣhΗ) teng boʻlishi.",
+    "B": "Har bir stansiyada olingan kuzatuvlar majmuasining ichki moslashuvi, ya'ni xatolar nazariyasiga muvofiq minimal bo'lishini ta'minlash.",
+    "C": "Nivelirlash to'rining yopilmasidagi xatolikning ruxsat etilgan me'yorlardan oshmasligi va tarqalish qonuniyatlariga amal qilish.",
+    "D": "Barcha oʻlchov nuqtalarining umumiy balandliklar yigʻindisi boshlangʻich reperning balandligidan aniq bir qiymatga farq qilishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Izogipsalarning zichligi (bir-biriga yaqinligi) relyef qiyaligi haqida qanday maʼlumot beradi?",
+    "A": "Chiziqlar qanchalik zich joylashgan boʻlsa, qiyalik shunchalik tik, aksincha, siyrak boʻlsa, yuza tekis hisoblanadi.",
+    "B": "Chiziqlar bir-biridan uzoqlashgan boʻlsa, relyefning balandligi ortib boradi, yaqinlashgan boʻlsa, pasayadi.",
+    "C": "Zichlik namlik darajasi va tuproq eroziyasining potentsial xavfi haqida maʼlumotlarni taqdim etadi.",
+    "D": "Izogipsalar zichligi yer osti suvlarining chuqurligi va ularning harakatlanish yoʻnalishini koʻrsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geodeziya amaliyotida taxeometrik syomkaning asosiy maqsadi nima?",
+    "A": "Yer yuzasi situatsiyasi va relyefi haqida kompleks ma'lumot to'plashni ta'minlashdir.",
+    "B": "Faqat joyning gorizontal holatini aniq o'lchovlar orqali qayd etishni amalga oshirish.",
+    "C": "Balandlik o'zgarishlarini lazerli skanerlar yordamida tezkor hisoblashni ta'minlash.",
+    "D": "Geografik xaritalarni avtomatik tarzda raqamli formatga o'tkazishni maqsad qilingan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taxeometrik syomka jarayonida bir vaqtning o'zida qanday turdagi ma'lumotlar yig'iladi?",
+    "A": "Situatsiya (kontur elementlari) va relyef (balandlik o'zgarishlari) ma'lumotlari yig'iladi.",
+    "B": "Faqat iqlim sharoitlari va tuproq tarkibiga oid geologik ma'lumotlar to'planadi.",
+    "C": "Suv resurslari holati va ekologik muhitga doir statistikalarni jamlash usuli.",
+    "D": "Aholi zichligi va infratuzilma loyihalari bo'yicha sotsial-iqtisodiy tahlillar qilinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron taxeometrning asosiy tarkibiy qismlari nimalardan iborat?",
+    "A": "Burchak o'lchagich (teodolit), elektron masofa o'lchagich va mikroprotsessorli hisoblash bloki.",
+    "B": "Teleskop, gorizontal doira va vertikal doiradan tashkil topgan optik tizimdan iboratdir.",
+    "C": "Lazer skaner, GPS-modul va yuqori tezlikdagi ma'lumotlar uzatish antennasi mavjuddir.",
+    "D": "Barometr, termometr va anemometr kabi meteorologik sensorlar komplekti mavjuddir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qutb usulida dala ishlarini bajarishdagi birinchi bosqich nima?",
+    "A": "Taxeometrni tayanch nuqtaga (stansiyaga) o'rnatib, markazlash va gorizontlashni bajarish.",
+    "B": "Barcha piketlarga reykalar o'rnatib chiqish va ularning balandligini oldindan hisoblash.",
+    "C": "Dala jurnalini to'ldirish uchun barcha kerakli ma'lumotlarni yig'ish va tahlil qilish.",
+    "D": "Boshlang'ich yo'nalishni osmondagi yulduzlar orqali aniqlash va aniqlikni tekshirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taxeometr orientirlash bosqichida qanday harakat bajariladi?",
+    "A": "Asbob boshlang'ich (orientir) yo'nalishga qaratilib, gorizontal doira noliga o'rnatiladi.",
+    "B": "Asbobning vertikal burchak doirasini gorizontal holatga keltirib, nol o'rnini tekshirish.",
+    "C": "Reflektorli reykaga lazer nurlarini yo'naltirib, masofani bir necha marta o'lchash.",
+    "D": "Optik nishonni osmondagi shimol yulduziga qaratib, magnit deklinatsiyani hisoblash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar o'lchov qiyalik bo'yicha olingan bo'lsa, gorizontal masofa (d) qanday formula bilan hisoblanadi?",
+    "A": "d = D·cos²v formulasi bilan tuzatiladi, bu yerda D — qiya masofa va v — vertikal burchak.",
+    "B": "d = D·sinv formulasi bilan aniqlanadi, bunda D — qiya masofa va v — vertikal burchakni ifodalaydi.",
+    "C": "d = D·tgv formulasi asosida hisoblanadi, bunda D — qiya masofa va v — vertikal burchakni anglatadi.",
+    "D": "d = D/√cosv formulasi yordamida aniqlanadi, bunda D — qiya masofa va v — vertikal burchak.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taxeometrik syomka natijalari bo'yicha situatsion-relyef planini tuzishning asosiy bosqichlari nimalardan iborat?",
+    "A": "Masshtab tanlash, piketlarni joylashtirish, situatsiya elementlarini chizish, izogipsalarni o'tkazish va rasmiylashtirish.",
+    "B": "Geodezik tarmoqni loyihalash, triangulyatsiya nuqtalarini belgilash va faqat balandliklarni hisoblash.",
+    "C": "Tuproq tarkibini tahlil qilish, minerallarni aniqlash va geologik kesimlarni chizishdan iborat.",
+    "D": "Avtomobil yo'llarining uzunligini hisoblash, trafikni tahlil qilish va transport sxemasini tuzish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Leica kompaniyasi tomonidan ishlab chiqarilgan TPS seriyali elektron taxeometrlarning asosiy qoʻllash sohalari qaysilar?",
+    "A": "Asosan topografik, kadastr va qurilish syomka ishlarini bajarish uchun.",
+    "B": "Geofizik qidiruvlar, seysmik tadqiqotlar va geologik xaritalash uchun.",
+    "C": "Suv osti tadqiqotlari, dengiz navigatsiyasi va gidrografik oʻlchashlar uchun.",
+    "D": "Meteorologik kuzatuvlar, atmosfera tadqiqotlari va iqlimiy modellashtirishda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Leica TPS seriyasida motorlashtirilgan qaytargichni avtomatik kuzatadigan taxeometr qanday nomlanadi?",
+    "A": "TSA - motorlashtirilgan qaytargichni avtomatik tarzda kuzatadigan taxeometrlar.",
+    "B": "TSM - motorlashtirilgan taxeometrik stansiyalar sifatida tanilgan stansiyalar.",
+    "C": "TSR - qaytargichsiz o'lchashlami bajariladigan taxeometrlar turidagi asboblar.",
+    "D": "TSMR - qaytargichsiz o'lchashlarni bajariladigan motorlashtirilgan asboblar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron taxeometrlardagi uzluksiz qaratish vintining asosiy afzalligi nimada?",
+    "A": "Nishonga qaratishda vintni maxkamlash va bo'shatishga hojat qolmaydi.",
+    "B": "Asbobning vertikal burchak o'lchash aniqligini sezilarli darajada oshiradi.",
+    "C": "Gorizontal burchak o'lchash paytida asbobning barqarorligini ta'minlaydi.",
+    "D": "O'lchash ma'lumotlarini avtomatik tarzda raqamli displeyga uzatishni ta'minlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "South N3 taxeometrining asosiy maqsadi va qoʻllanilish sohasi nimadan iborat?",
+    "A": "Geodeziya va qurilishda aniq o'lchashlar uchun mo'ljallangan yuqori aniqlikdagi asbob.",
+    "B": "Faqat astronomik kuzatuvlar va samoviy jismlarning koordinatalarini aniqlash uchun.",
+    "C": "Meteorologik stansiyalarda havo harorati va namligini oʻlchash uchun maxsus.",
+    "D": "Qishloq xo'jaligida ekin maydonlarini sug'orish va dehqonchilikni boshqarish uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "South N3 taxeometrining asosiy mexanik qismlari qatoriga qaysilar kiradi?",
+    "A": "Shtativ (uchoyoq), gorizontal doira va vertikal doira kabi qismlar.",
+    "B": "Mikroprosessor, displey va xotira modullari kabi elektron tizimlar.",
+    "C": "Lazer plumeti, optik markazlashtirgich va avtomatik nishonlash tizimlari.",
+    "D": "GPS moduli, Bluetooth adapteri va SD-karta o'quvchi kabi qo'shimcha qurilmalar.",
+    "javob": "A"
+  },
+  {
+    "savol": "South N3 taxeometridagi gorizontal va vertikal doiralarning vazifasi nimadan iborat?",
+    "A": "Burchak oʻlchashlari uchun ishlatilib, gorizontal va tik burchaklarni o'lchaydi.",
+    "B": "Asbobning barqarorligini ta'minlaydi va tebranishlarni oldini oladi.",
+    "C": "Masofani o'lchashda lazer nurini yo'naltirish va qabul qilish uchun xizmat qiladi.",
+    "D": "O'lchangan ma'lumotlarni raqamli formatda saqlash va qayta ishlash uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron-blokli taxeometriya texnologiyasining asosiy mohiyati nimada aks etadi?",
+    "A": "Syomka qilinadigan hududni alohida bloklarga bo'lib, har bir blokda bir o'rnatishda syomka qilishda.",
+    "B": "Doimiy ravishda triangulyatsiya nuqtalarini qo'shish va planlarni dalada tuzishda.",
+    "C": "Aniq geodezik asboblar o'rniga oddiy teodolitlar va ruletkalardan foydalanishda.",
+    "D": "Har bir o'lchangan nuqtani qo'lda qayd etish va keyinchalik alohida ishlov berishda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik hisoblashlarni boshlashdan oldin, dastlabki maʼlumotlarning qaysi tekshiruvlari amalga oshirilishi shart?",
+    "A": "Arifmetik nazorat, orientirlash nazorati va vertikal doira indeks xatosining barqarorligi.",
+    "B": "Faqat oʻlchov jurnalidagi yozuvlarning sifati va ranglar uygʻunligini tekshirish.",
+    "C": "Stansiya nuqtalarining yerga mustahkamligini va reflektor materialini tekshirish.",
+    "D": "Atmosfera refraksiyasi koeffitsientini aniqlash hamda asbobning kalibratsiyasini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dastlabki balandliklar farqi (h₀) uchun, qiya masofa (D) va vertikal burchak (v) bilan bogʻliq boʻlgan, muqobil formula qaysi?",
+    "A": "h₀ = ½ ⋅ D ⋅ sin2v",
+    "B": "h₀ = ½ ⋅ D ⋅ cos2v",
+    "C": "h₀ = 2 ⋅ D ⋅ sinv",
+    "D": "h₀ = 2 ⋅ D ⋅ cosv",
+    "javob": "A"
+  },
+  {
+    "savol": "Yopiq taxeometrik yurishda hisob-kitoblarning toʻgʻriligini tekshirish uchun qanday ikki turdagi nazorat shartidan foydalaniladi?",
+    "A": "Burchaklar yopilish xatosi va chiziqli (koordinatalar) yopilish xatosi.",
+    "B": "Balandliklar yopilish xatosi va masofalar oʻlchashdagi xato.",
+    "C": "Asbobning orientirlashdagi xatosi va vertikal doira indeksi oʻzgarishi.",
+    "D": "Gorizontal burchakdagi xato va reflektor balandligini oʻlchashdagi xato.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yopiq n-tomonli poligon uchun ichki burchaklarning nazariy yigʻindisi (Σβnazariy) qanday ifodalanadi?",
+    "A": "(n-2) ⋅ 180°",
+    "B": "(n+2) ⋅ 180°",
+    "C": "n ⋅ 180°",
+    "D": "(n-1) ⋅ 360°",
+    "javob": "A"
+  },
+  {
+    "savol": "Taxeometrik yurishda chiziqli yopilish xatosi (fₓ, fᵧ) nimani anglatadi?",
+    "A": "Boshlangʻich va oxirgi (nazariy hamda hisoblangan) koordinatalar orasidagi farq.",
+    "B": "Har bir stansiya nuqtasida oʻlchangan burchaklarning oʻrtacha qiymati.",
+    "C": "Oʻlchangan barcha qiya masofalarning yigʻindisidagi xatolik darajasi.",
+    "D": "Asbob balandligidagi doimiy xato va uning yoʻnalishi oʻzgarishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nisbiy yopilish xatosi (fₓ,ᵧ / P) qanday hisoblanadi va bu yerda 'P' nimani ifodalaydi?",
+    "A": "Chiziqli yopilish xatosining yurish perimetriga nisbati; P — yurish perimetri.",
+    "B": "Burchaklar yopilish xatosining barcha stansiyalar soniga nisbati; P — burchaklar soni.",
+    "C": "Balandliklar farqining umumiy balandlikka nisbati; P — eng baland nuqta.",
+    "D": "Gorizontal masofaning qiya masofaga nisbati; P — qiya masofaning oʻrtachasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "GPS sun'iy yo'ldoshlari Yer sathidan qanday balandlikda joylashgan va bir marta aylanib chiqish uchun qancha vaqt sarflaydi?",
+    "A": "20200 km balandlikda joylashgan bo'lib, yerni aylanib chiqish vaqti 12 soatni tashkil etadi.",
+    "B": "36000 km balandlikda joylashgan bo'lib, yerni aylanib chiqish vaqti 24 soatni tashkil etadi.",
+    "C": "10000 km balandlikda joylashgan bo'lib, yerni aylanib chiqish vaqti 6 soatni tashkil etadi.",
+    "D": "20000 km balandlikda joylashgan bo'lib, yerni aylanib chiqish vaqti 8 soatni tashkil etadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "GPS tizimida oltita teng joylashgan orbita yassiligining ekvatorga nisbatan egilish burchagi qanchani tashkil etadi?",
+    "A": "Orbita yassiliklarining ekvatorga egilish burchagi 55° ga teng bo'lishi belgilangan.",
+    "B": "Orbita yassiliklarining ekvatorga egilish burchagi 45° ga teng bo'lishi belgilangan.",
+    "C": "Orbita yassiliklarining ekvatorga egilish burchagi 60° ga teng bo'lishi belgilangan.",
+    "D": "Orbita yassiliklarining ekvatorga egilish burchagi 90° ga teng bo'lishi belgilangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "GPS sun'iy yo'ldoshlari L1 va L2 signallarini qanday chastotalarda uzatadi, ularning asosiy chastota bilan bog'liqligini hisobga olgan holda?",
+    "A": "L1 signali 1575.42 MGs (10.23 x 154) va L2 signali 1227.60 MGs (10.23 x 120) chastotalariga egadir.",
+    "B": "L1 signali 1227.60 MGs (10.23 x 120) va L2 signali 1575.42 MGs (10.23 x 154) chastotalarida uzatiladi.",
+    "C": "L1 signali 10.23 MGs (asosiy) va L2 signali 5.115 MGs (ikki barobar kichik) chastotalarga egadir.",
+    "D": "L1 signali 2046.0 MGs (10.23 x 200) va L2 signali 1023.0 MGs (10.23 x 100) chastotalarida uzatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Hozirgi paytda GPS sun'iy yo'ldoshlari qaysi beshta nazorat stansiyasi tomonidan kuzatilmoqda?",
+    "A": "Kwajalein, Hawaii, Ascension, Diego Garcia va Colorado Springs stansiyalaridir.",
+    "B": "Madrid, Alaska, Buenos Aires, Sochi va Washington stansiyalaridir.",
+    "C": "Goldstone, Wettzell, Hartebeesthoek, Fairbanks va Kokee Park stansiyalaridir.",
+    "D": "Canberra, Usuda, Arecibo, Effelsberg va Green Bank stansiyalaridir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sun'iy yo'ldoshlarning joylashuvi to'g'risidagi ma'lumotlar qanchalik aniq va ularning yangilanish chastotasi qanday?",
+    "A": "Hozirgi aniqlik 10 metrgacha, axborot har sakkiz soatda yangilanadi, yomonlashishi mumkin.",
+    "B": "Hozirgi aniqlik 1 metrgacha, axborot har yigirma to'rt soatda yangilanadi, yaxshilanishi mumkin.",
+    "C": "Hozirgi aniqlik 50 metrgacha, axborot har olti soatda yangilanadi, o'zgarmasdir.",
+    "D": "Hozirgi aniqlik 20 metrgacha, axborot har o'n ikki soatda yangilanadi, barqarorlashishi mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar talab yuqori aniqlikda nisbiy o'rinni topish bo'lsa, GPS priyomniklari qaysi turdagi ma'lumotli fazadan foydalanadi?",
+    "A": "Kuzatiladigan element, ma'lumotli faza bo'ladi, bu aniqlikni ta'minlaydi.",
+    "B": "Soxta-oraliq ma'lumotlaridan foydalaniladi, bu tezkorlikni ta'minlaydi.",
+    "C": "Kod ma'lumotlaridan foydalaniladi, bu ishonchlilikni ta'minlaydi.",
+    "D": "Navigatsiya blokidagi efemerid ma'lumotlaridan foydalaniladi, bu muhimdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kodsiz priyomnikning ishlash prinsipi va uning asosiy kamchiligi nimada?",
+    "A": "Signalni o'ziga ko'paytirib, chastotani ikki marta oshiradi, navigatsiya blokini yo'qotadi.",
+    "B": "Signalni to'g'ridan-to'g'ri qabul qilib, kodni dekodlaydi, lekin quvvatni oshiradi.",
+    "C": "Faqat ma'lumotli fazadan foydalanib, tezkorlikni oshiradi, lekin aniqlikni pasaytiradi.",
+    "D": "Turli kodlarni sinxronlashtirib, xatolikni kamaytiradi, ammo murakkab tizimga ega.",
+    "javob": "A"
+  },
+  {
+    "savol": "Menzula syomkasi qanday asosiy asboblar yordamida amalga oshiriladi va ular nimalardan iborat?",
+    "A": "Menzula (I) va kipregel (II) yordamida olib boriladi, bular asosiy hisoblanadi.",
+    "B": "Faqat teodolit va nivelir yordamida bajariladi, qoʻshimcha asboblar kam qoʻllaniladi.",
+    "C": "Asosan elektron dalnomerlar va GPS qabul qiluvchilar ishlatiladi, menzula kam qoʻllanadi.",
+    "D": "Total stansiya va masofa oʻlchagichlar bilan birgalikda, menzula asboblari ishlatilmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Menzula asbobining asosiy tarkibiy qismlari qaysilaridan tashkil topgan deb taʼriflanadi?",
+    "A": "Shtativ, taglik va planshet kabi uchta muhim qismdan tashkil topgan boʻladi.",
+    "B": "Faqat koʻrish trubasi, mikrometr vinti va gorizontal doiradan iborat boʻladi.",
+    "C": "Yagona planshet va uni ushlab turuvchi bir ustundan iborat, qoʻshimcha qismlari yoʻq.",
+    "D": "Dalnomer, vertikal doyra va nivellash silindridan iborat boʻladi, boshqa qismlari boʻlmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kipregel planshet ustiga qoʻyilganda u qanday asosiy vazifani bajaradi?",
+    "A": "Joydagi narsaga qaratilib, yoʻnalish chizigʻini planshetga chizish imkonini beradi.",
+    "B": "Planshetni vertikal holatda ushlab turish va uni harakatlantirmaslikni taʼminlaydi.",
+    "C": "Asosan shamol taʼsirini kamaytirish va asbobning barqarorligini oshirish uchun xizmat qiladi.",
+    "D": "Maʼlumotlarni raqamli formatda saqlash va ularni keyinchalik qayta ishlashni taʼminlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "KB-1 kipregelining koʻrish maydonidagi oʻziga xos xususiyatlardan biri qaysi burchakda koʻrinadi?",
+    "A": "OFHHI burchagi 44° dan oshganda egri chiziqlar koʻrinmasligi bilan ajralib turadi.",
+    "B": "Har qanday burchakda egri chiziqlar doimiy ravishda aniq koʻrinib turishi bilan xarakterlanadi.",
+    "C": "Faqat 0° dan 10° gacha boʻlgan burchaklarda egri chiziqlar yaqqol tasvirlanadi.",
+    "D": "Vertikal burchak 90° ga yaqinlashganda egri chiziqlar yanada aniqroq koʻrsatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "MA-5 kipregelida qanday masshtablarga moslangan almashinuvchi chizgʻich oʻrnatilgan?",
+    "A": "1:2000, 1:5000, 1:10000 va 1:25000 sonli masshtablar qoʻllaniladi.",
+    "B": "Faqat 1:100 va 1:200 kabi kichik masshtablar bilan ishlashga moʻljallangan.",
+    "C": "Asosan 1:50 va 1:1000 kabi juda aniq masshtablar uchun maxsus ishlab chiqilgan.",
+    "D": "Faqat bitta, oʻzgarmas 1:5000 masshtabli chizgʻich bilan jihozlangan boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Menzulaning asosiy qismlaridan tashqari, uning qoʻshimcha jihozlariga nimalar kiradi?",
+    "A": "Orientir bussol III hamda IV vilka (18.1-shakl) kabi qoʻshimcha qismlar ishlatiladi.",
+    "B": "Lazerli masofa oʻlchagich, elektron nivelir va raqamli kompas kabi asboblar qoʻshiladi.",
+    "C": "Faqat planshet va kipregelning oʻzi yetarli boʻladi, qoʻshimcha jihozlarga ehtiyoj yoʻq.",
+    "D": "Total stansiya va GNSS qabul qiluvchi qurilmalar kabi zamonaviy texnologiyalar qoʻshiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Orientir bussol III menzula syomkasida qanday asosiy maqsadda qoʻllaniladi?",
+    "A": "Planshetni magnitaviy meridian boʻyicha toʻgʻri orientirlash uchun xizmat qiladi.",
+    "B": "Vertikal burchaklarni oʻlchash va balandlik farqlarini aniqlashda muhim rol oʻynaydi.",
+    "C": "Asbobni gorizontal tekislashni taʼminlash uchun ishlatiladi, yoʻnalishni belgilamaydi.",
+    "D": "Masofani avtomatik ravishda oʻlchash va maʼlumotlarni planshetga uzatishni taʼminlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geodezik tarmoqlar Yer yuzasida qanday aniqlangan nuqtalar tizimiga aytiladi?",
+    "A": "Yer yuzasida mahsus mahkamlangan, holati umumiy koordinata va balandliklar sistemalarida aniqlangan nuqtalar tizimiga geodezik tarmoqlar deyiladi.",
+    "B": "Faqat balandlik qiymatlari aniq belgilangan, turli masshtablardagi xaritalar tuzish uchun ishlatiladigan tizimlar geodezik tarmoqlardir.",
+    "C": "Ma'lum bir hududda vaqtinchalik o'rnatilgan, faqat gorizontal koordinatalari aniqlangan nuqtalar zanjiri geodezik tarmoq hisoblanadi.",
+    "D": "Sun'iy yo'ldoshlar orqali o'lchangan, faqat geografik uzunlik va kenglik qiymatlari mavjud bo'lgan nuqtalar to'plami hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ierarxiyaning eng yuqori bosqichida qaysi geodezik tarmoq joylashgan?",
+    "A": "Eng yuqori bosqichda davlat geodezik tarmog'i (I, II, III, IV klass triangulyatsiya, poligonometriya va GNSS tarmoqlari) turadi.",
+    "B": "Eng yuqori bosqichda faqat yuqori aniqlikdagi mahalliy zichlashtirish tarmoqlari joylashadi va ularning aniqligi minimaldir.",
+    "C": "Eng yuqori bosqichda sun'iy yo'ldoshlardan foydalanilmaydigan, faqat optik o'lchashlarga asoslangan syomka tarmoqlari mavjud.",
+    "D": "Eng yuqori bosqichda kvazigeoid yuzasiga nisbatan balandliklarni aniqlovchi nivelirlash tarmoqlari mavjud bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "1-razryad planli zichlashtirish tarmog'ining o'rtacha tomon uzunligi va nisbiy xatoligi qanday bo'lishi kerak?",
+    "A": "1-razryad planli zichlashtirish tarmog'ining o'rtacha tomon uzunligi 5 km atrofida, nisbiy xatoligi 1:50000 dan kam bo'lmasligi kerak.",
+    "B": "1-razryad planli zichlashtirish tarmog'ining o'rtacha tomon uzunligi 3 km atrofida, nisbiy xatoligi 1:20000 dan kam bo'lmasligi kerak.",
+    "C": "1-razryad planli zichlashtirish tarmog'ining o'rtacha tomon uzunligi 0.5-2 km atrofida, nisbiy xatoligi 1:25000 dan kam bo'lmasligi kerak.",
+    "D": "1-razryad planli zichlashtirish tarmog'ining o'rtacha tomon uzunligi 0.25-1 km atrofida, nisbiy xatoligi 1:10000 dan kam bo'lmasligi kerak.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dala rekognostirovkasi bosqichida qanday ishlar amalga oshiriladi?",
+    "A": "Dala rekognostirovkasi loyihalashtirilgan nuqtalar joyini ko'zdan kechiradi, ularning haqiqiy joylashuvini, ko'rinish shartini va barqarorligini tekshiradi.",
+    "B": "Dala rekognostirovkasida geodezik markazlarni o'rnatish va ularni beton yoki metall bilan mahkamlash ishlari bajariladi.",
+    "C": "Dala rekognostirovkasi jarayonida faqat nuqtalarning yakuniy koordinatalarini hisoblash va texnik hisobot tuzish amalga oshiriladi.",
+    "D": "Dala rekognostirovkasi faqat topografik xarita asosida nuqtalarning taxminiy joylashuvini belgilashdan iboratdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mahalliy geodezik tarmoqlar qanday muammolarni yechishda qo'llaniladi?",
+    "A": "Mahalliy geodezik tarmoqlar yer silkinishlari, radioteleskoplar, zarracha tezlatgichlar va gidrostansiyalar qurilishida foydalaniladi.",
+    "B": "Mahalliy geodezik tarmoqlar asosan butun yer yuzasi bo'ylab global navigatsiya tizimlarini yaratishga xizmat qiladi.",
+    "C": "Mahalliy geodezik tarmoqlar faqat ilmiy geodezik doimiylarni aniqlashtirish va yer qutblari harakatini o'rganishda qo'llaniladi.",
+    "D": "Mahalliy geodezik tarmoqlar milliy chegaralar ichidagi geodezik tarmoqlarning aniqligini oshirish uchun ishlatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "1:5000 masshtabdagi syomka ishlari uchun 1 km² maydonga necha tayanch nuqta tavsiya etiladi?",
+    "A": "1:5000 masshtabda syomka bajarish uchun 1 km² maydonga kamida 1 ta tayanch nuqta tavsiya etiladi.",
+    "B": "1:5000 masshtabda syomka bajarish uchun 1 km² maydonga kamida 0.5 ta tayanch nuqta tavsiya etiladi.",
+    "C": "1:5000 masshtabda syomka bajarish uchun 1 km² maydonga kamida 2 ta tayanch nuqta tavsiya etiladi.",
+    "D": "1:5000 masshtabda syomka bajarish uchun 1 km² maydonga kamida 4 ta tayanch nuqta tavsiya etiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat geodezik tarmoqlari nima uchun davriy ravishda yangilanib turishi lozim?",
+    "A": "Yer yuzasining zamonaviy harakati va boshqa sabablarga ko`ra tarmoqning aniqligi o`zgarishi yoki nuqtalarning bir qismi yo`qolishi tufayli.",
+    "B": "Davlat geodezik tarmoqlari faqat texnik hisobotlarni yangilash va koordinatalar katalogini qayta tuzish uchun muntazam yangilanadi.",
+    "C": "Davlat geodezik tarmoqlari faqat yangi o'lchash asboblarini sinash va ularning ish faoliyatini baholash uchun yangilanib turadi.",
+    "D": "Davlat geodezik tarmoqlari faqat global kosmik dasturlarga mos kelishini ta'minlash uchun har yili yangilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zichlashtirish tarmoqlari davlat geodezik tarmogʻi nuqtalari orasidagi masofa yetarli boʻlmagan qaysi turdagi ishlar uchun zarur hisoblanadi?",
+    "A": "Yirik masshtabli topografik suratga olish va muhandislik-qidiruv, loyihalash hamda qurilish ishlari.",
+    "B": "Kontinentlararo tektika plitalari harakatini oʻrganish va global navigatsion modellar yaratish.",
+    "C": "Kichik masshtabli umumiy xarita tuzish, masalan, mamlakatning umumiy yer xaritasi uchun.",
+    "D": "Astronomik kuzatuvlar va kosmik kemalarning traektoriyasini aniq belgilash ishlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oʻzbekiston Respublikasining qaysi qonun hujjatida davlat geodezik tarmoqlari qatorida alohida zichlashtirish tarmoqlari turi ajratib koʻrsatilgan?",
+    "A": "Oʻzbekiston Respublikasining “Geodeziya va kartografiya faoliyati toʻgʻrisida”gi qonuni.",
+    "B": "Oʻzbekiston Respublikasining “Yer resurslari kadastri toʻgʻrisida”gi normativ hujjati.",
+    "C": "Oʻzbekiston Respublikasining “Geografik axborot tizimlari”ni rivojlantirish dasturi.",
+    "D": "Oʻzbekiston Respublikasining “Kosmik tadqiqotlar”ni boshqarish nizomi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Trilaterasiya usulida uchburchaklar tarmogʻining qaysi elementlari bevosita oʻlchanadi va qaysi biri hisoblab topiladi?",
+    "A": "Faqat tomon uzunliklari elektron masofa oʻlchagichlar yordamida oʻlchanadi, burchaklar hisoblanadi.",
+    "B": "Burchaklar oʻlchanadi va triangulyatsiyadan farqli oʻlaroq tomonlar hisoblab chiqiladi.",
+    "C": "Ham burchaklar, ham tomonlar bir vaqtning oʻzida oʻlchanadi, mustahkamlik yuqori darajada.",
+    "D": "GNSS qabul qilgichlaridan foydalanib koordinatalar olinadi, masofalar esa hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Markazlash va tashqi belgi oʻrnatish bosqichida qanday ishlar amalga oshiriladi?",
+    "A": "Tanlangan nuqtalarda yer ostki markazlar mustahkamlanadi, ustiga piramida yoki signal oʻrnatiladi.",
+    "B": "Mavjud kartografik materiallar asosida tarmoq sxemasi, punktlar soni aniqlanadi.",
+    "C": "Burchaklar, tomon uzunliklari yoki GNSS kuzatuvlari aniq metodika boʻyicha bajariladi.",
+    "D": "Olingan natijalar asosida koordinatalar katalogi va texnik hisobotlar rasmiylashtiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat tarmogʻidan zichlashtirish tarmogʻi tomon kelinganda bazis (tomon) uzunligi va burchak oʻlchash xatoligiga qoʻyiladigan talablar qanday oʻzgaradi?",
+    "A": "Bazis (tomon) uzunligi qisqarib boradi, burchak oʻlchash xatoligiga talab yumshab boradi.",
+    "B": "Bazis (tomon) uzunligi ortib boradi, burchak oʻlchash xatoligiga talab keskinlashadi.",
+    "C": "Bazis (tomon) uzunligi oʻzgarmaydi, faqat burchak oʻlchash xatoligi talabi kuchayadi.",
+    "D": "Burchak oʻlchash xatoligiga talab bir xil qoladi, tomon uzunligi esa barqaror boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "GNSS texnologiyalari, xususan doimiy ishlovchi bazaviy stansiyalar (CORS) tarmoqlari, zichlashtirish ishlarining qaysi jihatlarini sezilarli darajada oshirmoqda?",
+    "A": "Zichlashtirish ishlarining tezligi va aniqligini sezilarli darajada oshirmoqda.",
+    "B": "Tarmoqni barpo etishning umumiy xarajatlarini sezilarli darajada kamaytirmoqda.",
+    "C": "Geodezik punktlar orasidagi optik koʻrinish talabini butunlay bekor qilmoqda.",
+    "D": "Davlat geodezik tarmogʻi nuqtalarini butunlay almashtirmoqda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zichlashtirish tarmoqlarining geometrik mustahkamligi va aniqligini oshirish uchun amalda koʻpincha qanday turdagi tarmoqlar qoʻllaniladi?",
+    "A": "Aralash (chiziqli-burchakli) tarmoqlar, ham burchaklar, ham tomon uzunliklari oʻlchanadi.",
+    "B": "Faqatgina poligonometriya usuli, chunki u faqat siniq chiziqli yoʻl koʻrinishida quriladi.",
+    "C": "Faqatgina triangulyatsiya usuli, chunki u asosan burchaklarni oʻlchashga asoslanadi.",
+    "D": "Faqatgina GNSS texnologiyalari, chunki u bevosita fazoviy koordinatalarni aniqlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Syomka tarmog'i deganda asosan nima tushuniladi?",
+    "A": "Davlat geodezik va zichlashtirish tarmoqlari punktlariga tayangan, bevosita topografik suratga olish ishlarini bajarish uchun barpo etiladigan, eng quyi bosqichdagi planli-balandlik geodezik asos.",
+    "B": "Yirik masshtabli topografik suratga olish, muhandislik-qidiruv va qurilish ishlarida aniqlikni oshirish maqsadida maxsus texnologik jarayon sifatida qo'llaniladigan geodezik tuzilma.",
+    "C": "Hududning relyefi va situatsiya elementlarini aniq o'lchash uchun mavjud geodezik punktlar o'rtasida gorizontal va vertikal burchaklarni hisobga oluvchi yagona tayanch.",
+    "D": "Zichlashtirish tarmoqlari yetarli zichlikka ega bo'lmagan hollarda, qo'shimcha koordinatalarni ta'minlash uchun qisqa masofalarda tashkil etiladigan o'lchash punktlarining yig'indisi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Syomka tarmog'ining asosiy vazifalaridan biri nimadan iborat?",
+    "A": "Bevosita dala sharoitida situatsiya va relyef elementlarini o'lchash uchun zich va qulay tayanch nuqtalar tizimini yaratish.",
+    "B": "Davlat geodezik tarmoqlarining zichligini oshirish hamda ularning barqarorligini ta'minlash maqsadida yuqori aniqlikdagi markazlar o'rnatish.",
+    "C": "Muhandislik inshootlarining balandliklarini aniqlashda zamonaviy nivelirlash asboblaridan foydalanish tartibini belgilab berish.",
+    "D": "Qurilish maydonchalarida faqatgina dastlabki razbivka ishlari uchun geodezik asbob-uskunalarni sozlash va ularning kalibratsiyasini o'tkazish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Planli syomka tarmog'i asosan qanday ko'rinishlarda barpo etilishi mumkin?",
+    "A": "Teodolit yurishlari, taxeometrik tarmoq va mensula tarmog'i.",
+    "B": "Texnik nivelirlash, trigonometrik nivelirlash va GPS o'lchashlari.",
+    "C": "Geodezik poligonlar, uchburchakli tarmoqlar va nishon punktlar.",
+    "D": "Yo'l, bino va kommunikatsiya ob'yektlarini bog'lovchi yig'indi punktlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teodolit yurishlarini hisoblash tartibida koordinatalar orttirmalari (ΔΧ, ΔΥ) hisoblangach, qaysi ko'rsatkich aniqlanadi?",
+    "A": "Chiziqli yopilish xatoligi hamda yurishning nisbiy xatoligi aniqlanadi.",
+    "B": "Burchak yopilish xatoligi va yo'nalish burchaklarining o'rtacha qiymati belgilanadi.",
+    "C": "Mutlaq koordinatalar va ularning o'zgarish tezligi to'g'risidagi ma'lumotlar.",
+    "D": "Balandlik farqlari va relef kontur chiziqlarining o'zaro joylashuvini qayd etish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Suratga olish masshtabi qanchalik yirik bo'lsa, syomka tarmog'i parametrlari uchun qanday talablar qo'yiladi?",
+    "A": "Yurish uzunligi va tomonlar orasidagi masofaga qo'yiladigan talab shuncha qattiqlashadi, ya'ni ular qisqaradi.",
+    "B": "Yurish uzunligi va tomonlar orasidagi masofa oshirilishi lozim, chunki bu katta hududlarni qamrab olishga yordam beradi.",
+    "C": "Aniqlik talablari yumshatiladi, sababi yirik masshtabda tafsilotlarni ko'rsatishga ehtiyoj kamayadi.",
+    "D": "Asbob-uskunalarga bo'lgan texnik talablar pasaytiriladi, chunki katta masshtabli ishlar murakkab hisoblanmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "GNSS (RTK usuli) yordamida syomka tarmog'ini barpo etishning asosiy qo'llanish sohasi qaysi?",
+    "A": "Ochiq joylarda syomka tarmog'ini tezkor va aniq barpo etishda.",
+    "B": "Zich qurilgan shahar hududlarida yuqori aniqlikdagi o'lchashlar uchun.",
+    "C": "Yer osti inshootlari mavjud bo'lgan hududlarda aniq koordinatalarni olishda.",
+    "D": "Daraxtzor joylarda sun'iy yo'ldosh signallari yaxshi qabul qilinmaydigan vaziyatlarda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Syomka tarmog'ini barpo etish va suratga olishni tashkil etish bosqichlarining birinchisi nimadan iborat?",
+    "A": "Tayyorgarlik va loyihalash, shu jumladan mavjud kartografik materiallar hamda zichlashtirish tarmog'i punktlari koordinatalari katalogini o'rganish.",
+    "B": "Rekognitsirovka bosqichi, ya'ni loyihada ko'rsatilgan yurish yo'nalishlari va stansiya joylarini bevosita dala sharoitida tekshirish.",
+    "C": "Punktlarni mustahkamlash bosqichi, tanlangan burilish va stansiya nuqtalarini vaqtinchalik yog'och yoki metall qoziqlar bilan belgilash.",
+    "D": "Dala o'lchash ishlari, burchaklar va tomon uzunliklari (yoki taxeometrik/GNSS usulida fazoviy koordinatalar) aniq usuliyot bo'yicha o'lchash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nuqtalarning vertikal tekislikda egallagan o`rinlarini aniqlashga doir o`lchash ishlarining yig'indisi qanday ataladi?",
+    "A": "Nuqtalarning vertikal tekislikdagi joylashuvini o`lchash ishlari yig`indisi vertikal s`yomka deyiladi.",
+    "B": "Nuqtalarning gorizontal tekislikdagi joylashuvini o`lchash ishlari yig`indisi gorizontal s`yomka deyiladi.",
+    "C": "Nuqtalarning balandlik farqini aniqlashga qaratilgan amaliy ishlar nivelirlash s`yomkasi deb yuritiladi.",
+    "D": "Nuqtalarning nisbiy o`rnini belgilashga xizmat qiladigan barcha ishlar geodezik tekshirish deyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geometrik nivelirlashda nivelirning har bir o`rnatilishi qanday nomlanadi?",
+    "A": "Geometrik nivelirlashda nivelirning har bir o`rnatilishi stansiya deb yuritiladi.",
+    "B": "Geometrik nivelirlashda nivelirning har bir o`rnatilishi reper punkti deb yuritiladi.",
+    "C": "Geometrik nivelirlashda nivelirning har bir o`rnatilishi gorizont chizig`i deb yuritiladi.",
+    "D": "Geometrik nivelirlashda nivelirning har bir o`rnatilishi nuqta belgilash deb yuritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirlash jadvalida ketingi va oldingi sanoqlarning arifmetik o`rta qiymati qanday formula bilan hisoblanadi?",
+    "A": "Ketingi sanoqlarning o`rtachasi aᵣ = (a₁ + a₂) / 2, oldingi sanoqlarning o`rtachasi bᵣ = (b₁ + b₂) / 2 formula bilan.",
+    "B": "Ketingi sanoqlarning o`rtachasi aᵣ = (a₁ * a₂) / 2, oldingi sanoqlarning o`rtachasi bᵣ = (b₁ * b₂) / 2 formula bilan.",
+    "C": "Ketingi sanoqlarning o`rtachasi aᵣ = √a₁ * a₂, oldingi sanoqlarning o`rtachasi bᵣ = √b₁ * b₂ formula bilan.",
+    "D": "Ketingi sanoqlarning o`rtachasi aᵣ = Σa / n, oldingi sanoqlarning o`rtachasi bᵣ = Σb / n formula bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nisbiy balandlik (h) o`rtacha sanoqlar bo`yicha qaysi formula yordamida hisoblanadi?",
+    "A": "Nisbiy balandlik h = aᵣ - bᵣ formula bo`yicha hisoblanadi, bu o`rtacha sanoqlar farqidir.",
+    "B": "Nisbiy balandlik h = aᵣ + bᵣ formula bo`yicha hisoblanadi, bu o`rtacha sanoqlar yig`indisidir.",
+    "C": "Nisbiy balandlik h = Σaᵣ - Σbᵣ formula bo`yicha hisoblanadi, bu umumiy o`rtacha farqdir.",
+    "D": "Nisbiy balandlik h = (aᵣ + bᵣ) / 2 formula bo`yicha hisoblanadi, bu o`rtacha sanoqlar o`rtasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirlash yo'lidagi bog`lanmaslik xatosi fh qaysi formula bo`yicha aniqlanadi?",
+    "A": "Bog`lanmaslik xatosi fh = Σh - (H₀ - Hᵇ) formula bo`yicha aniqlanadi, bu hisoblangan va geodezik balandliklar farqi.",
+    "B": "Bog`lanmaslik xatosi fh = Σh + (H₀ - Hᵇ) formula bo`yicha aniqlanadi, bu hisoblangan va geodezik balandliklar yig`indisi.",
+    "C": "Bog`lanmaslik xatosi fh = H₀ - Hᵇ - Σh formula bo`yicha aniqlanadi, bu balandlik otmetkalarining boshqa tartibidagi farqi.",
+    "D": "Bog`lanmaslik xatosi fh = Σ(+h) + Σ(-h) formula bo`yicha aniqlanadi, bu faqat plyus va minus balandliklar yig`indisi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar nivelirlash xatosi fh yo'l qo`yarli bo`lsa, bir stantsiyaga to`g`ri keladigan tuzatma δh qanday formula bilan topiladi?",
+    "A": "Agar nivelirlash xatosi yo'l qo`yarli bo`lsa, bir stantsiyaga δh = fₕ / n formulasi orqali tuzatma tarqatiladi.",
+    "B": "Agar nivelirlash xatosi yo'l qo`yarli bo`lsa, bir stantsiyaga δh = fₕ * n formulasi orqali tuzatma qo`llaniladi.",
+    "C": "Agar nivelirlash xatosi yo'l qo`yarli bo`lsa, bir stantsiyaga δh = n / fₕ formulasi orqali tuzatma hisoblanadi.",
+    "D": "Agar nivelirlash xatosi yo'l qo`yarli bo`lsa, bir stantsiyaga δh = fₕ + n formulasi orqali tuzatma aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Asbob gorizonti usuli bo`yicha oraliq nuqta otmetkasi Hₒᵣ qanday formula yordamida hisoblanadi?",
+    "A": "Oraliq nuqta otmetkasi Hₒᵣ = Hᵢ - c formula yordamida hisoblanadi, bu asbob gorizonti va oraliq sanoq farqi.",
+    "B": "Oraliq nuqta otmetkasi Hₒᵣ = Hᵢ + c formula yordamida hisoblanadi, bu asbob gorizonti va oraliq sanoq yig`indisi.",
+    "C": "Oraliq nuqta otmetkasi Hₒᵣ = c - Hᵢ formula yordamida hisoblanadi, bu oraliq sanoq va asbob gorizonti farqi.",
+    "D": "Oraliq nuqta otmetkasi Hₒᵣ = Hᵢ * c formula yordamida hisoblanadi, bu asbob gorizonti va oraliq sanoq ko`paytmasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geodeziyada \"profil\" deganda nimani tushuniladi?",
+    "A": "Yer yuzasidagi bir yoʻnalish vertikal kesimining kichraytirilgan tasvirini anglatadi.",
+    "B": "Hududning gorizontal tekislikdagi ikki oʻlchovli sxematik tasvirini ifodalaydi.",
+    "C": "Yuza qismining mutlaq balandliklarini aks ettiruvchi uch oʻlchamli modelini koʻrsatadi.",
+    "D": "Binolar va inshootlarning aniq joylashuvini belgilovchi maxsus chizmani tasvirlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boʻylama profil orqali qanday maʼlumotlar oʻrganiladi va belgilanadi?",
+    "A": "Yoʻlning tabiiy relyefi tahlil qilinadi, loyihaviy yoʻnalish aniqlanadi va tuproq ishlarining joylashuvi belgilanadi.",
+    "B": "Yoʻl oʻqining nishabi, kesim-toʻldirish hajmlari va suv oqimining yoʻnalishi toʻgʻri aniq koʻrsatiladi.",
+    "C": "Yoʻl qoplamasining eni, nishabi, yotiq qatlami, ariqlar va zovurlar holati, chuqurligi belgilanishi.",
+    "D": "Inshootlarning joylashuvi, ularning oʻzaro masofalari, balandliklari va tuproq turlari koʻrsatilishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boʻylama profildagi \"Trassa plani\" qanday maʼlumotlarni oʻz ichiga oladi?",
+    "A": "Yoʻlning umumiy yoʻnalishini va unga yaqin obyektlarni (ariq, daraxt, bino va h.k.) aks ettiradi.",
+    "B": "Yoʻlning vertikal balandliklari, qiyaligi va nishabliklari haqidagi aniq maʼlumotlarni taqdim etadi.",
+    "C": "Kesim va toʻldirish hajmlarini hisoblash uchun zarur boʻlgan geologik maʼlumotlarni oʻz ichiga oladi.",
+    "D": "Loyihaviy chiziqning balandliklarini va ularning oʻzgarish tezligini koʻrsatuvchi grafikdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boʻylama profil chizishda, millimetrli qogʻozda bajariladigan birinchi amaliy qadam nima?",
+    "A": "Qogʻoz tagidan 10 sm qoldirib, gorizontal chiziq chizish, bu \"piket chizigʻi\" deb ataladi.",
+    "B": "Qogʻozning chap tomonidan 5 sm qoldirib, vertikal chiziq chizish va unda balandliklarni belgilash.",
+    "C": "Profil toʻrini yasash uchun bosh chiziqlarni belgilash va ular orasidagi masofani aniqlash.",
+    "D": "Piketlarning raqamlarini gorizontal chiziqqa yozish va ularning oʻrnini aniq belgilash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Profil chizishda \"Masofa grafasi\" qismiga qanday maʼlumotlar yoziladi?",
+    "A": "Piketlar orasidagi masofalar, plus nuqtalarning oʻrni va oldingi piketdan boʻlgan masofalari gorizontal holda yoziladi.",
+    "B": "Yer yuzasining haqiqiy balandliklari, loyihaviy balandliklar va ular orasidagi farqlar aks ettiriladi.",
+    "C": "Yoʻlning umumiy uzunligi, boshlangʻich nuqtadan boʻlgan umumiy masofalar va joylashuv belgilanadi.",
+    "D": "Tuproqning turi, uning fizik xususiyatlari, zichligi va namligi haqidagi geologik maʼlumotlar beriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Koʻndalang profilning tuzilishi qanday omillarga bogʻliq holda oʻzgaradi?",
+    "A": "Yoʻlning texnik toifasi, harakat yoʻnalishi va tuproq turiga qarab oʻzgaradi.",
+    "B": "Yoʻlning umumiy uzunligi, balandliklar farqi va geografik joylashuviga bogʻliq.",
+    "C": "Qurilishda ishlatiladigan materiallarning turiga, shuningdek, suv oqimining tezligiga.",
+    "D": "Loyihaning byudjeti, belgilangan qurilish muddatlari va mavjud texnika vositalariga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik nivellerlash jarayonida vertikal tekislikda hosil boʻladigan uchburchakning gipotenuzasi nimani anglatadi?",
+    "A": "Gipotenuzasi – asbobdan nishongacha boʻlgan qiya masofani (S) ifodalaydi.",
+    "B": "Gipotenuzasi – asbob va kuzatilayotgan nuqta orasidagi gorizontal masofani (D) aks ettiradi.",
+    "C": "Gipotenuzasi – asbobning mutlaq balandligini yoki bazis liniyasini koʻrsatib beradi.",
+    "D": "Gipotenuzasi – oʻlchash paytida asbobning vertikal burchakdagi siljishini aniq belgilaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Balandlik farqini (h) hisoblash uchun qiya masofa (S) va vertikal burchak (v) asosidagi asosiy formula qaysi?",
+    "A": "h = S ⋅ sinv + i − l",
+    "B": "h = S ⋅ cosv + i + l",
+    "C": "h = D ⋅ tgv − i + l",
+    "D": "h = D ⋅ sinv − i − l",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik nivellerlash formulalarida \"i\" belgisi nimani anglatadi?",
+    "A": "\"i\" belgisi – asbob balandligini, yaʼni asbob markazining yer sathidan balandligini bildiradi.",
+    "B": "\"i\" belgisi – asbob tomonidan oʻlchanadigan qiya masofaning oʻrtacha qiymatini aniq koʻrsatadi.",
+    "C": "\"i\" belgisi – oʻlchashda ishlatiladigan prizma yoki reykadan olingan sanoqning maksimal qiymatini ifodalaydi.",
+    "D": "\"i\" belgisi – vertikal burchakning boshlangʻich nuqta sathiga nisbatan oʻzgarish koʻrsatkichidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik nivellerlash formulalarida \"l\" belgisi nimani anglatadi?",
+    "A": "\"l\" belgisi – prizma yoki reyka balandligini, yaʼni nishondagi belgi balandligini koʻrsatadi.",
+    "B": "\"l\" belgisi – gorizontal masofani aniqlashda qoʻllaniladigan lazer nurining umumiy uzunligini ifodalaydi.",
+    "C": "\"l\" belgisi – asbobning joylashgan nuqtasidan eng yaqin binogacha boʻlgan masofani belgilaydi.",
+    "D": "\"l\" belgisi – oʻlchangan balandlik farqiga kiritiladigan umumiy tuzatishning yakuniy qiymatidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Deformatsion monitoringda trigonometrik nivellerlash qanday maqsadga xizmat qiladi?",
+    "A": "Yirik inshootlarning choʻkishi yoki siljishini kuzatishda nuqtalarning balandlik oʻzgarishlarini doimiy nazorat qilish.",
+    "B": "Qurilish materiallarining mustahkamlik darajasini aniqlash va ularning yaroqlilik muddatini belgilash.",
+    "C": "Yer osti suvlarining sathi oʻzgarishini kuzatish va uning inshootlarga taʼsirini baholash.",
+    "D": "Bino ichidagi harorat va namlik oʻzgarishini muntazam ravishda qayd etish hamda ularning barqarorligini taʼminlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan qiymatlar asosida (S = 146.35 m, v = 6°40′) vertikal tashkil etuvchi (Hᵥ) qanday hisoblanadi?",
+    "A": "Hᵥ = 146.35 ⋅ sin(6°40′) ≈ 16.98 m",
+    "B": "Hᵥ = 146.35 ⋅ cos(6°40′) ≈ 145.41 m",
+    "C": "Hᵥ = 146.35 ⋅ tg(6°40′) ≈ 17.18 m",
+    "D": "Hᵥ = 146.35 ⋅ ctg(6°40′) ≈ 1243.65 m",
+    "javob": "A"
+  },
+  {
+    "savol": "Balandlik farqi (h) hisoblanishi uchun vertikal tashkil etuvchi (Hᵥ), asbob balandligi (i), prizma balandligi (l) qanday bogʻlanishda boʻladi?",
+    "A": "h = Hᵥ + i − l",
+    "B": "h = Hᵥ − i + l",
+    "C": "h = Hᵥ ⋅ i ÷ l",
+    "D": "h = Hᵥ + i + l",
+    "javob": "A"
+  },
+  {
+    "savol": "Topshiriq A boʻyicha amalga oshiriladigan asosiy vazifa nimadan iborat?",
+    "A": "Yuza-nivelirlash maʼlumotlari asosida relyefi gorizontallar bilan tasvirlangan joyning planini tuzish.",
+    "B": "Berilgan yer maydonining umumiy balandlik farqlarini aniqlash va ularni chuqur tahlil etish.",
+    "C": "Masshtabni 1:1000 qilib belgilash va unda 0.50 m. kesim balandligida gorizontallar chizish.",
+    "D": "Loyihaning iqtisodiy samaradorligini baholash va uni amalga oshirish muddatlarini rejalashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Topshiriq Bda yuzani nivelirlash maʼlumotlariga asoslanib qanday loyiha tuzish talab etiladi?",
+    "A": "Yuzani nivelirlash maʼlumotlari asosida toʻgʻridan-toʻgʻri vertikal tekislash loyihasi tuzish.",
+    "B": "Barcha mavjud geodezik maʼlumotlarni umumlashtirish va ularni kompleks tahlil qilish.",
+    "C": "Landshaft dizaynini ishlab chiqish hamda uning estetik va funksional jihatlarini hisobga olish.",
+    "D": "Yer osti kommunikatsiyalari joylashuvini aniqlash va ular uchun batafsil rejalar tuzish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yuza nivelirlash sxema-jurnalida kvadrat tomonlarining uzunligi qancha metrni tashkil etadi?",
+    "A": "Kvadrat tomonlarining uzunligi yigirma (20) metrni tashkil etadi.",
+    "B": "Kvadrat tomonlarining uzunligi oʻn (10) metrga teng boʻlishi kerak.",
+    "C": "Kvadrat tomonlarining uzunligi oʻttiz (30) metrni tashkil etadi.",
+    "D": "Kvadrat tomonlarining uzunligi ellik (50) metrga teng boʻlishi shart.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvadrat uchlari otmetkalari (Hᵢ) asbob gorizonti (HAG) va tegishli nuqtaga oʻrnatilgan reykadan olingan sanoq (aᵢ) orqali qanday hisoblanadi?",
+    "A": "Kvadrat uchlari otmetkalari Hᵢ = HAG - aᵢ formulasi yordamida hisoblanadi.",
+    "B": "Kvadrat uchlari otmetkalari Hᵢ = HAG + aᵢ formulasi yordamida hisoblanadi.",
+    "C": "Kvadrat uchlari otmetkalari Hᵢ = HAG ⋅ aᵢ formulasi yordamida hisoblanadi.",
+    "D": "Kvadrat uchlari otmetkalari Hᵢ = HAG / aᵢ formulasi yordamida hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Hisoblangan asbob gorizonti va barcha otmetkalar qanday aniqlikda hisoblanishi kerak?",
+    "A": "Asbob gorizonti va barcha otmetkalar 0,001 m aniqlikda hisoblanadi.",
+    "B": "Asbob gorizonti va barcha otmetkalar 0,01 m aniqlikda hisoblanadi.",
+    "C": "Asbob gorizonti va barcha otmetkalar 0,1 m aniqlikda hisoblanadi.",
+    "D": "Asbob gorizonti va barcha otmetkalar 1 m aniqlikda hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Analitik interpolyatsiya formulasida Xᵢ = (d / (H₂-H₁)) ⋅ (Hɢᵢ - H₁) \"Xᵢ\" kattaligi nimani anglatadi?",
+    "A": "\"Xᵢ\" kvadrat uchidan gorizontal oʻtish joyigacha boʻlgan masofa kesmasini anglatadi.",
+    "B": "\"Xᵢ\" har bir kvadratning markaziy nuqtasining koordinatasini aniqlaydi.",
+    "C": "\"Xᵢ\" er osti suvlari sathi balandligining umumiy oʻrtacha qiymatini bildiradi.",
+    "D": "\"Xᵢ\" topografik planning umumiy aniqlik darajasini foizda ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nol nuqtalar o'rnini aniqlash formulasi 𝑙₁ = 𝑑 ⋅ |ℎ₁| / (|ℎ₁| + |ℎ₂|) da 𝑑 nimani anglatadi?",
+    "A": "Kvadrat tomonining uzunligi.",
+    "B": "Nol ishli nuqtadan maydon markazigacha bo'lgan masofa.",
+    "C": "Kvadratning har bir burchagidagi balandlik nuqtasi.",
+    "D": "Qurilish maydonining umumiy perimetri qiymati.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nol nuqtalarning o'rnini aniqlashda 𝑙₁ kesmasi uchun quyidagi formulalardan qaysi biri to'g'ri hisoblanadi?",
+    "A": "𝑙₁ = 𝑑 ⋅ |ℎ₁| / (|ℎ₁| + |ℎ₂|).",
+    "B": "𝑙₁ = 𝑑 ⋅ |ℎ₂| / (|ℎ₁| + |ℎ₂|).",
+    "C": "𝑙₁ = (|ℎ₁| + |ℎ₂|) / (𝑑 ⋅ |ℎ₁|).",
+    "D": "𝑙₁ = (𝑑 - |ℎ₁|) / (|ℎ₁| + |ℎ₂|).",
+    "javob": "A"
+  },
+  {
+    "savol": "𝑙₁ va 𝑙₂ kesma uzunliklari hisoblangach, plan masshtabida nol nuqtalarni aniqlash uchun nima qilinadi?",
+    "A": "Hisoblangan uzunliklar plan masshtabida o'lchab qo'yiladi va nol nuqta o'rni belgilanadi.",
+    "B": "Yer usti relefini batafsil o'rganish uchun qo'shimcha dala o'lchovlari amalga oshiriladi.",
+    "C": "Barcha kvadratlarning umumiy yuzasini hisoblash va loyihaviy maydonni optimallashtirish.",
+    "D": "Qurilish hududining iqlim sharoitlarini tahlil qilish va mavjud qurilish qoidalarini tekshirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nol ishli chiziqning xolati qanday qilib hosil qilinadi, yer ishlari kartogrammasini tuzish jarayonida?",
+    "A": "Ish otmetkalari qarama-qarshi ishorali tomonlardagi nol nuqtalarni o'zaro tutashtirish bilan.",
+    "B": "Barcha kvadrat uchlarining loyihaviy balandliklarini bir-biriga bog'lash orqali.",
+    "C": "Har bir kvadratning markazini birlashtiruvchi to'g'ri chiziqlar tortish bilan.",
+    "D": "Eng past va eng baland otmetkali nuqtalarni bir-biriga bog'lovchi egri chiziqlar chizish bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan amaliy ishda kvadratlar to'ri chizish va yer ishlari kartogrammasini tuzish uchun qaysi masshtab qo'llanilgan?",
+    "A": "M:1:500 masshtabi.",
+    "B": "M:1:100 masshtabi.",
+    "C": "M:1:1000 masshtabi.",
+    "D": "M:1:2000 masshtabi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ish otmetkasi manfiy qiymatga (masalan, -0.69) ega bo'lsa, bu nima degan ma'noni anglatadi, tuproq ishlariga nisbatan?",
+    "A": "Ushbu nuqtadan tuproq kesib olinishi (qazilishi) kerakligini.",
+    "B": "Ushbu nuqtada tuproq to'ldirish (qazilgan tuproqni qayta to'ldirish) kerakligini.",
+    "C": "Ushbu nuqtada er sathi loyiha balandligiga to'liq mos kelishini.",
+    "D": "Ushbu nuqtada suv sathi balandligining loyihaviy darajadan yuqoriligini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir xil ishorali ish otmetkalariga ega bo'lgan kvadrat shakllar uchun hajm qaysi formula bo'yicha hisoblanadi?",
+    "A": "Vкв = Sкв ⋅ hур = d² ⋅ (h₁ + h₂ + h₃ + h₄) / 4 formula orqali aniq ko'rsatilgan.",
+    "B": "Vкв = (Sкв / d²) ⋅ (h₁ + h₂ + h₃ + h₄) / 2 formuladan foydalanib topiladi doim.",
+    "C": "Vкв = Sкв ⋅ hур ⋅ (h₁ - h₂ - h₃ - h₄) / 4 tarzida hisoblash amalga oshiriladi.",
+    "D": "Vкв = d² ⋅ Sкв ⋅ (h₁ + h₂ + h₃ + h₄) / 8 formulasiga ko'ra bajariladi har doim.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvadratni nol ishlari chizig'i kesganda hosil bo'lgan shakllar qaysi geometrik nom bilan ataladi?",
+    "A": "Bunday hollarda hosil bo'lgan shakllar trapetsiya shakllari deb nomlanadi va shunga asosan hisoblanadi.",
+    "B": "Ular uchburchak shakllari deb ataladi va ularning hajmi uchburchak formulalari yordamida topiladi.",
+    "C": "Ular beshburchak shakllari deb hisoblanadi va ularning hisob-kitoblari alohida murakkab formulalar bilan.",
+    "D": "Ular doiraviy sektorlar deb nomlanadi va ularning hajmlarini hisoblash uchun alohida formulalar qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qurilish maydonining plani hujjatini rasmiylashtirishda kvadrat to'ri qaysi rangdagi tush va qanday qalinlikda ifodalanadi?",
+    "A": "Kvadrat to'ri yashil yoki havorang tush bilan 0.1 mm qalinlikda ifodalanadi.",
+    "B": "Kvadrat to'ri qora tush bilan 0.5 mm qalinlikda ifodalanadi, bu aniqlikni ta'minlaydi.",
+    "C": "Kvadrat to'ri qizil yoki sariq tush bilan 0.25 mm qalinlikda ifodalanadi, bu ko'rinishni yaxshilaydi.",
+    "D": "Kvadrat to'ri jigarrang tush bilan 1.0 mm qalinlikda ifodalanadi, bu esa o'ziga xoslik beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nivelirlash ishlarining aniqligiga ta'sir etuvchi asosiy omillar qatoriga qaysilar kiradi?",
+    "A": "Asbobning toʻgʻri oʻrnatilishi, reykaning tik tutilishi, atmosfera sharoiti va kuzatuvchining tajribasi.",
+    "B": "Ishlatiladigan reyka materialining turi, asbobning ogʻirligi, kunning vaqti va loyihaning murakkabligi.",
+    "C": "Nivelirning ishlab chiqarilgan yili, ishchi guruhning soni, oʻlchash nuqtalari orasidagi masofa va tuproq tarkibi.",
+    "D": "Joyning geomorfologik tuzilishi, geodezik toʻrning zichligi, byudjet imkoniyatlari va ishlatiladigan dasturlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Atmosfera ta'siri sababli xatoliklarni kamaytirish uchun nivelirlash oʻlchashlari odatda qaysi vaqtlarda bajarilishi tavsiya etiladi?",
+    "A": "Ertalab yoki kechki payt.",
+    "B": "Kunning oʻrtasi yoki tush payti.",
+    "C": "Kuchli shamol yoki yomgʻirli ob-havoda.",
+    "D": "Kechasi yorugʻlik yetarli boʻlmagan sharoitda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Raqamli nivelirlarning geodezik ishlarda qoʻllanilishidagi asosiy afzalligi nimadan iborat?",
+    "A": "Reyka sanoqlarini avtomatik oʻqish va elektron xotirada saqlash orqali inson omilini kamaytirish.",
+    "B": "Har qanday ob-havo sharoitida yuqori aniqlikdagi oʻlchashlarni ta'minlash imkoniyati.",
+    "C": "Uzoq masofalarga balandlik uzatishda qoʻshimcha reperlarsiz ishlash qobiliyati.",
+    "D": "Avtomatik nivelirlarga nisbatan arzonligi va foydalanishda maxsus malaka talab qilmasligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Poydevor chuquridagi B nuqtada loyihaviy balandlikka (H_B) erishish uchun reyka sanoqi b₂ qaysi formula boʻyicha hisoblanadi?",
+    "A": "b₂ = H_A + a₁ - (a₂ - b₁) - H_B.",
+    "B": "b₂ = H_A - a₁ + (a₂ - b₁) + H_B.",
+    "C": "b₂ = H_B + a₁ - (a₂ - b₁) - H_A.",
+    "D": "b₂ = H_A + H_B - (a₁ + a₂) - b₁.",
+    "javob": "A"
+  },
+  {
+    "savol": "Loyihaviy balandliklarni joyga koʻchirishning qurilish maydonlarida ahamiyati nimadan iborat?",
+    "A": "Qurilish maydonining tekisligini ta'minlash va kelajakda konstruksiyada yuzaga kelishi mumkin boʻlgan deformatsiyalarning oldini olish.",
+    "B": "Qurilish ishlarining byudjetini aniq hisoblash va materiallar sarfini optimallashtirish imkoniyatini yaratish.",
+    "C": "Qurilish loyihasining estetik jihatini yaxshilash va atrof-muhitga ta'sirini minimallashtirish.",
+    "D": "Ishchi guruhning mehnat unumdorligini oshirish va qurilish muddatlarini qisqartirish uchun zarur boʻlgan asosiy omil.",
+    "javob": "A"
+  },
+  {
+    "savol": "Loyihaviy nuqtaning balandligini bir necha marta tekshirish talabi qanday maqsadga xizmat qiladi?",
+    "A": "Nivelirlash jarayonida yuzaga kelgan xatolik miqdorini aniqlash va ish sifatini kafolatlash uchun.",
+    "B": "Loyihaviy hujjatlarda belgilangan balandlik qiymatlarini oʻzgartirish zarurligini baholash.",
+    "C": "Oʻlchash ishlarini bajarishda ishtirok etgan xodimlarning malakasini sinovdan oʻtkazish.",
+    "D": "Geodezik asboblarning kalibratsiyasini muntazam nazorat qilish va ularning ishlash muddatini uzaytirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Burilish elementlari va asosiy nuqtalarni belgilash geodeziya va yo'l qurilishida qanday ahamiyatga ega?",
+    "A": "Ular geodeziya va yo'l qurilishi ishlarining muhim tarkibiy qismlaridan biri hisoblanadi.",
+    "B": "Ular faqat trassalar loyihalanayotganda estetik maqsadlar uchun qo'llaniladi va xavfsizlikka ta'sir qilmaydi.",
+    "C": "Ular faqat transport vositalarining tezligini kamaytirish uchun ishlatiladi, ravon harakatlanishni ta'minlamaydi.",
+    "D": "Ular muhandislik inshootlarida qo'shimcha xarajatlarni keltirib chiqaradigan kam ahamiyatli elementlardir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Trassaning burilish burchagi φ va egri radusi R berilganida, tangens (T) uzunligi qaysi formula orqali topiladi?",
+    "A": "T = R tg(φ/2) formulasi orqali hisoblanadi.",
+    "B": "T = R sin(φ/2) formulasi orqali hisoblanadi.",
+    "C": "T = R cos(φ/2) formulasi orqali hisoblanadi.",
+    "D": "T = R cot(φ/2) formulasi orqali hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Burilish burchagi φ va egri radusi R ma'lum bo'lsa, bissektrisa (B) qaysi formula bilan topiladi?",
+    "A": "B = R ⋅ (1/cos(φ/2) - 1) formulasi orqali hisoblanadi.",
+    "B": "B = R ⋅ (1/sin(φ/2) - 1) formulasi orqali hisoblanadi.",
+    "C": "B = R ⋅ (cos(φ/2) - 1) formulasi orqali hisoblanadi.",
+    "D": "B = R ⋅ (sin(φ/2) - 1) formulasi orqali hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Egri bosh (EB) nuqtasi va egri uzunligi (K) ma'lum bo'lsa, egri oxiri (EO) nuqtasining piket o'rni qanday tekshiriladi?",
+    "A": "EO = EB + K tenglamasi orqali tekshiriladi.",
+    "B": "EO = EB - K tenglamasi orqali tekshiriladi.",
+    "C": "EO = EB ⋅ K tenglamasi orqali tekshiriladi.",
+    "D": "EO = EB / K tenglamasi orqali tekshiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi to'g'ri chiziqning direksion burchagi (α₁) va o'ngga burilish burchagi (φ₁) ma'lum bo'lsa, ikkinchi to'g'ri chiziq yo'nalishi (α₂) qanday topiladi?",
+    "A": "α₂ = α₁ + φ₁ formulasi orqali topiladi.",
+    "B": "α₂ = α₁ - φ₁ formulasi orqali topiladi.",
+    "C": "α₂ = α₁ ⋅ φ₁ formulasi orqali topiladi.",
+    "D": "α₂ = α₁ / φ₁ formulasi orqali topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliy mashg'ulot №9 ning asosiy maqsadi talabalarga qanday ko'nikmalarni o'rgatishdan iborat?",
+    "A": "Vertikal va gorizontal qirqimlar yordamida hajmni aniqlash hamda hisoblash jarayonlarini tushuntirish.",
+    "B": "Faqatgina geodezik asboblar bilan ishlash va topografik xaritalarni tahlil qilish usullarini o'rgatish.",
+    "C": "Ruda uyumlarining kimyoviy tarkibini tahlil qilish usullarini va ularning xossalarini o'rganish.",
+    "D": "Yer osti konlarida qazish ishlarini boshqarish va xavfsizlik choralarini baholashni tushuntirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ruda uyumi hajmini hisoblashning birinchi bosqichida ruda uyumi planida nima amalga oshiriladi?",
+    "A": "Uyumning xarakterli nuqtalaridan parallel ravishda vertikal tekisliklar o'tkaziladi.",
+    "B": "Uyumning umumiy massasini aniqlash uchun yer osti qazish ishlarining samaradorligi tekshiriladi.",
+    "C": "Ruda uyumining atrof-muhitga ta'sirini baholash uchun ekologik monitoring o'tkaziladi.",
+    "D": "Uyumning mineral tarkibini laboratoriyada tahlil qilish uchun namunalarni yig'ish jarayoni boshlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Parallel ravishda o'tkazilgan vertikal kesimlar orasidagi masofalar qanday aniqlanadi?",
+    "A": "Plandan, plan masshtabi bo'yicha, o'lchab aniqlanadi.",
+    "B": "GPS (Global Positioning System) qurilmalari yordamida to'g'ridan-to'g'ri o'lchanadi.",
+    "C": "Geofizik tadqiqotlar natijasida olingan seismik to'lqinlarning tarqalish tezligiga asoslanib aniqlanadi.",
+    "D": "Qazish texnologiyalariga muvofiq, standart oralatish qoidalariga binoan o'rnatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qo'shni kesimlar yuzasining qiymatlari farqi 40% dan oshmasligi holati uchun to'g'ri bo'lak hajmi formulasi qaysi?",
+    "A": "Vᵢ = (Sᵢ + Sᵢ₊₁) / 2 ⋅ d, bu yerda S – kesim yuzasi, d – masofa.",
+    "B": "Vᵢ = (Sᵢ + Sᵢ₊₁ + √Sᵢ ⋅ Sᵢ₊₁) / 3 ⋅ d, bu yerda S – kesim yuzasi, d – masofa.",
+    "C": "Vᵢ = Sᵢ₊₁ / 2 ⋅ d, bu yerda S – kesim yuzasi, d – masofa.",
+    "D": "Vᵢ = Sᵢ ⋅ Sᵢ₊₁ ⋅ d, bu yerda S – kesim yuzasi, d – masofa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qo'shni kesimlar yuzasining qiymatlari farqi 40% dan oshib ketgan holatda qo'llaniladigan bo'lak hajmi formulasi qaysi?",
+    "A": "Vᵢ = (Sᵢ + Sᵢ₊₁ + √Sᵢ ⋅ Sᵢ₊₁) / 3 ⋅ d, bu yerda S – kesim yuzasi, d – masofa.",
+    "B": "Vᵢ = (Sᵢ + Sᵢ₊₁) / 2 ⋅ d, bu yerda S – kesim yuzasi, d – masofa.",
+    "C": "Vᵢ = Sᵢ ⋅ Sᵢ₊₁ / d, bu yerda S – kesim yuzasi, d – masofa.",
+    "D": "Vᵢ = (Sᵢ + d) ⋅ Sᵢ₊₁, bu yerda S – kesim yuzasi, d – masofa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ruda uyumining umumiy hajmi (V) hisoblangan bo'laklar hajmlaridan qanday formula yordamida topiladi?",
+    "A": "V = ∑_{i=1}^{n} Vᵢ",
+    "B": "V = V₁ ⋅ V₂ ⋅ ... ⋅ Vₙ",
+    "C": "V = V_max - V_min",
+    "D": "V = (V₁ + Vₙ) / 2",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliy mashg'ulotning maqsadida qayd etilganidek, grafik materiallar bilan ishlash malakasini rivojlantirishning ahamiyati nimada?",
+    "A": "Hisoblash natijalarini tahlil qilish va vizualizatsiya qilish, shuningdek, loyihalash ko'nikmalarini kuchaytirish.",
+    "B": "Faqatgina dasturiy ta'minot yordamida murakkab modellar yaratish qobiliyatini oshirishga qaratilgan.",
+    "C": "Uskunalarining ishlash samaradorligini monitoring qilish va ularning texnik holatini baholash.",
+    "D": "Boshqa mutaxassislar bilan aloqa qilish va umumiy konchilik muammolarini muhokama qilishda yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qiya masofa (S) va qiyalik burchagi (α) ma'lum boʻlganda, gorizontal masofa (D) qaysi formula orqali hisoblanadi?",
+    "A": "D = S ⋅ cos α formulasi yordamida aniqlanadi.",
+    "B": "D = S ⋅ sin α formulasi yordamida aniqlanadi.",
+    "C": "D = S² - h² formulasi yordamida aniqlanadi.",
+    "D": "D = S / tan α formulasi yordamida aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qiya masofani geodezik asboblar yordamida oʻlchash jarayonining birinchi bosqichi nimadan iborat?",
+    "A": "Geodezik asbobni boshlangʻich nuqta (A) ustiga aniq oʻrnatish.",
+    "B": "Nishon yoki prizmani yakuniy nuqta (B)ga joylashtirishni taʼminlash.",
+    "C": "Elektron taxeometr yordamida vertikal burchakni ehtiyotkorlik bilan oʻlchash.",
+    "D": "Olingan oʻlchov natijalarini toʻgʻri hisobga olish va tahlil qilish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qiya chiziqning gorizontal qoʻyilishini aniqlash ishlari qaysi sohalarda keng qoʻllaniladi?",
+    "A": "Qurilish geodeziyasi, konchilik ishlari, yoʻl qurilishi va kartografiya sohalarida.",
+    "B": "Tibbiyot, farmatsevtika, biologiya va ekologiya kabi inson salomatligi yoʻnalishlarida.",
+    "C": "Adabiyot, sanʼat, musiqa, teatr va kino ijodi kabi madaniy faoliyatlarda.",
+    "D": "Astronomiya, astrologiya, okeanografiya, meteorologiya va geologiya sohalarida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar qiya masofa (S) 125.60 m va qiyalik burchagi (α) 17° 30′ boʻlsa, gorizontal masofa (D) qancha boʻladi?",
+    "A": "Gorizontal masofa (D) taxminan 119.69 m ni tashkil etadi.",
+    "B": "Gorizontal masofa (D) taxminan 105.25 m ni tashkil etadi.",
+    "C": "Gorizontal masofa (D) taxminan 125.60 m ni tashkil etadi.",
+    "D": "Gorizontal masofa (D) taxminan 38.07 m ni tashkil etadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki nuqta orasidagi balandlik farqi (ΔH) ularning otmetkalari (H_A va H_B) orqali qanday formula bilan topiladi?",
+    "A": "Balandlik farqi ΔH = H_B – H_A formulasi orqali aniqlanadi.",
+    "B": "Balandlik farqi ΔH = H_A + H_B formulasi orqali aniqlanadi.",
+    "C": "Balandlik farqi ΔH = (H_A + H_B) / 2 formulasi orqali aniqlanadi.",
+    "D": "Balandlik farqi ΔH = H_A ⋅ H_B formulasi orqali aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xaritada oʻlchangan masofa (d_x) va masshtab maxraji (M) ma'lum boʻlsa, haqiqiy gorizontal masofa (D) qaysi formula bilan topiladi?",
+    "A": "D = d_x × M formulasi bilan topiladi.",
+    "B": "D = d_x / M formulasi bilan topiladi.",
+    "C": "D = M / d_x formulasi bilan topiladi.",
+    "D": "D = d_x + M formulasi bilan topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xaritada oʻlchangan masofa (d_x) 6.2 sm va masshtab 1:10000 boʻlsa, haqiqiy gorizontal masofa (D) qancha boʻladi?",
+    "A": "Haqiqiy gorizontal masofa (D) 620 m ni tashkil etadi.",
+    "B": "Haqiqiy gorizontal masofa (D) 62 m ni tashkil etadi.",
+    "C": "Haqiqiy gorizontal masofa (D) 6200 m ni tashkil etadi.",
+    "D": "Haqiqiy gorizontal masofa (D) 6.2 m ni tashkil etadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taxeometrik syomkaning teodolit syomkadan farqi nimada asoslanadi?",
+    "A": "Teodolit syomkadan tashqari joy relyefini syomka qilish imkoniyati mavjudligida farq qiladi.",
+    "B": "Teodolit syomkasi faqat burchaklarni, taxeometr esa faqat masofalarni o'lchaydi.",
+    "C": "Taxeometrik syomkada faqat gorizontal burchaklar, teodolitda esa faqat vertikal burchaklar o'lchanadi.",
+    "D": "Teodolit syomkasi kamroq aniqlikda, taxeometrik syomka esa har doim yuqori aniqlikda bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taxeometrik syomkaning asosiy kamchiligi nima deb ko'rsatilgan?",
+    "A": "Planni tuzishda bajaruvchining joy bilan taqqoslash imkoni yo'qligi uning kamchiligidir.",
+    "B": "O'lchov natijalarini qayta ishlash uchun qo'shimcha dasturiy ta'minot talab etilishi.",
+    "C": "Asbobning og'irligi va katta hajmi uni tashishni qiyinlashtirishi.",
+    "D": "Ob-havo sharoitlariga sezgir bo'lishi va maxsus himoyani talab qilishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Leica (Shveysariya) tomonidan ishlab chiqilgan TPS seriyali elektron taxeometrlar asosan qanday syomkalami bajarishga mo'ljallangan?",
+    "A": "Topografik, kadastr, qurilish syomkalarini bajarishga mo'ljallangan asboblar.",
+    "B": "Meteorologik va okeanografik o'lchovlarni amalga oshirishga ixtisoslashgan asboblar.",
+    "C": "Astronomik kuzatuvlar va kosmik ob'ektlarni tadqiq qilish uchun ishlab chiqilgan.",
+    "D": "Tibbiy diagnostika va yuqori aniqlikdagi jarrohlik amaliyotlari uchun yaratilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Leica TPS seriyali elektron taxeometrlar orasida TSR qanday turdagi taxeometrni anglatadi?",
+    "A": "TSR – qaytargichsiz o'lchashlarni bajariladigan taxeometrlarni ifodalaydi.",
+    "B": "TSR – faqat vertikal burchaklarni aniq o'lchashga xizmat qiladigan taxeometrlardir.",
+    "C": "TSR – faqat gorizontal masofalarni o'lchash uchun mo'ljallangan oddiy qurilmalardir.",
+    "D": "TSR – ob'ektlarni avtomatik kuzatish funksiyasiga ega bo'lgan zamonaviy asbobdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "South N3 taxeometrining koʻrish trubkasi (teleskop) qanday asosiy vazifani bajaradi?",
+    "A": "Nishonni aniq koʻrish va masofani oʻlchash uchun linzalar tizimidan iborat bo'lib, aniqlikka ta'sir qiladi.",
+    "B": "U asbobning quvvat sarfini kamaytirish va batareya ish vaqtini uzaytirish uchun xizmat qiladi.",
+    "C": "U asbobning gorizontal aylanish tezligini nazorat qilish va kerakli burchak ostida to'xtatish uchun.",
+    "D": "U o'lchangan ma'lumotlarni simsiz aloqa orqali boshqa qurilmalarga uzatish imkoniyatini beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "South N3 taxeometrining optik qismlaridan biri bo'lgan ob'ektivning asosiy vazifasi nima?",
+    "A": "Oʻlchanayotgan ob'ektdan nurni yigʻadi va keyinchalik uni fokuslash jarayonini amalga oshiradi.",
+    "B": "Asbobning ichki tizimlarida yuzaga kelgan optik xatolarni avtomatik ravishda tuzatish.",
+    "C": "O'lchangan masofalarni raqamli ma'lumotlarga aylantirish va xotiraga saqlash tizimini boshqarish.",
+    "D": "Atmosfera sharoitlaridagi o'zgarishlarni aniqlash va o'lchov natijalariga ta'sirini kamaytirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron taxeometrlar bilan bekat nuqtalari balandligi qanday usulda aniqlanadi?",
+    "A": "Balandlik trigonometrik nivelirlash orqali, qiyalik burchak va masofa o'lchash bilan aniqlanadi.",
+    "B": "Balandlik faqat GPS orqali olinadigan koordinata ma'lumotlari asosida hisoblanadi.",
+    "C": "Balandlikni aniqlash uchun mexanik nivelirlash asboblari va darajali reyka ishlatiladi.",
+    "D": "Balandliklar faqat atmosferik bosim va harorat o'zgarishlarini hisobga olgan holda aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi dasturlardan qaysi biri elektron taxeometrdan olingan ma'lumotlarni qayta ishlash uchun ishlatiladigan dasturiy ta'minot hisoblanadi?",
+    "A": "Leica Geo Office, Trimble Business Center, Civil 3D kabi dasturlardan keng foydalaniladi.",
+    "B": "Adobe Photoshop, Microsoft Word, Google Chrome kabi dasturlar asosiy vosita hisoblanadi.",
+    "C": "Faqatgina Notepad va Paint kabi oddiy matn muharrirlari va rasm tahrirlovchilari ishlatiladi.",
+    "D": "ArcGIS, QGIS, Global Mapper kabi geografik axborot tizimlari uchun mo'ljallangan dasturlar asosiy hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Loyiha papkasini tayyorlash bosqichida qanday fayllar bitta ishchi papkaga joylashtiriladi?",
+    "A": "Elektron taxeometrdan olingan XYZ koordinata fayli, DWG chizmasi, CSV, TXT, DXF va boshqa yordamchi fayllar.",
+    "B": "Faqatgina ZIP formatidagi arxiv fayllari va qisqa matnli hujjatlar, boshqa turdagi fayllar saqlanmaydi.",
+    "C": "Ishchi papkaga faqatgina rasm fayllari va audio yozuvlar joylashtiriladi, texnik hujjatlar chetda qoladi.",
+    "D": "Faqat dasturlarning o'rnatish fayllari va tizim resurslari, loyihaga oid fayllar alohida papkada saqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Text to Columns Wizard (Ustunlarga ajratish ustasi) oynasida birinchi qadamda qaysi usul tanlanadi?",
+    "A": "Birinchi oynada Delimited (Ajratuvchi belgilar bo'yicha) usuli tanlanadi, chunki bu usul ma'lumotlarni ajratishni ta'minlaydi.",
+    "B": "Fixed width (Qattiq enli) usuli tanlanadi, chunki bu usulda ma'lumotlar aniq belgilangan ustun kengliklariga ega bo'lishi kerak.",
+    "C": "General (Umumiy) usuli tanlanadi, chunki u ma'lumotlarni qo'lda ustunlarga ajratish imkoniyatini beradi, avtomatika ishlamaydi.",
+    "D": "Date (Sana) yoki Time (Vaqt) usuli tanlanadi, chunki koordinata ma'lumotlari asosan vaqt formatiga ega deb hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Delimited usuli koordinata ma'lumotlarini alohida ustunlarga ajratishda qanday prinsip asosida ishlaydi?",
+    "A": "Bu usul koordinatalar orasidagi boʻsh joy, vergul yoki boshqa ajratuvchi belgilar asosida ma'lumotlarni alohida ustunlarga ajratishni ta'minlaydi.",
+    "B": "Bu usul ma'lumotlarning aniq belgilangan uzunligiga tayanib ishlaydi, ajratuvchi belgilarni hisobga olmaydi.",
+    "C": "Delimited usuli faqatgina raqamli ma'lumotlarni ajratish uchun mo'ljallangan, matnli ma'lumotlarni e'tiborsiz qoldiradi.",
+    "D": "Ushbu usul ma'lumotlarni faqatgina bosh harflarga qarab ajratadi, qolgan barcha belgilar birga saqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Microsoft Excel dasturida XYZ koordinata faylini ochishdan so'ng qanday jarayon amalga oshiriladi?",
+    "A": "Fayl ochilgandan so'ng, undagi barcha koordinatalarning to'liq va to'g'ri yuklanganligi tekshiriladi.",
+    "B": "Fayl avtomatik tarzda PDF formatiga o'tkaziladi va uni tahrirlash imkoniyati butunlay yo'qoladi.",
+    "C": "Barcha koordinata ma'lumotlari darhol o'chiriladi va Excel yangi, bo'sh jadval yaratadi.",
+    "D": "Excel dasturi avtomatik ravishda chizmalar yaratishga kirishadi, lekin ma'lumotlarni tekshirish talab qilinmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mazkur amaliy mashg'ulotda Data menyusidan foydalanishning asosiy maqsadi nimadan iboratligi aytilgan?",
+    "A": "Koordinata ma'lumotlarini keyingi bosqichda alohida ustunlarga ajratish, bu Civil 3D dasturi talabi hisoblanadi.",
+    "B": "Ma'lumotlar jadvalini rangli qilish va shriftdan foydalanishni o'zgartirish, bu vizual jozibadorlikni oshiradi.",
+    "C": "Excelda yangi formulalar yaratish va ularni avtomatik hisoblashga moslashish, bu murakkab matematik vazifalarni hal qiladi.",
+    "D": "Faqatgina ma'lumotlarni qog'ozga chop etish uchun tayyorlash, boshqa har qanday tahliliy amallar chetda qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taxeometrik syomkaning dastlabki natijasi boʻlgan dala o'lchovlari yakuniy mahsulot hisoblanadimi?",
+    "A": "Yo'q, ular yakuniy mahsulot emas, chunki ular faqat boshlang'ich axborot boʻlib, kameral ishlovdan soʻng plan koʻrinishiga keltiriladi.",
+    "B": "Ha, ular yakuniy mahsulotdir, chunki barcha kerakli ma'lumotlar dala sharoitida to'liq yig'ilgan bo'ladi va qo'shimcha ishlov talab qilinmaydi.",
+    "C": "Qisman ha, qisman yo'q; ayrim hollarda yakuniy bo'lishi mumkin, ammo asosan ma'lumotlar keyinchalik qayta ishlanishga muhtoj bo'ladi.",
+    "D": "Faqat relyef elementlari uchun yakuniy hisoblanadi, vaziyat elementlari esa kameral ishlovdan o'tishi shart hisoblanmaydi toʻgʻri emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Topografik plan tuzish jarayoni o'z ichiga qanday asosiy bosqichlarni oladi?",
+    "A": "Oʻlchangan nuqtalarning koordinatalari, balandlik belgilari va vaziyat elementlari asosida joyning grafik modelini yaratish.",
+    "B": "Faqat yer yuzasining baland-pastlik shakllarini aniqlash va ularni oddiy eskizlar shaklida qog'ozga tushirish amaliyoti bilan cheklanadi.",
+    "C": "Qurilish loyihalari uchun faqatgina bino va inshootlarning o'rnini aniqlashga qaratilgan va relyef ma'lumotlarisiz tuziladigan hujjat.",
+    "D": "Geodezik hisoblashlar va matematik qayta ishlashlarsiz, faqat kuzatuvlar asosida yuzaki ma'lumotlarni yig'ish va ularni taqdim etish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Relyefning ta'rifi va uning topografik plandagi elementlari qaysilar hisoblanadi?",
+    "A": "Relyef — yer yuzasining baland-pastlik shakllari majmuasi bo'lib, gorizontallar, balandlik belgilari, qiyalik yo'nalishi bilan ifodalanadi.",
+    "B": "Relyef — faqat tog'li hududlarning umumiy ko'rinishidir; u faqat cho'qqilar va vodiylar bilan belgilanadi va gorizontallarsiz tasvirlanadi.",
+    "C": "Relyef — suv havzalari va daryolarining joylashuvini ko'rsatuvchi ma'lumotlar majmuasi bo'lib, jarliklar va suvayirg'ichlarni aks ettirmaydi.",
+    "D": "Relyef — faqat bino va inshootlarning o'rnini belgilaydigan elementlar yig'indisi bo'lib, u inson faoliyati natijasida shakllangan shakllarni o'z ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Topografik planni yakuniy rasmiylashtirish bosqichida qanday elementlar joylashtirilishi zarur?",
+    "A": "Hudud nomi, shimol yoʻnalishi, koordinata toʻri, koordinata qiymatlari va boshqa zarur matnli ma'lumotlar kabi elementlar.",
+    "B": "Faqat texnik jihatdan muhim bo'lgan ma'lumotlar, masalan, ishlatilgan algoritmlar ro'yxati va dasturiy ta'minot versiyalari.",
+    "C": "Asosan, plan tuzuvchi mutaxassisning shaxsiy fotosurati, uning elektron manzili va telefon raqami kabi shaxsiy ma'lumotlar.",
+    "D": "Faqat bino va inshootlarning ichki rejalari, ularning funksional zonalarini ko'rsatuvchi sxemalar va loyihaviy o'zgarishlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Triangulyatsiya usulining geodezik mohiyati quyidagi ta'riflarning qaysi birida toʻgʻri ifodalangan?",
+    "A": "Geodezik tarmoqni oʻzaro bog'langan uchburchaklar tizimi koʻrinishida qurish usulidir, bunda burchaklar oʻlchanadi.",
+    "B": "Geodezik tarmoqni faqat toʻrtburchaklar va beshburchaklar orqali aniqlaydigan zamonaviy geodezik texnologiya.",
+    "C": "Tarmoqning barcha tomon uzunliklari bevosita oʻlchanadigan va burchaklari hisoblanadigan murakkab jarayon.",
+    "D": "Faqat bir nuqtaning koordinatalarini aniqlashga qaratilgan, qolgan nuqtalarni triangulyatsiyasiz aniqlash usuli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Triangulyatsiya tarmoqlarida I klass uchun oʻrtacha tomon uzunligi qanday oralig'da bo'ladi?",
+    "A": "20-25 km, bu eng yuqori aniqlikni talab qiladigan keng hududlarni qamrab oluvchi tarmoqlar uchun mosdir.",
+    "B": "10-20 km, bu oʻrta masofalardagi geodezik vazifalarni bajarish uchun ishlatiladigan tarmoq sinfini bildiradi.",
+    "C": "5-10 km, bu kichikroq hududlar va maxsus muhandislik ishlari uchun qoʻllaniladigan tarmoq klassidir.",
+    "D": "2-5 km, bu eng qisqa masofalar uchun moʻljallangan va asosan zichlashtirish tarmoqlarida qoʻllaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Triangulyatsiya tarmoqlarida eng qulay geometrik shakl qaysi biri hisoblanadi?",
+    "A": "Teng tomonli uchburchak, chunki uning barcha burchaklari 60° ga teng boʻlib, optimal hisoblanadi.",
+    "B": "O'tmas burchakli uchburchak, bu shakl burchaklarni aniqroq oʻlchashga imkon beradi va oson hisoblanadi.",
+    "C": "Toʻgʻri burchakli uchburchak, ayniqsa bir burchagi 90° boʻlsa, bu trigonometrik hisoblarni soddalashtiradi.",
+    "D": "Turli tomonli uchburchak, bu shakl istalgan joyda tarmoq qurishga imkon beradi, ammo hisobi murakkab.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan 'a' tomoni va burchaklar boʻyicha 'b' tomonining uzunligini hisoblash uchun qaysi formula qo'llaniladi?",
+    "A": "b = (a sin β) / sin α, bu sinuslar teoremasidan kelib chiqadigan asosiy formula hisoblanadi.",
+    "B": "b = (a sin α) / sin β, bu formulada burchaklarning joylashuvi notoʻgʻri ko'rsatilgan, bu esa xatoga olib keladi.",
+    "C": "b = a cos β / cos α, bu kosinuslarga asoslangan formula boʻlib, tomonlarni hisoblash uchun xato usuldir.",
+    "D": "b = a ⋅ tan β / tan α, bu trigonometrik nisbatlarga asoslangan, ammo triangulyatsiyada kamdan-kam qoʻllaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yangi punkt koordinatalari (X₂, Y₂) avvalgi punkt (X₁, Y₁) va orttirmalar (ΔX, ΔY) orqali qanday topiladi?",
+    "A": "X₂ = X₁ + ΔX va Y₂ = Y₁ + ΔY, bu formulalar yangi punkt koordinatalarini aniqlash uchun ishlatiladi.",
+    "B": "X₂ = X₁ - ΔX va Y₂ = Y₁ - ΔY, bu formulalar nuqtaning teskari yoʻnalishdagi koordinatalarini hisoblaydi.",
+    "C": "X₂ = X₁ ⋅ ΔX va Y₂ = Y₁ ⋅ ΔY, bu formulalar koordinata oʻzgarishlarini koʻpaytirish uchun emas.",
+    "D": "X₂ = ΔX - X₁ va Y₂ = ΔY - Y₁, bu formulalar matematik jihatdan notoʻgʻri va koordinatalarni aniqlamaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Triangulyatsiya punktlariga qoʻyiladigan topografik talablardan biri qaysi?",
+    "A": "Punktlar qulay joylashgan boʻlishi va asboblarni o'rnatish imkoniyati mavjud boʻlishi kerak.",
+    "B": "Punktlar doimiy ravishda suv ostida qoladigan joylarda bo'lishi kerak, bu aniqlikni oshiradi.",
+    "C": "Punktlar aholi zich joylashgan hududlarda bo'lishi shart, bu ularni doimiy nazorat qilishni osonlashtiradi.",
+    "D": "Punktlar baland binolar tomida joylashishi kerak, bu boshqa punktlarga koʻrinishni cheklaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy triangulyatsiya jarayonida elektron taxeometr qaysi maqsadda qoʻllaniladi?",
+    "A": "Burchaklar oʻlchanadi, bu esa triangulyatsiya hisob-kitoblari uchun aniq ma'lumotlar bazasini ta'minlaydi.",
+    "B": "Tayanch punktlarning koordinatalari aniqlanadi, bu asosan GNSS tizimlari orqali amalga oshiriladigan vazifadir.",
+    "C": "Dasturiy ta'minotda tenglashtirish ishlari bajariladi, bu esa maxsus kompyuter dasturlari yordamida amalga oshiriladi.",
+    "D": "Yakuniy koordinatalar olinadi, bu barcha oʻlchashlar va hisoblashlar yakunlanganidan soʻnggi bosqichdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "GPS sun'iy yo'ldoshlari yer sathidan qancha balandlikda joylashgan va ularning yerni bir marta aylanish vaqti qancha daqiqani tashkil etadi?",
+    "A": "Sun'iy yo'ldoshlar 20200 km balandlikda joylashgan bo'lib, yerni aylanish vaqti 11 soat 58 minutni, ya'ni 718 daqiqani tashkil etadi.",
+    "B": "Ular 22000 km balandlikda orbitada harakatlanadi, yerni aylanish uchun esa 12 soat 50 minut, ya'ni 770 daqiqa sarflaydi.",
+    "C": "Yo'ldoshlar 19500 km balandlikda joylashgan, ularning to'liq aylanish vaqti 11 soat 30 minut, ya'ni 690 daqiqa bo'ladi.",
+    "D": "Ular 21000 km balandlikda aylanadi, to'liq orbitani bajarish uchun 12 soat 15 minut, ya'ni 735 daqiqa vaqt ketadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "GPS sun'iy yo'ldoshlari qaysi asosiy chastotada ishlaydi va L1 hamda L2 signallari qanday aniq chastota qiymatlariga egaligini ko'rsating?",
+    "A": "Asosiy chastota 10.23 MGs; L1 signali 1575.42 MGs, L2 signali esa 1227.60 MGs chastotaga ega.",
+    "B": "Asosiy chastota 1.023 MGs; L1 signali 1575.42 MGs, L2 signali esa 1227.60 MGs chastotaga ega.",
+    "C": "Asosiy chastota 10.23 MGs; L1 signali 1227.60 MGs, L2 signali esa 1575.42 MGs chastotaga ega.",
+    "D": "Asosiy chastota 15.42 MGs; L1 signali 10.23 MGs, L2 signali esa 12.27 MGs chastotaga ega bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "GPS sun'iy yo'ldoshlari tomonidan yuboriladigan signallarni modulyatsiyalash uchun qanday asosiy kodlar qo'llaniladi va ularning chastotalari qancha?",
+    "A": "Signallar Coarse Acquisition (C/A) (hozirgi S-kodi) va Precise (P-kodi) kodlari bilan modulyatsiyalanadi, 1.023 MGs (S-kod) va 10.23 MGs (P-kod) chastotalarda.",
+    "B": "Signallarni modulyatsiyalash uchun faqat standart A-kodi va aniq R-kodi ishlatiladi, 1.023 MGs (A-kod) va 10.23 MGs (R-kod) chastotalarda.",
+    "C": "Asosan umumiy P-kodi va aniq S-kodi qo'llaniladi, 1.023 MGs (P-kod) va 10.23 MGs (S-kod) chastotalarida uzatiladi.",
+    "D": "Barcha signallar L1-kodi va L2-kodi yordamida modulyatsiyalanadi, 1575.42 MGs (L1) va 1227.60 MGs (L2) chastotalarida.",
+    "javob": "A"
+  },
+  {
+    "savol": "GPS tizimida PPS (Precise Positioning Service) va SPS (Standard Positioning Service) xizmatlari tomonidan ta'minlanadigan joylashuv aniqlik darajasi qanchalik farq qiladi?",
+    "A": "SPS 100-300 m gacha aniqlikni, PPS esa 5-10 m gacha aniqlikni ta'minlab, sezilarli farqni namoyon etadi.",
+    "B": "SPS 10-20 m gacha aniqlikni, PPS esa 1-2 m gacha aniqlikni ta'minlaydi, bu katta farqni ko'rsatadi.",
+    "C": "SPS 50-100 m gacha aniqlikni, PPS esa 10-20 m gacha aniqlikni beradi, bu ularning aniqlik darajasida farqlanishini bildiradi.",
+    "D": "SPS 200-400 m gacha aniqlikni, PPS esa 2-5 m gacha aniqlikni kafolatlaydi, bu ularning imkoniyatlarida farq borligini ko'rsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "GPS tizimining foydalanuvchi segmenti qanday asosiy apparat komponentlaridan tashkil topgan va uning vazifasi nimalardan iborat?",
+    "A": "Asosan energiya bilan ta'minlovchi asbob, ixcham priyomnik protsessor va yo'naltirilmagan antennadan iborat.",
+    "B": "Uning tarkibiga displey, klaviatura, asosiy xotira qurilmasi va uzatuvchi radio antennasi kiradi.",
+    "C": "Foydalanuvchi segmenti markaziy protsessor, yuqori sezgir qabul qilgich va yo'nalishli parabolik antennadan iboratdir.",
+    "D": "Asosan o'rnatilgan kompyuter, sensorli ekran, batareya quvvat manbai va yuqori chastotali uzatuvchi qismdan tashkil topadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Navigatsiya axborot blokiga kirish muhim bo'lsa qaysi turdagi priyomnik, va ma'lumotli fazani postprotsessorda qayta ishlash talab qilinsa qaysi priyomnik afzalroq?",
+    "A": "Navigatsiya axborot bloki muhim bo'lsa kod bilan bog'langan priyomnik, ma'lumotli fazani postprotsessorda qayta ishlashda esa kodsiz priyomnik afzalroq.",
+    "B": "Har ikki holatda ham soxta-oraliqni o'lchaydigan priyomnikdan foydalanish eng yaxshi yechim hisoblanadi.",
+    "C": "Navigatsiya bloki uchun ma'lumotli faza priyomnigi, postprotsessor uchun esa P-kodli priyomnik afzal ko'riladi.",
+    "D": "Har qanday vaziyatda ham ikkilamchi chastotali priyomnikdan foydalanish yuqori aniqlikni kafolatlaydi.",
+    "javob": "A"
+  }
+]

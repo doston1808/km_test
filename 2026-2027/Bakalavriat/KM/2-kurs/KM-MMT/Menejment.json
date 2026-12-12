@@ -1,0 +1,1458 @@
+[
+  {
+    "savol": "Boshqaruv darajalariga ko'ra megodarajadagi boshqaruv obyektini aniqlang.",
+    "A": "Iqtisodiyotdagi muayyan sektor yoki tarmoq",
+    "B": "Respublika, viloyat, shahar hamda tumanlar",
+    "C": "Alohida korxona, tashkilot, firma va xodim",
+    "D": "Sud hokimiyati organlari va vazirlik tizimi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mikrodarajada boshqaruv subyekti hisoblangan bo'g'inlar to'g'ri ko'rsatilgan qatorni toping.",
+    "A": "Jamoa kengashi va raislar, firma prezidenti, korxona rahbarlari, bo'g'in boshliqlari",
+    "B": "Qonun chiqaruvchi va ijro etuvchi hokimiyat, viloyat hamda tuman xalq deputatlari",
+    "C": "Tarmoqlararo qo'mitalar, sohaviy vazirliklar va davlat agentliklarining rahbarlari",
+    "D": "Xalqaro tashkilotlar vakillari, xorijiy investorlar hamda mustaqil auditorlik guruhi",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv muammosini taxminan 6 ming yil oldin birinchi bo'lib kimlar hal qilishga kirishgan?",
+    "A": "Qadimgi Misr davlati vakillari",
+    "B": "Qadimgi Rim imperiyasi arboblari",
+    "C": "Qadimgi Yunoniston faylasuflari",
+    "D": "Qadimgi Xitoy saroy vazirlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Qadimgi misrliklar boshqaruv sohasida qanday muhim masalani ko'targanlar?",
+    "A": "Odamlar faoliyatini rejalashtirish, nazorat qilish va boshqaruvni markazlashtirmaslikni",
+    "B": "Ishlab chiqarish qurollarini to'liq davlat tasarrufiga o'tkazish va erkin savdo qilishni",
+    "C": "Harbiy intizomni kuchaytirish orqali ishchilar ustidan mutlaq nazorat o'rnatish tizimini",
+    "D": "Davlat xazinasini boyitish uchun soliq tizimini qat'iy markazlashtirish zarurligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Abu Ali ibn Sino boshqaruv nuqtai nazaridan jamiyat aholisini qaysi uch guruhga ajratgan?",
+    "A": "Boshqaruvchilar, mehnatkashlar, harbiylar",
+    "B": "Hukmdorlar, ulamolar, qonun chiqaruvchilar",
+    "C": "Amaldorlar, savdogarlar, dehqonlar toifasi",
+    "D": "Ziyolilar, kosiblar, xizmat ko'rsatuvchilar",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqariluvchi obyekt boshqa obyektlar bilan o'zaro bog'lanishda qaraladigan tahlil usuli qaysi?",
+    "A": "Kompleks yondashuv usuli",
+    "B": "Vaziyatli yondashuv usuli",
+    "C": "Tarkibiy yondashuv usuli",
+    "D": "Eksperiment yondashuvi usuli",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv maqsadida turli so'rovnomalar, suhbatlar va testlar o'tkazish qaysi usulga tegishli?",
+    "A": "Sotsiologik kuzatuv usuli",
+    "B": "Eksperimental tadqiqot usuli",
+    "C": "Iqtisodiy-matematik yondashuv",
+    "D": "Tarkibiy tahlil qilish usuli",
+    "javob": "A"
+  },
+  {
+    "savol": "F. Teylor tomonidan yozilgan fundamental asarlar ketma-ketligi qaysi bandda to‘g‘ri ifodalangan?",
+    "A": "«Kelishuv tizimi» (1895), «Sex menejmenti» (1903) va «Ilmiy menejment tamoyillari» (1911).",
+    "B": "«Mehnat taqsimoti» (1895), «Klassik boshqaruv» (1903) hamda «Ma’muriy menejment» (1911).",
+    "C": "«Ishlab chiqarish» (1895), «Sanoat korxonasi» (1903) hamda «Yangi industrial tizim» (1911).",
+    "D": "«Ilmiy tamoyillar» (1895), «Boshqaruv usullari» (1903) va «Empirik tahlil asoslari» (1911).",
+    "javob": "A"
+  },
+  {
+    "savol": "Axloqiy fanlar yoki bixevioristik maktabning (1950-yildan hozirgacha) bosh maqsadi nima deb belgilangan?",
+    "A": "Tashkilot faoliyati samaradorligini uning insoniy resurslari salohiyatini oshirish orqali yuksaltirish.",
+    "B": "Ishlab chiqarish jarayonlarini to‘liq mexanizatsiyalash orqali inson mehnati sarfini kamaytirish.",
+    "C": "Korxona ichki nizolarini faqat qat’iy ma’muriy jazo choralari vositasida bartaraf etishga intilish.",
+    "D": "Mehnat operatsiyalarini standartlashtirish orqali vaqt me’yorlarini qat’iy belgilab chiqish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Anri Fayolning «Mehnat taqsimoti» tamoyilining mazmuni qaysi javobda to‘g‘ri ifodalangan?",
+    "A": "Ixtisoslashuv orqali ko‘p va sifatli mahsulot olish hamda maqsadlar sonini keskin qisqartirish.",
+    "B": "Barcha xodimlarni bir vaqtning o‘zida turli xil kasbiy vazifalarni bajarishga to‘liq yo‘naltirish.",
+    "C": "Xodimlarning bir ish joyidan ikkinchisiga doimiy ravishda erkin rotatsiya qilinishini ta’minlash.",
+    "D": "Ishlab chiqarish jarayonida ixtisoslashuv darajasini tushirib umumiy faoliyatni kengaytirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fayolning «Yakkaboshlik» tamoyiliga binoan tashkilotda qanday tartib o‘rnatilishi shart?",
+    "A": "Har bir xodim bevosita faqat bitta boshliqdan buyruq va tegishli ko‘rsatmalarni olishi lozim.",
+    "B": "Har bir xodim bir necha mustaqil rahbarlardan bir xil vaqtda vazifa va topshiriq olishi kerak.",
+    "C": "Boshqaruv qarorlari jamoaning umumiy yig‘ilishida ko‘pchilik ovozi bilan qabul qilinishi darkor.",
+    "D": "Tashkilot xodimlari o‘z faoliyatlarini o‘zlari mustaqil rejalashtirib rahbarlarga hisobot bermasligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fayolning «Yo‘nalishning birxilligi» tamoyili mohiyati qaysi ta’rifda to‘g‘ri ochib berilgan?",
+    "A": "Yagona maqsad yo‘lidagi har bir guruh yagona reja asosida ishlashi va bitta rahbarga ega bo‘lishi.",
+    "B": "Tashkilotdagi barcha xodimlarning mutlaqo bir xil kasbiy vazifalarni ketma-ket bajarib borishi.",
+    "C": "Har xil guruhlarning o‘z mustaqil rejalari asosida alohida yo‘nalishlar bo‘ylab harakat qilishi.",
+    "D": "Boshqaruv apparatining ishlab chiqarish bo‘linmalari faoliyatiga aralashmasdan chetda turishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvning empirik ta’limi nimaga asoslanadi va qanday asosiy uslubni ilgari suradi?",
+    "A": "Firma va tashkilotlarning aniq boshqaruv tajribasini o‘rganish, takomillashtirish va tarqatishga.",
+    "B": "Faqat laboratoriya sharoitida olingan nazariy bilimlarni ishlab chiqarish jarayoniga tatbiq etishga.",
+    "C": "O‘tmish tajribalarini butunlay rad etib, faqatgina kelajak modellariga suyanib qaror chiqarishga.",
+    "D": "Boshqaruvni faqat umumiy falsafiy g‘oyalar va axloqiy mezonlar asosida tizimlashtirib borishga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elit nazariyasi tarafdorlari jamiyat va boshqaruv tizimini qanday toifalarga ajratganlar?",
+    "A": "Jamiyatni bo‘ysunuvchi olomonga, boshqaruvni esa «malakali» rahbarlar va «malakasiz» ko‘pchilikka.",
+    "B": "Jamiyatni boy va kambag‘allarga, boshqaruvni esa davlat xizmatchilari va xususiy tadbirkorlarga.",
+    "C": "Jamiyatni ziyolilar va dehqonlarga, boshqaruvni esa yosh yetakchilar hamda keksalar kengashiga.",
+    "D": "Jamiyatni ishlab chiqaruvchilarga, boshqaruvni esa texnik muhandislar va iqtisodiy tahlilchilarga.",
+    "javob": "A"
+  },
+  {
+    "savol": "F. Teylor tizimida ish me'yorini bajarmagan xodimlarga nisbatan qanday iqtisodiy chora belgilangan?",
+    "A": "Tarif stavkalarining 20-30 foizga pasaytirilishi hamda jarimalar qo'llanishi",
+    "B": "Oylik maoshlarning 40-50 foizga kesilishi va jamoat ishlariga jalb etilishi",
+    "C": "Mehnat ta'tillarining bekor qilinishi hamda lavozim maoshining to'xtatilishi",
+    "D": "Ishbay to'lovlar o'rniga soatbay tizimga o'tkazilib, moddiy jarima solinishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat sharoitlarining unumdorlikka ta'sirini o'rganuvchi fan sohasi Yevropa va AQSHda qanday nomlangan?",
+    "A": "Yevropada ergonomika, AQSHda esa sotsial injeneriya deb nomlangan",
+    "B": "Yevropada sotsial injeneriya, AQSHda esa sotsiometriya deb nomlangan",
+    "C": "Yevropada biotexnologiya, AQSHda esa mehnat psixologiyasi deb atalgan",
+    "D": "Yevropada sotsiologiya, AQSHda esa muhandislik kibernetikasi deyilgan",
+    "javob": "A"
+  },
+  {
+    "savol": "F. Teylor nazariyasidagi \"funktsional rahbarlik\" prinsipi qanday amaliy yondashuvni nazarda tutadi?",
+    "A": "Korxonada bitta usta o'rniga har biri o'z vakolatiga ega bir nechta usta bo'lishi",
+    "B": "Har bir ishchiga faqat bitta boshliq tomonidan qat'iy ko'rsatmalar berilishi",
+    "C": "Rahbarlarning vakolatlarini to'liq ravishda quyi ishchi guruhlariga topshirish",
+    "D": "Ishlab chiqarish ustalarining har oyda navbat bilan o'rin almashib faoliyat yuritishi",
+    "javob": "A"
+  },
+  {
+    "savol": "F. Teylorning ishchilarni rag'batlantirish prinsipiga binoan, xodimning maoshi nimaga bog'liq bo'lishi kerak?",
+    "A": "Har bir ishchining ish haqi uning shaxsiy mahsuldorligiga bevosita bog'liq bo'lishi",
+    "B": "Xodimning korxonadagi umumiy ish staji va egallagan ijtimoiy mavqeiga bog'liq bo'lishi",
+    "C": "Sexdagi barcha xodimlarning jamoaviy ishlab chiqargan yakuniy mahsulot hajmiga bog'liq",
+    "D": "Korxonaning yillik sof foydasi hamda umumiy fond mablag'larining tejalgan miqdoriga",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnatni innovatsion boshqarish qanday xususiyatlar va talablarga asoslanadi?",
+    "A": "Malakali mehnat, yuqori sifatli ishchi kuchi va inson resurslaridan epchil foydalanish",
+    "B": "Qat'iy me'yorlashtirilgan mehnat, arzon ishchi kuchi va ma'muriy jazolash choralari",
+    "C": "An'anaviy texnologiyalardan foydalanish, yalpi rejalashtirish va markaziy boshqaruv",
+    "D": "Xodimlarning o'zaro teng taqsimlangan maoshi hamda doimiy nazorat tizimining bo'lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "1980-yillarda mustaqil ishchi guruhlar tajribasini keng tatbiq etgan yetakchi kompaniyalar qaysilar?",
+    "A": "\"Volvo\", \"Ford\", \"Toyota\", IBM, ATT hamda \"Simens\" korporatsiyalari",
+    "B": "\"Apple\", \"Microsoft\", \"Samsung\", \"Sony\" hamda \"Panasonic\" konsernlari",
+    "C": "\"General Electric\", \"Boeing\", \"Airbus\", \"BMW\" hamda \"Nokia\" firmalari",
+    "D": "\"Amazon\", \"Google\", \"Hyundai\", \"Nestle\" hamda \"Volkswagen\" guruhlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Menejmentda rejalashtirish bosqichida qabul qilingan rejalarni yakuniy bosqichda nima qilish talab etiladi?",
+    "A": "Rejalarni bajarishi kerak bo'lgan, ularni amalga oshirishga javobgar shaxslarga yetkazish.",
+    "B": "Rejalarni maxfiy saqlagan holda ijrochilarning faoliyatini bevosita chetdan kuzatib borish.",
+    "C": "Qabul qilingan dastlabki rejalarni qayta o'rganmasdan darhol arxiv fondiga topshirib qo'yish.",
+    "D": "Kompaniya daromadlarini oshirish maqsadida rejalashtirilgan barcha xarajatlarni to'xtatish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvning tashkil etish vazifasi qanday maqsadli harakatlarni ko'zda tutadi?",
+    "A": "Tashkilotni bo'linmalarga ajratish va umumiy vazifalarni xodimlar o'rtasida taqsimlash.",
+    "B": "Korxonaning oylik sof foydasini faqat aksiyadorlar o'rtasida to'liq taqsimlab berish.",
+    "C": "Barcha boshqaruv vakolatlarini yagona mutaxassis qo'lida qat'iy jamlashga intilish.",
+    "D": "Ishlab chiqarish texnologiyalarini rejasiz ravishda to'liq chet el texnikasiga almashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri boshqaruvning bevosita tashkil etish vazifasi tarkibiga kirmaydi?",
+    "A": "Haqiqiy erishilgan natijalarni ilgari rejalashtirilgan ko'rsatkichlar bilan taqqoslash.",
+    "B": "Tashkilotning tashkiliy tuzilmasini shakllantirish va elementlar hamkorligini o'rnatish.",
+    "C": "Ishlab chiqarish, savdo va boshqa muhim jarayonlarni kundalik joriy tashkil etish.",
+    "D": "Tashkilot rivojlanishi davomida uni qaytadan isloh etish va tuzilmani qayta tuzish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvda qo'llaniladigan ijtimoiy motivatsiya usullariga qaysi javobda to'g'ri misol keltirilgan?",
+    "A": "Ijtimoiy tan olinish, tashakkurnoma bildirish, jamoada qoyil qolish va ehtirom ko'rsatish.",
+    "B": "Oylik maoshga qo'shimcha foizlar qo'shish va tekinga qimmatli qog'ozlar ulashib berish.",
+    "C": "Xodimni shaxsiy tashabbusi bilan yangi ishlab chiqarish uskunasiga xizmatga o'tkazish.",
+    "D": "Qo'shimcha lavozim majburiyatlarini joriy etib, xodimning javobgarlik doirasini kengaytirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Partisipativ motivatsiya usulining boshqaruv amaliyotidagi asosiy mazmuni nimadan iborat?",
+    "A": "Xodimlarni boshqaruv qarorlarini qabul qilish va tashkiliy faoliyatlarga jalb qilish.",
+    "B": "Barcha darajadagi mutaxassislarning harakatlarini qat'iy standartlar bilan cheklash.",
+    "C": "Kadrlar mehnatini faqat masofaviy shaklga o'tkazib, maoshi miqdorini doimiy qisqartirish.",
+    "D": "Xodimlar o'rtasida qat'iy iyerarxiya o'rnatib, o'zaro fikr almashishni to'liq taqiqlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Menejmentda muvofiqlashtirish vazifasining bosh maqsadi nimalardan iborat?",
+    "A": "Boshqaruv tizimi elementlari o'rtasida oqilona kommunikatsiyalar orqali mutanosiblik o'rnatish.",
+    "B": "Korxonada xizmat qilayotgan har bir xodimning faoliyatini uzluksiz videokuzatuv ostiga olish.",
+    "C": "Ishlab chiqarilayotgan mahsulot tannarxini sun'iy ravishda pasaytirish uchun xomashyoni tejash.",
+    "D": "Barcha boshqaruv jarayonlarini faqatgina yozma direktivalar asosida qat'iy yuritish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv tizimlari va ishlab chiqarishni ma'lum me'yoriy doiralarda ushlab turuvchi muvofiqlashtirish qaysi?",
+    "A": "Tartibga soluvchi muvofiqlashtirish turi.",
+    "B": "Rag'batlantiruvchi muvofiqlashtirish turi.",
+    "C": "Bartaraf etuvchi muvofiqlashtirish turi.",
+    "D": "Preventiv maqsadli muvofiqlashtirish turi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiy qabul qilingan xatti-harakatlar namunalari orqali xodimlar faoliyatini boshqaruvchi nazorat turi qaysi?",
+    "A": "Normativ nazorat mexanizmi",
+    "B": "Byurokratik nazorat usuli",
+    "C": "Aktivlar auditi jarayoni",
+    "D": "Birja boshqaruvi tizimi",
+    "javob": "A"
+  },
+  {
+    "savol": "Maqsadlarga erishish uchun harakatlar rejasini tuzish jarayoni boshqaruv qarorlarining qaysi funksiyasidir?",
+    "A": "Rejalashtirish strategiyasi funksiyasi",
+    "B": "Boshqarish talablari funksiyasi",
+    "C": "Umumiylikni boshqarish jarayoni",
+    "D": "Muvofiqlik nazorati ko‘rinishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Samaradorlikni o‘lchash, uni yaxshilash va qayta o‘lchashning uzluksiz jarayoni nima deb ataladi?",
+    "A": "Doimiy takomillashtirish jarayoni",
+    "B": "Ishlab chiqarish sifat kafolati",
+    "C": "Umumiylikni boshqarish mezoni",
+    "D": "Dastur va loyihalarni boshqarish",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi qaysi jarayon ishlab chiqarish liniyasida mahsulotni bevosita sinovdan o‘tkazish bilan bog‘liq?",
+    "A": "Sifat nazorati amaliyoti",
+    "B": "Sifat kafolati mexanizmi",
+    "C": "Benchmarking tadqiqotlari",
+    "D": "Metriklar hisob-kitoblari",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishlab chiqarish obyektlari, infratuzilma, dasturiy ta’minot va intellektual mulkni nazorat qilish qanday nomlanadi?",
+    "A": "Aktivlarni boshqarish",
+    "B": "Birja boshqaruvi usuli",
+    "C": "Umumiylikni boshqarish",
+    "D": "Talablarni boshqarish",
+    "javob": "A"
+  },
+  {
+    "savol": "Voqealarning kelib chiqishini aks ettirish vaqtiga qarab axborotlar qaysi turlarga ajratiladi?",
+    "A": "Tarixiy, joriy hamda perspektiv (kelajakdagi) axborotlarga",
+    "B": "Smenali, sutkali, haftalik hamda oylik davriy axborotlarga",
+    "C": "Dastlabki, joriy oraliq hamda tugallangan yakuniy axborotlarga",
+    "D": "Ichki jarayonlar, tashqi aloqalar hamda aralash axborotlarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv idoralari tomonidan qo‘llaniladigan ma’lumotlarni tartibga solish qanday atama bilan yuritiladi?",
+    "A": "Axborot massivi deb ataluvchi yig‘indi tizimi",
+    "B": "Axborot hajmi deb nomlanuvchi miqdoriy o‘lchov",
+    "C": "Axborot oqimi deb yuritiluvchi harakatlanish",
+    "D": "Axborot muhiti deb belgilanuvchi tashqi makon",
+    "javob": "A"
+  },
+  {
+    "savol": "Mazmuniga ko‘ra turkumlash belgisiga muvofiq axborotlar qanday guruhlarga ajratiladi?",
+    "A": "Iqtisodiy, huquqiy, sotsial, texnik va tashkiliy",
+    "B": "Ichki, tashqi, idoraviy, xalqaro hamda mintaqaviy",
+    "C": "Dastlabki, oraliq, umumlashtirilgan va yakuniy",
+    "D": "Oddiy, shartli-doimiy hamda o‘zgaruvchan turlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Kelish manbai va boshqaruvda foydalanish joyiga ko‘ra axborotlar qaysi guruhlarga bo‘linadi?",
+    "A": "Ichki axborot va tashqi axborot turlariga",
+    "B": "Iqtisodiy axborot va texnik axborotlarga",
+    "C": "Oraliq axborot va yakuniy axborot turiga",
+    "D": "Tarixiy axborot va joriy axborot guruhiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishonchlilik darajasi ko‘rsatkichiga qarab axborotlar qanday turlarga ajratiladi?",
+    "A": "Ishonchli va ehtimolli axborot guruhlariga",
+    "B": "To‘liq hamda to‘liq bo‘lmagan ma’lumotlarga",
+    "C": "O‘ta muhim va muhim bo‘lmagan xabarlarga",
+    "D": "Individual va funksional ko‘rsatkichlarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Mo'ljallanganligiga qarab axborotlar qanday turlarga ajratiladi?",
+    "A": "Bir maqsadli va ko'p maqsadli axborotlar",
+    "B": "Qisqa muddatli va uzoq muddatli turlar",
+    "C": "Individual va jamoaviy ma'lumotlar",
+    "D": "Boshlang'ich va yakuniy xabarnomalar",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaror qabul qilishdagi sog‘lom fikr yondashuvi qaysi jihatlarga tayanadi?",
+    "A": "Mavjud tarixiy ma’lumotlar hamda shaxsiy amaliy tajriba asosidagi o‘xshashliklarga.",
+    "B": "Murakkab statistik hisob-kitoblar va ilmiy gipotezalarni sinovdan o‘tkazish yo‘liga.",
+    "C": "Hech qanday mantiqiy asosga ega bo‘lmagan to‘satdan paydo bo‘luvchi ichki tuyg‘ularga.",
+    "D": "Faqat kollegial yig‘ilishlarda ko‘pchilik ovoz bilan qabul qilingan yakuniy qarorga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaror qabul qilishning ratsional usullari boshqa usullardan qaysi xususiyati bilan farqlanadi?",
+    "A": "Vaziyatning miqdoriy va sifat tahliliga tayanishi hamda oldingi tajribaga zid kelishi mumkinligi.",
+    "B": "Qarorning faqat rahbarning shaxsiy ichki sezgilari va his-tuyg‘ulari asosida shakllantirilishi.",
+    "C": "Avvalgi tajribada qo‘llanilgan usullarni o‘zgarishsiz aynan takrorlashga qaratilgan bo‘lishi.",
+    "D": "Ekspertlar o‘rtasida ovoz berish orqali ko‘pchilikning fikrini so‘zsiz qo‘llab-quvvatlashligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Majburiylik darajasi bo‘yicha boshqaruv qarorlari qanday xarakterga ega bo‘ladi?",
+    "A": "Qat’iy xarakterga ega bo‘lgan yoki tavsiya xarakteriga ega bo‘lgan qarorlar.",
+    "B": "Faqat tashkilot ichiga yoki faqat uning tashqarisiga yo‘naltirilgan qarorlar.",
+    "C": "Bitta bosqichda hal qilinadigan yoki ko‘p bosqichli ijroga ega bo‘lgan turlar.",
+    "D": "Yakka rahbar tomonidan chiqarilgan yoki guruh tomonidan qabul qilinganlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaror qabul qilishning zarurligini tan olish pallasi quyidagi qaysi bosqichni o‘z ichiga oladi?",
+    "A": "Muammo va maqsadni hal qilish mezonlarini belgilash jarayoni",
+    "B": "Qarorning bajarilishini bevosita amaliyotga joriy qilish ishi",
+    "C": "Qarorning ijrosi ustidan qat’iy va doimiy nazorat o‘rnatishlar",
+    "D": "Natijadorlik mezonlarini yakuniy tarzda chuqur baholash tartibi",
+    "javob": "A"
+  },
+  {
+    "savol": "'Birinchi qabul qilinadigan usul'ning asosiy qoidasi nimadan iborat?",
+    "A": "Variantlarni birinchi minimal ma’qul yechim topilmaguncha saralab borish",
+    "B": "Variantlarning faqat ijobiy va salbiy tomonlarini batafsil tahlil qilish",
+    "C": "Ishtirokchilarning yakdil fikriga tayangan holda qarorni qat’iy tasdiqlash",
+    "D": "Mutaxassislar o‘rtasida maxfiy so‘rovnomalar o‘tkazib xulosa ishlab chiqish",
+    "javob": "A"
+  },
+  {
+    "savol": "Takrorlanish va yangilik darajasiga ko‘ra boshqaruv qarorlari qanday bo‘ladi?",
+    "A": "Aniq qarorlar hamda noaniq qarorlar",
+    "B": "Qat’iy qarorlar va tavsiya qarorlar",
+    "C": "Rasmiy qarorlar va norasmiy qarorlar",
+    "D": "Oddiy qarorlar hamda murakkab qaror",
+    "javob": "A"
+  },
+  {
+    "savol": "Tanga tashlash yoki munajjimlar bilan maslahatlashish orqali qaror tanlash usuli nima deb ataladi?",
+    "A": "Flipizm yoki tasodifiy qaror qabul qilish usuli",
+    "B": "Ratsional yondashuvga asoslangan mantiqiy usul",
+    "C": "Sog‘lom fikrga tayanib xulosa chiqarish yondashuvi",
+    "D": "Oddiy ustuvorlik asosida muqobillarni saralash yo‘li",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashkilot yashash davrining ikkinchi bosqichi (o'sish)ning asosiy maqsadi nimadan iborat?",
+    "A": "Qisqa muddatli foydani ta'minlash hamda bozorning muayyan bir qismini egallash",
+    "B": "Korxonani zudlik bilan qayta tashkil etish yoki uning barcha faoliyatini tugatish",
+    "C": "Bozor ulushini kengaytirmasdan faqat ichki barqarorlikni bir me'yorda saqlash",
+    "D": "Boshqaruvdagi mavjud tizimni soddalashtirib, ixtisoslashuvdan butunlay voz kechish",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchinchi bosqich — tashkilotning balog'ati davrida qaysi muhim vazifa bajarilishi talab etiladi?",
+    "A": "Korxonaning obro'sini oshirish va uning tuzilishiga davriy o'zgartirish kiritish",
+    "B": "Barcha xodimlarni boshqaruvdan ozod qilish va ishlab chiqarishni butunlay to'xtatish",
+    "C": "Raqobatchilar bilan birlashish orqali yangi kichik mulk shakllarini tashkil etish",
+    "D": "Faqat birgina mahsulot turini ishlab chiqarish hisobiga tannarxni keskin pasaytirish",
+    "javob": "A"
+  },
+  {
+    "savol": "To'rtinchi bosqich — tanazzul davrida tashkilotning bosh maqsadi nima bo'ladi?",
+    "A": "Mavjud bo'lgan o'rinlarni saqlab qolish hisobiga tizimli barqarorlikni ta'minlash",
+    "B": "Yangi tarmoqlarga katta sarmoya kiritib, agressiv tarzda bozor ulushini kengaytirish",
+    "C": "Boshqaruv bo'g'inlarini zudlik bilan ko'paytirib, gorizontal tuzilmani yo'q qilish",
+    "D": "Barcha moddiy resurslarni sotish va yangi xususiy korxonalarni sotib olishga o'tish",
+    "javob": "A"
+  },
+  {
+    "savol": "Menejment nazariyasiga ko‘ra har qanday tashkilot uzluksiz amalga oshiradigan uchta asosiy jarayonga nimalar kiradi?",
+    "A": "Tashqi muhitdan resurslarni qabul qilish, mahsulot ishlab chiqarish hamda natijani tashqi muhitga yetkazib berish jarayoni.",
+    "B": "Ichki moliyaviy oqimlarni to‘plash, ish haqi fondini tuzish hamda xodimlarni boshqaruv qarorlari bilan to‘liq ta’minlash.",
+    "C": "Bozor tahlilini tashkil etish, xomashyo zaxiralarini jamlash hamda kelgusidagi ishlab chiqarish rejalarini muvofiqlashtirish.",
+    "D": "Iste’molchilar talabini o‘rganish, yangi texnologiyalarni joriy etish hamda mehnat unumdorligini muntazam oshirib borish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mavzuga oid ta'rifga ko'ra, tashkilot tushunchasi quyidagilardan qaysi birini ifodalaydi?",
+    "A": "Umumiy maqsadlarga erishish uchun birgalikda o'zaro harakat qiluvchi odamlar guruhi",
+    "B": "Faqatgina davlat mulkini boshqarish va taqsimlash uchun tuzilgan maxsus muassasalar",
+    "C": "Bozordagi tovarlar narxini mustaqil ravishda nazorat qilib turuvchi yuridik shaxslar",
+    "D": "Moddiy boyliklarni faqat yirik ishlab chiqaruvchilar o'rtasida ayirboshlovchi tizim",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashkilot faoliyatidagi sinergetik samara mohiyati nimani anglatadi?",
+    "A": "Yaxlit tizim imkoniyatlari uning alohida elementlari yig'indisidan ancha yuqori bo'lishini",
+    "B": "Har bir xodimning alohida ishlaganda erishadigan natijalari ko'payib ketishi holatini",
+    "C": "Ishlab chiqarish xarajatlarining barcha alohida tushumlarga nisbatan teng kelishini",
+    "D": "Boshqaruv bosqichlari ko'payishi natijasida mehnat unumdorligining pasayib borishini",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Struktura\" atamasining lotincha kelib chiqishi va leksik ma'nosi qaysi javobda to'g'ri keltirilgan?",
+    "A": "Narsalar tarkibiy qismlarining o'zaro bog'liq joylashishi va tuzilishi",
+    "B": "Korxonaning moliyaviy resurslarini strategik yo'naltirish mexanizmi",
+    "C": "Mehnat jamoasining ijtimoiy-psixologik munosabatlari yig'indisi tizimi",
+    "D": "Ishlab chiqarish jarayonlarini avtomatlashtirish darajasining mezoni",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv tuzilmasi uchun bazis vazifasini bajaruvchi asosiy omil qaysi variantda ifodalangan?",
+    "A": "Ishlab chiqarishning tashkiliy tuzilmasi",
+    "B": "Korxonaning korporativ madaniyat tizimi",
+    "C": "Bozordagi raqobatchilarning faoliyat turi",
+    "D": "Davlat tomonidan o'rnatilgan soliq tartibi",
+    "javob": "A"
+  },
+  {
+    "savol": "To'g'ri chiziqli tashkiliy tuzilmaning asosiy o'ziga xos xususiyati nimada namoyon bo'ladi?",
+    "A": "Barcha vakolatlarning bitta rahbar qo'lida to'planishida",
+    "B": "Qarorlarning ko'pchilik jamoa fikri bilan qabul qilinishida",
+    "C": "Ijrochining birdaniga bir necha mutaxassisga bo'ysunishida",
+    "D": "Gorizontal aloqalarning vertikal aloqalardan ustunligida",
+    "javob": "A"
+  },
+  {
+    "savol": "Vazifaviy (funktsional) boshqaruv tuzilmasining salbiy jihati nimada namoyon bo'ladi?",
+    "A": "Yakka hukmronlik tamoyilining buzilishi va mas'uliyat pasayishi",
+    "B": "Rahbarlikka professional mutaxassislarni jalb qila olmaslikda",
+    "C": "Nostandart vaziyatlarni hal qilishdagi operativlikning yo'qligida",
+    "D": "Mutaxassislarning kasbiy mahorati o'sish sur'atining sekinligida",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsa tuzilmasida dastur (loyiha) rahbarining asosiy vakolati nimalarni belgilashdan iborat?",
+    "A": "Aniq dastur bo'yicha nima va qachon qilinishini belgilash",
+    "B": "Ishlarni bevosita kim va qanday usulda bajarishini tanlash",
+    "C": "Xodimlarni doimiy lavozimga tayinlash va ish haqini to'lash",
+    "D": "Korxonaning umumiy ishlab chiqarish texnologiyasini tuzish",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsa tuzilmasini qo'llash qanday tashkilotlarda eng katta samara berishi ta'kidlangan?",
+    "A": "Murakkab mahsulotlarni ishlab chiqaruvchi yirik korxonalarda",
+    "B": "Bir xil turdagi oddiy mahsulot ishlab chiqaruvchi kichik sexlarda",
+    "C": "Faqat chakana savdo bilan shug'ullanuvchi xususiy do'konlarda",
+    "D": "Xizmat ko'rsatish sohasi bo'yicha kichik oilaviy korxonalarda",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsa tuzilmasida guruhlardan haddan tashqari intensiv foydalanishning salbiy oqibati nima?",
+    "A": "Xodimlarning doimiy ko'chib yurishi va nazoratning yo'qolishi",
+    "B": "Mehnat unumdorligining haddan tashqari ko'tarilib ketishi holi",
+    "C": "Boshqaruv apparatida xarajatlarning butunlay yo'qqa chiqishi",
+    "D": "Yangi texnologiyalarni joriy etish imkoniyatining to'xtashi",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonaning yaxlit faoliyatini o‘zida to‘liq jamlagan boshqaruv mo‘ljali qaysi strategiya turi hisoblanadi?",
+    "A": "Mujassamlashtirilgan strategiya yaxlit faoliyatni o‘zida mujassam etadi.",
+    "B": "Diversifikatsiyalashgan strategiya yangi mahsulot tarmoqlarini kengaytiradi.",
+    "C": "Funktsional strategiya alohida xizmat bo‘limlari rejasini belgilab beradi.",
+    "D": "Maxsus strategiya korxonaning inqiroz holatlarini bartaraf etishga xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi savollardan qaysi biri korxonaning moliya bo‘limi strategiyasiga tegishli?",
+    "A": "Joriy va kapital xarajatlar ko‘lami qanday hamda aylanma kapital qanday moliyalashtiriladi?",
+    "B": "Tovar qaysi mintaqalarda ko‘proq sotilishi kerak va tovar assortimenti qanday bo‘lishi lozim?",
+    "C": "Tashkilot xodimlarini ishga qabul qilish kerakmi yoki borlarini o‘qitish ma’qulroq bo‘ladimi?",
+    "D": "Mahsulot ishlab chiqarish uchun qancha muddatga yetadigan xomashyo zaxirasi to‘planishi zarur?",
+    "javob": "A"
+  },
+  {
+    "savol": "Taktik rejalarning strategiyadan farq qiluvchi asosiy xususiyati nimada?",
+    "A": "Strategiyani rivojlantirish uchun o‘rta pog‘ona tomonidan qisqa muddatga ishlab chiqiladi va natijasi tez ko‘rinadi.",
+    "B": "Tashkilotning kelgusi o‘n yillik faoliyatini rejalashtirish uchun faqat oliy rahbariyat tomonidan qabul qilinadi.",
+    "C": "Natijalari bir necha yil davomida namoyon bo‘lmaydi hamda amaliy holatlar bilan deyarli solishtirib bo‘lmaydi.",
+    "D": "Korxonaning umumiy tashkiliy missiyasini tubdan o‘zgartirishga xizmat qiluvchi uzoq muddatli kompleks dasturdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Diversifikatsiyalashgan strategiyaning asosiy vazifasi va mohiyati nimalardan iborat?",
+    "A": "Faoliyat sohasini kengaytirish hamda mahsulot turlarini ko'paytirish",
+    "B": "Xarajatlarni minimallashtirish va xodimlarni kasbga qayta tayyorlash",
+    "C": "Korxonaning ichki audit tizimini mukammal va uzluksiz yo'lga qo'yish",
+    "D": "Mavjud tovarlarning tannarxini tushirib bozor narxini pasaytirishdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi masalalardan qaysi biri ishlab chiqarish bo'limi strategiyasida ko'rib chiqiladi?",
+    "A": "Ishlab chiqarishning mo'ljaldagi darajasi va zaxiralar miqdori qanday bo'lishi",
+    "B": "Reklamadan sotuvgacha bo'lgan bosqichlarda xarajatlarni qanday taqsimlash",
+    "C": "Tashkilotning aylanma kapitalini moliyalashtirishning manbalari qanaqa",
+    "D": "Xodimlarni korxonada saqlab qolish yoki yangilarini qanday jalb qilish",
+    "javob": "A"
+  },
+  {
+    "savol": "Tadqiqotlarga ko‘ra, insonda yaratilgan taassurotning 92 foizi qaysi omillarga bevosita bog‘liq?",
+    "A": "Kishining qanday ko‘rinishi va «sado berishi»ga (nutqi, mimikasi, gavda tutishi) bog‘liq bo‘ladi.",
+    "B": "Kishining mutaxassislik diplomi va uning necha yillik ish tajribasiga ega ekanligiga bog‘liqdir.",
+    "C": "Uning qaysi xorijiy tillarni bilishi va kompyuter savodxonligi darajasiga to‘liq asoslanadi.",
+    "D": "Tashkilotning yillik sof daromadi hamda undagi barcha xodimlarning umumiy soniga bog‘liqdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yuqori darajadagi menejerlar faoliyati boshqa boshqaruv bo'g'inlaridan qaysi jihati bilan ajralib turadi?",
+    "A": "Ish natijasi aniq yakunlanishga ega emasligi hamda yuqori darajadagi tavakkalchilik mavjudligi bilan",
+    "B": "Qarorlarni qabul qilish va ularni amalga oshirish jarayonining o'ta qisqa vaqt oralig'ida bo'lishi bilan",
+    "C": "Xodimlar sonining boshqa barcha boshqaruv pog'onalariga qaraganda ancha ko'p miqdorda bo'lishi bilan",
+    "D": "Faqat bir xil takrorlanuvchi operativ topshiriqlarni tez sur'atlarda muntazam bajarib borishi bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Yetakchilik maqomiga da'vogarlik qiluvchi shaxs uchun qaysi xususiyat eng muhim omil sanaladi?",
+    "A": "Kompaniyaning kelajagini va unga qarab to'g'ri harakatlanish yo'llarini aniq ko'ra olish qobiliyati",
+    "B": "Mavjud qoidalarni o'zgartirmasdan faqat belgilangan ma'muriy rejalarni ketma-ketlikda qat'iy ijro etish",
+    "C": "Barcha qo'l ostidagi xodimlarning shaxsiy hayotini doimiy ravishda ma'muriy nazorat ostida ushlab turish",
+    "D": "Tashqi investorlar bilan muntazam uchrashuvlar o'tkazib, korxonaga qo'shimcha mablag'lar jalb qilish",
+    "javob": "A"
+  },
+  {
+    "savol": "Rasmiy menejerlar maqsadlarga erishish jarayonida qanday pozitsiyani egallaydilar?",
+    "A": "Boshqalar belgilagan maqsadlar bo'yicha ishlarni tashkil qilib, o'zlari ko'pincha passiv o'rin egallaydilar",
+    "B": "Kompaniya strategiyasini har doim mustaqil shakllantirib, o'z qarashlari bilan xodimlarni ilhomlantiradilar",
+    "C": "Huquqiy majburiyatlardan mutlaqo chetga chiqqan holda faqat o'zaro ishonchga tayanib munosabat o'rnatadilar",
+    "D": "Jamoaning har bir a'zosiga cheksiz erkinlik berib, ishlab chiqarish nazoratini to'liq o'z holiga tashlaydilar",
+    "javob": "A"
+  },
+  {
+    "savol": "Ta'sirni uzluksiz kuchaytirish tamoyilida nima sababdan ta'sir portlovchi emas, balki asta-sekin bo'lishi kerak?",
+    "A": "Insonning sezgi apparati axborotning haddan tashqari ko'pligiga qarshilik qilib, kanallari to'silishi sababli",
+    "B": "Rahbarning barcha buyruqlarini darhol bajarish xodimlar tomonidan doimiy qarshilikka uchrashi sababli",
+    "C": "Korxonaning moliyaviy resurslari axborot kompaniyasini bir zumda tez o'tkazishga yetarli bo'lmaganligi sababli",
+    "D": "Jamoada norozilik kayfiyati paydo bo'lishining oldini olish uchun qonunchilik shunday talab qo'yganligi sababli",
+    "javob": "A"
+  },
+  {
+    "savol": "Vrum-Yetton-Yagoning qarorlar qabul qilish vaziyatli modelining asosiy farqli jihati nimada?",
+    "A": "Xodimlarni boshqaruv qarorlarini qabul qilish jarayoniga jalb etish",
+    "B": "Qarorlarni faqatgina yuqori rahbar tomonidan biryoqlama qabul qilish",
+    "C": "Xodimlarning mustaqil fikr bildirish huquqini butunlay bekor qilish",
+    "D": "Barcha qarorlarni tashqi ekspertlar xulosasi asosidagina chiqarish",
+    "javob": "A"
+  },
+  {
+    "savol": "Menejerning harakatlaridan farqli o‘laroq, yetakchining xatti-harakatlari negizida qanday omillar yotadi?",
+    "A": "Kelajakni oldindan ko‘ra bilish hamda ichki intuitsiyaga tayanish yotadi",
+    "B": "Faqatgina aniq hisob-kitoblar, reja va doimiy qat’iy ko‘rsatmalar yotadi",
+    "C": "Yuqori tashkilotlarning rasmiy topshiriqlari va rejaviy nizomlari yotadi",
+    "D": "Tashqi nazorat tizimining ko‘rsatmalari hamda mavjud qoidalar majmui yotadi",
+    "javob": "A"
+  },
+  {
+    "savol": "E. De Bono tasnifiga ko‘ra, guruh tashkilotchilari toifasidagi yetakchilarning ajralib turuvchi asosiy belgisi nima?",
+    "A": "O‘zlarining izdoshlari psixologiyasini chuqur bilishi",
+    "B": "Tashkilotda faqat mustaqil ravishda qarorlar chiqarishi",
+    "C": "Barcha texnik topshiriqlarni tezkorlik bilan ijro etishi",
+    "D": "Har qanday vaziyatda yangi ilmiy g‘oyalarni ilgari surishi",
+    "javob": "A"
+  },
+  {
+    "savol": "E. De Bono bo‘yicha 'ijro qiluvchilar' yetakchilik turiga quyidagi qaysi ta’rif to‘liq mos keladi?",
+    "A": "Shijoatkorlik, to‘siqlarni yengish va jipslashgan jamoani tuza olish xususiyati",
+    "B": "Xodimlar bilan shaxsiy masalalarda tezda kelishib olish va ularni himoyalash",
+    "C": "Juda katta hajmdagi axborotlar ichidan eng zarur ma’lumotlarni ajrata bilish",
+    "D": "Boshqalarning g‘oyalariga chuqur tanqidiy munosabat bildirib izohlab berish",
+    "javob": "A"
+  },
+  {
+    "savol": "E. De Bono bo‘yicha o‘zining hamda begonalarning his-tuyg‘ularini nazorat qila oladigan yetakchilar qanday ataladi?",
+    "A": "G‘oyalar sotuvchisi",
+    "B": "Guruh tashkilotchisi",
+    "C": "Axborot reaktori",
+    "D": "Faol kommunikator",
+    "javob": "A"
+  },
+  {
+    "savol": "Uoren Bennis tomonidan aniqlangan yetakchilik guruhlari qatoriga quyidagilardan qaysi biri kirmaydi?",
+    "A": "Resurslarni boshqarish",
+    "B": "Diqqat-e’tiborni boshqarish",
+    "C": "Mohiyatni boshqarish",
+    "D": "O‘zini o‘zi boshqarish",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv uslubi tushunchasiga berilgan eng to‘g‘ri ta’rif qaysi javobda ifodalangan?",
+    "A": "Rahbar tomonidan masalalarni yechishning xarakterli va barqaror usullari majmuasi",
+    "B": "Tashkilotda faqat moddiy boyliklarni taqsimlashga qaratilgan qonuniy me’yorlar",
+    "C": "Yuqori turuvchi organlar tomonidan xodimlar ustidan olib boriladigan nazorat shakli",
+    "D": "Xodimlarning mehnat intizomiga rioya etishini tekshiruvchi yozma qoidalar majmui",
+    "javob": "A"
+  },
+  {
+    "savol": "Liberal boshqaruv uslubining salbiy yoki sust jihatlaridan biri sifatida nima ko‘rsatilgan?",
+    "A": "Murakkab vaziyatlarda ikkilanib, qat’iy bir fikrga kelishlik xususiyatining yo‘qligi",
+    "B": "Qo‘l ostidagi xodimlarga haddan tashqari ko‘p vazifa va buyruqlar yuklab qo‘yishi",
+    "C": "Kichik xatolar uchun ham xodimlarga nisbatan o‘ta qattiq jazo choralarini qo‘llashi",
+    "D": "Tashkilotdagi barcha mayda ishlarni faqat yakka o‘zi bajarishga intilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishbilarmonlik amaliyotida o‘zini oqlagan o‘rtacha muddatli rejaviy davr qancha vaqtni tashkil etadi?",
+    "A": "1 yildan 3 yilgacha bo‘lgan vaqtni tashkil etadi",
+    "B": "3 yildan 5 yilgacha bo‘lgan vaqtni tashkil etadi",
+    "C": "Faqat 1 oydan 6 oygacha bo‘lgan davrni qamraydi",
+    "D": "5 yildan ortiq bo‘lgan barcha uzoq davrlarni o‘z ichiga oladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat jamoasini boshqarishda boshqaruv mehnatining qaysi uchta turi ajratiladi?",
+    "A": "Evristik, ma’muriy va operatorli mehnat turlariga ajratiladi",
+    "B": "Jismoniy, texnologik va ijtimoiy mehnat turlariga ajratiladi",
+    "C": "Rejali, takrorlanuvchi va ijodiy mehnat turlariga ajratiladi",
+    "D": "Oddiy, mexanizatsiyalashgan va avtomatlashgan mehnat turlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Evristik mehnatdagi tahliliy operatsiyalarga qaysi faoliyat turi kiradi?",
+    "A": "Hujjatlarni o‘rganish, kuzatuvlar o‘tkazish va vaziyatni aniqlash",
+    "B": "Kengash qarorlarini rasmiylashtirish va buyruqlarni yuborish",
+    "C": "Xodimlarni bevosita jazolash hamda ishdan bo‘shatish choralari",
+    "D": "Kompyuterda matn kiritish va stereotip hisob-kitobni yuritish",
+    "javob": "A"
+  },
+  {
+    "savol": "Tadqiqotlarga ko‘ra ma’muriy xodimlarda hisob, axborot va hujjatli amallar ish vaqtining qancha qismini egallaydi?",
+    "A": "Ish vaqtining taxminan 70 foizgachasini egallashi aniqlangan",
+    "B": "Ish vaqtining taxminan 30 foizgachasini egallashi aniqlangan",
+    "C": "Ish vaqtining taxminan 50 foizgachasini egallashi aniqlangan",
+    "D": "Ish vaqtining taxminan 90 foizgachasini egallashi aniqlangan",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘rta muddatli maqsadlar qanday vaqt oralig‘i uchun belgilanadi?",
+    "A": "Yaqin besh yilgacha bo‘lgan vaqt davriga mo‘ljallanadi",
+    "B": "Faqat bir oygacha bo‘lgan qisqa vaqt davriga mo‘ljallanadi",
+    "C": "O‘n yildan ortiq bo‘lgan uzoq vaqt davriga mo‘ljallanadi",
+    "D": "Yaqin o‘n ikki oygacha bo‘lgan vaqt davriga mo‘ljallanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishbilarmonlik hayotida joriy rejalashtirish davriga nimalar kiradi?",
+    "A": "1 kun, oylik, haftalik, o‘n kunlik va choraklik rejalar",
+    "B": "Faqat 3 yildan 5 yilgacha bo‘lgan istiqbolli strategiyalar",
+    "C": "Xodimlarning butun umrlik shaxsiy faoliyat dasturlari",
+    "D": "Korxonaning o‘n yillik global investitsiya loyihalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday holatda tashkilotda jamoaviy ish uslubini qo'llash o'ta zarur hisoblanadi?",
+    "A": "Xodimlar o'rtasida lavozim vazifalarini aniq taqsimlash imkoni bo'lmaganda",
+    "B": "Mehnat unumdorligini faqat qat'iy ma'muriy jazo orqali oshirish kerak bo'lganda",
+    "C": "Korxonaning barcha faoliyati yagona avtomatlashtirilgan tizimga ulanganda",
+    "D": "Har bir xodim o'z ishini boshqalardan butunlay mustaqil bajara oladigan joyda",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri tashkilot rasmiy tuzilmasining asosiy elementi hisoblanadi?",
+    "A": "Mehnat taqsimoti va gorizontal ixtisoslashish tizimi",
+    "B": "Guruh a'zolarining qadriyatlari va do'stona munosabatlari",
+    "C": "Norasmiy yetakchilarning shaxsiy ta'sir ko'rsatish vositalari",
+    "D": "Xodimlarning tashqi xavflarga nisbatan stixiyali harakatlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Norasmiy jamoaning shakllanishidagi uchinchi bosqich qaysi xususiyat bilan ajralib turadi?",
+    "A": "Tashqi doimiy xatarga qarshi birgalikda kurash uchun tashkiliy birlashish",
+    "B": "Birlashgan kishilarda ongsiz ravishda stixiyali hissiyotlarning paydo bo'lishi",
+    "C": "Raqobat kurashida faqat ijobiy nufuzga erishish maqsadida hamkorlik qilish",
+    "D": "Jamoa a'zolari tomonidan yirik uzoq muddatli rejalarni to'liq amalga oshirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Mukofotlashga asoslangan hukmronlikni qo'llashda qanday asosiy qiyinchilik mavjud?",
+    "A": "Resurslar cheklanganligi va har bir insonga bir xil ta'sir qilmasligi",
+    "B": "Xodimlarning rahbar tomonidan beriladigan jazodan doimiy qo'rquvda yashashi",
+    "C": "Ushbu tizimning qonun hujjatlarida umuman ko'zda tutilmaganligi va taqiqlangani",
+    "D": "Xodimlarning loyiha haqida maxsus bilimlarga mutlaqo ega bo'lmasligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekspertli hukmronlik tizimining eng asosiy cheklovi nimada namoyon bo'ladi?",
+    "A": "Rahbar nohaq bo'lib chiqsa, uning maslahatlariga rioya qilinmaydi va ta'sir susayadi",
+    "B": "Rahbar o'z qo'l ostidagilarga nisbatan moliyaviy jazolarni qo'llay olmasligida",
+    "C": "Xodimlarning tashkiliy iyerarxiyadagi vertikal bo'ysunishni tan olmasligida",
+    "D": "Guruhdagi har bir a'zoning faqat o'z shaxsiy manfaatini ko'zlab ishlashida",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan qonuniy hukmronlik ko'pincha 'an'anaviy' deb ataladi?",
+    "A": "Qo'l ostidagilar rahbarga iyerarxik mavqei tufayli itoat qilishga o'rganganligi uchun",
+    "B": "Faqatgina jamoaviy shartnoma talablariga asoslangan doimiy faoliyat bo'lganligi uchun",
+    "C": "Rahbarning shaxsiy xulq-atvori atrofdagilarni butunlay maftun etib qo'yganligi uchun",
+    "D": "Ushbu usul faqat qadimiy milliy udumlar asosida tashkil etiladigan tuzilma bo'lgani uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxona salohiyatini boshqarish texnologiyasining eng birinchi bosqichi qaysi?",
+    "A": "Salohiyatdan foydalanish dinamikasi, samaradorligi va bozor ulushini baholash",
+    "B": "Korxona salohiyatining ichki rezervlari hamda yo‘qotishlarini to‘liq hisoblash",
+    "C": "Salohiyat raqobatbardoshligini oshirish bo‘yicha maqbul strategiyani tanlash",
+    "D": "Tanlangan strategiyadan kelib chiqib tegishli amaliy chora-tadbirlar o‘tkazish",
+    "javob": "A"
+  },
+  {
+    "savol": "Indikatorli tahlildagi 10 ta omilning har biri nechta yakka indikatordan tashkil topadi?",
+    "A": "20 tadan 40 tagacha bo‘lgan yakka indikatorlardan",
+    "B": "10 tadan 15 tagacha bo‘lgan yakka indikatorlardan",
+    "C": "50 tadan 70 tagacha bo‘lgan yakka indikatorlardan",
+    "D": "5 tadan 10 tagacha bo‘lgan yakka indikatorlardan",
+    "javob": "A"
+  },
+  {
+    "savol": "Boston konsalting guruhi ishlab chiqqan matritsaning vertikal o‘qi nimani aks ettiradi?",
+    "A": "Bozor sig‘imining to‘g‘ri chiziqli o‘sish sur'atlarini",
+    "B": "Korxonaning bozordagi logarifmli ko‘lamdagi ulushini",
+    "C": "Kompaniyaning sof foyda olishdagi yillik dinamikasini",
+    "D": "Sotilayotgan mahsulotlarning sifat va narx mutanosibligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri psixik stress omillari guruhiga kiritilgan?",
+    "A": "Qo‘rquv, qattiq tovush va o‘ta xursandchilik holati",
+    "B": "Havoning haddan tashqari sovib ketishi yoki isishi",
+    "C": "Ishlab chiqarishdagi jismoniy jarohatlar va og‘riq",
+    "D": "Organizmning kimyoviy moddalardan zararlanish holi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi omillardan qaysi biri jamoada nizo paydo bo‘lishiga bevosita olib keladi?",
+    "A": "Xodimlarning maqsadlaridagi hamda qadriyatlaridagi har xillik",
+    "B": "Korxonada xavfsizlik va gigiyena qoidalariga rioya qilinishi",
+    "C": "Menejerlar tomonidan xodimlarga teng imkoniyatlar yaratilishi",
+    "D": "Tashkilotning boshqaruv tuzilmasi muntazam takomillashtirilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Oksford lug'atida keltirilgan ta'rifga ko'ra, menejment tushunchasi qanday ma'nolarni anglatadi?",
+    "A": "Boshqaruv hokimiyati, san'ati hamda resurslarni yo'naltirish bo'yicha mahoratni anglatadi",
+    "B": "Mehnat unumdorligini faqat moddiy rag'batlantirish orqali oshirish tartibini anglatadi",
+    "C": "Xodimlarni qat'iy ma'muriy jazolash tizimi va nazorat qilish vositalarini anglatadi",
+    "D": "Ishlab chiqarish jarayonida tejamkorlik usullarini joriy qilish mexanizmini anglatadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv tizimida boshqaruv subyektiga berilgan to'g'ri ta'rif qaysi javobda ifodalangan?",
+    "A": "Boshqarish ishini amalga oshiruvchi idoralar, rahbarlar hamda boshqaruvchi menejerlar",
+    "B": "Boshqaruv ta'sirida bo'lgan korxona, shahar, tuman va bevosita ishchi xodimlar guruhi",
+    "C": "Korxonada ishlab chiqariladigan tovarlar, xizmat ko'rsatish turlari va moddiy boyliklar",
+    "D": "Faoliyat jarayonida foydalaniladigan texnik vositalar, dasturlar va moddiy resurslar",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv muammolarini hal qilishga birinchi bo'lib kirishgan qadimgi xalq qaysi javobda keltirilgan?",
+    "A": "Qadimgi misrliklar faoliyatni rejalashtirish va nazorat qilishni boshlagan",
+    "B": "Qadimgi rimliklar davlat boshqaruvida fuqarolik huquqlarini joriy qilgan",
+    "C": "Qadimgi yunonlar iqtisodiy jarayonlarni falsafiy asosda tartibga solgan",
+    "D": "Qadimgi xitoyliklar harbiy san'at va boshqaruv qoidalarini ishlab chiqqan",
+    "javob": "A"
+  },
+  {
+    "savol": "Frederik Teylor 1911-yilda nashr etgan mashhur ilmiy asar qanday nomlanadi?",
+    "A": "«Ilmiy menejment tamoyillari» nomli mashhur asari",
+    "B": "«Umumiy va sanoat boshqaruvi» nomli konseptual asari",
+    "C": "«Korxona boshqaruvining sirlari» nomli amaliy qo'llanma",
+    "D": "«Zamonaviy tashkiliy xulq-atvor» nomli tahliliy kitobi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tarixiy manbalarda vazirlar uchun belgilangan birinchi xususiyat qaysi javobda keltirilgan?",
+    "A": "Asllilik va toza nasllilik sifatiga ega bo'lishi",
+    "B": "Boshqaruvda doimiy qat'iyatlilik ko'rsata olishi",
+    "C": "Harbiy sohada yetuk jasorat va matonatga egaligi",
+    "D": "Iqtisodiy hisob-kitoblarni mukammal bilish qobiliyati",
+    "javob": "A"
+  },
+  {
+    "savol": "Optimal qaror qabul qilish maqsadida hisoblash vositalari va matematik uslublarni keng qo'llash qaysi yondashuvdir?",
+    "A": "Iqtisodiy-matematik yondashuv usulining bosh mezoni hisoblanadi",
+    "B": "Kompleks tizimli yondashuvning funksional qismi hisoblanadi",
+    "C": "Sotsiologik kuzatuv usulining so'rovnoma o'tkazish tartibidir",
+    "D": "Vaziyatli yondashuvning moslashuvchanlik xususiyati sanaladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvdagi insoniy munosabatlar maktabining (1930–1950) yirik vakillari qaysi qatorda berilgan?",
+    "A": "M.Follett, E.Meyo va A.Maslou",
+    "B": "F.Teylor, L.Gilbert va G.Emerson",
+    "C": "A.Fayol, M.Veber va G.Saymon",
+    "D": "R.Akoff, N.Viner va V.Poreto",
+    "javob": "A"
+  },
+  {
+    "savol": "Axloqiy fanlar yoki bixevioristik maktabning bosh maqsadi qanday belgilangan?",
+    "A": "Inson resurslari unumdorligini oshirish orqali tashkilot faoliyati samaradorligini oshirish",
+    "B": "Ishlab chiqarish texnologiyalarini yangilash orqali mahsulot tannarxini keskin pasaytirish",
+    "C": "Ma'muriy buyruqbozlik tizimini kuchaytirish orqali xodimlarning intizomini to'liq ta'minlash",
+    "D": "Matematik modellar yordamida korxonaning barcha moliyaviy resurslarini oqilona taqsimlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Anri Fayolning boshqarish tamoyillaridan biri bo'lgan 'Mehnat taqsimoti' qoidasining asosiy mazmuni nima?",
+    "A": "Ixtisoslashuv orqali ko'p miqdorda va sifatli mahsulot olish hamda maqsadlar sonini qisqartirish",
+    "B": "Xodimlarning o'zaro hamjihatligini kuchaytirish hamda korxona doirasida jamoaviy ittifoq tuzish",
+    "C": "Tashkilotdagi har bir xodimga o'z xizmat burchini erkin tanlash imkoniyatini to'liq yaratib berish",
+    "D": "Rahbar va xodimlar o'rtasida shartnoma talablarining qat'iy va so'zsiz bajarilishini talab qilish",
+    "javob": "A"
+  },
+  {
+    "savol": "Anri Fayolning 'Xodim uchun ish joyining doimiyligi' tamoyiliga berilgan to'g'ri fikrni toping.",
+    "A": "Bir joyda muqim ishlaydigan oddiy rahbar qo'nimsiz iste'dodli rahbardan ming chandon afzaldir",
+    "B": "Doimiy ish o'rniga ega xodim boshqaruv tizimidagi barcha lavozimlarga to'sqinliksiz o'ta oladi",
+    "C": "Kadrlar almashinuvining yuqori sur'ati korxona ishlab chiqarish unumdorligini doimiy oshiradi",
+    "D": "Rahbariyat iste'dodli kadrlarni ushlab qolish uchun oddiy xodimlarni tez-tez almashtirishi lozim",
+    "javob": "A"
+  },
+  {
+    "savol": "Anri Fayol ta'limotidagi 'Korporativ ruh' tamoyili qanday tavsiflanadi?",
+    "A": "Ittifoq bu kuch bo'lib, u xodimlar hamjihatligi va manfaatlari hamohangligidan kelib chiqadi",
+    "B": "Mehnat jamoasida o'rnatilgan qat'iy intizom va faqat rasmiy munosabatlar ustuvorligi sanaladi",
+    "C": "Barcha xodimlarning korxona aksiyalariga ega bo'lishi va foydadan teng ulush olishi hisoblanadi",
+    "D": "Rahbarning o'z xodimlariga mutlaq ishonchi va har qanday sharoitda ularni qo'llab-quvvatlashidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvning empirik ta'limi yo'nalishiga mansub bo'lgan olimlar qatorini aniqlang.",
+    "A": "E.Peterson, G.Saymon, P.Druker, R.Devis, A.Chandler va E.Deyl",
+    "B": "F.Teylor, L.Gilbert, F.Gilbert, G.Emerson va A.Gastev olimlar",
+    "C": "M.Follett, E.Meyo, A.Maslou, F.Gersberg va R.Laykert olimlar",
+    "D": "R.Akoff, N.Viner, V.Poreto, V.Glushkov va L.Kantorovich olim",
+    "javob": "A"
+  },
+  {
+    "savol": "Fransuz fizigi Le Shatelening F. Teylor tizimiga bergan ta’rifi qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "A": "Sanoatda mehnat jarayonlarini tashkil qilishga nisbatan qo‘llanilgan matematika bo‘lgan.",
+    "B": "Ishlab chiqarish munosabatlarini tartibga solishga mo‘ljallangan sof psixologik yondashuvdir.",
+    "C": "Xodimlarning fiziologik xususiyatlarini inobatga oluvchi ijtimoiy muhandislik amaliyotidir.",
+    "D": "Menejment faoliyatida inson omilini birinchi o‘ringa qo‘ygan gumanistik falsafiy qarashdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "F. Teylor tizimida belgilangan ishlab chiqarish me’yorini bajarmagan ishchilarga qanday chora ko‘rilgan?",
+    "A": "Tarif stavkalari 20-30 % ga pasaytirilgan hamda tegishli tartibda jarimalar solingan.",
+    "B": "Boshqaruv xodimlari tomonidan intizomiy hayfsan berilib, ishdan butunlay chetlashtirilgan.",
+    "C": "Qo‘shimcha tungi smenada haq to‘lanmaydigan majburiy jismoniy mehnatga jalb etilgan.",
+    "D": "Usta ko‘rsatmasi bilan faqatgina maoshining 50 % miqdorida jarima ushlab qolingan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Atrofdagi jismoniy sharoitlarning ish unumdorligiga ta’sirini o‘rganuvchi fan AQSH va Yevropada mos ravishda qanday nomlangan?",
+    "A": "AQSHda sotsial injeneriya deb, Yevropa davlatlarida esa ergonomika deb nomlangan.",
+    "B": "AQSHda klassik menejment deb, Yevropa davlatlarida esa texnokratik boshqaruv deb atalgan.",
+    "C": "AQSHda inson munosabatlari deb, Yevropa davlatlarida esa sotsial psixologiya deb yuritilgan.",
+    "D": "AQSHda sotsial antropologiya deb, Yevropa hududida esa mehnat sotsiologiyasi deb atalgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri Teylor nazariyasining birinchi prinsipi – mehnat taqsimotiga xos xususiyatdir?",
+    "A": "Mehnat taqsimoti nafaqat quyi darajani, balki boshqaruv qatlamlarini ham to‘liq qamrab oladi.",
+    "B": "Boshqaruvchilar umumiy vazifalarni bajarib, mutaxassislik bo‘yicha tor sohalarga ajratilmaydi.",
+    "C": "Mehnat taqsimoti faqatgina quyi ishlab chiqarish ustaxonasi doirasidagina joriy qilinadi.",
+    "D": "Rahbar har bir ishchining kundalik harakatlarini bevosita o‘zi yakka tartibda nazorat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teylor nazariyasidagi funksional rahbarlik prinsipining asosiy mohiyati nimadan iborat?",
+    "A": "Bitta usta o‘rniga bir nechta usta bo‘lib, har biri o‘z vakolati bo‘yicha tavsiyalar beradi.",
+    "B": "Korxonada barcha boshqaruv vakolati faqatgina yagona oliy boshqaruvchiga yuklatiladi.",
+    "C": "Ishchilar o‘z-o‘zini mustaqil boshqarib, har qanday rahbarlik tizimidan to‘liq ozod bo‘ladi.",
+    "D": "Rahbarlar xodimlarning ijtimoiy-ma’naviy ehtiyojlarini qondirish bilan muntazam shug‘ullanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Duglas MakGregor qaysi ilmiy yo‘nalish va boshqaruv maktabining yirik namoyandasi hisoblanadi?",
+    "A": "Mehnat munosabatlarini insonparvarlashtirishga qaratilgan «inson munosabatlari» maktabi.",
+    "B": "Ishlab chiqarish jarayonlarini me’yorlashga asoslangan ilmiy boshqaruv klassik maktabi.",
+    "C": "Korxonani faqat hisob-kitoblar asosida yurituvchi miqdoriy tahlil va matematika maktabi.",
+    "D": "Boshqaruvni mexanik tizim sifatida ko‘ruvchi qat’iy ma’muriy byurokratik boshqaruv maktabi.",
+    "javob": "A"
+  },
+  {
+    "savol": "MakGregorning «X» nazariyasiga muvofiq, oddiy yollanma xodim qanday ta’riflanadi?",
+    "A": "Tabiatan yalqov, topshirilgan ishdan bo‘yin tovlovchi va mas’uliyatni his qilmaydigan shaxs.",
+    "B": "Tabiatan o‘ta tashabbuskor, o‘z zimmasiga mustaqil ravishda katta mas’uliyat oluvchi xodim.",
+    "C": "Kompaniya manfaatlari yo‘lida fidokorona mehnat qiluvchi va yangilikka intiluvchi yetakchi.",
+    "D": "O‘z kasbiy mahoratini doimiy oshirishga intiluvchi ijodiy va faol boshqaruvchi mutaxassis.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvning beshta umumiy vazifalari to‘liq va to‘g‘ri sanab o‘tilgan qatorni ko‘rsating.",
+    "A": "Rejalashtirish, tashkil etish, motivatsiya, muvofiqlashtirish, nazorat.",
+    "B": "Rejalashtirish, moliyalashtirish, konsultatsiya, audit, hisobga olish.",
+    "C": "Tashkil etish, monitoring, hisobot berish, xatlov, buyruq ishlab chiqish.",
+    "D": "Rag‘batlantirish, litsenziyalash, tekshirish, integratsiya, yetkazish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Menejmentda motivatsiya tushunchasiga berilgan eng to‘g‘ri ta’rif qaysi?",
+    "A": "O‘zini va boshqalarni maqsadlarga erishish uchun faoliyatga undash jarayonidir.",
+    "B": "Ishlab chiqarish jarayonlarini texnik vositalar yordamida uzluksiz boshqarishdir.",
+    "C": "Xodimlarning xatti-harakatlarini qat’iy me’yoriy hujjatlar orqali cheklashdir.",
+    "D": "Muvaffaqiyatga erishish uchun barcha mavjud xatarlarni to‘liq bartaraf etishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Motivatsiya konsepsiyalarini ishlab chiqishga katta hissa qo‘shgan olimlar qaysilar?",
+    "A": "A. Maslou, F. Gertsberg, D. MakKlelland.",
+    "B": "A. Smit, D. Rikardo, J. Keyns.",
+    "C": "F. Teylor, G. Ford, A. Fayol.",
+    "D": "M. Veber, P. Druker, E. Meyo.",
+    "javob": "A"
+  },
+  {
+    "savol": "Muvofiqlashtirishning bartaraf etuvchi turining asosiy maqsadi nima?",
+    "A": "Tizimdagi uzilishlarni ular sodir bo‘lganidan keyin tugatishga mo‘ljallangan bo‘ladi.",
+    "B": "Kutilayotgan texnik xatoliklarning oldini olish uchun zaxira bazasini shakllantiradi.",
+    "C": "Mehnat jamoasining ijodiy faolligini oshirish uchun rag‘batlantirishni qo‘llaydi.",
+    "D": "Kompaniya budjetini ishlab chiqishda bo‘linmalar takliflarini to‘liq inkor etadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Rag‘batlantiruvchi muvofiqlashtirishning tashkilotdagi asosiy funksiyasi nima?",
+    "A": "Boshqaruv tizimlari va ishlab chiqarish jarayonining samaradorligini oshiradi.",
+    "B": "Kutilmagan moliyaviy zararlar kelib chiqqanda korxona xarajatlarini to‘xtatadi.",
+    "C": "Barcha xodimlarni bir vaqtning o‘zida oylik attestatsiyadan o‘tkazishni ta’minlaydi.",
+    "D": "Tashkilotning boshqaruv apparatidagi rahbar xodimlar tarkibini yangilaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvning nazorat vazifasi qanday faoliyatni ifodalaydi?",
+    "A": "Haqiqiy erishilgan natijalarni rejalashtirilgan ko‘rsatkichlar bilan taqqoslashdir.",
+    "B": "Xodimlarga bajarilishi shart bo‘lgan topshiriqlarni ma’muriy tarzda yuklashdir.",
+    "C": "Tashkilot xodimlarining bo‘sh vaqtlarini unumli tashkil etish chora-tadbirlaridir.",
+    "D": "Korxona ishlab chiqarish bazasiga chet el investitsiyalarini bevosita kiritishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv nazariyasida nazorat funksiyasiga berilgan eng toʻgʻri taʼrif qaysi javobda koʻrsatilgan?",
+    "A": "Tashkilotning oʻz oldiga qoʻygan maqsadlariga erishishini muntazam taʼminlab turish jarayonidir.",
+    "B": "Xodimlarning shaxsiy faoliyatini cheklash va ularga nisbatan doimiy jarimalar qoʻllash tizimidir.",
+    "C": "Korxona xarajatlarini toʻxtatish va yangi loyihalarni butunlay toʻxtatib turish amaliyotidir.",
+    "D": "Faqatgina yakuniy mahsulot sifatini tekshirish uchun oʻtkaziladigan yillik tekshiruv usulidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv tizimining oʻzgaruvchan atrof-muhit sharoitlarini bashorat qilishi va ularga javob berishi qaysi maqsadga kiradi?",
+    "A": "Tashqi va ichki oʻzgarishlarga tezkorlik bilan moslashish maqsadiga kiradi.",
+    "B": "Korxona xarajatlarini mutlaq kamaytirish va foydani koʻpaytirish maqsadiga kiradi.",
+    "C": "Xodimlar xatolarini minimallashtirish va intizomni kuchaytirish maqsadiga kiradi.",
+    "D": "Ishlab chiqarish quvvatlarini kengaytirish va yangi bozorlarni egallashga kiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xatolarni minimallashtirish maqsadida qaysi vositalar korxona faoliyatidagi cheklovlarni taʼminlaydi?",
+    "A": "Samarali boshqaruv nazorati hamda buxgalteriya hisobini toʻgʻri yuritish tizimi.",
+    "B": "Yillik auditorlik hisobotlari hamda tashqi ekspertlarning davriy xulosalari.",
+    "C": "Kadrlar boʻlimining ichki qoidalari hamda rahbarlarning ogʻzaki buyruqlari majmui.",
+    "D": "Faqatgina texnologik xavfsizlik qoidalari hamda ishlab chiqarish yoʻriqnomalari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashkiliy madaniyatga asoslangan meʼyorlar qaysi nazorat turiga tegishli hisoblanadi?",
+    "A": "Meʼyorlar va maqsadlarni muvofiqlashtiruvchi meʼyoriy nazorat turiga tegishlidir.",
+    "B": "Faqatgina moliyaviy resurslarni taqsimlovchi byurokratik nazoratga tegishlidir.",
+    "C": "Ishlab chiqarish nuqsonlarini aniqlovchi texnik sifat nazoratiga tegishlidir.",
+    "D": "Tashqi bozor holatini tahlil qiluvchi marketing monitoringi turiga tegishlidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv qarorlarini nazorat qilishda talablarni boshqarish funksiyasining vazifasi nima?",
+    "A": "Rejalarning rasmiy hujjatlari va ularga kiritiladigan oʻzgartirishlarni boshqarish.",
+    "B": "Xodimlarning lavozim maoshlarini oʻzgartirish boʻyicha takliflarni tayyorlash.",
+    "C": "Kompaniyaning moddiy aktivlarini roʻyxatga olish va ularni qatʼiy saqlash.",
+    "D": "Barcha boʻlimlar uchun yangi ish qurollari va uskunalar sotib olishni belgilash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maʼlumotlarni boshqarish funksiyasining mazmuni qaysi javobda toʻgʻri bayon etilgan?",
+    "A": "Kelajakda foydali boʻlishi mumkin boʻlgan maʼlumotlarni toʻplash va tahlil qilish.",
+    "B": "Barcha korporativ hujjatlarni qogʻoz shaklida arxivga topshirish va saqlab turish.",
+    "C": "Xodimlarning shaxsiy yozishmalarini tekshirish va axborot xavfsizligini taʼminlash.",
+    "D": "Tashkilot toʻgʻrisidagi yangiliklarni ommaviy axborot vositalarida keng yoritish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri boshqaruvda axborot sifatiga qo'yiladigan asosiy talablardan biri hisoblanadi?",
+    "A": "Foydalanishning ko'p martaligi",
+    "B": "Matn hajmining cheklanmaganligi",
+    "C": "Faqat yozma shaklda saqlanishi",
+    "D": "Qat'iy maxfiylik darajasidaligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Foydalanish uchun tayyorligiga ko'ra axborotlar qaysi turlarga tasniflanadi?",
+    "A": "Dastlabki, oraliq va yakuniy axborotlar",
+    "B": "Smenali, sutkali va choraklik ma'lumot",
+    "C": "Haqiqiy, ehtimolli va taxminiy xabarlar",
+    "D": "Oddiy, doimiy va o'zgaruvchan axborotlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustahkamlash va saqlash imkoniyatiga ko'ra axborotlar qaysi ko'rinishlarda bo'ladi?",
+    "A": "Og'zaki, yozma, ovozli va tasvirli shakllarda",
+    "B": "Faqat elektron hamda magnitli tasmali usulda",
+    "C": "Ishonchli, taxminiy va tasdiqlanmagan holda",
+    "D": "Maxfiy, ochiq, xizmat doirasidagi shakllarda",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustahkamlash va saqlash imkoniyatiga qarab axborotlar qanday ko‘rinishlarga ega bo‘ladi?",
+    "A": "Og‘zaki, yozma, ovozli va tasvirli axborotlar",
+    "B": "Oddiy, shartli-doimiy va o‘zgaruvchan shakllar",
+    "C": "Individual, funksional hamda universal turlar",
+    "D": "Ishonchli, taxminiy va ehtimolli ma’lumotlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Qarorni bajarish bosqichida quyidagi vazifalardan qaysi biri bevosita amalga oshiriladi?",
+    "A": "Qarorning ijrosini tashkil etish va zarur tuzatishlar kiritish",
+    "B": "Vaziyatning dastlabki parametrlarini ilmiy asosda shakllantirish",
+    "C": "Bir nechta muqobil strategik variantlarni o'zaro taqqoslash",
+    "D": "Muammoni yuzaga keltirgan asosiy omillarni guruhlarga ajratish",
+    "javob": "A"
+  },
+  {
+    "savol": "Flipizm usulida boshqaruv qarorlari qanday mexanizm orqali tanlanadi?",
+    "A": "Tanga tashlash yoki tasodifiy vositalarga tayanib yechim tanlash",
+    "B": "Variantlarning iqtisodiy samaradorlik ko'rsatkichlarini taqqoslash",
+    "C": "Mutaxassislarning umumiy kelishuvi va o'zaro yon berishlari orqali",
+    "D": "Maxsus qarorlarni qo'llab-quvvatlash tizimlaridan keng foydalanish",
+    "javob": "A"
+  },
+  {
+    "savol": "Sog'lom fikr yondashuvida boshqaruv qarorini tanlash qanday amalga oshiriladi?",
+    "A": "Mavjud tarixiy ma'lumotlar va shaxsiy tajriba o'xshashligi asosida",
+    "B": "Kutilmagan tasodifiy hodisalar hamda fol ko'rish natijalari asosida",
+    "C": "Ilgari o'rganilmagan yangi g'oyalarni tavakkalchilik bilan sinashda",
+    "D": "Faqatgina mutaxassislar o'rtasida yopiq so'rovnoma o'tkazish asosida",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv qarorlarining oldiga qo'yiladigan asosiy talablardan biri qaysi?",
+    "A": "Maqsadga erishishga to'sqinlik qiluvchi xatarlarni kamaytirish",
+    "B": "Bo'linmalar o'rtasidagi barcha raqobat jarayonlarini yo'q qilish",
+    "C": "Rejalashtirilgan yillik xarajatlar miqdorini majburiy oshirish",
+    "D": "Ishlab chiqarish texnologiyasini doimiy ravishda o'zgartirib borish",
+    "javob": "A"
+  },
+  {
+    "savol": "Franklin usuli qaror qabul qilishda qanday tamoyilga asoslanadi?",
+    "A": "Variantlarning ijobiy va salbiy tomonlarini qiyosiy taqqoslashga",
+    "B": "Minimal talablarga javob beruvchi birinchi muqobilni tanlashga",
+    "C": "Tashkilotning o'tmish tajribasiga to'liq zid keluvchi tahlilga",
+    "D": "Menejerning his-tuyg'ulari va oldindan sezishlariga tayanishga",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi qabul qilinadigan usulning mohiyati nimadan iborat?",
+    "A": "Variantlar dastlabki minimal maqbuli topilmaguncha saralanadi",
+    "B": "Eng kam xarajat bilan eng katta samara beruvchi variant olinadi",
+    "C": "Maksimal foyda keltiradigan eng maqbul muqobil darhol tanlanadi",
+    "D": "Kompyuter dasturlari yordamida eng samarali natijalar olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot bilan ta'minlanganlik darajasiga ko'ra qanday qarorlar farqlanadi?",
+    "A": "An'anaviy qarorlar hamda tavsiyali qarorlar shaklida guruhlanadi",
+    "B": "Bir bosqichli qarorlar hamda ko'p bosqichli qarorlar ko'rinishida",
+    "C": "Ekologik qarorlar hamda tashkiliy boshqaruv qarorlari tarzida",
+    "D": "Yakka shaxsli qarorlar hamda guruhli boshqaruv qarorlari holida",
+    "javob": "A"
+  },
+  {
+    "savol": "Yashash davrining uchinchi bosqichi (balog'at)da qanday asosiy vazifa qo'yiladi?",
+    "A": "Samaradorlikni oshirish va korxona obro'sini yuksaltirish",
+    "B": "Ishlab chiqarishni qisqartirish va xarajatlarni chegaralash",
+    "C": "Bozorning yangi tarmoqlariga chiqib kapitallarni ko'paytirish",
+    "D": "Xodimlarni boshqa korxonalarga yo'naltirish chorasini ko'rish",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashkilotning to'rtinchi bosqichi (tanazzul)da korxona oldida turgan asosiy maqsad nima?",
+    "A": "Mavjud o'rinlarni saqlab qolish hisobiga barqarorlikni ta'minlash",
+    "B": "Ishlab chiqarish hajmini keskin oshirish orqali ustunlikka erishish",
+    "C": "Barcha tarkibiy bo'linmalarni zudlik bilan tugatish rejasini tuzish",
+    "D": "Tashqi bozorga yangi turdagi innovatsion tovarlarni yetkazib berish",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashkilot rivojlanishi va faoliyatini turkumlashtirishning VI bosqichining mohiyati nima?",
+    "A": "Vazifaviy va to'g'ri chiziqli iyerarxiya umumiy rahbarlik (korxona direktori) ostida birlashadi",
+    "B": "Ishlab chiqarish vazifalarini boshqarish to'liq sex ustalari va brigadirlar ixtiyoriga beriladi",
+    "C": "Boshqaruv tuzilmasidagi barcha ixtisoslashgan mutaxassislar lavozimlari bosqichma-bosqich yopiladi",
+    "D": "Tashkilot faoliyati tugatilib, uning o'rniga bir nechta mustaqil mayda korxonalar tashkil topadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashkilotning o'sish (ikkinchi) bosqichidagi asosiy vazifasi qanday belgilangan?",
+    "A": "Bozorning ma'lum bir qismini to'liq qamrab olish.",
+    "B": "Mavjud barcha o'rinlarni barqaror saqlab qolish.",
+    "C": "Boshqaruv tizimini to'liq qayta shakllantirish.",
+    "D": "Korxonaning raqobatbardosh nufuzini yuksaltirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashkilot hayotining balog'at (uchinchi) bosqichida qaysi muhim vazifa bajariladi?",
+    "A": "Korxonaning obro'sini oshirish hamda tuzilishiga zaruriy o'zgartirishlar kiritish.",
+    "B": "Ishlab chiqarishni qisqartirish hamda mavjud bozor ulushini boshqalarga berish.",
+    "C": "Faqatgina qisqa muddatli yuqori foyda olishga butun diqqat-e'tiborni qaratish.",
+    "D": "Barcha xodimlarni ishdan bo'shatish hamda mulkchilik shaklini qayta almashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Menejment «strukturasini optimallashtiruvchi belgilar» tarkibiga quyidagilardan qaysi biri to'g'ri kiritilgan?",
+    "A": "O'zgarishlarga nisbatan sezgirlik, yuqori unumdorlik va ko'p bo'lmagan boshqaruv bo'g'inlari",
+    "B": "Boshqaruv apparatida xodimlar sonining ko'payishi va qat'iy markazlashgan qarorlar tizimi",
+    "C": "Bozordagi raqobat muhitining keskinlashuvi va yangi texnologik talablarning joriy etilishi",
+    "D": "Korxonaning miqyosi kengayishi hamda xizmat ko'rsatiladigan mintaqalar doirasining oshishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsa tuzilmasining tashkilot faoliyatiga keltirishi mumkin bo'lgan salbiy tomonlaridan biri nimada?",
+    "A": "Guruhlar beqaror bo'lib, xodimlar ko'chib yuradi va nizolarning yuqori darajasi yuzaga keladi",
+    "B": "Yangi texnologiyalarni va zamonaviy uskunalarni joriy etish imkoniyatining butunlay yo'qligi",
+    "C": "Yuqori darajadagi rahbarlarga tushadigan operativ boshqaruv yuklamasining haddan tashqari ortishi",
+    "D": "Resurslar bilan manevr qilish imkoniyatining cheklanishi va faqat bitta mahsulotga bog'lanib qolish",
+    "javob": "A"
+  },
+  {
+    "savol": "Divizional tuzilmani boshqacha qilib «muvofiqlashtirilgan markazlashtirmaslik» deb atalishiga asosiy sabab nima?",
+    "A": "Yuqori bo'g'in strategik qarorlarni qabul qiladi, bo'linmalar esa operativ va foyda uchun mas'uldir",
+    "B": "Barcha darajadagi boshqaruv vakolatlari faqat quyi ijrochilar o'rtasida teng taqsimlab beriladi",
+    "C": "Korxonada barcha vazifalar to'liq markazlashgan bo'lib, bo'linmalar mustaqil qaror qabul qilmaydi",
+    "D": "Har bir hududiy bo'linma o'zining shaxsiy strategiyasini umumiy korxonadan mustaqil belgilaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvning vazifaviy (funksional) tuzilmasida bo‘ysunish tartibi qanday amalga oshiriladi?",
+    "A": "Ijrochi bir vaqtning o‘zida bir nechta sohaviy vazifaviy rahbarlarga bo‘ysunadi.",
+    "B": "Ijrochi faqat bitta to‘g‘ri chiziqli rahbardan farmoyish oladi va javob beradi.",
+    "C": "Bo‘linma xodimlari faqat tashkilot umumiy bosh direktoriga bevosita hisob beradi.",
+    "D": "Ijrochilar faqat o‘zlari tanlagan loyiha guruhining yetakchisiga bo‘ysunadilar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvning matritsa tuzilmasi qaysi ikki tuzilmaning uyg‘unlashuvi asosida vujudga keladi?",
+    "A": "To‘g‘ri chiziqli vertikal tizim hamda dasturiy-maqsadli gorizontal tizim uyg‘unligi.",
+    "B": "Hududiy divizional apparat hamda mintaqaviy avtonom ishlab chiqarish birlashmasi.",
+    "C": "Funktsional maslahat shtablari hamda brigadali o‘zini o‘zi boshqarish tizimlari.",
+    "D": "An’anaviy ierarxiya hamda markazlashmagan erkin tarmoqli korxonalar modeli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Divizional (bo‘limli) tashkiliy tuzilma qanday boshqaruv mexanizmi sifatida ta’riflanadi?",
+    "A": "“Muvofiqlashtirilgan markazlashtirmaslik” sifatida belgilanuvchi natijaga asoslangan tuzilma.",
+    "B": "Barcha operativ va strategik qarorlar yagona markazda jamlangan qat’iy pog‘onali tuzilma.",
+    "C": "Faqat bir xil turdagi kichik hajmli mahsulot ishlab chiqarishga mo‘ljallangan tuzilma.",
+    "D": "Boshqaruv vakolatlari butunlay quyi ijrochilarga topshiriladigan nazoratsiz tuzilma.",
+    "javob": "A"
+  },
+  {
+    "savol": "Divizional (bo'limli) tashkiliy tuzilmaning asosiy tayanch mezoni nimalardan iborat hisoblanadi?",
+    "A": "Yakuniy natija bo'lgan mahsulot, iste'molchi yoki muayyan bozorga asoslanishi.",
+    "B": "Rahbarlarning faqatgina iyerarxik pog'onaviy bo'ysunish zanjiriga asoslanishi.",
+    "C": "Korxonaning tor sohaviy funksional xizmatlar atrofida qat'iy birlashtirilishi.",
+    "D": "Barcha qarorlarning faqat bosh shtab tomonidan to'liq markazlashtirilganligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyot va boshqaruv amaliyotida «strategik boshqarish» atamasi ilk marotaba qaysi davrda faol qo'llanila boshlandi?",
+    "A": "1960–1970-yillarda",
+    "B": "1940–1950-yillarda",
+    "C": "1920–1930-yillarda",
+    "D": "1980–1990-yillarda",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnga binoan, firmaning missiyasi nimalarni o'z ichiga oladi?",
+    "A": "Faoliyat sohasi, tashqi muhitdagi o'rni va tashkilot madaniyatini",
+    "B": "Yillik sof foyda ko'rsatkichi, soliq to'lovlari va dividendlarini",
+    "C": "Barcha xodimlarning lavozim yo'riqnomalari va ish tartib qoidalarini",
+    "D": "Sexlardagi ishlab chiqarish normalari va texnologik xaritalar ketma-ketligini",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Strategik boshqarish\" atamasi qaysi davrda kundalik hayotga kirib keldi?",
+    "A": "1960–1970 yillarda",
+    "B": "1940–1950 yillarda",
+    "C": "1980–1990 yillarda",
+    "D": "1920–1930 yillarda",
+    "javob": "A"
+  },
+  {
+    "savol": "Strategik reja o'zining amal qilish muddatiga ko'ra qanchaga mo'ljallanadi?",
+    "A": "Besh, o'n va undan ko'proq muddatga",
+    "B": "Bir oydan olti oygacha bo'lgan muddatga",
+    "C": "Faqat bir yillik davriy ko'rsatkichlarga",
+    "D": "Ikki yildan uch yilgacha bo'lgan muddatga",
+    "javob": "A"
+  },
+  {
+    "savol": "Bozor iqtisodiyoti sharoitida menejer tushunchasiga berilgan eng to‘g‘ri ta’rifni aniqlang.",
+    "A": "Boshqaruv vakolatiga ega bo‘lib, korxona faoliyati bo‘yicha mustaqil qarorlar qabul qiluvchi shaxs.",
+    "B": "Tashkilotda faqat ishlab chiqarish texnologiyalarini nazorat qilish bilan shug‘ullanuvchi mutaxassis.",
+    "C": "Faqatgina jamoaning ijtimoiy muhitini shakllantirish va xodimlarni moddiy rag‘batlantiruvchi yetakchi.",
+    "D": "Moliyaviy hisobotlarni tuzish hamda davlat idoralari bilan rasmiy aloqalarni bog‘lovchi ma’muriyat.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tadqiqotlarga ko‘ra, zamonaviy rahbar o‘z sohasining mutaxassisi sifatida necha foiz bilimga ega bo‘lishi lozim?",
+    "A": "Faqatgina 15—20% atrofida.",
+    "B": "Kamida 50—60% darajasida.",
+    "C": "Taxminan 75—80% miqdorida.",
+    "D": "Deyarli 90—95% hajmida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Haqiqiy yetakchining oddiy ma’mur-rahbardan asosiy psixologik farqi nimada namoyon bo‘ladi?",
+    "A": "Buyruq orqali emas, balki atrofdagilarning ehtiyojini qondiruvchi deb psixologik tan olinishida.",
+    "B": "Rasmiy lavozim yo‘riqnomasi bergan vakolatlardan to‘liq va qat’iy foydalana olish qobiliyatida.",
+    "C": "Qo‘l ostidagi xodimlarni qat’iy nazorat qilib, ularga har kuni intizomiy choralar qo‘llashida.",
+    "D": "Tashkilotda faqat birinchi shaxs maqomiga ega bo‘lib, moliyaviy resurslarni boshqara olishida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maqsadlarni belgilash va ularga erishishda menejerlar yetakchilardan nima bilan farq qiladi?",
+    "A": "Boshqalar qo‘ygan maqsadlarga qanday erishishni belgilab, o‘zaro munosabatlarni huquq va majburiyatga quradi.",
+    "B": "Kelajak maqsadlarini to‘liq mustaqil tanlab, barcha xodimlarga ilhom baxsh etgan holda ishonchga tayanadi.",
+    "C": "Hech qanday ko‘rsatma va me’yoriy hujjatlarga qaramasdan, o‘z qarashlarini jamoaga erkin singdiradi.",
+    "D": "Tashqi nazoratdan butunlay xoli bo‘lib, xodimlar bilan faqat norasmiy do‘stona rishtalarni rivojlantiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Vrum-Yetton-Yagoning qarorlar qabul qilish modeli qaysi jihati bilan ajralib turadi?",
+    "A": "Xodimlarni qarorlar qabul qilish jarayoniga jalb qilishni nazarda tutishi bilan.",
+    "B": "Barcha qarorlarni faqat yuqori rahbar tomonidan yakka holda tasdiqlanishi bilan.",
+    "C": "Qaror qabul qilishda iqtisodiy xarajatlarni to‘liq cheklash mexanizmlari bilan.",
+    "D": "Boshqaruv faoliyatida rasmiy qoidalardan butunlay voz kechish taklifi bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Imidj yaratishdagi «ikki yoqlama chaqiruv» tamoyilining tub mohiyati nimadan iborat?",
+    "A": "Xabar nafaqat aql bilan, balki ongsiz ruhiy jarayonlar va tuyg‘uli soha orqali qabul qilinishida.",
+    "B": "Axborotning bir vaqtning o‘zida ham rahbar, ham quyi xodimlar tomonidan bir xil tasdiqlanishida.",
+    "C": "Menejerning har bir ko‘rsatmasi ikki xil rasmiy tilda e’lon qilinishi zarurligi talab qilinishida.",
+    "D": "Muloqot chog‘ida ham ijobiy, ham salbiy dalillarni teng miqdorda keltirib o‘tish lozimligida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Liberal rahbarning o'ziga xos kamchiliklaridan biri qaysi javobda to'g'ri keltirilgan?",
+    "A": "Murakkab vaziyatlarda ikkilanib, qarorlarda izchillikning yo'qligi",
+    "B": "Xodimlar ustidan me'yordan ortiq darajada qattiqqo'llik ko'rsatishi",
+    "C": "Barcha boshqaruv vakolatlarini faqat o'z qo'lida jamlab olishi",
+    "D": "Jamoada qat'iy ma'muriy jazolarni muntazam qo'llab borishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Haqiqiy yetakchi tashkilotda rasmiy maqomga ega bo‘lgan menejerdan o‘z mohiyatiga ko‘ra qanday farqlanadi?",
+    "A": "Xodimlarni buyruq berish orqali emas, balki shaxsiy ibrat va ishonch bilan orqasidan ergashtiradi.",
+    "B": "Boshqaruv qarorlarini rasmiy vakolatlar doirasida chiqarilgan buyruqlar asosida ijroga qaratadi.",
+    "C": "Xodimlarni qat’iy mezonlar bo‘yicha doimiy nazorat qilib, faqat xizmat vazifalarini yuklaydi.",
+    "D": "Korxonada rejalashtirilgan harakatlarni yuqori tashkilotlar ko‘rsatmalari asosida taqsimlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "E. De Bono bo‘yicha «Reaktorlar» toifasiga mansub yetakchilar qanday faoliyat ko‘rsatadi?",
+    "A": "Boshqalarning fikrlariga tushungan holda tanqidiy munosabat bildirib, ularni o‘z izdoshiga aylantiradi.",
+    "B": "O‘zining yuqori bilimi bilan ajralib turib, boshqalarning takliflariga hech qachon quloq solmaydi.",
+    "C": "Ishlab chiqarishning texnologik jarayonlarini mustaqil ravishda faqat amaliy jihatdan boshqaradi.",
+    "D": "Murakkab vaziyatlarda mas’uliyatni o‘z zimmasiga olmay, begona kishilar ta’siriga oson bo‘ysunadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "E. De Bono tasnifida mustaqil, ya’ni avtonom ravishda harakat qilish qobiliyatiga ega yetakchi kim?",
+    "A": "Izquvarlar",
+    "B": "Reaktorlar",
+    "C": "Diplomatlar",
+    "D": "Sintezator",
+    "javob": "A"
+  },
+  {
+    "savol": "Uoren Bennis tomonidan yetakchilik sifatlari bo‘yicha ilgari surilgan to‘rt guruhga qaysi biri kirmaydi?",
+    "A": "Resurslarni boshqarish",
+    "B": "Mohiyatni boshqarish",
+    "C": "Ishonchni boshqarish",
+    "D": "O‘zini boshqarishlik",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv mehnati ijtimoiy ishlab chiqarish jarayonida qanday o‘rin tutadi?",
+    "A": "U yig‘ma mahsulot ishlab chiqaruvchilar mehnati kabi zaruriy faoliyat hisoblanadi",
+    "B": "U faqatgina rejalashtirish bosqichida vaqtinchalik yordam beruvchi omil sanaladi",
+    "C": "U bevosita moddiy ne’matlarni ishlab chiqarishga xizmat qiladigan vosita hisoblanadi",
+    "D": "U korxona texnik vositalarini doimiy ravishda sozlab turuvchi texnik xizmat turidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Tashkilotdagi mutaxassislar (muhandis, iqtisodchi) faoliyatini nima birlashtiradi?",
+    "A": "Ularning ishida ijodiy va takrorlanuvchi operatsiyalarning birga mavjud bo‘lishi",
+    "B": "Ularning barchasida faqat jismoniy mehnatga asoslangan vazifalar ustuvor bo‘lishi",
+    "C": "Ularning barcha moliyaviy mablag‘larni doimiy ravishda mustaqil boshqarib borishi",
+    "D": "Ularning ish jarayonida faqatgina qat’iy belgilangan standart qoidalarga tayanishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Rahbar yetarlicha savodli bo‘lmaganda boshqaruv qarorlarining taqdiri kimlarning qo‘lida bo‘ladi?",
+    "A": "Tegishli mutaxassislar va yordamchilar qo‘lida",
+    "B": "Oddiy ishlab chiqarish ishchi xodimlari qo‘lida",
+    "C": "Binoni nazorat qiluvchi qorovullar jamoasida",
+    "D": "Xomashyo yetkazib beruvchi haydovchilar safida",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat jamoasini boshqarishda boshqaruv mehnatining qaysi uchta asosiy turi ajratiladi?",
+    "A": "Evristik, ma’muriy va operatorli mehnat turlari",
+    "B": "Nazariy, amaliy va eksperimental mehnat turlari",
+    "C": "Strategik, taktik va texnologik mehnat turlari",
+    "D": "Ijtimoiy, jismoniy va mexanik ish faoliyatlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvdagi konstruktiv operatsiyalar o‘z ichiga qanday vazifalarni oladi?",
+    "A": "Turli boshqaruv qarorlarini ishlab chiqish, tayyorlash va qabul qilish",
+    "B": "Tashkilot binosidagi jihozlarni ta’mirlash va doimiy ravishda yangilash",
+    "C": "Xodimlarning oylik maoshlari to‘g‘risidagi jadvallarni qayta hisoblash",
+    "D": "Ishlab chiqarish texnikasining uzluksiz ishlashini to‘liq ta’minlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvda mehnatni ilmiy tashkil etishning asosiy maqsadi nimadan iborat?",
+    "A": "Ishlovchilarning sog‘ligini saqlagan holda mehnat unumdorligini oshirish",
+    "B": "Korxonadagi barcha xodimlarning ish vaqti davomiyligini qisqartirib borish",
+    "C": "Boshqaruv apparatida faoliyat yurituvchi mutaxassislar sonini ko‘paytirish",
+    "D": "Ishlab chiqarishda zamonaviy qo‘l mehnatidan to‘liq va butkul voz kechish",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri rasmiy tuzilmaning asosiy elementlari qatoriga kirmaydi?",
+    "A": "Norasmiy yetakchilarning shaxsiy xarizmatik sifatlari va qarashlari;",
+    "B": "Mehnat taqsimoti, ya’ni gorizontal ixtisoslashishning umumiy tizimi;",
+    "C": "Lavozimlarning vertikal iyerarxiya bo‘yicha o‘zaro subordinatsiyasi;",
+    "D": "Bo‘limlararo axborot almashinuvini ta’minlovchi kommunikatsiyalar;",
+    "javob": "A"
+  },
+  {
+    "savol": "Norasmiy jamoaning shakllanishidagi to‘rtinchi bosqichda kishilarni birlashtiruvchi omil nima?",
+    "A": "Raqobat kurashida qaror topish yoki obro‘li klubga tegishlilik omili;",
+    "B": "Tashqi kutilmagan favqulodda tahdiddan birgalikda omon qolish maqsadi;",
+    "C": "Birinchi marta sodir bo‘lgan ongsiz stixiyali emotsional munosabatlar;",
+    "D": "Faqat birgalikda yechiladigan o‘ta murakkab va strategik maqsadlar;",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv nazariyasida hukmronlik tushunchasiga qanday ta’rif berilgan?",
+    "A": "Boshqa kishilarning xulq-atvoriga bevosita ta’sir ko‘rsatish imkoniyati;",
+    "B": "Tashkilotda faqat moddiy resurslarni yakka tartibda taqsimlash huquqi;",
+    "C": "Xodimlarni qonuniy me’yorlardan ortiqcha ishlashga majburlash usuli;",
+    "D": "Jamoada faqat yozma ko‘rsatmalar berish orqali boshqaruv yuritish holi;",
+    "javob": "A"
+  },
+  {
+    "savol": "Mukofotlashga asoslangan hukmronlikni qo‘llashda qanday asosiy qiyinchilik mavjud?",
+    "A": "Tashkilot resurslari cheklanganligi va rag‘batning ta’siri kafolatlanmasligi;",
+    "B": "Barcha xodimlarning qo‘shimcha pul mukofotlaridan muntazam bosh tortishi;",
+    "C": "Qonunchilikda moddiy rag‘batlantirish mexanizmlarining butunlay taqiqlanishi;",
+    "D": "Mukofot berilganda xodimlarning mehnat unumdorligi doimiy keskin pasayishi;",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekspertli hukmronlik nima sababli cheklangan tizim hisoblanadi?",
+    "A": "Agar rahbar xato qilsa, xodimlar uning maslahatiga rioya qilmay qo‘yadi;",
+    "B": "Mutaxassis bilimlaridan faqatgina davlat idoralarida foydalanish mumkin;",
+    "C": "Bunday boshqaruv usulida barcha xodimlar rahbar bilan ziddiyatga boradi;",
+    "D": "Ekspert xulosalari hech qachon texnik masalalarni yechishga imkon bermaydi;",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot olish va ulardan foydalanishga asoslangan hukmronlikning mohiyati nimada?",
+    "A": "Axborot oqimlari va kommunikatsion tarmoq ustidan to‘liq nazorat o‘rnatishda;",
+    "B": "Xodimlarning barcha shaxsiy yozishmalarini ommaviy axborot vositalariga berishda;",
+    "C": "Faqatgina jazolash to‘g‘risidagi ma’lumotlarni ko‘paytirish orqali qo‘rqitishda;",
+    "D": "Korxonadagi texnik jihozlarning ro‘yxatini doimiy yangilab turish jarayonida;",
+    "javob": "A"
+  },
+  {
+    "savol": "Xodimlarni tanlash jarayonining eng birinchi bosqichi qaysi hisoblanadi?",
+    "A": "Tashkilotning xodimlarga bo‘lgan ehtiyoji rejasini ishlab chiqish bosqichi;",
+    "B": "Ishchi kuchi bozorining haqiqiy holatini tizimli monitoring qilish davri;",
+    "C": "Kompaniya ichidan va tashqarisidan nomzodlarni faol qidirish harakati;",
+    "D": "Saralab olingan barcha yangi nomzodlarni yakuniy test orqali baholash;",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxona iqtisodiy salohiyatining to‘rtinchi xususiyatiga ko‘ra natijadorlik nimalarga bog‘liq?",
+    "A": "Tanlangan tadbirkorlik shakli va korxonaning unga mos keluvchi tashkiliy tuzilmasiga bog‘liq bo‘ladi",
+    "B": "Faqatgina davlat tomonidan beriladigan soliq imtiyozlari hamda subsidiyalarning hajmiga bog‘liq bo‘ladi",
+    "C": "Korxonaning xalqaro birjalardagi aksiyalari kursi va ularning savdo aylanmasi hajmiga bog‘liq bo‘ladi",
+    "D": "Mahsulot ishlab chiqarishda ishlatiladigan xorijiy dasturiy ta’minotlarning soniga bog‘liq bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Indikatorli tahlil tizimida asosiy omillar nechta guruhga bo‘linadi va har biri nechta indikatordan iborat?",
+    "A": "10 asosiy omil guruhiga bo‘linadi va ularning har biri 20—40 yakka indikatorlardan vujudga keladi",
+    "B": "8 ta asosiy omil guruhiga bo‘linadi va ularning har biri 10—15 ta alohida ko‘rsatkichlardan tashkil topadi",
+    "C": "12 ta asosiy omil guruhiga bo‘linadi va ularning har biri 30—50 ta maxsus parametrlardan shakllanadi",
+    "D": "6 ta asosiy omil guruhiga bo‘linadi va ularning har biri 15—25 ta yakka baholash mezonidan tashkil topadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mashhur olim G.Selye stress haqida qanday ilmiy xulosani ilgari surgan edi?",
+    "A": "«Stresslar bo‘lmasligi bu o‘lim bilan barobar», chunki u organizm chidamliligini oshiradi",
+    "B": "Stress faqat inson salomatligiga zarar yetkazuvchi va mehnat qobiliyatini pasaytiruvchi omildir",
+    "C": "Kuchli stress har doim jismoniy shikastlanishlar natijasida paydo bo‘luvchi salbiy reaksiyadir",
+    "D": "Stressni bartaraf etishning yagona yo‘li jismoniy harakatlarni to‘liq to‘xtatishdan iboratdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy salohiyatning uchinchi xususiyatida qaysi muhim jihat birinchi darajali deb ta’kidlanadi?",
+    "A": "Mavjud bo‘lgan resurslardan oqilona va samarali foydalana bilish",
+    "B": "Katta hajmdagi moliyaviy mablag‘larni xorijiy banklarda jamlash",
+    "C": "Ishlab chiqarish hajmini har oyda muntazam ravishda oshirib borish",
+    "D": "Bozordagi barcha asosiy raqobatchilar ustidan nazorat o‘rnatish",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi holatlardan qaysi biri psixik stress omillari guruhiga mansub hisoblanadi?",
+    "A": "Ruhiy hayajon uyg‘otuvchi o‘ta xursandchilik",
+    "B": "Tashqi muhit ta’siridagi o‘ta issiq harorat",
+    "C": "Jismoniy harakatdagi turli shikastlanishlar",
+    "D": "Haddan tashqari sovuq iqlim sharoitining ta’siri",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnga binoan, har qanday korxonaning iqtisodiy salohiyati qanday ta'riflanadi?",
+    "A": "Mavjud resurslar majmuasi va xodimlarning ulardan foydalanib daromad olish qobiliyati",
+    "B": "Faqatgina korxona ixtiyoridagi moliyaviy aktivlar va barcha moddiy vositalar yig‘indisi",
+    "C": "Bozorda yetakchilik mavqeini egallash maqsadida jalb qilingan tashqi investitsiyalar hajmi",
+    "D": "Ishlab chiqarish jarayonida xodimlar tomonidan erishilgan mehnat unumdorligi ko‘rsatkichi",
+    "javob": "A"
+  },
+  {
+    "savol": "Indikatorli usul doirasida ko‘rsatkichlar jami nechta asosiy omillar bo‘yicha guruhlashtiriladi?",
+    "A": "Tahlil jarayonida barcha ko‘rsatkichlar jami 10 ta asosiy omillar kabi guruhlashtiriladi",
+    "B": "Baholash tizimida barcha ko‘rsatkichlar jami 12 ta asosiy strategik guruhga ajratiladi",
+    "C": "Tadqiqot doirasida barcha indikatorlar jami 8 ta yirik funksional toifaga birlashtiriladi",
+    "D": "Monitoring davomida barcha parametrlar jami 15 ta muhim yo‘nalish bo‘yicha umumlashtiriladi",
+    "javob": "A"
+  }
+]

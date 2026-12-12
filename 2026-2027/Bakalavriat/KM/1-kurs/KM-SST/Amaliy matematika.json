@@ -1,0 +1,1602 @@
+[
+  {
+    "savol": "Matritsa tushunchasiga ko'ra, ma'lum sonlardan tuzilgan jadvallar nima deb ataladi?",
+    "A": "Ular toʻrtburchak shakldagi jadval sifatida matritsa deb nomlanadi.",
+    "B": "Ular faqat gorizontal qatorlardan iborat vektorlar to'plami deb tushuniladi.",
+    "C": "Ular faqat vertikal ustunlardan tashkil topgan sonlar ketma-ketligidir.",
+    "D": "Ular matematik ifodalarni hal etishda ishlatiladigan tenglamalar yig'indisidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "m × n oʻlchovli matritsa deganda, matritsaning qaysi xususiyatlari tushuniladi?",
+    "A": "U m ta satr va n ta ustundan iborat bo'lgan tuzilmani anglatadi.",
+    "B": "U m ta ustun va n ta satrdan tashkil topgan tuzilmani anglatadi.",
+    "C": "Uning m ta diagonali va n ta asosiy elementi borligini ko'rsatadi.",
+    "D": "U m va n sonlarining ko'paytmasidan hosil bo'lgan umumiy qiymatdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bunda aᵢⱼ matritsaning elementlari ikki indeks bilan yozilganda, ikkinchi indeks nimani bildiradi?",
+    "A": "Element joylashgan ustunning tartib raqamini aniq ko'rsatib beradi.",
+    "B": "Element joylashgan satrning tartib raqamini aniq ko'rsatib beradi.",
+    "C": "Matritsaning o'lchovli shaklini aniqlovchi maxsus ko'rsatkichdir.",
+    "D": "Elementning mutlaq qiymatini belgilovchi maxsus raqamdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsa tushunchasining taʼrifini aniqlang, uning asosiy xususiyatlarini inobatga olgan holda ilmiy izohlang.",
+    "A": "Ma'lum tartibda joylashtirilgan sonlardan tashkil topgan toʻrtburchak shakldagi jadval matritsa deb ataladi.",
+    "B": "Bu faqat bir qator sonlardan iborat boʻlgan vertikal joylashgan elementlar toʻplamidir va uning ustunlari ham cheklangan.",
+    "C": "Faqatgina ikki elementdan iborat boʻlib, ularning birinchisi qatorni, ikkinchisi esa ustunni bildiradi, shuningdek sonlari bir xil.",
+    "D": "U faqat gorizontal elementlardan tashkil topgan jadval boʻlib, bunda har bir elementning qiymati musbat butun sondan iborat.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bosh diagonalida joylashmagan barcha elementlari nolga teng boʻlgan kvadrat matritsa qanday ataladi?",
+    "A": "Bosh diagonalida joylashmagan elementlari nol boʻlgan kvadrat matritsa diagonal matritsa deyiladi.",
+    "B": "Bosh diagonalida joylashmagan elementlari nol boʻlgan kvadrat matritsa birlik matritsa deyiladi.",
+    "C": "Bosh diagonalida joylashmagan elementlari nol boʻlgan kvadrat matritsa nol matritsa deyiladi.",
+    "D": "Bosh diagonalida joylashmagan elementlari nol boʻlgan kvadrat matritsa satr matritsa deyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bosh diagonalidagi barcha elementlari 1 ga teng boʻlgan diagonal matritsa qanday nomlanadi va uning detE qiymati qanday?",
+    "A": "Birlik matritsa deb ataladi va uning determinanti det E = 1 ga teng boʻladi, bu muhim xususiyatdir.",
+    "B": "Nol matritsa deb ataladi va uning determinanti det E = 0 ga teng boʻladi, bu uning oʻziga xosligidir.",
+    "C": "Diagonal matritsa deb ataladi va uning determinanti det E har xil boʻlishi mumkin, bu uning universal holatidir.",
+    "D": "Kvadrat matritsa deb ataladi va uning determinanti det E faqat musbat boʻladi, bu uning yagona sifatidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsani λ songa koʻpaytirish amali qanday bajariladi, uning qoidalari nimada?",
+    "A": "Matritsaning har bir elementini shu songa koʻpaytiriladi, natijada yangi matritsa hosil boʻladi.",
+    "B": "Matritsaning faqat birinchi qatoridagi elementlarini shu songa koʻpaytiriladi, qolganlari oʻzgarmaydi.",
+    "C": "Matritsaning faqat bosh diagonalidagi elementlarini shu songa koʻpaytiriladi, boshqalari nolga aylanadi.",
+    "D": "Matritsaning faqat ustunlar soni shu songa koʻpaytiriladi, elementlarning qiymati esa saqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsaning qarama-qarshisini topish qanday amalga oshiriladi, uning xususiyatini tushuntiring?",
+    "A": "Bu matritsa elementlarini (-1) ga koʻpaytirish orqali amalga oshiriladi, barcha ishoralar oʻzgaradi.",
+    "B": "Bu matritsaning determinantini (-1) ga koʻpaytirish orqali amalga oshiriladi, elementlar oʻzgarmaydi.",
+    "C": "Bu matritsaning faqat bosh diagonalidagi elementlarini (-1) ga koʻpaytirish orqali bajariladi.",
+    "D": "Bu matritsaning oʻlchamini (-1) ga koʻpaytirish orqali aniqlanadi, bu esa yangi matritsa hosil qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar kvadrat matritsaning ikki satri yoki ustuni proportsional bo'lsa, uning determinantining qiymati qanday o'zgaradi?",
+    "A": "Matritsaning ikki satri yoki ustuni proportsional bo'lsa, uning determinanti qiymati har doim nolga teng bo'ladi.",
+    "B": "Matritsaning ikki satri yoki ustuni proportsional bo'lsa, uning determinanti qiymati ikki baravar ortadi.",
+    "C": "Matritsaning ikki satri yoki ustuni proportsional bo'lsa, uning determinanti qiymati manfiy ishoraga o'zgaradi.",
+    "D": "Matritsaning ikki satri yoki ustuni proportsional bo'lsa, uning determinanti qiymati o'zgarishsiz qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi tartibli determinantni hisoblash formulasi qanday?",
+    "A": "det A = |a₁₁ a₁₂; a₂₁ a₂₂| = a₁₁a₂₂ - a₁₂a₂₁.",
+    "B": "det A = |a₁₁ a₁₂; a₂₁ a₂₂| = a₁₁a₁₂ - a₂₁a₂₂.",
+    "C": "det A = |a₁₁ a₁₂; a₂₁ a₂₂| = a₁₁a₂₁ + a₁₂a₂₂.",
+    "D": "det A = |a₁₁ a₁₂; a₂₁ a₂₂| = a₁₁a₂₂ + a₁₂a₂₁.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi tartibli determinantlarni hisoblashda koʻpincha qaysi usullar qoʻllaniladi?",
+    "A": "Determinantlarni hisoblashda Sarryus usuli va uchburchak usulidan foydalaniladi.",
+    "B": "Determinantlarni hisoblashda Laplas yoyilmasi va Gauss usuli qoʻllaniladi.",
+    "C": "Determinantlarni hisoblashda Kramer qoidasi va matritsa inversiyasi qoʻllaniladi.",
+    "D": "Determinantlarni hisoblashda Xoch usuli va determinant maydalash usuli qoʻllaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Uchburchak usuli\"da bosh diagonal yoʻnalishidagi koʻpaytmalar qanday ishora bilan olinadi?",
+    "A": "Bosh diagonal yoʻnalishidagi elementlarning koʻpaytmasi musbat ishora bilan olinadi.",
+    "B": "Bosh diagonal yoʻnalishidagi elementlarning koʻpaytmasi har doim manfiy ishora bilan olinadi.",
+    "C": "Bosh diagonal yoʻnalishidagi elementlarning koʻpaytmasi nol ishora bilan olinadi.",
+    "D": "Bosh diagonal yoʻnalishidagi elementlarning koʻpaytmasi nolga teng qiymat beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar n=1 boʻlsa va A = (a₁₁) matritsasi berilgan boʻlsa, det A ning qiymati nimaga teng boʻladi?",
+    "A": "Agar A = (a₁₁) boʻlsa, det A ning qiymati a₁₁ ga teng boʻladi.",
+    "B": "Agar A = (a₁₁) boʻlsa, det A ning qiymati har doim 0 ga teng boʻladi.",
+    "C": "Agar A = (a₁₁) boʻlsa, det A ning qiymati 1 ga teng boʻladi.",
+    "D": "Agar A = (a₁₁) boʻlsa, det A ning qiymati a₁₁ ning qarama-qarshisiga teng boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan |5 2 / 3 1| determinantining qiymatini hisoblang.",
+    "A": "|5 2 / 3 1| = 5·1 - 3·2 = 5 - 6 = -1.",
+    "B": "|5 2 / 3 1| = 5·2 - 3·1 = 10 - 3 = 7.",
+    "C": "|5 2 / 3 1| = 5·3 - 2·1 = 15 - 2 = 13.",
+    "D": "|5 2 / 3 1| = 5·1 + 3·2 = 5 + 6 = 11.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan A = |6 9 / 10 8| matritsasining determinantini hisoblang.",
+    "A": "det A = 6·8 - 10·9 = 48 - 90 = -42.",
+    "B": "det A = 6·9 - 10·8 = 54 - 80 = -26.",
+    "C": "det A = 6·8 + 10·9 = 48 + 90 = 138.",
+    "D": "det A = 6·10 - 9·8 = 60 - 72 = -12.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar matritsa 10 ta satr va 9 ta ustundan iborat boʻlsa, unda nechta element mavjud boʻladi?",
+    "A": "10 ta satr va 9 ta ustundan iborat matritsada jami 90 ta element mavjud boʻladi.",
+    "B": "10 ta satr va 9 ta ustundan iborat matritsada jami 19 ta element mavjud boʻladi.",
+    "C": "10 ta satr va 9 ta ustundan iborat matritsada jami 109 ta element mavjud boʻladi.",
+    "D": "10 ta satr va 9 ta ustundan iborat matritsada jami 1 ta element mavjud boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi determinantning qiymatini toping:  detA = |1 3 2|  |1 3 2|  |2 2 1|",
+    "A": "Determinantning qiymati 0 ga teng, chunki uning birinchi va ikkinchi satrlari bir xil.",
+    "B": "Determinantning qiymati 9 ga teng, Laplas usulida hisoblash orqali topiladi.",
+    "C": "Determinantning qiymati -9 ga teng, chunki uning ishorasi almashgan hisoblanadi.",
+    "D": "Determinantning qiymati 18 ga teng, chunki u satrlarning yigʻindisiga tengdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar bir determinantning qiymati 9 ga teng boʻlsa, uning 2-satri elementlarini 2 ga koʻpaytirsak, hosil boʻlgan yangi determinantning qiymati qancha boʻladi?",
+    "A": "Determinantning qiymati 2 ga koʻpayadi, shuning uchun yangi qiymat 18 boʻladi.",
+    "B": "Determinantning qiymati oʻzgarmaydi, u hali ham 9 ga teng boʻlib qoladi.",
+    "C": "Qiymat teskari ishoraga oʻzgaradi va -18 ga teng boʻladi, bu koʻpaytirish natijasi.",
+    "D": "Determinantning qiymati 0 ga teng boʻladi, chunki bir satr elementlari oʻzgartirildi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan determinant Δ = |1 2 3|  |4 5 6|  |7 8 9| uchun M₃₂ minorini hisoblang.",
+    "A": "M₃₂ = |1 3| = 1·6 - 3·4 = 6 - 12 = -6.",
+    "B": "M₃₂ = |4 5| = 4·9 - 5·7 = 36 - 35 = 1.",
+    "C": "M₃₂ = |2 3| = 2·6 - 3·5 = 12 - 15 = -3.",
+    "D": "M₃₂ = |1 2| = 1·6 - 2·4 = 6 - 8 = -2.",
+    "javob": "A"
+  },
+  {
+    "savol": "Laplas teoremasining asosiy maʼnosi nimadan iborat, ya'ni u determinantning qiymatini qanday hisoblaydi?",
+    "A": "Determinantning qiymati, tanlangan k ta satr boʻyicha k-tartibli minorlarning oʻz algebraik toʻldiruvchilariga koʻpaytmalari yigʻindisiga teng.",
+    "B": "Teorema determinant qiymatini aniqlash uchun barcha elementlarni bir-biriga qoʻshishni talab qiladi.",
+    "C": "Laplas teoremasi determinantning qiymatini faqat uning bosh diagonal elementlari orqali hisoblaydi.",
+    "D": "U determinantning qiymatini har qanday satr yoki ustun elementlarining kvadratlar yigʻindisi orqali topadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar determinantning biror satridagi (yoki ustunidagi) barcha elementlar m ≠ 0 songa ko‘paytirilsa, uning qiymati qanday o‘zgaradi?",
+    "A": "Determinantning kattaligi shu m songa ko‘paytirilgan qiymatga teng bo‘ladi.",
+    "B": "Determinantning kattaligi mutlaqo o‘zgarmaydi, avvalgi qiymati saqlanib qoladi.",
+    "C": "Determinantning kattaligi faqat m songa teng bo‘ladi, asl qiymati ahamiyatsizdir.",
+    "D": "Determinantning kattaligi shu m songa bo‘lingan qiymatga teng bo‘ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar determinant |A| ning satrlari va ustunlari o‘zaro almashtirilishi natijasida |B| hosil bo‘lsa, ular orasidagi bog‘liqlik qanday?",
+    "A": "|A| = |B|, chunki transponirovka determinant qiymatini o‘zgartirmaydi.",
+    "B": "|A| = −|B|, chunki transponirovka determinant ishorasini o‘zgartiradi.",
+    "C": "|A| = 0, chunki transponirovka qiymatni nolga aylantiradi.",
+    "D": "|A| = 2|B|, chunki transponirovka qiymatni ikki barobar oshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi determinantlardan qaysi birining qiymati uning xossasiga koʻra avtomatik tarzda nolga teng boʻlishi aniq?",
+    "A": "Qaysidir bir satrining barcha elementlari faqat nollardan iborat bo'lgan determinant.",
+    "B": "Uning barcha satrlari elementlari o'zaro teng bo'lgan determinant, lekin qiymati nol emas.",
+    "C": "Faqat bosh diagonal elementlari noldan farqli, qolganlari esa nolga teng determinant.",
+    "D": "Birinchi va oxirgi ustun elementlari oʻzaro almashtirilgan holatdagi determinant.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan Δ = |1 2 3| determinant uchun M₃₂ minorining qiymatini hisoblang.",
+    "A": "M₃₂ = |1 3| = 1 · 6 - 3 · 4 = 6 - 12 = –6.",
+    "B": "M₃₂ = |2 3| = 2 · 9 - 3 · 8 = 18 - 24 = –6.",
+    "C": "M₃₂ = |1 2| = 1 · 5 - 2 · 4 = 5 - 8 = –3.",
+    "D": "M₃₂ = |4 6| = 4 · 9 - 6 · 7 = 36 - 42 = –6.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A kvadrat matritsa xosmas bo'lsa, u holda A⁻¹ teskari matritsa yagona bo'ladi. Bu qaysi teorema orqali tasdiqlanadi?",
+    "A": "2-teorema: Agar A kvadrat matritsa xosmas bo'lsa, u holda A⁻¹ teskari matritsa yagona bo'ladi.",
+    "B": "1-teorema: A kvadrat matritsaga teskari A⁻¹ matritsa mavjud bo'lishi uchun det A ≠ 0 shart.",
+    "C": "Teskari matritsaning mavjudlik sharti, chunki bu yagonalikni bevosita ta'minlaydi.",
+    "D": "Matritsalarning ko'paytmasi haqidagi teorema, chunki u matritsalarning xossalarini umumlashtiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A kvadrat matritsaning determinant qiymati det(A) = 0 ga teng bo'lsa, teskari matritsa mavjudligi haqida qanday xulosa chiqariladi?",
+    "A": "A matritsa maxsus hisoblanadi va uning teskari matritsasi mavjud emas, deyish mumkin.",
+    "B": "A matritsa maxsusmas bo'ladi, shuning uchun uning teskari matritsasi yagona mavjuddir.",
+    "C": "Teskari matritsani topish uchun qo'shma matritsani transponirlash kerak bo'ladi.",
+    "D": "Jordan usuli orqali teskari matritsani hisoblashni davom ettirish mumkin bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari matritsani hosil qilish algoritmining birinchi qadami nimadan iborat?",
+    "A": "Berilgan A kvadrat matritsa determinantining kattaligini hisoblashdan.",
+    "B": "Matritsaning barcha satrlarini ustunlarga almashtirishdan iboratdir.",
+    "C": "Matritsa elementlarining yig'indisini topish va uni determinantga bo'lish.",
+    "D": "Kengaytirilgan (A | E) matritsani tuzish va elementar almashtirishlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsaning teskarisini klassik usulda qurish formulasi qanday ifodalanadi?",
+    "A": "A⁻¹ = (1/det A) · Aᴬ, bu yerda Aᴬ - qo'shma matritsa ifodasidir.",
+    "B": "A⁻¹ = det A · Aᵀ, bu yerda Aᵀ - transponirlangan matritsa ifodasidir.",
+    "C": "A⁻¹ = E · A, bu yerda E - birlik matritsa ifodasini anglatadi.",
+    "D": "A⁻¹ = det A / E, bu yerda E - birlik matritsa ifodasini anglatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Klassik usulda teskari matritsa qurish algoritmining ikkinchi qadami nimadan iborat?",
+    "A": "A matritsa elementlarining mos ad'yunktlarini hisoblash va (Aᵢⱼ) tuzish.",
+    "B": "Berilgan matritsani transponirlash va barcha elementlarini determinantga.",
+    "C": "Matritsaning barcha satrlari va ustunlarini o'zaro almashtirishni amalga.",
+    "D": "Matritsaning diagonal elementlarini nolga tenglashtirib, yangi tuzish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinanti noldan farq qilib, uning rangi tartibi n ga teng boʻlsa, bunday matritsa qanday nomlanadi?",
+    "A": "Maxsusmas matritsa deb ataladi, chunki uning determinanti nolga teng emasdir.",
+    "B": "Transponirlangan matritsa deb ataladi, chunki uning satrlari ustunlarga oʻzgardi.",
+    "C": "Maxsus matritsa deb ataladi, chunki uning determinanti nolga tengdir.",
+    "D": "Birlik matritsa deb ataladi, chunki u asosiy diagonalda birlik elementlarga ega.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A kvadrat matritsa xosmas boʻlsa, u holda uning teskari matritsasi A⁻¹ haqida qanday xulosa qilish mumkin?",
+    "A": "Teskari matritsa A⁻¹ yagona boʻladi, chunki det(A) noldan farqlidir.",
+    "B": "Teskari matritsa A⁻¹ mavjud boʻlmaydi, chunki A matritsa xosmasdir.",
+    "C": "Bir nechta teskari matritsa A⁻¹ mavjud boʻladi, chunki shunday holatlar boʻlishi mumkin.",
+    "D": "Teskari matritsa A⁻¹ doim nol matritsa boʻlib qoladi, chunki bu xosmaslik shartidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari matritsaning xossalaridan biri boʻlgan (A⁻¹)⁻¹ ifodasi nimaga teng?",
+    "A": "(A⁻¹)⁻¹ = A ga teng, bu teskari matritsaning teskarisi asl matritsani berishini anglatadi.",
+    "B": "(A⁻¹)⁻¹ = E ga teng, bu teskari matritsaning teskarisi birlik matritsani berishini anglatadi.",
+    "C": "(A⁻¹)⁻¹ = Aᵀ ga teng, bu teskari matritsaning teskarisi transponirlanganini beradi.",
+    "D": "(A⁻¹)⁻¹ = Aᵛ ga teng, bu teskari matritsaning teskarisi qoʻshma matritsani beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasi deb qanday matematik ifodalar majmuasiga aytiladi?",
+    "A": "Barcha tenglamalari birinchi darajali bo‘lgan tenglamalar to‘plamiga",
+    "B": "Kamida bitta tenglamasi ikkinchi darajali bo‘lgan tenglamalar guruhiga",
+    "C": "Faqatgina bitta noma’lum sonni o‘z ichiga olgan tenglamalar majmuiga",
+    "D": "Barcha koeffitsiyentlari butun sonlardan iborat bo‘lgan tenglamalarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasining barcha ozod hadlari nolga teng bo‘lsa, u qanday ataladi?",
+    "A": "Bir jinsli chiziqli tenglamalar sistemasi deb ataladi",
+    "B": "Kvadrat shakldagi tenglamalar sistemasi deb ataladi",
+    "C": "Birgalikda bo‘lmagan tenglamalar sistemasi ataladi",
+    "D": "Bir jinsli bo‘lmagan tenglamalar sistemasi ataladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasida tenglamalar soni noma’lumlar soniga teng bo‘lsa, u nima deyiladi?",
+    "A": "Kvadrat tenglamalar sistemasi deb yuritiladi",
+    "B": "To‘g‘ri burchakli sistema shakli deb yuritiladi",
+    "C": "Noma’lumlari erkin bo‘lgan sistema deb ataladi",
+    "D": "Yechimga ega bo‘lmagan sistema deb ta’riflanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kamida bitta yechimga ega bo‘lgan chiziqli tenglamalar sistemasi qanday ataladi?",
+    "A": "Birgalikda bo‘lgan sistema deb ataladi",
+    "B": "Birgalikda bo‘lmagan sistema deb ataladi",
+    "C": "Zid tenglamalar sistemasi deb yuritiladi",
+    "D": "Ekvivalent bo‘lmagan sistema deb ataladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Umuman yechimga ega bo‘lmagan chiziqli tenglamalar sistemasi qanday ataladi?",
+    "A": "Birgalikda bo‘lmagan sistema deb ataladi",
+    "B": "Aniqmas tenglamalar sistemasi deb yuritiladi",
+    "C": "Kvadrat tenglamalar sistemasi deb ataladi",
+    "D": "Birgalikdagi cheksiz sistema deb nomlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ushbu { a₁₁x₁ + a₁₂x₂ = b₁; a₂₁x₁ + a₂₂x₂ = b₂ } ifodada a_ij belgilari nimani anglatadi?",
+    "A": "Sistemaning berilgan koeffitsiyentlarini ifodalaydi",
+    "B": "Tenglamalarning noma’lum o‘zgaruvchilarini bildiradi",
+    "C": "Sistemaning o‘ng tomonidagi ozod sonlarini ko‘rsatadi",
+    "D": "Tenglamalar sistemasining umumiy yechimini belgilaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tenglamalar sistemasining umumiy ko‘rinishida m va n harflari nimani ifodalaydi?",
+    "A": "m ta noma’lum va n ta chiziqli tenglamalarni bildiradi",
+    "B": "m ta ozod had va n ta o‘zgarmas parametrni bildiradi",
+    "C": "m ta tenglama va n ta kvadratik ifodani ko‘rsatadi",
+    "D": "m ta yechim va n ta zid tenglamalarni ifodalab keladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli algebraik tenglamalar sistemasida tenglamalar soni noma'lumlar soniga teng bo‘lsa, u qanday sistema deb ataladi?",
+    "A": "Kvadrat sistema deb yuritiladi",
+    "B": "Chiziqli sistema deb yuritiladi",
+    "C": "Bir jinsli sistema deb yuritiladi",
+    "D": "Aniqlanmas sistema deb yuritiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari matritsa usuli yordamida chiziqli tenglamalar sistemasining yechimi qaysi matritsaviy ifoda orqali aniqlanadi?",
+    "A": "X = A⁻¹B",
+    "B": "X = BA⁻¹",
+    "C": "X = A B⁻¹",
+    "D": "X = B⁻¹A",
+    "javob": "A"
+  },
+  {
+    "savol": "Kramer qoidasida i-noma'lumni (xᵢ) hisoblash uchun qaysi asosiy munosabatdan foydalaniladi?",
+    "A": "xᵢ = Δᵢ / Δ",
+    "B": "xᵢ = Δ / Δᵢ",
+    "C": "xᵢ = Δᵢ · Δ",
+    "D": "xᵢ = Δᵢ − Δ",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari matritsa usuli asosan qanday turdagi tenglamalar sistemalarini yechishda qo‘llaniladi?",
+    "A": "Kvadrat ko‘rinishdagi sistemalar uchun",
+    "B": "Noma'lumlari ko‘p bo‘lgan sistemalarga",
+    "C": "Faqat bir jinsli bo‘lgan sistemalarga",
+    "D": "Tenglamalari ko‘p bo‘lgan sistemalarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Uch noma'lumli chiziqli tenglamalar sistemasini Kramer usulida yechish uchun jami nechta determinant hisoblanadi?",
+    "A": "Jami 4 ta determinant hisoblanadi",
+    "B": "Jami 3 ta determinant hisoblanadi",
+    "C": "Jami 2 ta determinant hisoblanadi",
+    "D": "Jami 5 ta determinant hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari matritsani topish formulasida algebraik to‘ldiruvchilar matritsasi qanday joylashtiriladi?",
+    "A": "Ustunlar bo‘yicha transponirlangan ko‘rinishda yoziladi",
+    "B": "Satrlar va ustunlar o‘rni o‘zgartirilmasdan yoziladi",
+    "C": "Faqat bosh diagonal elementlarigina o‘zaro yoziladi",
+    "D": "Matritsa barcha elementlari ishorasi teskari yoziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsali tenglamani yechishda qaysi xususiyat sababli A⁻¹(AX) = (A⁻¹A)X deb yozish mumkin?",
+    "A": "Matritsalar ko‘paytirishning assotsiativlik xossasi sababli",
+    "B": "Matritsalar ko‘paytirishning kommutativlik xossasi sababli",
+    "C": "Matritsalar qo‘shishning kommutativlik xususiyati sababli",
+    "D": "Determinantlarning chiziqlilik xususiyati mavjud bo‘lgani",
+    "javob": "A"
+  },
+  {
+    "savol": "Kramer usuli umumiy hisobda necha asosiy bosqichdan tashkil topgan?",
+    "A": "Uch bosqichdan iborat",
+    "B": "To‘rt bosqichdan iborat",
+    "C": "Ikki bosqichdan iborat",
+    "D": "Besh bosqichdan iborat",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli algebraik tenglamalar sistemasini yechishda Kramer usuli qaysi matematik nazariyaga asoslanadi?",
+    "A": "Matritsalar va determinantlar nazariyasiga to‘liq asoslanadi",
+    "B": "Differensial tenglamalar hamda qatorlar nazariyasiga tayanadi",
+    "C": "Ketma-ket yaqinlashish va approksimatsiya usuliga asoslanadi",
+    "D": "Ehtimollar nazariyasi va matematik statistika usuliga tayanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kramer usulidagi asosiy determinant (∆) aynan qanday hosil qilinadi?",
+    "A": "Noma’lumlar oldidagi koeffitsiyentlar matritsasining o‘zidan",
+    "B": "Faqatgina tenglamalardagi ozod hadlar matritsasining o‘zidan",
+    "C": "Yordamchi determinantlar elementlarining yig‘indisi orqali",
+    "D": "Transponirlangan ozod sonlar vektorining ko‘paytmasi orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi ikkinchi tartibli determinantning qiymatini toping: |1  1; 3  −1|",
+    "A": "Hisoblash natijasida −4 ga teng bo‘lgan qiymat hosil bo‘ladi",
+    "B": "Hisoblash natijasida +4 ga teng bo‘lgan qiymat hosil bo‘ladi",
+    "C": "Hisoblash natijasida −2 ga teng bo‘lgan qiymat hosil bo‘ladi",
+    "D": "Hisoblash natijasida +2 ga teng bo‘lgan qiymat hosil bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasini yechishda Kramer usulining umumiy algoritmi nechta bosqichdan iborat?",
+    "A": "Ushbu usul ketma-ket bajariladigan uchta asosiy bosqichdan iborat",
+    "B": "Ushbu usul ketma-ket bajariladigan beshta murakkab bosqichdan iborat",
+    "C": "Ushbu usul ketma-ket bajariladigan ikkita qisqa bosqichdan iborat",
+    "D": "Ushbu usul ketma-ket bajariladigan to‘rtta amaliy bosqichdan iborat",
+    "javob": "A"
+  },
+  {
+    "savol": "Kramer usulini qo‘llashda tenglamalar sistemasidagi ozod hadlar ustuni qayerda joylashgan bo‘ladi?",
+    "A": "Sistemaning koeffitsiyentlar matritsasining o‘ng tomonida joylashadi",
+    "B": "Sistemaning koeffitsiyentlar matritsasining chap tomonida joylashadi",
+    "C": "Har doim asosiy determinantning bosh diagonali bo‘ylab joylashadi",
+    "D": "Har bir tenglamaning birinchi hadidan oldingi o‘rinda joylashadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Matn bo‘yicha Kramer usulining asosiy amaliy afzalliklaridan biri qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "Kichik o‘lchamli (2×2, 3×3) sistemalarni yechishda juda qulay hisoblanadi",
+    "B": "Minglab noma’lumli ulkan o‘lchamdagi sistemalarda eng tezkor usuldir",
+    "C": "Faqat bir jinsli tenglamalar sistemasiga qo‘llash imkoni mavjudligida",
+    "D": "Determinantlarni hisoblashga mutlaqo ehtiyoj qolmasligida namoyon bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustaqil yechish uchun berilgan {−x + 3y = 2; 2x + 4y = 8} sistemaning asosiy determinanti nimaga teng?",
+    "A": "Asosiy determinant qiymati (−1)∙4 − 3∙2 = −10 ga teng bo‘ladi",
+    "B": "Asosiy determinant qiymati (−1)∙4 + 3∙2 = +2 ga teng bo‘ladi",
+    "C": "Asosiy determinant qiymati 2∙3 − (−1)∙4 = +10 ga teng bo‘ladi",
+    "D": "Asosiy determinant qiymati (−1)∙2 − 3∙4 = −14 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustaqil ishlash uchun berilgan {x − 5y = 2; 3x + y = 1} sistemaning asosiy determinanti nimaga teng?",
+    "A": "Determinant quyidagicha topiladi: 1∙1 − (−5)∙3 = 1 + 15 = 16",
+    "B": "Determinant quyidagicha topiladi: 1∙1 + (−5)∙3 = 1 − 15 = −14",
+    "C": "Determinant quyidagicha topiladi: 3∙(−5) − 1∙1 = −15 − 1 = −16",
+    "D": "Determinant quyidagicha topiladi: 1∙3 − (−5)∙1 = 3 + 5 = 8",
+    "javob": "A"
+  },
+  {
+    "savol": "Lotin tilidan olingan «vektor» so‘zining lug‘aviy ma’nosi qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "Yo‘llovchi ma’nosini anglatadi",
+    "B": "O‘lchovchi ma’nosini anglatadi",
+    "C": "Ko‘rsatkich ma’nosini bildiradi",
+    "D": "Birlashtiruvchi degan ma’noni beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshlang‘ich nuqtasi va oxirgi uchi bir nuqtada ustma-ust tushgan vektor qanday ataladi?",
+    "A": "Nol vektor deb ataladi",
+    "B": "Birlik vektor deb ataladi",
+    "C": "Qarama-qarshi vektor deyiladi",
+    "D": "Erkin vektor deb yuritiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (4, –2, 1) va b = (5, 9, 0) vektorlarning yig‘indisi a + b nimaga teng?",
+    "A": "(9, 7, 1) koordinatalariga teng bo‘ladi",
+    "B": "(–1, –11, 1) koordinatalariga teng bo‘ladi",
+    "C": "(9, 11, 1) koordinatalariga teng bo‘ladi",
+    "D": "(1, 7, 0) koordinatalariga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (4, –2, 1) va b = (5, 9, 0) vektorlarning ayirmasi a – b nimaga teng?",
+    "A": "(–1, –11, 1) koordinatalariga teng bo‘ladi",
+    "B": "(9, 7, 1) koordinatalariga teng bo‘ladi",
+    "C": "(1, 11, –1) koordinatalariga teng bo‘ladi",
+    "D": "(–1, 7, 1) koordinatalariga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "u = (2, 1, 5) vektor berilgan bo‘lsa, u + (–2u) amali natijasi qanday bo‘ladi?",
+    "A": "(–2, –1, –5) natijasiga teng bo‘ladi",
+    "B": "(–4, –2, –10) natijasiga teng bo‘ladi",
+    "C": "(0, 0, 0) natijasiga teng bo‘ladi",
+    "D": "(2, 1, 5) natijasiga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (3, –4) vektorning uzunligi (moduli) nimaga teng?",
+    "A": "5 soniga teng bo‘ladi",
+    "B": "7 soniga teng bo‘ladi",
+    "C": "25 soniga teng bo‘ladi",
+    "D": "1 soniga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "A(1, –2, 3) va B(5, 1, 7) nuqtalar berilgan bo‘lsa, AB vektorining koordinatalarini toping.",
+    "A": "(4, 3, 4) koordinatalariga teng bo‘ladi",
+    "B": "(6, –1, 10) koordinatalariga teng bo‘ladi",
+    "C": "(–4, –3, –4) koordinatalariga teng bo‘ladi",
+    "D": "(4, –1, 4) koordinatalariga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (2, 3) va b = (–1, 0) vektorlar uchun a – 3b ifodasining qiymatini toping.",
+    "A": "(5, 3) koordinatalariga teng bo‘ladi",
+    "B": "(3, 6) koordinatalariga teng bo‘ladi",
+    "C": "(–1, 3) koordinatalariga teng bo‘ladi",
+    "D": "(–4, –3) koordinatalariga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kesmani berilgan nisbatda bo‘lish formulasida λ = 1 bo‘lganda qanday geometrik nuqta hosil bo‘ladi?",
+    "A": "Kesmaning qoq o‘rtasidagi nuqtasi aniqlanadi",
+    "B": "Kesmaning boshlang‘ich uch nuqtasi aniqlanadi",
+    "C": "Kesmaning oxirgi chekka nuqtasi aniqlanadi",
+    "D": "Kesmani tashqi tomondan bo‘luvchi nuqta chiqadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tekislikda A(x₁, y₁) va B(x₂, y₂) nuqtalar orqali berilgan AB vektorining uzunligini hisoblash formulasi qaysi?",
+    "A": "|AB| = √((x₂ − x₁)² + (y₂ − y₁)²)",
+    "B": "|AB| = √((x₂ + x₁)² + (y₂ + y₁)²)",
+    "C": "|AB| = √((x₂ − x₁)² − (y₂ − y₁)²)",
+    "D": "|AB| = (x₂ − x₁)² + (y₂ − y₁)²",
+    "javob": "A"
+  },
+  {
+    "savol": "a⃗ = −2i⃗ + 3j⃗ va b⃗ = 4i⃗ − j⃗ vektorlar berilgan bo‘lsa, ularning skalyar ko‘paytmasi a⃗ · b⃗ nimaga teng?",
+    "A": "Skalyar ko‘paytma −11 ga teng",
+    "B": "Skalyar ko‘paytma −14 ga teng",
+    "C": "Skalyar ko‘paytma +11 ga teng",
+    "D": "Skalyar ko‘paytma +14 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki vektorning vektor ko‘paytmasi a⃗ × b⃗ geometrik jihatdan qanday yo‘nalgan bo‘ladi?",
+    "A": "Berilgan ikkala vektorga ham perpendikulyar bo‘ladi",
+    "B": "Berilgan ikkala vektorga ham parallel yo‘nalgan bo‘ladi",
+    "C": "Berilgan vektorlar yotgan tekislik bo‘ylab joylashadi",
+    "D": "Faqat birinchi a⃗ vektoriga perpendikulyar bo‘lib qoladi",
+    "javob": "A"
+  },
+  {
+    "savol": "p⃗ = (1, 2, 0) va q⃗ = (0, 1, 3) vektorlar berilgan bo‘lsa, ularning vektor ko‘paytmasi p⃗ × q⃗ nimaga teng?",
+    "A": "(6, −3, 1) vektorga teng",
+    "B": "(6, 3, −1) vektorga teng",
+    "C": "(−6, 3, 1) vektorga teng",
+    "D": "(3, −6, 1) vektorga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "p⃗ = (1, 2, 0) va q⃗ = (0, 1, 3) vektorlar uchun |p⃗ × q⃗| modulining qiymati nimaga teng?",
+    "A": "Modul qiymati √46 ga teng",
+    "B": "Modul qiymati √38 ga teng",
+    "C": "Modul qiymati √42 ga teng",
+    "D": "Modul qiymati √50 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Qirralari a = (1, 0, 2), b = (−1, 3, 1), c = (2, 1, 0) vektorlardan tuzilgan parallelepiped hajmi V qanchaga teng?",
+    "A": "Hajm V = 15 ga teng bo‘ladi",
+    "B": "Hajm V = 12 ga teng bo‘ladi",
+    "C": "Hajm V = 20 ga teng bo‘ladi",
+    "D": "Hajm V = 25 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir jinsli chiziqli tenglamalar sistemasi qanday ta’riflanadi?",
+    "A": "Barcha tenglamalarining o‘ng tomonidagi ozod hadlari nolga teng bo‘lgan sistema.",
+    "B": "Barcha tenglamalarining koeffitsiyentlari o‘zaro teng va bir xil ishorali sistema.",
+    "C": "Noma’lumlar soni tenglamalar umumiy sonidan qat’iy ravishda katta bo‘lgan sistema.",
+    "D": "Faqatgina yagona noldan farqli aniq yechimlar to‘plamiga ega bo‘lgan sistema.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir jinsli sistema qachon cheksiz ko‘p no-trivial yechimlarga ega bo‘ladi?",
+    "A": "Matritsa rangi noma’lumlar sonidan kichik, ya’ni rank(A) < n bo‘lgan holda.",
+    "B": "Matritsa rangi noma’lumlar soniga aniq teng, ya’ni rank(A) = n bo‘lgan holda.",
+    "C": "Matritsa rangi tenglamalar sonidan katta, ya’ni rank(A) > m bo‘lgan holda.",
+    "D": "Sistema koeffitsiyentlar matritsasining determinanti musbat bo‘lgan holda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir jinsli sistema qachon faqat trivial yechimga ega bo‘ladi?",
+    "A": "Koeffitsiyentlar matritsasi rangi noma’lumlar soniga teng bo‘lganda: rank(A) = n.",
+    "B": "Koeffitsiyentlar matritsasi rangi noma’lumlar sonidan kichik bo‘lganda: rank(A) < n.",
+    "C": "Tenglamalar soni noma’lumlar sonidan qat’iy ravishda ko‘p bo‘lganda: m > n bo‘lsa.",
+    "D": "Matritsaning barcha satrlari chiziqli bog‘liq bo‘lib rangi nolga teng bo‘lganda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fundamental yechimlar sistemasi qanday ta’riflanadi?",
+    "A": "Sistemaning barcha yechimlarini hosil qilishga imkon beruvchi chiziqli erkli yechimlar to‘plami.",
+    "B": "Barcha noma’lumlari ixtiyoriy o‘zgarmas haqiqiy sonlardan tashkil topgan yechimlar oilasi.",
+    "C": "Sistemaning faqat butun sonli qiymatlardan iborat chiziqli bog‘liq yechimlari majmuasi.",
+    "D": "Matritsaning diagonali bo‘ylab joylashgan barcha asosiy noma’lumlar hosil qilgan vektorlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir jinsli sistemaning umumiy yechimi fundamental yechimlar orqali qanday yoziladi?",
+    "A": "X = c₁X⁽¹⁾ + c₂X⁽²⁾ + ... + cᵣX⁽ʳ⁾ ko‘rinishidagi chiziqli kombinatsiya orqali yoziladi.",
+    "B": "X = c₁X⁽¹⁾ · c₂X⁽²⁾ · ... · cᵣX⁽ʳ⁾ ko‘rinishidagi skalyar ko‘paytmalar orqali yoziladi.",
+    "C": "X = (X⁽¹⁾ + X⁽²⁾ + ... + X⁽ʳ⁾) / r ko‘rinishidagi o‘rta arifmetik formula orqali yoziladi.",
+    "D": "X = c₁²X⁽¹⁾ + c₂²X⁽²⁾ + ... + cᵣ²X⁽ʳ⁾ ko‘rinishidagi kvadratik yig‘indi orqali yoziladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir jinsli sistemaning fundamental yechimlari soni qaysi formula orqali topiladi?",
+    "A": "Noma’lumlar soni va matritsa rangi ayirmasi, ya’ni k = n - rank(A) formulasi bilan.",
+    "B": "Tenglamalar soni va matritsa rangi yig‘indisi, ya’ni k = m + rank(A) formulasi bilan.",
+    "C": "Matritsaning barcha satrlari soniga teng bo‘lgan k = m ko‘rinishidagi formula bilan.",
+    "D": "Noma’lumlar sonining matritsa rangiga nisbati, ya’ni k = n / rank(A) formulasi bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jordan-Gauss usulida sistema qachon birgalikda bo‘lmaydi (yechimga ega bo‘lmaydi)?",
+    "A": "b′ᵣ₊₁, ..., b′ₘ sonlarning hech bo‘lmaganda bittasi noldan farqli bo‘lsa.",
+    "B": "Barcha b′₁, ..., b′ᵣ sonlari noldan qat’iy farqli musbat sonlar bo‘lsa.",
+    "C": "Matritsa satrlari soni noma’lumlar sonidan qat’iy ravishda ko‘p bo‘lsa.",
+    "D": "Matritsaning barcha koeffitsiyentlari butun sonlardan iborat bo‘lib qolsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'suvchi va kamayuvchi funksiyalar umumiy qanday nom bilan yuritiladi?",
+    "A": "Monoton funksiyalar deb ataladi",
+    "B": "Chegaralangan funksiyalar deyiladi",
+    "C": "Davriy xususiyatli funksiyalar deyiladi",
+    "D": "Uzluksiz xususiyatli funksiyalar deyiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = 2x² + 1 analitik usulda berilgan bo'lsa, f(-2) ning qiymati nechaga teng?",
+    "A": "Hisoblash natijasi 9 ga teng bo'ladi",
+    "B": "Hisoblash natijasi 7 ga teng bo'ladi",
+    "C": "Hisoblash natijasi 5 ga teng bo'ladi",
+    "D": "Hisoblash natijasi 8 ga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar y = 3x² + 5x + 1 funksiya berilgan bo'lsa, uning x = 2 dagi f(2) qiymati nechaga teng bo'ladi?",
+    "A": "Qiymat 23 ga teng bo'ladi",
+    "B": "Qiymat 21 ga teng bo'ladi",
+    "C": "Qiymat 19 ga teng bo'ladi",
+    "D": "Qiymat 25 ga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = 5x + 1 va g(x) = -2x funksiyalari berilgan bo'lsa, ularning yig'indisi (f + g)(x) qanday ifodalanadi?",
+    "A": "Hosil bo'lgan ifoda 3x + 1 ga teng",
+    "B": "Hosil bo'lgan ifoda 7x + 1 ga teng",
+    "C": "Hosil bo'lgan ifoda 3x - 1 ga teng",
+    "D": "Hosil bo'lgan ifoda 2x + 1 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = 5x + 1 va g(x) = -2x funksiyalarining ayirmasi (f - g)(x) nimaga teng bo'ladi?",
+    "A": "Ayirma natijasi 7x + 1 ga teng",
+    "B": "Ayirma natijasi 3x + 1 ga teng",
+    "C": "Ayirma natijasi 7x - 1 ga teng",
+    "D": "Ayirma natijasi 3x - 1 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = 5x² + 10x va g(x) = -5x funksiyalari berilgan bo'lsa, ularning bo'linmasi (f/g)(x) nimaga teng?",
+    "A": "Bo'linma natijasi -x - 2 ga teng",
+    "B": "Bo'linma natijasi -x + 2 ga teng",
+    "C": "Bo'linma natijasi x - 2 ga tengdir",
+    "D": "Bo'linma natijasi x + 2 ga tengdir",
+    "javob": "A"
+  },
+  {
+    "savol": "y = 6x² - 7x + 1 kvadratik funksiyasining x = -1 dagi qiymatini toping.",
+    "A": "Topilgan umumiy qiymat 14 ga teng",
+    "B": "Topilgan umumiy qiymat 12 ga teng",
+    "C": "Topilgan umumiy qiymat 16 ga teng",
+    "D": "Topilgan umumiy qiymat 10 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan A(x₁, y₁) va B(x₂, y₂) nuqtalar orqali o‘tuvchi to‘g‘ri chiziq tenglamasi qanday yoziladi?",
+    "A": "y − y₁ = [(y₂ − y₁) / (x₂ − x₁)] · (x − x₁)",
+    "B": "y − y₁ = [(x₂ − x₁) / (y₂ − y₁)] · (x − x₁)",
+    "C": "y + y₁ = [(y₂ + y₁) / (x₂ + x₁)] · (x + x₁)",
+    "D": "x − x₁ = [(y₂ − y₁) / (x₂ − x₁)] · (y − y₁)",
+    "javob": "A"
+  },
+  {
+    "savol": "To‘g‘ri chiziqning x·cosα + y·sinα = p ko‘rinishdagi tenglamasida p parametri nimani bildiradi?",
+    "A": "Koordinata boshidan to‘g‘ri chiziqqacha bo‘lgan masofani",
+    "B": "To‘g‘ri chiziqning abssissa o‘qidan ajratgan kesmasini",
+    "C": "To‘g‘ri chiziqning ordinata o‘qidan ajratgan kesmasini",
+    "D": "To‘g‘ri chiziq normal vektorining qiyalik burchagini",
+    "javob": "A"
+  },
+  {
+    "savol": "M(x₀, y₀) nuqtadan o‘tuvchi va (a, b) yo‘naltiruvchi vektorga ega to‘g‘ri chiziqning parametrik ko‘rinishi qaysi?",
+    "A": "x = x₀ + at,  y = y₀ + bt",
+    "B": "x = x₀ − bt,  y = y₀ + at",
+    "C": "x = a + x₀t,  y = b + y₀t",
+    "D": "x = x₀ · at,  y = y₀ · bt",
+    "javob": "A"
+  },
+  {
+    "savol": "Burchak koeffitsiyentlari orqali berilgan ikki to‘g‘ri chiziqning o‘zaro parallellik sharti qanday ifodalanadi?",
+    "A": "k₁ = k₂ tenglik o‘rinli bo‘lganda",
+    "B": "k₁ · k₂ = −1 shart bajarilganda",
+    "C": "k₁ + k₂ = 0 qiymat hosil bo‘lganda",
+    "D": "k₁ · k₂ = 1 munosabat mavjud bo‘lsa",
+    "javob": "A"
+  },
+  {
+    "savol": "A(2, −1) va B(5, 8) nuqtalari orqali o‘tuvchi to‘g‘ri chiziq tenglamasi qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "A": "y = 3x − 7 ko‘rinishida bo‘ladi",
+    "B": "y = 3x + 5 ko‘rinishida bo‘ladi",
+    "C": "y = 2x − 5 ko‘rinishida bo‘ladi",
+    "D": "y = −3x + 7 ko‘rinishida bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tekislikda berilgan ikkita nuqtadan bir xil masofada joylashgan barcha nuqtalar to‘plami qanday nomlanadi?",
+    "A": "To‘g‘ri chiziq deb ataluvchi geometrik shakl",
+    "B": "Parabola deb ataluvchi egri chiziqli shakl",
+    "C": "Giperbola deb ataluvchi ochiq egri chiziq",
+    "D": "Aylana deb ataluvchi yopiq tekislik shakli",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiy tenglamasi 4x - 6y + 3 = 0 bo‘lgan to‘g‘ri chiziqning burchak koeffitsiyenti va boshlang‘ich ordinatasi nimaga teng?",
+    "A": "k = 2/3 hamda b = 1/2 qiymatlariga teng bo‘ladi",
+    "B": "k = 3/2 hamda b = 2/3 qiymatlariga teng bo‘ladi",
+    "C": "k = -2/3 hamda b = -1/2 qiymatlariga teng bo‘ladi",
+    "D": "k = -3/2 hamda b = 1/2 qiymatlariga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "k₁ va k₂ burchak koeffitsiyentlariga ega bo‘lgan ikki to‘g‘ri chiziq orasidagi burchak tangensini topish formulasi qaysi?",
+    "A": "tgφ = (k₂ - k₁) / (1 + k₁ · k₂) ko‘rinishidagi ifoda orqali topiladi",
+    "B": "tgφ = (k₂ + k₁) / (1 - k₁ · k₂) ko‘rinishidagi ifoda orqali topiladi",
+    "C": "tgφ = (k₁ - k₂) / (1 - k₁ · k₂) ko‘rinishidagi ifoda orqali topiladi",
+    "D": "tgφ = (k₂ - k₁) / (k₁ · k₂ - 1) ko‘rinishidagi ifoda orqali topiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya limiti ta'rifiga ko'ra, lim_{x→a} f(x) = L ifodasi qanday ma'noni anglatadi?",
+    "A": "Argument a ga intilganda funksiya qiymatining L soniga yaqinlashishini",
+    "B": "Argument L ga intilganda funksiya qiymatining a soniga yaqinlashishini",
+    "C": "Argument 0 ga intilganda funksiya qiymatining cheksizga intilishini",
+    "D": "Argument a ga intilganda funksiya qiymatining nolga teng bo'lishini",
+    "javob": "A"
+  },
+  {
+    "savol": "lim_{x→a} [f(x) / g(x)] = [lim_{x→a} f(x)] / [lim_{x→a} g(x)] tenglik qaysi shart bajarilganda to'g'ri bo'ladi?",
+    "A": "Maxrajdagi funksiya limiti nolga teng bo'lmaganida",
+    "B": "Suratdagi funksiya limiti nolga teng bo'lmaganida",
+    "C": "Har ikkala funksiya limiti cheksizlikka teng bo'lsa",
+    "D": "Argumentning qiymati musbat songa teng bo'lganida",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi ajoyib limit deb hisoblanuvchi lim_{x→0} (sin x / x) ifodasining qiymati nechaga teng?",
+    "A": "1 ga teng bo'ladi",
+    "B": "0 ga teng bo'ladi",
+    "C": "2 ga teng bo'ladi",
+    "D": "e ga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik funksiyalar ishtirokidagi ajoyib limitlar bo'yicha qaysi tenglik to'g'ri hisoblanadi?",
+    "A": "lim_{x→0} (arcsin x / x) = 1",
+    "B": "lim_{x→0} (arcsin x / x) = 0",
+    "C": "lim_{x→0} (arcsin x / x) = 2",
+    "D": "lim_{x→0} (arcsin x / x) = e",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi ajoyib limit ko'rinishlaridan biri bo'lgan lim_{x→0} (1 + x)^(1/x) qiymati qanday aniqlanadi?",
+    "A": "e soniga teng bo'lib, uning qiymati taqriban 2.718 ga teng",
+    "B": "π soniga teng bo'lib, uning qiymati taqriban 3.141 ga teng",
+    "C": "1 soniga teng bo'lib, uning qiymati aniq butun songa teng",
+    "D": "0 soniga teng bo'lib, uning qiymati koordinata boshiga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Oliy matematikada e soni (e ≈ 2.718) asosan qanday tushuncha sifatida keng qo'llaniladi?",
+    "A": "Tabiiy logarifmning asosi sifatida ishlatiladi",
+    "B": "O'nli logarifmning asosi sifatida ishlatiladi",
+    "C": "Trigonometrik burchaklarning o'lchovi bo'ladi",
+    "D": "Kompleks sonlarning moduli sifatida qaraladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Uzluksiz funksiya qoidasidan foydalanib lim_{x→2} (x² + 4x − 2) limitining qiymatini hisoblang.",
+    "A": "10 ga teng bo'ladi",
+    "B": "14 ga teng bo'ladi",
+    "C": "12 ga teng bo'ladi",
+    "D": "18 ga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = 2x + 3 chiziqli funksiyasi berilgan bo'lsa, x → 1 dagi lim_{x→1} f(x) qiymati nimaga teng?",
+    "A": "5 ga teng bo'ladi",
+    "B": "3 ga teng bo'ladi",
+    "C": "7 ga teng bo'ladi",
+    "D": "1 ga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematikada matritsa tushunchasiga qanday umumiy ta’rif berilgan?",
+    "A": "Ma’lum tartibda joylashgan sonlardan tuzilgan jadval matritsa deb ataladi.",
+    "B": "Faqatgina butun musbat sonlardan tuzilgan chiziqli to‘plam matritsa hisoblanadi.",
+    "C": "Determinanti nolga teng bo‘lmagan har qanday ifoda matritsa deb yuritiladi.",
+    "D": "Koordinatalar tekisligida kesishuvchi chiziqlar tizimi matritsa deb ataladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Faqatgina bitta vertikal qatordan tuzilgan matritsa qanday ataladi?",
+    "A": "Yagona vertikal qatordan tashkil topgan matritsa ustun matritsa deyiladi.",
+    "B": "Yagona gorizontal qatordan iborat bo‘lgan matritsa satr matritsa deyiladi.",
+    "C": "Barcha elementlari o‘zaro teng bo‘lgan to‘rtburchak matritsa deb ataladi.",
+    "D": "Satr va ustunlar soni teng bo‘lgan to‘rtburchak kvadrat matritsa deyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsaning tartibi yoki o‘lchami qanday ko‘rsatkichlar bilan aniqlanadi?",
+    "A": "Matritsadagi mavjud satrlar va ustunlarning soni bilan aniqlanadi.",
+    "B": "Matritsa ichidagi barcha elementlarning umumiy yig‘indisi bilan o‘lchanadi.",
+    "C": "Bosh diagonaldagi sonlarning ko‘paytmasi orqali hisoblab topiladi.",
+    "D": "Eng katta va eng kichik hadlarning nisbati orqali belgilab olinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bosh diagonalida joylashmagan barcha elementlari nolga teng kvadrat matritsa nima deyiladi?",
+    "A": "Bunday ko‘rinishdagi kvadrat matritsaga diagonal matritsa deyiladi.",
+    "B": "Bunday ko‘rinishdagi kvadrat matritsaga yagona ustun matritsa deyiladi.",
+    "C": "Bunday ko‘rinishdagi kvadrat matritsaga nol matritsa nomi beriladi.",
+    "D": "Bunday ko‘rinishdagi kvadrat matritsaga to‘g‘ri burchakli matritsa deyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsani biror λ songa ko‘paytirish qanday qoida asosida bajariladi?",
+    "A": "Matritsaning har bir elementi berilgan λ songa birma-bir ko‘paytiriladi.",
+    "B": "Faqat birinchi satr elementlari berilgan λ songa to‘liq ko‘paytiriladi.",
+    "C": "Faqat bosh diagonal elementlari berilgan λ songa qat’iy ko‘paytiriladi.",
+    "D": "Faqat oxirgi ustun elementlari berilgan λ songa ketma-ket ko‘paytiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday shart bajarilganda ikki matritsani o‘zaro qo‘shish yoki ayirish mumkin?",
+    "A": "Ikkala matritsaning o‘lchamlari mutlaqo bir xil bo‘lishi lozim.",
+    "B": "Ikkala matritsaning determinantlari doim musbat songa teng bo‘lishi lozim.",
+    "C": "Ikkala matritsa ham albatta kvadrat shakldagi matritsa bo‘lishi lozim.",
+    "D": "Birinchi matritsa ustunlari soni ikkinchisining satrlariga teng bo‘lishi lozim.",
+    "javob": "A"
+  },
+  {
+    "savol": "A = ((0, 2), (6, -1)) va B = ((1, 3), (-5, 1)) matritsalar berilgan bo‘lsa, A + B yig‘indisini toping.",
+    "A": "((1, 5), (1, 0)) ko‘rinishidagi yangi matritsa hosil bo‘ladi.",
+    "B": "((1, 1), (1, 2)) ko‘rinishidagi yangi matritsa hosil bo‘ladi.",
+    "C": "((0, 6), (-1, 0)) ko‘rinishidagi yangi matritsa hosil bo‘ladi.",
+    "D": "((1, 5), (11, 0)) ko‘rinishidagi yangi matritsa hosil bo‘ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A = ((3, -2), (-6, 1)) matritsaning qarama-qarshi matritsasi (-A) qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "((-3, 2), (6, -1)) ko‘rinishidagi yangi matritsa hosil bo‘ladi.",
+    "B": "((3, 2), (6, 1)) ko‘rinishidagi yangi matritsa hosil bo‘ladi.",
+    "C": "((-3, -2), (-6, -1)) ko‘rinishidagi yangi matritsa hosil bo‘ladi.",
+    "D": "((6, -1), (3, -2)) ko‘rinishidagi yangi matritsa hosil bo‘ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar uchta vektor hosil qilgan parallelepipedning hajmi nolga teng bo'lsa, bu vektorlarning chiziqli bog'liqligi haqida nimani aytish mumkin?",
+    "A": "Determinant nolga teng bo'lganligi sababli, vektorlar chiziqli bog'langan hisoblanadi va fazoda nol hajmli figura hosil qiladi.",
+    "B": "Hajm nolga teng bo'lsa, vektorlar chiziqli bog'liq emas, aksincha mustaqil hisoblanadi va tekislikda yotadi.",
+    "C": "Determinant qiymati noldan farqli bo'lib, vektorlar parallel joylashganligi sababli hajmi nolga aylanadi.",
+    "D": "Vektorlar orasidagi burchak to'g'ri burchak ostida bo'lganligi sababli parallelepiped hajmi har doim nolga teng bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsani uchburchak shaklga keltirgan holda determinantni hisoblashning asosiy afzalligi nimada?",
+    "A": "Uchburchak matritsaning determinanti uning bosh diagonal elementlari ko'paytmasiga teng bo'lganligi sababli hisoblash ancha soddalashadi.",
+    "B": "Uchburchak matritsaning determinanti har doim nolga teng bo'ladi, bu esa uning singulyarligini osongina aniqlashga yordam beradi.",
+    "C": "Uchburchak matritsaning determinanti uning barcha elementlarining yig'indisiga teng bo'lib, ko'paytirishga hojat qoldirmaydi.",
+    "D": "Uchburchak matritsaning determinanti uning eng kichik elementi bilan eng katta elementining ko'paytmasiga teng bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinantlar chiziqli tenglamalar sistemasini yechishda qaysi mashhur usulda samarali qoʻllaniladi?",
+    "A": "Chiziqli tenglamalar sistemasini yechishda Kramer usulida qoʻllaniladi.",
+    "B": "Chiziqli tenglamalar sistemasini yechishda Gauss usulida qoʻllaniladi.",
+    "C": "Chiziqli tenglamalar sistemasini yechishda Jordan usulida qoʻllaniladi.",
+    "D": "Chiziqli tenglamalar sistemasini yechishda kvadratik usulda qoʻllaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinantning ishorasi chiziqli almashtirishlar jarayonida qanday muhim ma'noni anglatadi?",
+    "A": "Determinant ishorasi oriyentatsiyaning saqlanishi yoki oʻzgarishini ifodalaydi.",
+    "B": "Determinant ishorasi transformatsiya tezligini toʻgʻridan-toʻgʻri ifodalaydi.",
+    "C": "Determinant ishorasi masshtabning oʻzgarishini faqatgina koʻrsatadi.",
+    "D": "Determinant ishorasi obyektning umumiy hajmini belgilashga yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsa A = [a b; c d] koʻrinishidagi 2-tartibli determinantni hisoblash formulasi qaysi?",
+    "A": "det(A) = ad - bc formulasi orqali hisoblanadi.",
+    "B": "det(A) = ac - bd formulasi orqali hisoblanadi.",
+    "C": "det(A) = ab - cd formulasi orqali hisoblanadi.",
+    "D": "det(A) = a+d - b-c formulasi orqali hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sarrus qoidasi determinantlarni hisoblashda qaysi maxsus tartibli matritsalar uchun ishlatiladi?",
+    "A": "Sarrus qoidasi faqat 3-tartibli determinantlar uchun qoʻllaniladi.",
+    "B": "Sarrus qoidasi barcha tartibli determinantlar uchun qoʻllaniladi.",
+    "C": "Sarrus qoidasi faqat 2-tartibli determinantlar uchun qoʻllaniladi.",
+    "D": "Sarrus qoidasi faqat 4-tartibli determinantlar uchun qoʻllaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan A = [[a₁₁, a₁₂], [a₂₁, a₂₂]] matritsasining determinanti qaysi formula bilan hisoblanadi?",
+    "A": "det(A) = a₁₁a₂₂ - a₁₂a₂₁ formulasi yordamida hisoblanadi.",
+    "B": "det(A) = a₁₁a₁₂ - a₂₁a₂₂ formulasi orqali topiladi.",
+    "C": "det(A) = a₁₁a₂₁ + a₁₂a₂₂ formulasi bilan ifodalanadi.",
+    "D": "det(A) = a₁₂a₂₁ - a₁₁a₂₂ formulasi bo'yicha aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar biror satr yoki ustunning barcha elementlari umumiy koʻpaytuvchi 'k' ga ega boʻlsa, determinant qanday oʻzgaradi?",
+    "A": "Bu umumiy koʻpaytuvchi 'k' determinantning belgisi oldiga chiqariladi, uning qiymatini shunga qarab o'zgartiradi.",
+    "B": "Umumiy koʻpaytuvchi 'k' determinantning qiymatini oʻzgartirmaydi, u faqat matritsa elementlariga tegishlidir.",
+    "C": "Umumiy koʻpaytuvchi 'k' determinant qiymatini 'k' ga boʻladi, uning teskari proporsional ta'sirini ko'rsatadi.",
+    "D": "Umumiy koʻpaytuvchi 'k' butun determinantning har bir elementini 'k' ga koʻpaytiradi, bu noto'g'ri hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinantni hisoblashda Mᵢⱼ (minor) qanday tushunchani anglatadi?",
+    "A": "Mᵢⱼ - bu i-satr va j-ustunni o'chirib, qolgan elementlardan tuzilgan kichik determinant hisoblanadi.",
+    "B": "Mᵢⱼ - bu matritsaning i-satr va j-ustunida joylashgan elementning qiymatini ifodalovchi skalyardir.",
+    "C": "Mᵢⱼ - bu matritsadagi barcha elementlarning yig'indisi bo'lib, i va j indekslariga bog'liq bo'lmagan summadir.",
+    "D": "Mᵢⱼ - bu i-satr va j-ustun elementlarining kvadratlar yig'indisi bo'lib, har doim musbat sonni beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Laplas yoyish usuliga ko'ra, det(A) qanday elementlar va algebraik to'ldiruvchilar yig'indisi sifatida hisoblanadi?",
+    "A": "det(A) = aᵢ₁Aᵢ₁ + aᵢ₂Aᵢ₂ + aᵢ₃Aᵢ₃ — istalgan i-satr boʻyicha elementlar va ularning to'ldiruvchilari yig'indisidir.",
+    "B": "det(A) = a₁₁ + a₁₂ + a₁₃ + ... barcha elementlarning oddiy arifmetik yig'indisi hisoblanadi.",
+    "C": "det(A) = aᵢ₁ · aᵢ₂ · aᵢ₃ · ... — bu faqatgina bir satrning elementlari ko'paytmasidan iborat bo'ladi.",
+    "D": "det(A) = aᵢ₁Aᵢ₁ - aᵢ₂Aᵢ₂ + aᵢ₃Aᵢ₃ — bunda har bir keyingi hadning ishorasi har doim teskariga o'zgaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Laplas yoyilmasi usuliga koʻra, det(A) determinantini i-satr boʻyicha qanday hisoblanadi?",
+    "A": "det(A) = aᵢ₁Aᵢ₁ + aᵢ₂Aᵢ₂ + aᵢ₃Aᵢ₃ kabi elementlar va kofaktorlar yigʻindisi.",
+    "B": "det(A) = aᵢ₁ + aᵢ₂ + aᵢ₃ kabi i-satr elementlarining oddiy yigʻindisi.",
+    "C": "det(A) = Aᵢ₁ + Aᵢ₂ + Aᵢ₃ kabi i-satr kofaktorlarining oddiy yigʻindisi.",
+    "D": "det(A) = aᵢ₁Aᵢ₁ · aᵢ₂Aᵢ₂ · aᵢ₃Aᵢ₃ kabi elementlar va kofaktorlar koʻpaytmasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi 2x2 matritsaning determinantini hisoblang: A = |(4 -7)(8 -2)|",
+    "A": "det(A) = 4·(-2) - (-7)·8 = -8 - (-56) = 48 ga teng boʻladi.",
+    "B": "det(A) = 4·(-2) + (-7)·8 = -8 + (-56) = -64 ga teng boʻladi.",
+    "C": "det(A) = 4·8 - (-7)·(-2) = 32 - 14 = 18 ga teng boʻladi.",
+    "D": "det(A) = 8·(-7) - 4·(-2) = -56 - (-8) = -48 ga teng boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi 2x2 matritsaning determinantini hisoblang: A = |(0 5)(-8 3)|",
+    "A": "det(A) = 0·3 - 5·(-8) = 0 - (-40) = 40 ga teng boʻladi.",
+    "B": "det(A) = 0·3 + 5·(-8) = 0 + (-40) = -40 ga teng boʻladi.",
+    "C": "det(A) = 0·(-8) - 5·3 = 0 - 15 = -15 ga teng boʻladi.",
+    "D": "det(A) = 5·(-8) - 0·3 = -40 - 0 = -40 ga teng boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinant qayerda qoʻllaniladi, chiziqli bogʻliq yoki bogʻliqmasligini tekshirishda u qanday rol oʻynaydi?",
+    "A": "U vektorlarning chiziqli bogʻliq yoki bogʻliqmasligini tekshirishda ishlatiladi.",
+    "B": "U faqat matritsaning oʻlchamini aniqlashda qoʻllaniladigan asosiy vositadir.",
+    "C": "U faqat matritsalar orasidagi burchaklarni hisoblash uchun zarurdir.",
+    "D": "U faqat tenglamalar sistemasining barcha yechimlarini doimiy ravishda topishdadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinantning qaysi xossasi uning bir satriga boshqa satrning karralisini qoʻshish determinant qiymatini oʻzgartirmasligini bildiradi?",
+    "A": "Bir satrga boshqa satrning karralisini qoʻshish determinant qiymatini umuman oʻzgartirmaydi.",
+    "B": "Bir satrga boshqa satrning karralisini qoʻshish determinantning ishorasini har doim oʻzgartiradi.",
+    "C": "Bir satrga boshqa satrning karralisini qoʻshish determinant qiymatini nolga tenglashtirib yuboradi.",
+    "D": "Bir satrga boshqa satrning karralisini qoʻshish determinantning mutlaq qiymatini oshirishga xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi usul kichik (2x2, 3x3) matritsalar uchun eng qulay va aniq formula asosida ishlaydi?",
+    "A": "Algebraik to'ldiruvchilar usuli, u determinant va qo'shma matritsa orqali aniq formulaga tayanadi.",
+    "B": "Gauss-Jordan usuli, u elementar almashtirishlar orqali katta matritsalar uchun ham qo'llanadi.",
+    "C": "Cayley-Hamilton teoremasi, u xarakteristik tenglamadan foydalanib A⁻¹ ni ifodalaydi.",
+    "D": "2×2 tezkor formula usuli, u faqat 2x2 matritsalar uchun juda sodda va tez hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari matritsaning transponirlangani qanday xossaga ega?",
+    "A": "(Aᵀ)⁻¹ = (A⁻¹)ᵀ, ya'ni transponirlangan matritsaning teskarisi teskari matritsaning transponirlanganiga teng.",
+    "B": "(Aᵀ)⁻¹ = Aᵀ, ya'ni transponirlangan matritsaning teskarisi uning o'ziga teng bo'ladi.",
+    "C": "(Aᵀ)⁻¹ = 1 / Aᵀ, bu esa matritsaning transponirlanganining teskarisini hisoblashni ifodalaydi.",
+    "D": "(Aᵀ)⁻¹ = A, bu xossa teskari matritsa ta'rifiga zid keladigan hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsaning determinanti nolga teng boʻlsa, u qanday nomlanadi va uning teskarisi mavjud boʻladimi?",
+    "A": "U degenerativ (maxsus) matritsa deyiladi va uning teskari matritsasi mavjud emas.",
+    "B": "U birlik matritsa deyiladi va uning teskarisi har doim uning oʻzi bilan bir xil boʻladi.",
+    "C": "U chiziqli matritsa deyiladi va uning teskarisi Gauss-Jordan usuli bilan topiladi.",
+    "D": "U nolmas matritsa deyiladi va uning teskarisini topish har doim imkoni mavjuddir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Cayley-Hamilton teoremasiga koʻra, har qanday kvadrat matritsa qaysi tenglamani qanoatlantiradi?",
+    "A": "U oʻzining xarakteristik tenglamasini qanoatlantiradi, bu esa A⁻¹ ni ifodalashga yordam beradi.",
+    "B": "U chiziqli tenglamalar sistemasini qanoatlantiradi, bu determinantni nolga tenglaydi.",
+    "C": "U transponirlash qoidasini qanoatlantiradi, bu esa uning elementlari yigʻindisini oʻzgartiradi.",
+    "D": "U elementar almashtirishlar qoidasini qanoatlantiradi, bu matritsani birlik matritsaga aylantiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar A matritsasining determinanti nolga teng bo'lsa (det A = 0), bunday matritsa qanday nomlanadi va uning teskarisi mavjudmi?",
+    "A": "Bunday matritsa degenerativ (yoki maxsus) deyiladi va uning teskari matritsasi mavjud emas.",
+    "B": "Bunday matritsa birlik matritsa deyiladi va uning teskarisi doimo o'ziga teng bo'ladi, chunki u maxsus.",
+    "C": "Bunday matritsa kvadrat matritsa hisoblanadi va uning teskarisini topish uchun Gauss-Jordan usuli eng qulay.",
+    "D": "Ushbu matritsa nol matritsa deb ataladi va uning teskarisi har doim musbat qiymatlar majmuasidan iborat.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi usulda teskari matritsani topish uchun [A|E] kengaytirilgan matritsa tuziladi va elementar almashtirishlar qo'llaniladi?",
+    "A": "Gauss-Jordan usuli kengaytirilgan matritsa tuzish va elementar almashtirishlarga asoslanadi.",
+    "B": "Algebraik to'ldiruvchilar usuli asosan determinant va qo'shma matritsani hisoblashni talab qiladi.",
+    "C": "Cayley-Hamilton teoremasi matritsaning xarakteristik tenglamasidan foydalanib teskarisini topadi.",
+    "D": "2x2 uchun tezkor formula faqatgina ikkinchi tartibli matritsalarga xos sodda almashtirishlarga tayanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Cayley-Hamilton teoremasiga ko'ra, har qanday kvadrat matritsa o'zining nimani qanoatlantiradi?",
+    "A": "Har qanday kvadrat matritsa o'zining xarakteristik tenglamasini har doim qanoatlantiradi.",
+    "B": "Har qanday kvadrat matritsa o'zining faqat birlik matritsa bilan ko'paytmasini qanoatlantiradi.",
+    "C": "Har qanday kvadrat matritsa faqat uning minorlarining yig'indisini qanoatlantiradi, boshqa hech narsa emas.",
+    "D": "Har qanday kvadrat matritsa o'zining determinantining teskari qiymatini doimo qanoatlantiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari matritsa topish usullaridan qaysi biri istalgan o'lchamdagi matritsalar uchun samarali hisoblanadi va amaliyotda ko'p qo'llaniladi?",
+    "A": "Gauss-Jordan usuli istalgan o'lchamdagi matritsalar uchun tezroq va dasturlashda qulaydir.",
+    "B": "Algebraik to'ldiruvchilar usuli asosan kichik (2x2, 3x3) matritsalar uchun qulay va sekinroq.",
+    "C": "Cayley-Hamilton teoremasi usuli nazariy masalalar va isbotlashlar uchun qo'llaniladi, amaliy hisobda emas.",
+    "D": "2x2 uchun tezkor formula faqat ikkinchi tartibli matritsalarga mo'ljallangan va juda sodda usuldir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli algebraik tenglamalar sistemasi deganda nima tushuniladi?",
+    "A": "Bir nechta chiziqli tenglamalarning birgalikdagi majmuasi hisoblanadi.",
+    "B": "Yagona noma'lumga ega bo'lgan murakkab algebraik ifodalar jamlanmasi.",
+    "C": "Bitta yechimga ega bo'lishi shart bo'lgan tenglamalar to'plami hisoblanadi.",
+    "D": "Har qanday turdagi tenglamalarning tartibli ketma-ketligini bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsaviy tenglama `AX = B` da `A` matritsasi nimani ifodalaydi?",
+    "A": "Bu sistema tenglamalarining koeffitsiyentlar matritsasi deb ataladi.",
+    "B": "Bu matritsa noma'lum o'zgaruvchilar ustun vektorini ko'rsatadi.",
+    "C": "Bu matritsa tenglamalarning ozod hadlari ustun vektoridan iborat.",
+    "D": "U kengaytirilgan matritsaning chap qismini tashkil qiladi aslida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gauss usulining birinchi bosqichi nimadan iborat?",
+    "A": "Sistemani kengaytirilgan matritsa `[A|B]` ko'rinishida yozishdan boshlanadi.",
+    "B": "Noma'lumlarni oxirgi tenglamadan boshlab ketma-ket topishdan iboratdir.",
+    "C": "Elementar satr almashtirishlari orqali pog'onali ko'rinishga keltirishdir.",
+    "D": "Sistemaning determinantini hisoblash va uning nolga tengligini tekshirishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "a₁x₁ + a₂x₂ + ... + aₙxₙ = b koʻrinishidagi chiziqli tenglamada x₁, x₂, ..., xₙ nimani anglatadi?",
+    "A": "Ular tenglamadagi noma'lum miqdorlarni ifodalovchi oʻzgaruvchilardir.",
+    "B": "Ular tenglamaning koeffitsiyentlari boʻlib, berilgan doimiy sonlardir.",
+    "C": "Ular tenglamaning yechimini belgilaydigan erkin hadlarning qiymatlari.",
+    "D": "Ular tenglamada doimiy qiymatlarni ifodalovchi ma'lum soniy vektorlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli algebraik tenglamalar sistemasining matritsaviy koʻrinishi qanday ifodalanadi?",
+    "A": "U AX = B shaklida yoziladi, bu yerda A – koeffitsiyentlar matritsasi.",
+    "B": "U X = A B koʻrinishida ifodalanadi, bu yerda X – ozod hadlar matritsasi.",
+    "C": "U B = AX shaklida tasvirlanadi, bu yerda B – noma'lumlar vektoridir.",
+    "D": "U A = XB koʻrinishida yoziladi, bu yerda A – noma'lumlar vektori ustuni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamada 'b' ozod had deb atalishining asosiy sababi nima?",
+    "A": "U hech qanday noma'lum oʻzgaruvchiga bogʻliq boʻlmagan doimiy qiymatdir.",
+    "B": "U barcha noma'lumlarning koeffitsiyentlarini oʻz ichiga olgan matritsadir.",
+    "C": "U har bir noma'lumga bogʻliq boʻlgan koʻpaytma natijasida paydo boʻladi.",
+    "D": "U tenglamadagi yechimlarning sonini bevosita belgilab beruvchi haddir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki noma'lumli chiziqli tenglamalar sistemasining geometrik talqinida cheksiz koʻp yechim holati nimani bildiradi?",
+    "A": "Tenglamalar bilan ifodalangan toʻgʻri chiziqlar ustma-ust tushib yotadi.",
+    "B": "Tenglamalar bilan ifodalangan toʻgʻri chiziqlar faqat bitta kesishish nuqtasiga ega.",
+    "C": "Tenglamalar bilan ifodalangan toʻgʻri chiziqlar mutlaqo parallel boʻladi.",
+    "D": "Tenglamalar bilan ifodalangan chiziqlar umumiy nuqtaga ega boʻlmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gauss usulida chiziqli tenglamalar sistemasini yechishdagi birinchi qadam qaysi?",
+    "A": "Sistemani kengaytirilgan matritsa ko'rinishida yozish va unga ishlov berish.",
+    "B": "Noma'lumlarni oxirgi tenglamadan boshlab ketma-ket topish jarayonini boshlash.",
+    "C": "Matritsani pog'onali ko'rinishga keltirish uchun elementar amallarni qo'llash.",
+    "D": "Tenglamalar sonini va noma'lumlar sonini aniqlash hamda taqqoslash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli algebraik tenglamalar sistemasining umumiy ta'rifi qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "Bir nechta chiziqli tenglamalarning birgalikda qaraladigan yaxlit to'plamidir",
+    "B": "Bitta noma'lumli chiziqli tenglamaning geometrik tekislikdagi to'g'ri chizig'idir",
+    "C": "Kvadrat matritsalarning determinantini hisoblashga mo'ljallangan formulalardir",
+    "D": "Noma'lumlar soni doimo ozod hadlar sonidan ortiq bo'lgan ifodalar birikmasidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik tahlilda qanday chiziqli sistema aniqmas sistema hisoblanadi?",
+    "A": "Cheksiz ko'p yechimga ega bo'lgan va to'g'ri chiziqlari ustma-ust tushgan sistema",
+    "B": "Faqatgina bitta yagona yechimga ega bo'lgan va to'g'ri chiziqlari kesishgan sistema",
+    "C": "Umuman yechimga ega bo'lmagan va to'g'ri chiziqlari o'zaro parallel bo'lgan sistema",
+    "D": "Koeffitsientlar matritsasining determinanti noldan qat'iy farqli bo'lgan sistema",
+    "javob": "A"
+  },
+  {
+    "savol": "Kramer formulasiga muvofiq noma'lum xᵢ ning qiymati qanday hisob-kitob orqali topiladi?",
+    "A": "xᵢ = det(Aᵢ) / det(A) formulasi yordamida o'zgartirilgan determinantni bo'lish",
+    "B": "xᵢ = det(A) · det(Aᵢ) formulasi yordamida ikkala determinantni o'zaro ko'paytirish",
+    "C": "xᵢ = det(A) / det(Aᵢ) formulasi yordamida asosiy determinantni bo'lib hisoblash",
+    "D": "xᵢ = det(Aᵢ) − det(A) formulasi yordamida mos determinantlar ayirmasini topish",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasini matritsa usulida yechishning fundamental formulasi qaysi?",
+    "A": "X = A⁻¹B ko'rinishidagi teskari matritsani ozod hadlar vektoriga ko'paytirish",
+    "B": "X = BA⁻¹ ko'rinishidagi ozod hadlar vektorini teskari matritsaga ko'paytirish",
+    "C": "X = det(A) · B ko'rinishidagi determinantni ozod hadlar vektoriga ko'paytirish",
+    "D": "X = A · B⁻¹ ko'rinishidagi asosiy matritsani ozod vektor teskarisiga ko'paytirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday chiziqli algebraik tenglamalar sistemasi \"aniq sistema\" deb ataladi?",
+    "A": "Yagona yechimga ega bo'lgan va tenglamalar soni noma'lumlar soniga teng bo'lgan sistema",
+    "B": "Cheksiz ko'p yechimlar to'plamiga ega bo'lib, o'zaro to'g'ri chiziqlari ustma-ust tushgan",
+    "C": "Hech qanday haqiqiy ildizga ega bo'lmagan hamda to'g'ri chiziqlari parallel joylashgan",
+    "D": "Ozod hadlari noldan farqli bo'lib, noma'lumlari soni tenglamalar sonidan doim ko'p bo'lgan",
+    "javob": "A"
+  },
+  {
+    "savol": "Gauss usulida \"teskari yo'l\" algoritmi qanday ketma-ketlik asosida amalga oshiriladi?",
+    "A": "Oxirgi bitta noma'lumli tenglamadan boshlab yuqoriga qarab ketma-ket aniqlash",
+    "B": "Birinchi tenglamadan boshlab quyiga qarab barcha noma'lumlarni birvarakay topish",
+    "C": "Barcha tenglamalarni o'zaro hadma-had ayirib, o'rta qatordagi noma'lumni hisoblash",
+    "D": "Ozod hadlar ustunini transpozitsiya qilish orqali ildizlarni to'g'ridan-to'g'ri yozish",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari matritsani algebraik to'ldiruvchilar yordamida topishning to'g'ri formulasi qaysi?",
+    "A": "A⁻¹ = (1 / det(A)) × adj(A)",
+    "B": "A⁻¹ = det(A) × (adj(A))ᵀ",
+    "C": "A⁻¹ = (det(A) / 1) × adj(A)",
+    "D": "A⁻¹ = adj(A) − det(A) × E",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasiga Kramer qoidasini qo‘llashning asosiy sharti nimadan iborat?",
+    "A": "Matritsa kvadrat va det A ≠ 0 bo‘lishi",
+    "B": "Matritsa simmetrik va det A = 0 bo‘lishi",
+    "C": "Matritsa diagonal va det A > 0 bo‘lishi",
+    "D": "Matritsa birlik hamda det A < 0 bo‘lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvadrat A matritsaga teskari A⁻¹ matritsa mavjud bo‘lishining zaruriy sharti nima?",
+    "A": "Matritsa determinanti nolga teng bo‘lmasligi: det A ≠ 0",
+    "B": "Matritsa determinanti aynan nolga teng bo‘lishi: det A = 0",
+    "C": "Matritsa bosh diagonali faqat birdan iborat bo‘lishligi",
+    "D": "Matritsa simmetrik bo‘lib barcha hadlari musbat bo‘lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi tartibli A = [a b; c d] matritsaning teskarisini topishning tezkor formulasi qaysi?",
+    "A": "A⁻¹ = 1/(ad−bc) · [d −b; −c a] ifodasi",
+    "B": "A⁻¹ = 1/(ad−bc) · [a −b; −c d] ifodasi",
+    "C": "A⁻¹ = 1/(ad+bc) · [d  b;  c a] ifodasi",
+    "D": "A⁻¹ = 1/(ad+bc) · [−d b; c −a] ifodasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari matritsani topish jarayonida qo‘shma A* matritsasi qanday hosil qilinadi?",
+    "A": "Algebraik to‘ldiruvchilar matritsasini transponirlash orqali",
+    "B": "Boshlang‘ich matritsani determinant qiymatiga ko‘paytirish orqali",
+    "C": "Boshlang‘ich matritsaning qatorlarini o‘zaro almashtirish orqali",
+    "D": "Minorlar matritsasining faqat bosh diagonalini transponirlab",
+    "javob": "A"
+  },
+  {
+    "savol": "Noma’lumlar soni to‘rt va undan ortiq bo‘lgan tenglamalar sistemasini yechishda qaysi usul tavsiya etiladi?",
+    "A": "Gauss usuli, chunki hisoblash amallari soddaroq ketma-ketlikda boradi",
+    "B": "Kramer qoidasi, chunki yuqori tartibli determinantlar juda tez topiladi",
+    "C": "Teskari matritsa usuli, chunki yuqori tartibli matritsa oson o‘giriladi",
+    "D": "Grafik usuli, chunki ko‘p o‘lchamli fazoda tekisliklar yaqqol chiziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasida Δ = 0 va barcha yordamchi determinantlar Δₖ = 0 bo‘lsa, Kramer usuli bo‘yicha qanday xulosa beriladi?",
+    "A": "Kramer usuli aniq javob bermaydi, cheksiz ko‘p yechim mavjudligini tekshirish uchun Gauss usuli zarur",
+    "B": "Kramer usuli bo‘yicha sistema qat’iy yagona aniq nol yechimga ega ekanligi to‘liq isbotlanadi",
+    "C": "Kramer usuli bo‘yicha sistema hech qanday umumiy yechimga ega emasligi to‘g‘ridan-to‘g‘ri chiqadi",
+    "D": "Kramer usuli bo‘yicha barcha noma’lumlar o‘zaro teng va ularning qiymati birga teng deb olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ushbu 2x + 3y = 8 va x − y = −1 chiziqli tenglamalar sistemasining asosiy determinanti Δ nechaga teng?",
+    "A": "Δ = 2·(−1) − 3·1 = −5 ga teng",
+    "B": "Δ = 2·(−1) + 3·1 = +1 ga teng",
+    "C": "Δ = 2·1 − 3·(−1) = +5 ga teng",
+    "D": "Δ = 2·3 − 1·(−1) = +7 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasining matritsa shakli AX = B bo‘lganda, teskari matritsa usulini keltirib chiqarish qaysi mantiqiy amalga tayanadi?",
+    "A": "AX = B tenglikning har ikkala tomonini chapdan A⁻¹ matritsaga ko‘paytirishga",
+    "B": "AX = B tenglikning har ikkala tomonini o‘ngdan A⁻¹ matritsaga ko‘paytirishga",
+    "C": "AX = B tenglikning har ikkala tomonini determinant Δ ga to‘g‘ridan-to‘g‘ri bo‘lishga",
+    "D": "AX = B tenglikdagi noma’lumlar matritsasini B ustuniga transponirlab qo‘shishga",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir jinsli chiziqli tenglamalar sistemasi AX = 0 doimo qanday yechimga ega boʻladi?",
+    "A": "Barcha nomaʼlumlari nolga teng boʻlgan trivial yechimga",
+    "B": "Kamida bitta nomaʼlumi noldan farqli boʻlgan yechimlariga",
+    "C": "Faqatgina cheksiz koʻp sonli haqiqiy musbat ildizlariga",
+    "D": "Determinanti nolga teng boʻlgandagina chekli yechimlarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvadrat (n × n) bir jinsli chiziqli tenglamalar sistemasi nolmas yechimga ega boʻlishining zaruriy va yetarli sharti qaysi?",
+    "A": "Sistema asosiy matritsasining determinanti nolga teng boʻlishi",
+    "B": "Sistema asosiy matritsasining barcha satrlari nolga teng boʻlishi",
+    "C": "Sistema asosiy matritsasining determinanti noldan farqli boʻlishi",
+    "D": "Sistema matritsasi faqat birlik dioganal elementlardan iboratligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir jinsli chiziqli tenglamalar sistemasining fundamental yechimlar tizimi (FYeT) nechta yechimdan iborat boʻladi?",
+    "A": "Nomaʼlumlar soni bilan matritsa rangi ayirmasiga teng: n − r",
+    "B": "Matritsa rangi bilan nomaʼlumlar sonining yigʻindisiga teng",
+    "C": "Sistemadagi tenglamalar soni va matritsa rangi koʻpaytmasiga",
+    "D": "Har doim asosiy matritsaning aniqlangan rangiga teng boʻladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻrtta nomaʼlumga ega boʻlgan bir jinsli chiziqli sistemada asosiy matritsaning rangi r(A) = 3 ga teng. FYeT nechta yechimdan iborat?",
+    "A": "Faqat 1 ta yechimdan",
+    "B": "Faqat 2 ta yechimdan",
+    "C": "Faqat 3 ta yechimdan",
+    "D": "Faqat 4 ta yechimdan",
+    "javob": "A"
+  },
+  {
+    "savol": "Beshta nomaʼlumga ega boʻlgan bir jinsli chiziqli tenglamalar sistemasida r(A) = 2 boʻlsa, yechimlar fazosining oʻlchami nechaga teng?",
+    "A": "3 ga teng boʻladi",
+    "B": "2 ga teng boʻladi",
+    "C": "5 ga teng boʻladi",
+    "D": "7 ga teng boʻladi",
+    "javob": "A"
+  },
+  {
+    "savol": "FYeT vektorlari X₁, X₂, …, Xₖ qanday zaruriy xususiyatga ega boʻlishi shart?",
+    "A": "Oʻzaro chiziqli erkli boʻlishi va yechimlar fazosiga bazis boʻlishi",
+    "B": "Oʻzaro ortogonal boʻlishi va barcha koordinatalari musbat boʻlishi",
+    "C": "Soni nomaʼlumlar soniga teng boʻlishi va nolmas komponentli boʻlishi",
+    "D": "Determinanti noldan farqli kvadrat matritsa hosil qilishi kerak",
+    "javob": "A"
+  },
+  {
+    "savol": "Erkli nomaʼlumlarga odatda qanday standart qiymatlar berilib, bazis nomaʼlumlar orqali FYeT quriladi?",
+    "A": "(1, 0, …, 0), (0, 1, …, 0), …, (0, 0, …, 1) koʻrinishidagi birlik toʻplamlar",
+    "B": "(1, 1, …, 1), (2, 2, …, 2), …, (n, n, …, n) koʻrinishidagi parallel toʻplamlar",
+    "C": "(0, 0, …, 0), (0, 0, …, 0), …, (0, 0, …, 0) koʻrinishidagi nollik toʻplamlar",
+    "D": "(1, 2, …, k), (k, …, 2, 1), …, (1, 1, …, 1) koʻrinishidagi tartibli toʻplamlar",
+    "javob": "A"
+  },
+  {
+    "savol": "ℝⁿ fazosidagi a = (a₁, a₂, …, aₙ) va b = (b₁, b₂, …, bₙ) vektorlar qachon teng hisoblanadi?",
+    "A": "Barcha mos koordinatalar o'zaro teng bo'lganda, ya'ni har bir i uchun aᵢ = bᵢ",
+    "B": "Vektorlarning faqat birinchi koordinatalari teng bo'lib, qolganlari ixtiyoriy",
+    "C": "Vektorlarning barcha koordinatalari yig'indisi o'zaro teng qiymatga ega bo'lsa",
+    "D": "Ularning uzunliklari teng bo'lib, koordinatalarining o'rni farq qila olganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Vektor noldan farqli manfiy songa ko'paytirilsa (λ &lt; 0), uning yo'nalishi qanday o'zgaradi?",
+    "A": "Vektorning yo'nalishi dastlabki holatiga nisbatan qarama-qarshi tomonga o'zgaradi",
+    "B": "Vektorning yo'nalishi umuman o'zgarmaydi, faqatgina uning moduli qisqarib boradi",
+    "C": "Vektor yo'nalishi o'zining boshlang'ich yo'nalishiga perpendikulyar bo'lib qoladi",
+    "D": "Vektor fazoda o'z o'qi atrofida doimiy ravishda nol holatga qarab burilib ketadi",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (5, 2) va b = (3, −1) vektorlar berilgan. a − b ayirma vektorini hisoblang.",
+    "A": "(2, 3)",
+    "B": "(2, 1)",
+    "C": "(8, 1)",
+    "D": "(8, 3)",
+    "javob": "A"
+  },
+  {
+    "savol": "(a + b) + c = a + (b + c) tengligi vektor fazoning qaysi aksiomasini ifodalaydi?",
+    "A": "Vektorlarni qo'shish amalining guruhlash (assotsiativlik) xossasini",
+    "B": "Vektorlarni qo'shish amalining o'rin almashtirish (kommutativlik) xossasini",
+    "C": "Skalyarga ko'paytirish amalining vektor qo'shishga nisbatan taqsimotini",
+    "D": "Fazo elementlari uchun teskari element mavjud bo'lishi aksiomasini",
+    "javob": "A"
+  },
+  {
+    "savol": "Vektor fazo aksiomalaridan biri bo'lgan (λ + μ)a = λa + μa tengligi qaysi xossani ifodalaydi?",
+    "A": "Skalyarlar yig'indisini vektorga ko'paytirishning distributivligi",
+    "B": "Skalyarlarni o'zaro ko'paytirishning assotsiativlik qoidasi",
+    "C": "Vektorlar yig'indisini songa ko'paytirishning distributivligi",
+    "D": "Vektorni bir soniga ko'paytirganda o'zgarmaslik aksiomasi",
+    "javob": "A"
+  },
+  {
+    "savol": "a₁, a₂, …, aₖ vektorlarning chiziqli kombinatsiyasi deganda qanday ifoda tushuniladi?",
+    "A": "λ₁a₁ + λ₂a₂ + … + λₖaₖ ko'rinishidagi yig'indi, bunda barcha λᵢ ∈ ℝ",
+    "B": "a₁ · a₂ · … · aₖ ko'rinishidagi koordinatalar ko'paytmasining natijasi",
+    "C": "Faqat bir xil sonli koeffitsiyentlarga ega bo'lgan vektorlar ayirmasi",
+    "D": "Barcha koeffitsiyentlari faqat nolga teng bo'lgan vektorlar yig'indisi",
+    "javob": "A"
+  },
+  {
+    "savol": "2·(1, 2) + 3·(0, −1) chiziqli kombinatsiyasining natijasini hisoblang.",
+    "A": "(2, 1)",
+    "B": "(2, 7)",
+    "C": "(5, 1)",
+    "D": "(2, −1)",
+    "javob": "A"
+  },
+  {
+    "savol": "λ₁a₁ + λ₂a₂ + … + λₖaₖ = 0 tenglik faqat λ₁ = λ₂ = … = λₖ = 0 bo'lgandagina bajarilsa, bu sistema qanday ataladi?",
+    "A": "Chiziqli erkli vektorlar sistemasi",
+    "B": "Chiziqli bog'liq vektorlar sistemasi",
+    "C": "Ortogonal vektorlar to'plami",
+    "D": "Cheksiz o'lchamli vektorlar bazasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki vektorning skalyar ko‘paytmasi qaysi formula yordamida aniqlanadi?",
+    "A": "|a| · |b| · cos φ ko‘rinishida ifodalanadi",
+    "B": "|a| · |b| · sin φ ko‘rinishida ifodalanadi",
+    "C": "(|a| + |b|) · cos φ ko‘rinishida ifodalanadi",
+    "D": "(|a| · |b|) / cos φ ko‘rinishida ifodalanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki vektor orasidagi φ burchak qaysi oraliqda o‘zgarishi mumkin?",
+    "A": "0° dan 180° gacha bo‘lgan oraliqda",
+    "B": "0° dan 360° gacha bo‘lgan oraliqda",
+    "C": "0° dan 90° gacha bo‘lgan oraliqda",
+    "D": "-90° dan 90° gacha bo‘lgan oraliqda",
+    "javob": "A"
+  },
+  {
+    "savol": "Nolga teng bo‘lmagan a va b vektorlarining o‘zaro perpendikulyar bo‘lishi uchun qaysi shart bajarilishi zarur va yetarli?",
+    "A": "a · b = 0 sharti to‘liq bajarilishi shart",
+    "B": "a × b = 1 sharti to‘liq bajarilishi shart",
+    "C": "|a| = |b| sharti to‘liq bajarilishi shart",
+    "D": "a · b &gt; 0 sharti to‘liq bajarilishi shart",
+    "javob": "A"
+  },
+  {
+    "savol": "Tekislikda a = (2; 3) va b = (4; −1) vektorlarining skalyar ko‘paytmasi a · b nimaga teng?",
+    "A": "5 soniga teng",
+    "B": "8 soniga teng",
+    "C": "7 soniga teng",
+    "D": "3 soniga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Fazoda a = (1; 2; −1) va b = (3; 0; 2) vektorlar berilgan. Ularning skalyar ko‘paytmasi nechaga teng?",
+    "A": "1 ga teng",
+    "B": "5 ga teng",
+    "C": "3 ga teng",
+    "D": "7 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "a va b vektorlarning vektor ko‘paytmasi moduli (|a × b|) qaysi ifoda orqali topiladi?",
+    "A": "|a| · |b| · sin φ ifodasi yordamida",
+    "B": "|a| · |b| · cos φ ifodasi yordamida",
+    "C": "|a| · |b| · ctg φ ifodasi yordamida",
+    "D": "|a| · |b| · tg φ ifodasi yordamida",
+    "javob": "A"
+  },
+  {
+    "savol": "a va b vektorlariga qurilgan uchburchakning S△ yuzi qaysi formula bo‘yicha topiladi?",
+    "A": "S△ = ½ |a × b| ko‘rinishida",
+    "B": "S△ = 1 |a × b| ko‘rinishida",
+    "C": "S△ = ½ |a · b| ko‘rinishida",
+    "D": "S△ = 2 |a × b| ko‘rinishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Fazoda a = (1; 0; 0) va b = (0; 1; 0) bo‘lgan vektorlarning vektor ko‘paytmasi a × b qaysi vektorga teng?",
+    "A": "(0; 0; 1) vektoriga teng",
+    "B": "(0; 1; 0) vektoriga teng",
+    "C": "(1; 0; 0) vektoriga teng",
+    "D": "(0; 0; 0) vektoriga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Tekislikda berilgan A(1; 2) va B(7; 10) nuqtalar orasidagi masofa qanchaga teng?",
+    "A": "Masofa uzunligi 10 birlikka teng",
+    "B": "Masofa uzunligi 14 birlikka teng",
+    "C": "Masofa uzunligi 12 birlikka teng",
+    "D": "Masofa uzunligi 15 birlikka teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Tekislikdagi 3x - 4y + 12 = 0 to‘g‘ri chiziqning normal vektori koordinatalari qaysi javobda to‘g‘ri berilgan?",
+    "A": "Normal vektor n = (3; -4) bo‘ladi",
+    "B": "Normal vektor n = (4; -3) bo‘ladi",
+    "C": "Normal vektor n = (3; 12) bo‘ladi",
+    "D": "Normal vektor n = (-4; 3) bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "To‘g‘ri chiziqning umumiy tenglamasida C = 0 bo‘lsa (Ax + By = 0), ushbu chiziq qanday xususiyatga ega?",
+    "A": "Koordinatalar boshidan aniq o‘tadi",
+    "B": "Faqat birinchi chorakda joylashadi",
+    "C": "Ox o‘qiga qat’iy parallel bo‘ladi",
+    "D": "Oy o‘qiga qat’iy parallel bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar to‘g‘ri chiziq uchun burchak koeffitsiyenti k &lt; 0 bo‘lsa, u tekislikda qanday joylashadi?",
+    "A": "Ox bilan o‘tmas burchak hosil qilib kamayadi",
+    "B": "Ox bilan o‘tkir burchak hosil qilib o‘sadi",
+    "C": "Ox koordinata o‘qiga qat’iy parallel bo‘ladi",
+    "D": "Oy koordinata o‘qiga qat’iy parallel bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kesmalar bo‘yicha x/a + y/b = 1 tenglamada a = 4 va b = 3 bo‘lsa, chiziq va koordinata o‘qlari hosil qilgan uchburchak yuzi qancha?",
+    "A": "Uchburchak yuzi 6 kv birlik",
+    "B": "Uchburchak yuzi 7 kv birlik",
+    "C": "Uchburchak yuzi 12 kv birlik",
+    "D": "Uchburchak yuzi 8 kv birlik",
+    "javob": "A"
+  },
+  {
+    "savol": "Kanonik ko‘rinishdagi (x - 1)/3 = (y - 2)/4 tenglamani umumiy tenglama ko‘rinishiga keltiring.",
+    "A": "4x - 3y + 2 = 0 tenglamasiga",
+    "B": "3x - 4y + 5 = 0 tenglamasiga",
+    "C": "4x + 3y - 10 = 0 tenglamasiga",
+    "D": "3x + 4y - 11 = 0 tenglamasiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Tenglamalari y = k₁x + b₁ va y = k₂x + b₂ bo‘lgan ikki to‘g‘ri chiziqning o‘zaro perpendikulyarlik sharti qaysi?",
+    "A": "k₁ · k₂ = -1 tenglikning bajarilishi",
+    "B": "k₁ = -k₂ tenglikning bajarilishi",
+    "C": "k₁ · k₂ = 1 tenglikning bajarilishi",
+    "D": "k₁ / k₂ = -1 tenglikning bajarilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "M(-1; 2) nuqtadan o‘tuvchi va 2x + 3y - 6 = 0 to‘g‘ri chiziqqa parallel bo‘lgan chiziq tenglamasini toping.",
+    "A": "2x + 3y - 4 = 0 ko‘rinishida",
+    "B": "2x + 3y + 4 = 0 ko‘rinishida",
+    "C": "3x - 2y + 7 = 0 ko‘rinishida",
+    "D": "2x - 3y + 8 = 0 ko‘rinishida",
+    "javob": "A"
+  },
+  {
+    "savol": "{aₙ} ketma-ketlikning qat’iy kamayuvchi bo‘lishi uchun qaysi munosabat bajarilishi kerak?",
+    "A": "Barcha natural n larda aₙ₊₁ &lt; aₙ munosabati o‘rinli bo‘lishi talab etiladi",
+    "B": "Barcha natural n larda aₙ₊₁ &gt; aₙ munosabati o‘rinli bo‘lishi talab etiladi",
+    "C": "Barcha natural n larda aₙ₊₁ ≥ aₙ munosabati o‘rinli bo‘lishi talab etiladi",
+    "D": "Barcha natural n larda aₙ₊₁ = aₙ munosabati o‘rinli bo‘lishi talab etiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "aₙ = 1 + 1/n ketma-ketlik va ε = 0,2 uchun |aₙ − 1| &lt; ε shart qaysi n lardan boshlab bajariladi?",
+    "A": "n ≥ 6 bo‘lganda",
+    "B": "n ≥ 3 bo‘lganda",
+    "C": "n ≥ 2 bo‘lganda",
+    "D": "n ≥ 1 bo‘lganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Ketma-ketliklar limitining bo‘linma xossasi qaysi muhim shart bajarilganda o‘rinli bo‘ladi?",
+    "A": "Maxrajdagi ketma-ketlikning limiti noldan farqli bo‘lishi lozim",
+    "B": "Suratdagi ketma-ketlikning limiti noldan farqli bo‘lishi lozim",
+    "C": "Ikkala ketma-ketlik faqat musbat qiymatlarni qabul qilishi lozim",
+    "D": "Ikkala ketma-ketlik qat’iy o‘suvchi monoton holatda bo‘lishi lozim",
+    "javob": "A"
+  },
+  {
+    "savol": "aₙ = (−1)ⁿ ketma-ketlikning yaqinlashishi va limiti haqida qaysi xulosa to‘g‘ri?",
+    "A": "Ushbu ketma-ketlik tebranuvchi bo‘lib, chekli limitga ega emas",
+    "B": "Ushbu ketma-ketlik o‘suvchi bo‘lib, uning yagona limiti 1 ga teng",
+    "C": "Ushbu ketma-ketlik monoton bo‘lib, uning yagona limiti 0 ga teng",
+    "D": "Ushbu ketma-ketlik kamayuvchi bo‘lib, uning limiti −1 ga tengdir",
+    "javob": "A"
+  },
+  {
+    "savol": "limₙ→∞ (4n + 1)/(2n + 3) limitining qiymatini hisoblang.",
+    "A": "2 ga teng bo‘ladi",
+    "B": "4 ga teng bo‘ladi",
+    "C": "1 ga teng bo‘ladi",
+    "D": "0 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "limₙ→∞ (√(n² + 6n) − n) limitini hisoblash natijasida qanday qiymat hosil bo‘ladi?",
+    "A": "3 ga teng bo‘ladi",
+    "B": "6 ga teng bo‘ladi",
+    "C": "0 ga teng bo‘ladi",
+    "D": "1 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "limₙ→∞ (3n + 1)/(2n − 5) ketma-ketlik limitining qiymatini hisoblang.",
+    "A": "3/2 ga teng bo‘ladi",
+    "B": "1/2 ga teng bo‘ladi",
+    "C": "2/5 ga teng bo‘ladi",
+    "D": "5/3 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya limitining Koshi (ε–δ tilida) va Geyne (ketma-ketliklar tilida) ta’riflari o‘zaro qanday munosabatda?",
+    "A": "Har ikkala ta’rif o‘zaro teng kuchli (ekvivalent) hisoblanadi",
+    "B": "Koshi ta’rifi Geyne ta’rifiga qaraganda ancha umumiyroq bo‘ladi",
+    "C": "Geyne ta’rifi Koshi ta’rifiga qaraganda torroq sinfni qamraydi",
+    "D": "Bu ikki ta’rif bir-biriga zid bo‘lib, turli natijalarni beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Biror a nuqtada funksiyaning ikki tomonli limiti lim(x→a) f(x) = A mavjud bo‘lishi uchun qanday shart bajarilishi zarur va yetarli?",
+    "A": "Chap va o‘ng limitlar mavjud bo‘lib, f(a − 0) = f(a + 0) = A bo‘lishi",
+    "B": "Funksiya a nuqtada aniqlangan bo‘lib, f(a) = A qiymatga teng bo‘lishi",
+    "C": "Funksiyaning a nuqtadagi hosilasi mavjud bo‘lib, nolga teng bo‘lishi",
+    "D": "Funksiya a nuqtaning butun atrofida qat’iy monoton o‘suvchi bo‘lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyida keltirilgan ifodalardan qaysi biri matematik tahlilda aniqmaslik hisoblanmaydi?",
+    "A": "0 / ∞ ko‘rinishi",
+    "B": "0 / 0 ko‘rinishi",
+    "C": "∞ / ∞ ko‘rinishi",
+    "D": "1^∞ ko‘rinishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi ajoyib limit deb ataluvchi lim(x→0) (sin x / x) ifodaning qiymati nechaga teng?",
+    "A": "1 soniga teng bo‘ladi",
+    "B": "0 soniga teng bo‘ladi",
+    "C": "e soniga teng bo‘ladi",
+    "D": "∞ qiymatga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "lim(x→0) sin(5x) / sin(2x) limitining qiymatini hisoblang.",
+    "A": "Natija 5/2 ga teng bo‘ladi",
+    "B": "Natija 2/5 ga teng bo‘ladi",
+    "C": "Natija 5/3 ga teng bo‘ladi",
+    "D": "Natija 3/2 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "lim(x→∞) (1 + 3/x)^(2x) limitining qiymatini hisoblang.",
+    "A": "Natija e⁶ ga teng bo‘ladi",
+    "B": "Natija e⁵ ga teng bo‘ladi",
+    "C": "Natija e³ ga teng bo‘ladi",
+    "D": "Natija e² ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "lim(x→1) (x³ − 1) / (x² − 1) limitining qiymatini hisoblang.",
+    "A": "Natija 3/2 ga teng bo‘ladi",
+    "B": "Natija 2/3 ga teng bo‘ladi",
+    "C": "Natija 1/2 ga teng bo‘ladi",
+    "D": "Natija 4/3 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "lim(x→0) (1 − cos 4x) / x² limitining qiymatini hisoblang.",
+    "A": "Natija 8 ga teng bo‘ladi",
+    "B": "Natija 4 ga teng bo‘ladi",
+    "C": "Natija 2 ga teng bo‘ladi",
+    "D": "Natija 1 ga teng bo‘ladi",
+    "javob": "A"
+  }
+]

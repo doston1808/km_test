@@ -1,0 +1,834 @@
+[
+  {
+    "savol": "Umumiy jismoniy tayyorgarlik nima?",
+    "A": "Harakat faolligini oshirish usuli",
+    "B": "Kuchli jismoniy harakatlar",
+    "C": "Faqat musobaqalar uchun mashqlar",
+    "D": "Jamoaviy o'yin qobiliyatlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Tezlikni oshirish uchun qaysi mashq samaralidir?",
+    "A": "Yugurish mashqlari",
+    "B": "Og'irlik ko'tarish",
+    "C": "Statik mashqlar",
+    "D": "Kuchli sakrashlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Chidamlilikni rivojlantirish uchun qaysi mashqlar muhim?",
+    "A": "Uzoq masofa yugurish",
+    "B": "Tezlikka asoslangan mashqlar",
+    "C": "Kuchli harakatlar",
+    "D": "Faqat og'ir yuk mashqlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Qo‘l to‘pida hujum uslubi nima?",
+    "A": "To‘pni raqib maydoniga tashlab gol urish",
+    "B": "Himoyaviy usullar",
+    "C": "To‘pni uzoqdan uzatish",
+    "D": "Yerdan past to‘p uzatish",
+    "javob": "A"
+  },
+  {
+    "savol": "Qo‘l to‘pida joy tanlash va joy o'zgartirish nima uchun muhim?",
+    "A": "Raqibdan oldin to‘pni olish uchun",
+    "B": "O‘yinni sekinlashtirish uchun",
+    "C": "Faol himoya uchun",
+    "D": "Faqat gol urish uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Egiluvchanlikni oshirish uchun qanday mashqlar foydali?",
+    "A": "Statik cho'zilish mashqlari",
+    "B": "Kuchli yugurish",
+    "C": "Yuk ko'tarish mashqlari",
+    "D": "Tezlik mashqlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Stol tennisida to'pni kesish nima?",
+    "A": "To‘pni pastki burilish bilan urish",
+    "B": "To‘pni kuch bilan urish",
+    "C": "To‘pni yon tomonga burish",
+    "D": "To‘pni yuqoriga kesish",
+    "javob": "A"
+  },
+  {
+    "savol": "Stol tennisida juft o‘ynash qoidalari qanday farqlanadi?",
+    "A": "Har bir to‘pni ikki o‘yinchi navbatmanavbat uradi",
+    "B": "Bir kishi doim himoyada turadi",
+    "C": "Faqat hujumchilar o'ynaydi",
+    "D": "To‘p raqibning xatosidan keyin uzatiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Chaqqonlik nima?",
+    "A": "Tez va aniqlik bilan harakatlanish qobiliyati",
+    "B": "Oyoq mushaklarini rivojlantirish",
+    "C": "Tezlikni oshirish",
+    "D": "Chidamlilikni oshirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Chaqqonlikni oshirishga qaratilgan mashqlar qanday bo'ladi?",
+    "A": "Tez yugurish va sakrash mashqlari",
+    "B": "Og'ir yuk ko'tarish",
+    "C": "O'tiro'tkaz mashqlari",
+    "D": "Uzoq masofa yugurish",
+    "javob": "A"
+  },
+  {
+    "savol": "Yengil atletikada 30 metrga yugurish uchun qaysi mashq samarali hisoblanadi?",
+    "A": "Qisqa masofa yugurish",
+    "B": "Uzoq masofa yugurish",
+    "C": "Og'ir yuk ko'tarish",
+    "D": "Kuchli sakrash",
+    "javob": "A"
+  },
+  {
+    "savol": "Yengil atletikada texnikani yaxshilash uchun nima muhim?",
+    "A": "Tezlik va kuch mashqlari",
+    "B": "Faqat ko‘p ovqatlanish",
+    "C": "Faqat cho'zilish",
+    "D": "Jamoaviy mashqlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Chidamlilikni oshirish uchun qaysi mashqlar samaralidir?",
+    "A": "Uzoq masofa yugurish",
+    "B": "Sprint mashqlari",
+    "C": "Kuch mashqlari",
+    "D": "Sakrash mashqlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Qo‘l to‘pida hujum qilish texnikasi nimadan iborat?",
+    "A": "To‘pni raqib maydoniga aniq va tezlik bilan tashlash",
+    "B": "Himoyada turish",
+    "C": "Orqa chiziqda qolish",
+    "D": "To‘pni raqibga bermaslik",
+    "javob": "A"
+  },
+  {
+    "savol": "Chidamlilik mashqlari nimaga qaratilgan?",
+    "A": "Uzoq muddatli jismoniy faollikni davom ettirishga",
+    "B": "Tez va qisqa masofa yugurishga",
+    "C": "Faqat kuch ishlatishga",
+    "D": "Sakrash texnikasini yaxshilashga",
+    "javob": "A"
+  },
+  {
+    "savol": "Egiluvchanlik mashqlari nimani yaxshilaydi?",
+    "A": "Bo‘g‘im va mushaklar harakatchanligini",
+    "B": "Faqat mushak kuchini",
+    "C": "Tezlikni",
+    "D": "Chidamlilikni",
+    "javob": "A"
+  },
+  {
+    "savol": "Qo‘l to‘pida joy o'zgartirish qachon kerak bo'ladi?",
+    "A": "Raqibning harakatini oldindan bilish uchun",
+    "B": "Faqat hujum paytida",
+    "C": "Himoyada qolish uchun",
+    "D": "Faqat to'pni olish paytida",
+    "javob": "A"
+  },
+  {
+    "savol": "Stol tennisida to‘pni qabul qilish texnikasi qanday?",
+    "A": "To‘pni to‘g‘ri holatda qabul qilib qaytarish",
+    "B": "To‘pni yuqoridan urish",
+    "C": "To‘pni faqat yon tomonga surish",
+    "D": "Pastga tushirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Qo‘l to‘pida hujum qilishning eng yaxshi usuli nima?",
+    "A": "To‘pni raqib maydoniga tezlik bilan yetkazish",
+    "B": "Sekin to‘p uzatish",
+    "C": "To‘pni ushlab turish",
+    "D": "Himoyada qolish",
+    "javob": "A"
+  },
+  {
+    "savol": "Stol tennisida juft o‘ynashda qanday texnika kerak?",
+    "A": "Har bir o‘yinchi navbat bilan to‘pni uradi",
+    "B": "Har doim bitta o‘yinchi himoyada turadi",
+    "C": "To‘p faqat kuch bilan uriladi",
+    "D": "Har bir zarba bir xil bo‘lishi kerak",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportning jismoniy rivojlanishga ta’siri qanday?",
+    "A": "Tana mushaklarini kuchaytiradi",
+    "B": "Faqat ruhiy salomatlikni yaxshilaydi",
+    "C": "O‘yin ko‘nikmalarini buzadi",
+    "D": "Jismoniy faollikni kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportning ruhiy rivojlanishga qanday ta’siri bor?",
+    "A": "O‘zo‘zini nazorat qilishni rivojlantiradi",
+    "B": "Ruhiy tushkunlikni oshiradi",
+    "C": "Stressni kuchaytiradi",
+    "D": "Diqqatni pasaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Maktabgacha ta’lim davrida jismoniy tarbiya va sportning ahamiyati nimada?",
+    "A": "Bola motorik qobiliyatlarini rivojlantiradi",
+    "B": "Faqat o‘qish va yozishni o‘rgatadi",
+    "C": "Jismoniy faollikni pasaytiradi",
+    "D": "Ijtimoiy ko‘nikmalarni ortga suradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yoshlarda ijtimoiy ko‘nikmalarni shakllantirishda sport qanday rol o‘ynaydi?",
+    "A": "Jamoaviy ishlarni o‘rganishga yordam beradi",
+    "B": "Faqat raqobatni oshiradi",
+    "C": "Ijtimoiy muammolarni keltirib chiqaradi",
+    "D": "O‘zo‘zini anglashni pasaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Turli yosh guruhlarida jismoniy faollik va salomatlik o‘rtasidagi bog‘liqlik qanday?",
+    "A": "Jismoniy faollik salomatlikni yaxshilaydi",
+    "B": "Yosh kattalashgani sayin jismoniy faollik ortadi",
+    "C": "Jismoniy faollik faqat bolalarda samarali",
+    "D": "Salomatlikka hech qanday ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya darslarida o‘yinga asoslangan o‘qitish usullari qanday foyda beradi?",
+    "A": "Bolalarning ishtirokini oshiradi",
+    "B": "Faqat jismoniy yukni oshiradi",
+    "C": "O‘yin ko‘nikmalarini pasaytiradi",
+    "D": "Motivatsiyani kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Talabalarning jismoniy faollikda ishtirokini oshirish strategiyalari nimaga asoslanadi?",
+    "A": "Faoliyatga qiziqishni oshirish",
+    "B": "Faqat jismoniy yukni oshirish",
+    "C": "Kam harakatli mashqlarni ko‘paytirish",
+    "D": "Musobaqalarni kamaytirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tayyorgarlik testlarining o‘rni va ahamiyati nimada?",
+    "A": "Talabalar qobiliyatini baholashda yordam beradi",
+    "B": "Testlar faqat vaqtni o‘tkazadi",
+    "C": "Chidamlilikni kamaytiradi",
+    "D": "Salomatlikka ta’sir qilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Alohida ehtiyojli talabalar uchun jismoniy tarbiya dasturlarini ishlab chiqishning ahamiyati nima?",
+    "A": "Ularning jismoniy faollik qobiliyatlarini rivojlantirish",
+    "B": "Faqat umumiy talabalarga mos mashqlar",
+    "C": "Ularning jismoniy faolligini cheklash",
+    "D": "Ularni o‘yindan chiqarib qo‘yish",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya darslarida texnologiyadan foydalanish qanday foyda beradi?",
+    "A": "Mashqlarni kuzatishni osonlashtiradi",
+    "B": "Faqat motivatsiyani kamaytiradi",
+    "C": "O‘qituvchilarning yukini oshiradi",
+    "D": "Texnologiya jismoniy tarbiyaga ta’sir qilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Motivatsiyaning jismoniy tarbiya va sportdagi ahamiyati nimada?",
+    "A": "Talabalarni faol ishtirokga undaydi",
+    "B": "Faqat maqsadsiz mashg‘ulotlar yaratadi",
+    "C": "Faollikni kamaytiradi",
+    "D": "Sport bilan shug‘ullanishni qiyinlashtiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportning intizomni rivojlantirishga qanday ta’siri bor?",
+    "A": "O‘zo‘zini nazorat qilish qobiliyatini oshiradi",
+    "B": "Faqat jamoaviy faoliyatni rivojlantiradi",
+    "C": "Intizomni pasaytiradi",
+    "D": "Shaxsiy rivojlanishga ta’sir qilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya darslarida o‘yin usullari qanday motivatsiya beradi?",
+    "A": "O‘yinlar talabalarni qiziqtiradi va faol ishtirokni rag‘batlantiradi",
+    "B": "Faqat vaqtni o‘tkazadi",
+    "C": "Motivatsiyani pasaytiradi",
+    "D": "O‘yinlar o‘qitishni qiyinlashtiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Talabalarning jismoniy faollik darajasini qanday oshirish mumkin?",
+    "A": "Faollikni rag‘batlantiruvchi mashqlar bilan",
+    "B": "Faqat teorik mashg‘ulotlarni oshirish bilan",
+    "C": "Kamroq harakatni talab qiluvchi mashqlar bilan",
+    "D": "Sport musobaqalarini kamaytirish bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy faollikning salomatlikka qanday ta’siri bor?",
+    "A": "Yurak va mushaklarni mustahkamlaydi",
+    "B": "Salomatlikka ta’siri yo‘q",
+    "C": "Stressni oshiradi",
+    "D": "Imunitetni pasaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport orqali ijtimoiy ko‘nikmalarni qanday rivojlantirish mumkin?",
+    "A": "Jamoaviy mashg‘ulotlarda ishtirok etish orqali",
+    "B": "Faqat individual mashqlar orqali",
+    "C": "Sport bilan shug‘ullanish orqali emas",
+    "D": "O‘zo‘zini mustaqil rivojlantirish bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Alohida ehtiyojli talabalar uchun moslashtirilgan jismoniy mashg‘ulotlar qanday foyda beradi?",
+    "A": "Ularning jismoniy qobiliyatlarini yaxshilaydi",
+    "B": "Faqat umumiy mashqlar orqali",
+    "C": "Ularni jismoniy faollikdan cheklash",
+    "D": "Ularning ishtirokini kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportning ruhiy salomatlikka qanday ijobiy ta’siri bor?",
+    "A": "Stressni kamaytiradi va e’tiborni oshiradi",
+    "B": "Faqat jismoniy qobiliyatlarni rivojlantiradi",
+    "C": "Stressni kuchaytiradi",
+    "D": "Diqqatni pasaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya darslarida innovatsion yondashuvlar qanday natija beradi?",
+    "A": "Talabalarni yangi usullar bilan tanishtiradi",
+    "B": "Faqat nazariy bilimlarni oshiradi",
+    "C": "Jismoniy faollikni kamaytiradi",
+    "D": "Faoliyatga ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘yinlar orqali jismoniy tarbiyada qanday ko‘nikmalar rivojlanadi?",
+    "A": "Jamoaviy faoliyat va tezkorlik",
+    "B": "Faqat individual qobiliyatlar",
+    "C": "Faqat nazariy bilimlar",
+    "D": "O‘yinlarda faollik kamayadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport motivatsiyaning pasayishiga qanday ta’sir qiladi?",
+    "A": "Faqat ishtirokni kamaytiradi",
+    "B": "O‘zo‘zini rivojlantirishni oshiradi",
+    "C": "Motivatsiyani oshiradi",
+    "D": "Stressni kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Talabalarning sportdagi faolligini oshirishda nima samarali?",
+    "A": "Rag‘batlantiruvchi tadbirlar va musobaqalar",
+    "B": "Kamroq mashqlar bilan faollik oshadi",
+    "C": "Teorik mashg‘ulotlar ko‘payadi",
+    "D": "Talabalar ishtiroki kamayadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya mashg‘ulotlarida kuchli yuklamalar qaysi yosh guruhlar uchun mos?",
+    "A": "Har xil yosh guruhlar uchun moslashtirilishi kerak",
+    "B": "Faqat yosh bolalar uchun",
+    "C": "Faqat katta yoshdagilar uchun",
+    "D": "Jismoniy faollikka ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportda muvaffaqiyatga erishish uchun qaysi qobiliyatlar muhim?",
+    "A": "Tezkorlik, chidamlilik va moslashuvchanlik",
+    "B": "Faqat kuch va tezlik",
+    "C": "O‘yin qoidalarini bilish",
+    "D": "Faqat mental qobiliyatlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportning stress va tashvishlarni kamaytirishdagi roli nimada?",
+    "A": "Mushaklarni bo‘shashtirish va e’tiborni oshirish",
+    "B": "Faqat qiyinchiliklarni kuchaytiradi",
+    "C": "Stressni oshiradi",
+    "D": "Diqqatni pasaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportda o‘zo‘zini nazorat qilishning ahamiyati qanday?",
+    "A": "Shaxsiy intizomni oshiradi",
+    "B": "Faqat o‘yinlarda muvaffaqiyat keltiradi",
+    "C": "Nazorat qobiliyatiga ta’sir qilmaydi",
+    "D": "O‘zo‘zini rivojlantirishga ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportning motivatsiyaga ijobiy ta’siri qanday?",
+    "A": "Maqsadga erishishga rag‘batlantiradi",
+    "B": "Faqat jismoniy qobiliyatlarni pasaytiradi",
+    "C": "Motivatsiyani kamaytiradi",
+    "D": "Faqat o‘yinlarga qiziqishni oshiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bolalar sportda o‘zlariga bo‘lgan ishonchni qanday oshiradilar?",
+    "A": "Sportda muvaffaqiyat qozonish orqali",
+    "B": "Faqat o‘yinlarda yutqazish orqali",
+    "C": "Ijtimoiy ko‘nikmalarni rivojlantirish orqali emas",
+    "D": "Qiyinchiliklardan qochish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportning ijtimoiy rivojlanishga qanday ta’siri bor?",
+    "A": "Jamoaviy ishlar orqali o‘zaro munosabatlarni rivojlantiradi",
+    "B": "Faqat individual qobiliyatlarni rivojlantiradi",
+    "C": "Sportda qatnashishni kamaytiradi",
+    "D": "Faqat stressni oshiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya darslarida bolalarga mos mashqlar qanday tanlanadi?",
+    "A": "Ularning yoshiga va qobiliyatiga qarab",
+    "B": "Faqat ularning kuchi asosida",
+    "C": "Faqat katta yoshdagilarga mo‘ljallangan mashqlar tanlanadi",
+    "D": "Jismoniy faollikni kamaytiradigan mashqlar tanlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya va sport mashg‘ulotlarida intizomni oshirish usullari qanday?",
+    "A": "Muntazam qatnashish va jamoaviy ishtirok orqali",
+    "B": "Faqat individual mashqlar orqali",
+    "C": "Intizomni pasaytirish orqali",
+    "D": "Faqat raqobatni oshirish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportning tanadagi mushaklar rivojlanishiga ta’siri qanday?",
+    "A": "Mushaklarning kuchayishiga yordam beradi",
+    "B": "Faqat ruhiy salomatlikni yaxshilaydi",
+    "C": "Mushaklarni bo‘shashtiradi",
+    "D": "Jismoniy rivojlanishga ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Bolalar sport mashg‘ulotlarida qanday ko‘nikmalarni rivojlantiradilar?",
+    "A": "Tezlik, moslashuvchanlik va chidamlilik",
+    "B": "Faqat nazariy bilimlarni",
+    "C": "Faqat jismoniy kuchni",
+    "D": "O‘yin qoidalarini o‘rganishni",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘yinlar orqali jismoniy tarbiyadagi o‘qitish metodlarining afzalliklari nimada?",
+    "A": "O‘yinlar talabalarni faol qatnashishga undaydi",
+    "B": "O‘yinlar faqat vaqtni o‘tkazish vositasi",
+    "C": "O‘yinlar motivatsiyani pasaytiradi",
+    "D": "O‘yinlar murabbiylikni qiyinlashtiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport musobaqalarida qatnashish bolalarning o‘ziga bo‘lgan ishonchini qanday oshiradi?",
+    "A": "Musobaqalarda muvaffaqiyat qozonish orqali",
+    "B": "Faqat yutqazish orqali",
+    "C": "Ijtimoiy ko‘nikmalarni rivojlantirish orqali emas",
+    "D": "Musobaqalar faqat stressni oshiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya darslarida zamonaviy texnologiyalardan foydalanish qanday yordam beradi?",
+    "A": "Mashqlarni kuzatishni va natijalarni baholashni osonlashtiradi",
+    "B": "Faqat o‘qituvchilarga yukni oshiradi",
+    "C": "Texnologiyalar motivatsiyani pasaytiradi",
+    "D": "Faollikka ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya darslarida o‘lchash va baholash usullarining asosiy maqsadi nima?",
+    "A": "Talabalarning jismoniy ko‘rsatkichlarini aniqlash",
+    "B": "Faoliyatni kamaytirish",
+    "C": "Nazariy bilimlarni baholash",
+    "D": "O‘yin qoidalarini o‘rgatish",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya darslarida qo‘llaniladigan eng keng tarqalgan baholash usuli nima?",
+    "A": "Jismoniy tayyorgarlik testlari",
+    "B": "Faqat yozma sinovlar",
+    "C": "O‘yin qoidalarini o‘rganish",
+    "D": "Guruh munozaralari",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy faollikning o‘quv yutuqlariga qanday ta’siri bor?",
+    "A": "Diqqatni oshiradi va o‘rganish qobiliyatini yaxshilaydi",
+    "B": "O‘quv yutuqlarini kamaytiradi",
+    "C": "Faqat jismoniy qobiliyatlarni oshiradi",
+    "D": "O‘quv jarayoniga ta’sir qilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy faollik va kognitiv rivojlanish o‘rtasidagi bog‘liqlik qanday?",
+    "A": "Faoliyat diqqatni yaxshilaydi",
+    "B": "Faqat kuchli jismoniy tayyorgarlikka ta’sir qiladi",
+    "C": "O‘qish ko‘nikmalarini kamaytiradi",
+    "D": "Faoliyat motivatsiyaga ta’sir qilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqlim sharoitlari sport turlariga qanday ta’sir ko‘rsatadi?",
+    "A": "Mashg‘ulot sharoitlarini belgilaydi va sport turi tanloviga ta’sir qiladi",
+    "B": "Faqat musobaqalar jadvalini belgilaydi",
+    "C": "Sportchilar faqat yopiq joylarda mashq qiladilar",
+    "D": "Sport afzalliklariga ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Geografik joylashuv qaysi sport turlari uchun muhim ahamiyatga ega?",
+    "A": "Tog‘ va suv sportlari uchun",
+    "B": "Faqat yopiq maydonlardagi sportlar uchun",
+    "C": "Faqat futbol uchun",
+    "D": "Sport turlariga ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport mashg‘ulotlariga iqlim sharoitining ta’siri qanday?",
+    "A": "Mashgulotlar vaqtini va sharoitlarini belgilaydi",
+    "B": "Faqat musobaqalarga ta’sir qiladi",
+    "C": "Sport faolligiga ta’sir qilmaydi",
+    "D": "Mashg‘ulotlarni o‘tkazishga ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Bolalar sport bilan shug‘ullanishida oilaning qanday roli bor?",
+    "A": "Oilaning rag‘bati va qo‘llabquvvatlashi bolani sportga jalb qiladi",
+    "B": "Oilaning ta’siri faqat o‘qish bilan bog‘liq",
+    "C": "Oilaning sportga ta’siri yo‘q",
+    "D": "Bolaning faolligi faqat o‘qituvchiga bog‘liq",
+    "javob": "A"
+  },
+  {
+    "savol": "Oilaviy qo‘llab quvvatlash sportdagi muvaffaqiyatga qanday ta’sir ko‘rsatadi?",
+    "A": "Motivatsiyani oshiradi va natijalarni yaxshilaydi",
+    "B": "Faqat o‘qituvchiga bog‘liq",
+    "C": "Sportda ishtirokni kamaytiradi",
+    "D": "Sportdagi yutuqlarga ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Bolalarning sportga qiziqishini oshirish uchun ota onalar nima qila oladilar?",
+    "A": "Bolalarini rag‘batlantirib va faoliyatlarini kuzatib borish",
+    "B": "Faqat musobaqalarda ishtirok etishlarini so‘rash",
+    "C": "Sportga qiziqishni kamaytirish",
+    "D": "Faqat nazariy bilimlarni rivojlantirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiya darslarida baholash natijalarining o‘quvchilarga qanday ta’siri bor?",
+    "A": "O‘zo‘zini baholash va faollikka rag‘batlantirish",
+    "B": "Faqat o‘yinlarda ishtirokni oshirish",
+    "C": "Baholash natijalari motivatsiyani kamaytiradi",
+    "D": "Faqat nazariy bilimlarni rivojlantirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy faollikning maktab yoshi bolalariga ta’siri qanday?",
+    "A": "Jismoniy tayyorgarlikni oshiradi va diqqatni yaxshilaydi",
+    "B": "Faqat o‘yin qoidalarini o‘rgatadi",
+    "C": "O‘quv ko‘rsatkichlariga ta’siri yo‘q",
+    "D": "Jismoniy faollikni pasaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy faollik bolalarning maktabdagi o‘quv yutuqlariga qanday ta’sir qiladi?",
+    "A": "Faollik o‘qish qobiliyatini yaxshilaydi",
+    "B": "Jismoniy faollik ta’sir qilmaydi",
+    "C": "Faqat nazariy bilimlarni oshiradi",
+    "D": "Diqqatni kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bolalar sport mashg‘ulotlariga qatnashishida oila qanday yordam beradi?",
+    "A": "Rag‘batlantiruvchi muhit yaratib, bolalarni qo‘llabquvvatlash orqali",
+    "B": "Faqat o‘qituvchi orqali yordam beradi",
+    "C": "Oilaning sportga ta’siri yo‘q",
+    "D": "Faqat musobaqalarda ishtirok orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Aktiv hayot tarzining ahamiyati qanday?",
+    "A": "Sog‘lom turmush tarzini yaratadi",
+    "B": "Faqat jismoniy ko‘nikmalarni rivojlantiradi",
+    "C": "Salbiy ta’sir ko‘rsatadi",
+    "D": "Dam olishga imkon yaratmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Pozitiv ijtimoiy munosabatlar nimalarni oshiradi?",
+    "A": "O‘zaro ishonch va hamkorlikni",
+    "B": "Salbiy munosabatlarni",
+    "C": "Stress darajasini",
+    "D": "Fikr almashishni kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘ziga ishonchni qanday rivojlantirish mumkin?",
+    "A": "Sport faoliyatlari orqali",
+    "B": "Faqat nazariy bilimlar bilan",
+    "C": "Yolg‘izlikda",
+    "D": "Texnologiyadan foydalanish bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport va jismoniy mashg‘ulotlar akademik muvaffaqiyatga qanday ta’sir qiladi?",
+    "A": "Konsentratsiyani oshiradi",
+    "B": "Faqat jismoniy qobiliyatlarni rivojlantiradi",
+    "C": "Muvaffaqiyatni kamaytiradi",
+    "D": "Jismoniy tayyorgarlikni pasaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tabiatni sevish va toza havodan foydalanish nimani yaxshilaydi?",
+    "A": "Ruhiy va jismoniy salomatlikni",
+    "B": "Faqat ruhiy holatni",
+    "C": "Uyqu sifatini kamaytiradi",
+    "D": "Salomatlikka ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport faoliyatida yetakchilik va tashkilotchilik qanday rivojlanadi?",
+    "A": "Jamoaviy faoliyat orqali",
+    "B": "Faqat individual qobiliyatlar orqali",
+    "C": "Faqat nazariy bilimlar orqali",
+    "D": "Tashkilotchilik qobiliyatlari sportga ta’sir qilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Katta kommunikatsiya vositalarining sport bilan bog‘liq ta’siri qanday?",
+    "A": "Sport yangiliklari va tadbirlarini keng ommaga yetkazadi",
+    "B": "Faqat mahalliy tadbirlarni yoritadi",
+    "C": "Sportga ta’siri yo‘q",
+    "D": "Faqat jismoniy faollikni targ‘ib qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bo‘sh vaqtlarni qanday samarali o‘tkazish kerak?",
+    "A": "Sport va jismoniy mashg‘ulotlar orqali",
+    "B": "Faqat o‘yinlar bilan",
+    "C": "Bo‘sh vaqt ta’sir qilmaydi",
+    "D": "Dam olish va uyqu orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Ijtimoiy rivojlanganlikning sport bilan qanday bog‘liqligi bor?",
+    "A": "Jismoniy faollikni oshiradi va sog‘lom turmush tarzini targ‘ib qiladi",
+    "B": "Faqat nazariy bilimlarni oshiradi",
+    "C": "Sport bilan bog‘liqligi yo‘q",
+    "D": "Sport faolligini kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ijtimoiy darajasi yuqori bo‘lgan jamiyatlarda sportning o‘rni qanday?",
+    "A": "Sog‘lom turmush tarzini targ‘ib qiladi",
+    "B": "Faqat o‘yinlar vaqtida ta’sir qiladi",
+    "C": "Sportning o‘rni yo‘q",
+    "D": "Faqat jamoaviy o‘yinlar uchun mo‘ljallangan",
+    "javob": "A"
+  },
+  {
+    "savol": "Shaxsning ijtimoiylashuvi qanday sport faoliyatlariga bog‘liq?",
+    "A": "Jamoaviy sport turlari orqali",
+    "B": "Faqat individual sportlar orqali",
+    "C": "Sport faoliyatlari ta’sir qilmaydi",
+    "D": "Shaxsning ijtimoiylashuvi sportdan uzoqdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy tarbiyaning ijtimoiy rivojlanishdagi o‘rni qanday?",
+    "A": "Ijtimoiy ko‘nikmalarni rivojlantiradi",
+    "B": "Faqat jismoniy qobiliyatlarni oshiradi",
+    "C": "Salbiy ta’sir ko‘rsatadi",
+    "D": "Faqat nazariy bilimlarga ta’sir qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sportning o‘zo‘zini nazorat qilish qobiliyatiga ta’siri qanday?",
+    "A": "Intizomni rivojlantiradi",
+    "B": "Faqat jismoniy mashg‘ulotlarga ta’sir qiladi",
+    "C": "O‘zo‘zini nazorat qilishni kamaytiradi",
+    "D": "Faqat ruhiy holatga ta’sir qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bo‘sh vaqtni samarali o‘tkazishda qanday sport turlari foydalidir?",
+    "A": "Jamoaviy sport turlari",
+    "B": "Faqat individual sportlar",
+    "C": "Faqat dam olish uchun",
+    "D": "O‘yinlarga ta’siri yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Bolalar va o‘smirlar sport bilan shug‘ullanishining asosiy sababi nima?",
+    "A": "Sog‘lom rivojlanish va ijtimoiylashuv",
+    "B": "Faqat musobaqalarga tayyorgarlik",
+    "C": "O‘yinlarda qatnashish",
+    "D": "Sportga qiziqmaslik",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘zingizga ishonchni oshirish uchun qanday faoliyatlarni amalga oshirishingiz mumkin?",
+    "A": "Sport va jismoniy mashg‘ulotlar",
+    "B": "Faqat kitob o‘qish",
+    "C": "Jamoaviy o‘yinlar o‘ynash",
+    "D": "Yolg‘izlikda o‘tirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport bilan shug‘ullanish qachon salomatlikka ijobiy ta’sir ko‘rsatadi?",
+    "A": "Doimiy ravishda shug‘ullanganda",
+    "B": "Faqat musobaqalar paytida",
+    "C": "Faqat bir marotaba",
+    "D": "Teztez o‘zgartirilganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy mashg‘ulotlar bolalarning ruhiy holatiga qanday ta’sir qiladi?",
+    "A": "Stressni kamaytiradi",
+    "B": "Faqat qobiliyatlarni oshiradi",
+    "C": "Salbiy ta’sir ko‘rsatadi",
+    "D": "Faqat uyqu sifatini kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport o‘yinlarida jamoaviy ruhni qanday rivojlantirish mumkin?",
+    "A": "Hamkorlik va kommunikatsiya orqali",
+    "B": "Faqat individual qobiliyatlar orqali",
+    "C": "Jamoaviy o‘yinlarni o‘ynamaslik bilan",
+    "D": "Boshqa jamoalarni yutish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport mashg‘ulotlari vaqtida qanday shartlar muhimdir?",
+    "A": "O‘zaro hurmat va hamkorlik",
+    "B": "Faqat raqobat",
+    "C": "Yolg‘iz ishlash",
+    "D": "Faqat maqsadga erishish",
+    "javob": "A"
+  },
+  {
+    "savol": "Toza havo va quyoshdan foydalanish salomatlikka qanday ta’sir ko‘rsatadi?",
+    "A": "Immunitetni kuchaytiradi",
+    "B": "Faqat energiya berish",
+    "C": "Salbiy ta’sir ko‘rsatadi",
+    "D": "Jismoniy qobiliyatni kamaytiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘zbekiston yoshlarining ijtimoiy rivojlanishida sportning o‘rni qanday?",
+    "A": "Sog‘lom hayot tarzini targ‘ib qiladi",
+    "B": "Faqat raqobatni oshiradi",
+    "C": "Salbiy ta’sir ko‘rsatadi",
+    "D": "Faqat ta’lim bilan bog‘liq emas",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport faoliyatida muvaffaqiyatga erishish uchun nima qilish kerak?",
+    "A": "O‘z maqsadlariga e’tibor berish",
+    "B": "Faqat raqobat qilish",
+    "C": "Jamoada ishtirok etmaslik",
+    "D": "Faqat nazariy bilimlarni oshirish",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘zbekiston jamiyatida sport faoliyatining ahamiyati qanday?",
+    "A": "Ijtimoiy muammolarni hal qilishda",
+    "B": "Faqat ma’naviy o‘sishda",
+    "C": "Sportning o‘rni yo‘q",
+    "D": "Faqat jismoniy qobiliyatlarni oshirishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismoniy mashg‘ulotlar bilan shug‘ullanishda qanday ehtiyot choralari ko‘rish kerak?",
+    "A": "Muntazam ravishda tayyorgarlik ko‘rish",
+    "B": "Faqat raqobat vaqtida",
+    "C": "Mavjud jarohatlardan qochish",
+    "D": "Yolg‘izlikda o‘ynash",
+    "javob": "A"
+  },
+  {
+    "savol": "Sport o‘yinlarida muvaffaqiyatga erishish uchun qanday fazilatlar muhim?",
+    "A": "Jamoaviy ruh va ishonch",
+    "B": "Faqat individual qobiliyatlar",
+    "C": "Musobaqalarni yutish",
+    "D": "Faqat nazariy bilimlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Voleybolda harakatlanish texnikasini o'rgatishda qanday usullar qo'llaniladi?",
+    "A": "Taktik mashg'ulotlar",
+    "B": "Jismoniy ta'lim darslari",
+    "C": "Teoriya darslari",
+    "D": "O'yin ko'rsatmalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Voleybol to'pini yuqoridan uzatishda eng muhim omil nima?",
+    "A": "To'pni to'g'ri ushlab olish",
+    "B": "Qadamlar soni",
+    "C": "Jamoa koordinatsiyasi",
+    "D": "Vaqtni hisoblash",
+    "javob": "A"
+  },
+  {
+    "savol": "Basketbolda to'pni ikki qo'l bilan ilib olishning asosiy qoidasi nima?",
+    "A": "To'pni yuzi bilan ilib olish",
+    "B": "To'pni bir qo'l bilan ushlab olish",
+    "C": "To'pni tekinga ushlab olish",
+    "D": "To'pni yerdan olib olish",
+    "javob": "A"
+  },
+  {
+    "savol": "Basketbolda yuqoridan bir qo'l bilan savatga otish uchun qanday harakatlar amalga oshiriladi?",
+    "A": "To'pni pastga siljitish",
+    "B": "To'pni ko'tarish va yo'naltirish",
+    "C": "O'ngdan chapga harakat qilish",
+    "D": "Jismoniy tayyorgarlik",
+    "javob": "A"
+  },
+  {
+    "savol": "Futbolda to'pni qabul qilishda eng muhim harakat qaysi?",
+    "A": "To'pni muvozanat bilan qabul qilish",
+    "B": "Tez yugurish",
+    "C": "Qarshi raqibni o'zlashtirish",
+    "D": "To'pni urish",
+    "javob": "A"
+  },
+  {
+    "savol": "Voleybolda to'pni yuqoridan uzatishda qanday pozitsiya qabul qilish kerak?",
+    "A": "O'tirgan pozitsiya",
+    "B": "O'rta pozitsiya",
+    "C": "Egilib turish",
+    "D": "Turgan pozitsiya",
+    "javob": "A"
+  },
+  {
+    "savol": "Basketbolda yuqoridan otishda eng muhim omil nima?",
+    "A": "Qattiq kuch ishlatish",
+    "B": "To'pni to'g'ri yo'naltirish",
+    "C": "Raqibni ko'rsatmaslik",
+    "D": "Jamoaviy harakatlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Futbolda to'pni qabul qilishda qaysi usul eng keng tarqalgan?",
+    "A": "Ichki qism bilan qabul qilish",
+    "B": "Tashqi qism bilan qabul qilish",
+    "C": "Tez qadam bilan qabul qilish",
+    "D": "Oyoq bilan urish",
+    "javob": "A"
+  }
+]

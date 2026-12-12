@@ -1,0 +1,1602 @@
+[
+  {
+    "savol": "Dinamika fanining asosiy o'rganish obyekti nimadan iborat?",
+    "A": "U jism harakati va harakatning kelib chiqish sabablari o'rtasidagi bog'lanishlarni o'rganadi.",
+    "B": "U faqat jismlarning harakat tezligini va bosib o'tgan masofasini hisoblash usullarini o'rganadi.",
+    "C": "U jismning massasi qanday o'zgarishi va energiya saqlanish qonunlarini tadqiq qiladi, tezlikni emas.",
+    "D": "U jismlarning faqat tinch holatda turgan vaqtida ularning ichki tuzilishini tahlil qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismlarning o'zaro ta'sirini xarakterlaydigan fizik vektor kattalik qanday nomlanadi?",
+    "A": "Jismlarning o'zaro ta'sirini xarakterlaydigan fizik vektor kattalik 'Kuch' deb nomlanadi.",
+    "B": "Jismlarning o'zaro ta'sirini xarakterlaydigan fizik vektor kattalik 'Tezlanish' deb ataladi.",
+    "C": "Jismlarning o'zaro ta'sirini xarakterlaydigan fizik vektor kattalik 'Massa' deb hisoblanadi.",
+    "D": "Jismlarning o'zaro ta'sirini xarakterlaydigan fizik vektor kattalik 'Energiya' deb aytiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismlarning o'zining to'g'ri chiziqli tekis harakatini yoki tinch holatini saqlash xossasi nima deyiladi?",
+    "A": "Jismlarning to'g'ri chiziqli tekis harakatini yoki tinch holatini saqlash xossasi 'inersiya' deyiladi.",
+    "B": "Jismlarning to'g'ri chiziqli tekis harakatini yoki tinch holatini saqlash xossasi 'tezlanish' deyiladi.",
+    "C": "Jismlarning to'g'ri chiziqli tekis harakatini yoki tinch holatini saqlash xossasi 'impuls' deyiladi.",
+    "D": "Jismlarning to'g'ri chiziqli tekis harakatini yoki tinch holatini saqlash xossasi 'deformatsiya' deyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nyutonning birinchi qonuniga ko'ra inersial sanoq sistemalarda jism qanday holatda bo'ladi?",
+    "A": "Tashqi kuch ta'sir etmasa yoki kuchlar kompensatsiya qilsa, jism tekis harakatini yoki tinch holatini saqlaydi.",
+    "B": "Har doim nol tezlanish bilan harakat qiladi, qanday kuchlar ta'sir etishidan qat'i nazar.",
+    "C": "Majburiy ravishda doimiy tezlanish bilan harakatlanadi, hatto tashqi kuch bo'lmaganda ham.",
+    "D": "Faqat tashqi kuchlar ta'sirida tezligini doimiy ravishda oshirib boradi, hech qachon tinch qolmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kuch (F=const) o`zgarmas bo`lganda, jism massasi ortganda uning tezlanishi kamayib borish xossasi qanday nomlanadi?",
+    "A": "Bu xossa 'inertlik' deb nomlanadi va jismning massasi uning inertlik o'lchovidir.",
+    "B": "Bu xossa 'elastiklik' deb nomlanadi, chunki jism deformatsiyaga uchraydi va massasi oshadi.",
+    "C": "Bu xossa 'gravitatsiya' deb nomlanadi, chunki tortishish kuchi massaga bog'liq ravishda o'zgaradi.",
+    "D": "Bu xossa 'momentum' deb nomlanadi, chunki harakat miqdori massaga to'g'ri proporsionaldir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nyutonning ikkinchi qonuniga ko'ra inert massa (m) qaysi formula bilan ifodalanadi?",
+    "A": "Inert massa (m) F/a (kuch/tezlanish) formulasi bilan ifodalanadi.",
+    "B": "Inert massa (m) P/g (og'irlik kuchi/erkin tushish tezlanishi) formulasi bilan ifodalanadi.",
+    "C": "Inert massa (m) mv (massa x tezlik) formulasi bilan ifodalanadi.",
+    "D": "Inert massa (m) E/c² (energiya/yorug'lik tezligi kvadrati) formulasi bilan ifodalanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nyutonning uchinchi qonuniga asosan, ikki jismning o'zaro ta'siri qanday xususiyatga ega?",
+    "A": "Ular ta'sirga teng va qarama-qarshi yo'nalgan bo'lib, bir to'g'ri chiziq bo'ylab yo'naladi.",
+    "B": "Ular ta'sirga teskari proporsional va doim bir xil yo'nalishda harakatlanadi.",
+    "C": "Ular ta'sirga teng bo'lib, lekin har doim bir-biriga perpendikulyar yo'nalishda bo'ladi.",
+    "D": "Ular ta'sirga teng emas va bir-biriga ta'sir o'tkazmaydigan alohida kuchlardir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bajarilgan ishning musbat (A &gt; 0) yoki manfiy (A &lt; 0) boʻlish shartlari qanday aniqlanadi?",
+    "A": "Agar kuch harakat yoʻnalishi boʻylab yoʻnalgan boʻlsa musbat, qarama-qarshi boʻlsa manfiy boʻladi.",
+    "B": "Agar kuchning kattaligi harakatning tezligidan kichik boʻlsa musbat, aks holda manfiy hisoblanadi.",
+    "C": "Agar jismning massasi ortib borsa musbat, kamayib borsa manfiy, u massa oʻzgarishiga bogʻliq.",
+    "D": "Agar ish doimiy tezlikda bajarilgan boʻlsa musbat, tezlanish bilan bajarilgan boʻlsa manfiy boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kinetik energiya (W) va uning oʻzgarishi (A = W - W₀) uchun toʻgʻri formulalar qatorini toping.",
+    "A": "W = mv²/2 va A = ∫ᵥ₀ᵛ mvdv = mv²/2 - mv₀²/2 tengliklari orqali ifodalanadi.",
+    "B": "W = mgh va A = mgh - mgh₀ tengliklari orqali ifodalanadi, bu potentsial energiya bilan bogʻliq.",
+    "C": "W = kx²/2 va A = kx²/2 - kx₀²/2 tengliklari orqali ifodalanadi, bu deformatsiya energiyasidir.",
+    "D": "W = Pt va A = P(t - t₀) tengliklari orqali ifodalanadi, bu quvvat va vaqtga bogʻliq boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yerning tortishish maydonida jism energiyasining oʻzgarishi qanday formula bilan ifodalanadi?",
+    "A": "mv₂²/2 - mv₁²/2 = Fh - mgh, bu yerda Fh bajarilgan ish va mgh potensial energiya farqi.",
+    "B": "mv₂²/2 + mv₁²/2 = Fh + mgh, bu formulada energiya doimo ortib boradi harakatda.",
+    "C": "mgh₂ - mgh₁ = mv₂²/2 + mv₁²/2, bu yerda potentsial energiya kinetik energiyaga teng boʻladi.",
+    "D": "F = ma + mg, bu formula jismga taʼsir qiluvchi umumiy kuchni ifodalaydi albatta.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mexanik energiyaning saqlanish qonuni yerning tortishish maydonida qanday ifodalanadi?",
+    "A": "mghₐ + mvₐ²/2 = mgh_b + mv_b²/2, tashqi kuchlar boʻlmaganda bu doimiy hisoblanadi.",
+    "B": "mghₐ - mvₐ²/2 = mgh_b - mv_b²/2, bu yerda kinetik energiya va potentsial energiya teskari.",
+    "C": "mghₐ ⋅ mvₐ²/2 = mgh_b ⋅ mv_b²/2, bu energiyaning koʻpaytmasi saqlanishini bildiradi.",
+    "D": "mghₐ / mvₐ²/2 = mgh_b / mv_b²/2, bu nisbat energiyaning mutanosibligini koʻrsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Massa markazi nima va uning vaziyati jismning qaysi xususiyatiga bogʻliq boʻladi?",
+    "A": "U massaning taqsimlanishini tasvirlovchi geometrik nuqta boʻlib, r⃗_c radius-vektor bilan aniqlanadi.",
+    "B": "U jismning eng katta massaga ega boʻlgan qismi, bu jismning ogʻirligi joylashgan nuqtadir.",
+    "C": "U jismning eng past nuqtasi boʻlib, u yerdan jismning balandligi oʻlchanadi va hisoblanadi.",
+    "D": "U jismning ichki haroratining oʻrtacha qiymatini ifodalovchi nuqta boʻlib, u haroratga bogʻliq.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jism impulsining birligi Xalqaro birliklar sistemasida qaysi koʻrinishga ega boʻladi?",
+    "A": "Impuls birligi sifatida kilogramm-metr/sekund [kg⋅m/s] ishlatiladi, baʼzan N⋅s ham deyiladi.",
+    "B": "Impuls birligi sifatida Joule [J] ishlatiladi, bu energiya birligi hisoblanadi va teng emas.",
+    "C": "Impuls birligi sifatida Nyuton [N] ishlatiladi, bu kuch birligi hisoblanadi va mos kelmaydi.",
+    "D": "Impuls birligi sifatida Watt [W] ishlatiladi, bu quvvat birligi boʻlib, tezlikni ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Energiyaning saqlanish va oʻzgarish qonuni boʻyicha, energiyaning asosiy xususiyati nimada?",
+    "A": "Energiya yoʻqolmaydi, balki bir turdan ikkinchi turga oʻtadi, bu uning doimiy xususiyatidir.",
+    "B": "Energiya har doim tashqi kuchlar taʼsirida ortib boradi, hech qachon kamaymaydi toʻgʻrisi.",
+    "C": "Energiya faqat issiqlik shaklida mavjud boʻlib, boshqa turdagi energiyalarga oʻzgarmaydi.",
+    "D": "Energiya doimiy tezlikda harakatlanuvchi jismlarda paydo boʻladi va tezlanishda yoʻqoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aylanma harakatdagi jismning burchak tezligi (ω) qanday formula bilan ifodalanadi?",
+    "A": "Burchakning vaqt bo'yicha hosilasi sifatida, ya'ni `ω = dφ/dt` tenglama orqali ifodalanadi.",
+    "B": "Burchak tezlanishining vaqtga ko'paytmasi sifatida, ya'ni `ω = ε ⋅ t` tenglama orqali ifodalanadi.",
+    "C": "Jism massasining inersiya momentiga bo'linmasi sifatida, ya'ni `ω = M/I` tenglama orqali ifodalanadi.",
+    "D": "Chiziqli tezlikning aylanish radiusiga nisbati sifatida, ya'ni `ω = v/R` tenglama orqali ifodalanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qattiq jismga ta'sir etuvchi tashqi kuchlar deb nimaga aytiladi?",
+    "A": "Boshqa jismlar tomonidan jism zarrachalariga ta'sir etuvchi kuchlarga aytiladi.",
+    "B": "Jismning o'z ichki zarrachalari orasidagi o'zaro ta'sir kuchlariga aytiladi.",
+    "C": "Jismning harakatini doimiy ushlab turuvchi, ichki energiya manbalari hosil qiladigan kuchlar.",
+    "D": "Jismning massa markazi orqali o'tadigan va aylanish harakatini vujudga keltiradigan kuchlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qo'zg'almas o'qqa ega bo'lgan jismning muvozanat shartini ta'minlash uchun kuch momentlari qanday bo'lishi kerak?",
+    "A": "Jismga ta'sir etuvchi barcha kuch momentlarining algebraik yig'indisi nolga teng bo'lishi kerak: `M₁ + M₂ = 0`.",
+    "B": "Jismga ta'sir etuvchi har bir kuch momenti nolga teng bo'lishi kerak, ularning yig'indisi shart emas.",
+    "C": "Jismga ta'sir etuvchi kuchlar o'qdan o'tishi kerak, shunda ular moment hosil qilmaydi.",
+    "D": "Jismning inersiya momenti nolga teng bo'lishi kerak, shunda aylanish harakati yuzaga kelmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qattiq jismning inersiya markazi impulsi (K⃗) qanday aniqlanadi?",
+    "A": "Jismning umumiy massasi (m) va uning inersiya markazining tezligi (v⃗₀) ko'paytmasi sifatida: `K⃗ = m v⃗₀`.",
+    "B": "Jismning inersiya momenti (I) va uning burchak tezligi (ω) ko'paytmasi sifatida: `K⃗ = I ω`.",
+    "C": "Jismga ta'sir etuvchi kuch (F⃗) va kuch ta'sir etish vaqti (t) ko'paytmasi sifatida: `K⃗ = F⃗ t`.",
+    "D": "Jismning kinetik energiyasi (E_k) va uning massasining kvadrat ildiziga bo'linmasi sifatida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Shteyner teoremasi (parallel o'qlar teoremasi) qanday formula bilan ifodalanadi?",
+    "A": "Ixtiyoriy o'qqa nisbatan inersiya momenti, massa markazi orqali o'tuvchi parallel o'qqa nisbatan moment `I₀` va `md²` yig'indisi: `I = I₀ + md²`.",
+    "B": "Jismning impuls momenti uning inersiya momenti va burchak tezligining ko'paytmasi sifatida: `N = Iω`.",
+    "C": "Kuch momenti kuchning kuch yelkasiga ko'paytmasi sifatida: `M = Fd`.",
+    "D": "Jismning inersiya momenti uning massa markazi va aylanish radiusining kvadratlari ko'paytmasi sifatida: `I = mR²`.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismning massa markazining `Xm.n` koordinatasi qanday formula bilan hisoblanadi?",
+    "A": "`Xm.n = (Δm₁X₁ + Δm₂X₂ + ... + ΔmₙXₙ) / (Δm₁ + Δm₂ + ... + Δmₙ)` formula orqali hisoblanadi.",
+    "B": "`Xm.n = I / (m d²)` formula orqali hisoblanadi, bu yerda `I` inersiya momenti, `m` massa, `d` masofa.",
+    "C": "`Xm.n = M / (F d)` formula orqali hisoblanadi, bu yerda `M` moment, `F` kuch, `d` kuch yelkasi.",
+    "D": "`Xm.n = N / (I ω)` formula orqali hisoblanadi, bu yerda `N` impuls momenti, `I` inersiya, `ω` burchak tezligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yassi harakat deganda qanday harakat tushuniladi?",
+    "A": "Harakatlanayotgan jismning hamma nuqtalari bir tekislikda qoladigan harakat turi.",
+    "B": "Jismning har bir nuqtasi o'z aylanish o'qi atrofida doimiy tezlikda harakatlanadigan harakat.",
+    "C": "Jismning faqatgina bitta yo'nalish bo'ylab ilgarilanma siljishi sodir bo'ladigan harakat.",
+    "D": "Jismning shakli doimiy o'zgarib turadigan, murakkab uch o'lchovli fazoviy harakat.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davriy jarayonni aniqlovchi asosiy xarakteristika nimadan iborat?",
+    "A": "Maʼlum bir vaqt oralig‘idan so‘ng holatining takrorlanishi hisoblanadi.",
+    "B": "Jismning faqatgina to‘g‘ri chiziqli harakati taʼrifidir va shu bilan izohlanadi.",
+    "C": "Tizimdagi energiyaning doimiy ravishda kamayib borishi sanaladi.",
+    "D": "Tasodifiy kuchlar taʼsirida yuzaga keladigan harakatdir, bu esa o‘zgaruvchandir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Garmonik tebranishlarda ν = N/t formulasi bilan ifodalangan ν kattaligi nimani anglatadi?",
+    "A": "Vaqt birligi ichida amalga oshirilgan tebranishlar sonini, yaʼni chastotani.",
+    "B": "Tebranishning maksimal siljish qiymatini, yaʼni amplitudani bildiradi.",
+    "C": "Bitta to‘liq tebranish uchun ketgan vaqt miqdorini tushuntiradi.",
+    "D": "Tebranishning burchak tezligini ifodalovchi asosiy fizik kattalikdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Garmonik tebranishning ω burchak chastotasi uning T davri bilan qanday bog‘langan?",
+    "A": "Burchak chastota davrga teskari proporsional bo‘lib, ω = 2π/T ko‘rinishida.",
+    "B": "Burchak chastota davrga to‘g‘ri proporsional bo‘lib, ω = T/(2π) ko‘rinishida.",
+    "C": "Ular orasida to‘g‘ri kvadratik bog‘liqlik mavjud bo‘lib, ω = T² tarzida.",
+    "D": "Burchak chastota davrga to‘g‘ridan-to‘g‘ri teng bo‘lib, ω = T ko‘rinishida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Massasi m bo‘lgan yukning k qattiqlikdagi elastik prujinadagi tebranishini tavsiflovchi differensial tenglama qanday ko‘rinishga ega?",
+    "A": "Tenglama ẍ + (k/m)x = 0 ko‘rinishida bo‘lib, bu garmonik tebranishni ifodalaydi.",
+    "B": "Tenglama ẋ + (k/m)x = 0 ko‘rinishida bo‘lib, bu birinchi tartibli tenglama hisoblanadi.",
+    "C": "Tenglama ẍ + (m/k)x = 0 ko‘rinishida bo‘lib, bu yerda koeffitsientlar noto‘g‘ri.",
+    "D": "Tenglama ẍ + (k/m)x = F₀ ko‘rinishida bo‘lib, bu majburiy tebranish tenglamasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Haqiqiy tebranish harakatlari qanday sabablar tufayli so‘nuvchi tebranishlar deb tasniflanadi?",
+    "A": "Tizimda ishqalanish kuchlari yoki muhit qarshiligi mavjudligi sababli sanaladi.",
+    "B": "Tashqi davriy kuchning doimiy taʼsiri ostida bo‘lganligi tufayli yuzaga keladi.",
+    "C": "Tebranish chastotasining vaqt o‘tishi bilan doimiy o‘zgarishi natijasida sodir bo‘ladi.",
+    "D": "Mayatnikning massasi va prujinaning qattiqligi o‘zgaruvchanligi sababli yuzaga keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "So‘nuvchi tebranma harakat uchun x siljishning umumiy yechimi qaysi ifoda bilan beriladi?",
+    "A": "Umumiy yechim x = Ae^(-£t)cos(ωt + φ₀) ko‘rinishida eksponensial kamayishni bildiradi.",
+    "B": "Umumiy yechim x = Acos(ωt + φ₀) ko‘rinishida bo‘lib, so‘nishni hisobga olmaydi.",
+    "C": "Umumiy yechim x = A + Bt + Ce^(-£t) ko‘rinishida bo‘lib, tebranishni to‘liq ifodalamaydi.",
+    "D": "Umumiy yechim x = Ae^(£t)sin(ωt + φ₀) ko‘rinishida bo‘lib, amplitudaning o‘sishini ko‘rsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Majburiy tebranish deb qanday tebranish harakatiga aytiladi?",
+    "A": "Tizimga tashqi davriy kuch doimiy ravishda taʼsir etganda yuzaga keladigan tebranishdir.",
+    "B": "Faqatgina tizimning ichki kuchlari taʼsirida yuzaga keladigan tebranishlar sanaladi.",
+    "C": "Damping kuchlari tufayli amplitudasi vaqt o‘tishi bilan kamayib boruvchi tebranishdir.",
+    "D": "Ikkita turli chastotali tebranishlarning qo‘shilishi natijasida hosil bo‘lgan harakatdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'lqin sirti (yuzasi) yoki to'lqin fronti deb nimaga aytiladi?",
+    "A": "Ixtiyoriy bir vaqt momentida tebranishlar shu muhitni biror yuzasiga bir vaqtda yetib boradigan sathga.",
+    "B": "Tebranish manbaidan ma'lum bir masofada joylashgan barcha zarrachalarning umumiy maydoniga.",
+    "C": "Muhit zarrachalari orasidagi eng kichik masofa bo'lib, ular orasidagi bog'liqlikni ifodalaydigan joyga.",
+    "D": "To'lqinning tarqalish yo'nalishini ko'rsatuvchi vektorning boshlang'ich nuqtasiga aytiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bo'ylama to'lqin qanday tebranish yo'nalishiga ega bo'ladi?",
+    "A": "Zarrachalarning tebranishi to'lqin tarqalishi yo'nalishi bo'ylab, unga parallel tarzda yo'nalgan bo'ladi.",
+    "B": "Zarrachalarning tebranishi to'lqin tarqalishi yo'nalishiga perpendikulyar ravishda sodir bo'ladi.",
+    "C": "Zarrachalarning tebranishi to'lqin tarqalishi yo'nalishiga burchak ostida, ma'lum bir fazada sodir bo'ladi.",
+    "D": "Zarrachalarning tebranishi to'lqinning amplitudasi bilan to'g'ridan-to'g'ri bog'liq bo'ladi har doim.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yassi sinusoidal to'lqinda x masofadagi zarrachalarning siljishi qaysi formula bilan ifodalanadi?",
+    "A": "y(x, t) = A sin(ωt - wx/c), bu yerda A amplituda, ω siklik chastota, c tarqalish tezligi.",
+    "B": "y(x, t) = A cos(ωt + wx/c), bu yerda A amplituda, ω siklik chastota, c tarqalish tezligi.",
+    "C": "y(x, t) = A tan(ωt + wx/c), bu yerda A amplituda, ω siklik chastota, c tarqalish tezligi.",
+    "D": "y(x, t) = A cot(ωt - wx/c), bu yerda A amplituda, ω siklik chastota, c tarqalish tezligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tebranish manbaining energiyasini muhit zarrachalari vositasida uzatish jarayoni qanday nomlanadi?",
+    "A": "Nurlanish, bu jarayonda energiya zarrachalar orqali uzatilib, muhitda tarqaladi.",
+    "B": "Rezonans, bu jarayonda tashqi kuch ta'sirida tebranish amplitudasi maksimal qiymatga yetadi.",
+    "C": "Diffraktsiya, bu jarayonda to'lqinlar to'siqlarni aylanib o'tib, o'z yo'nalishini o'zgartiradi.",
+    "D": "Refraksiya, bu jarayonda to'lqinlar bir muhitdan ikkinchi muhitga o'tganda tezligini o'zgartiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'lqin interferensiyasi hodisasi qanday to'lqinlarning o'zaro ta'siri natijasidir?",
+    "A": "Chastotalari bir xil va fazalar farqi vaqt bo'yicha o'zgarmaydigan kogerent to'lqinlarning qo'shilishi.",
+    "B": "Chastotalari har xil va fazalar farqi vaqt bo'yicha doimiy o'zgarib turadigan no-kogerent to'lqinlarning.",
+    "C": "Bir-biridan mustaqil ravishda harakatlanuvchi va hech qanday fazaviy bog'liqlikka ega bo'lmagan to'lqinlarning.",
+    "D": "Turli xil amplitudaga ega bo'lgan va bir-birini bekor qiluvchi elektrmagnit to'lqinlarning superpozitsiyasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki kogerent to'lqin interferensiyasida maksimumlik sharti qanday ifodalanadi, bunda to'lqinlar kuchayadi?",
+    "A": "Fazalar farqi Δφ = 2πn ga teng bo'lganda yoki yo'llar farqi Δx = nλ ga teng bo'lganda maksimal kuchayish yuzaga keladi.",
+    "B": "Fazalar farqi Δφ = (2n+1)π ga teng bo'lganda yoki yo'llar farqi Δx = (2n+1)λ/2 ga teng bo'lganda minimal susayish kuzatiladi.",
+    "C": "Fazalar farqi Δφ = nπ ga teng bo'lganda yoki yo'llar farqi Δx = nλ/2 ga teng bo'lganda to'lqinlar fazaviy siljishi yuz beradi.",
+    "D": "Fazalar farqi Δφ = 2nπ/λ ga teng bo'lganda yoki yo'llar farqi Δx = 2n/λ ga teng bo'lganda to'lqinlar energiyasi almashadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Umov-Vektor (To'lqin intensivligi) I ning o'rtacha qiymati qanday formula bilan beriladi?",
+    "A": "I_o'rt = (1/2)ρ₀A²ω²c, bu yerda ρ₀ muhit zichligi, A amplituda, ω siklik chastota, c tarqalish tezligi.",
+    "B": "I_o'rt = 2ρ₀A²ω²c, bu yerda ρ₀ muhit zichligi, A amplituda, ω siklik chastota, c tarqalish tezligi.",
+    "C": "I_o'rt = ρ₀Aωc, bu yerda ρ₀ muhit zichligi, A amplituda, ω siklik chastota, c tarqalish tezligi.",
+    "D": "I_o'rt = (1/2)ρ₀Aωc², bu yerda ρ₀ muhit zichligi, A amplituda, ω siklik chastota, c tarqalish tezligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Suyuqliklarning asosiy fizik xususiyatlaridan biri ularning idish shaklini egallashi bilan bog'liq. Bu holat qaysi omillar bilan izohlanadi?",
+    "A": "Suyuqliklar o'z shakliga ega bo'lmasada, doimiy hajmga ega, ularning molekulalari bir-biriga yaqin joylashgan bo'ladi.",
+    "B": "Suyuqlik molekulalari to'qnashgunga qadar to'g'ri harakat qiladi va idish devorlari bilan o'zaro ta'sirlashadi.",
+    "C": "Suyuqlik molekulalari orasidagi ichki ishqalanish kuchlari juda kichik bo'lib, ideal suyuqlik deb ataladi.",
+    "D": "Suyuqliklarning harakati qatlamlar orasida o'zaro tortishish kuchlari tufayli doimiy oqim hosil qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gazlarning molekulyar xususiyatlari ularning qattiq va suyuq holatlardan tubdan farqini belgilaydi. Gazlarning asosiy xususiyatini ko'rsating.",
+    "A": "Gaz molekulalari erkin harakatda bo'ladi va butun idish hajmini qoplab, shaklga ega bo'lmaydi.",
+    "B": "Gazlar tashqi kuch ta'sirida o'z shaklini o'zgartirishi mumkin, lekin ularning hajmi o'zgarmaydi.",
+    "C": "Gaz molekulalari orasidagi tortishish kuchlari suyuqliklarnikiga qaraganda ancha kattaroq bo'ladi.",
+    "D": "Gazlar doimiy hajmga ega bo'ladi, lekin ularning shakli idishga qarab o'zgarishi mumkin emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Suyuqlikning statsionar oqimi deb nimaga aytiladi va uning asosiy parametrlari qanday o'zgarishlarga duch kelmaydi?",
+    "A": "Suyuqlik oqayotganda uning parametrlari (zichlik ρ, bosim P, harorat T) vaqt bo'yicha o'zgarmasa.",
+    "B": "Suyuqlik tezligi doimiy bo'lsa va uning harakat yo'nalishi turli nuqtalarda o'zgarsa, statsionar deyiladi.",
+    "C": "Suyuqlikning molekula atomlari bir-biri bilan aralashmasdan harakat qilsa, bu statsionar oqimdir.",
+    "D": "Suyuqlikning ichki ishqalanish kuchlari nolga teng bo'lsa va zarrachalar tekis harakat qilsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Siqilmaydigan suyuqlik uchun uzluksizlik tenglamasi (Continuity equation) qanday ifodalanadi va nimani anglatadi?",
+    "A": "S₁v₁ = S₂v₂ tenglamasi suyuqlikning oqim tezligi kesim yuzasiga teskari proporsional ekanligini anglatadi.",
+    "B": "P₁S₁v₁ = P₂S₂v₂ tenglamasi suyuqlikning turli nuqtalarida bosimlar farqini aks ettiradi, u doimiy emas.",
+    "C": "q = m/Δt tenglamasi suyuqlikning vaqt birligi ichida oqib o'tgan hajmini beradi, u tezlikka bog'liq emas.",
+    "D": "ρ = const tenglamasi siqilmaydigan suyuqlikning zichligi o'zgarmasligini bildiradi, tezlik bilan bog'liq emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Suyuqlik yoki gaz oqimining jismga ta'sir kuchlari qanday ikki perpendikulyar komponentga ajratiladi?",
+    "A": "Oqim bo'ylab yo'nalgan markaziy qarshilik kuchi va unga perpendikulyar ko'tarish kuchiga.",
+    "B": "Gorizontal yo'nalishdagi statik kuch va vertikal yo'nalishdagi dinamik bosim kuchiga.",
+    "C": "Molekulyar tortishish kuchi va tashqi muhitning ichki ishqalanish kuchiga.",
+    "D": "Bernulli kuchiga va Torichelli kuchiga, ular suyuqlikning tezligiga bog'liqdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Moddaning qattiq, suyuq va gaz holatlari o'rtasidagi asosiy farqlar nimada?",
+    "A": "Zarrachalar harakati erkinligi, shakl va hajmning doimiyligi yoki o'zgaruvchanligi bilan farqlanadi.",
+    "B": "Faqat tashqi kuchlarning mavjudligi yoki yo'qligi bilan, ularning molekulyar tuzilishiga bog'liq emas.",
+    "C": "Ularning yopishqoqlik koeffitsientining qiymatlari bilan, qattiqlarda nolga teng, gazlarda juda katta.",
+    "D": "Molekulalar orasidagi kimyoviy bog'lanishlarning turlari bilan, fizik xususiyatlari bir xil bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Trubadagi suyuqlikning ko'ndalang kesim yuzasi S va oqim tezligi v orasidagi bog'liqlik qanday ifodalanadi?",
+    "A": "Agar kesim yuzasi kattalashsa, oqim tezligi kamayadi (S↑ v↓), va aksincha (S↓ v↑).",
+    "B": "Agar kesim yuzasi kattalashsa, oqim tezligi ham ortadi (S↑ v↑), va aksincha (S↓ v↓).",
+    "C": "Kesim yuzasi o'zgarishi oqim tezligiga ta'sir qilmaydi, chunki hajm oqimi doimiy bo'ladi.",
+    "D": "Kesim yuzasi va oqim tezligi o'zaro to'g'ri proporsional, ya'ni ularning ko'paytmasi doimiy emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xalqaro birliklar tizimida (SI) hajmning asosiy birligi nima va u litr bilan qanday bogʻlangan?",
+    "A": "Metr kub (m³) boʻlib, 1 litr 10⁻³ metr kubga (1L = 10⁻³ m³) teng hisoblanadi.",
+    "B": "Santimetr kub (cm³) boʻlib, 1 litr 10³ santimetr kubga (1L = 10³ cm³) teng hisoblanadi.",
+    "C": "Millimetr kub (mm³) boʻlib, 1 litr 10⁶ millimetr kubga (1L = 10⁶ mm³) teng hisoblanadi.",
+    "D": "Dekalitr (dL) boʻlib, 1 litr 10⁻¹ dekalitrga (1L = 10⁻¹ dL) teng, m³ bilan bevosita bogʻliq emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dalton qonuniga koʻra gaz aralashmalarining umumiy bosimi qanday aniqlanadi?",
+    "A": "Gaz aralashmasi bosimi ayrim gazlarning partsial bosimlarining yigʻindisiga teng: P = P₁ + P₂ + P₃ + ... + Pn.",
+    "B": "Gaz aralashmasi bosimi eng koʻp boʻlgan gazning partsial bosimiga teng boʻladi, boshqalari hisobga olinmaydi.",
+    "C": "Gaz aralashmasi bosimi har bir gazning partsial bosimlarining koʻpaytmasiga teng: P = P₁ ⋅ P₂ ⋅ P₃ ⋅ ... ⋅ Pn.",
+    "D": "Gaz aralashmasi bosimi faqatgina engilroq gazlarning partsial bosimlari yigʻindisiga teng, ogʻirlari inobatga olinmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Temperatura ortishi bilan moddaning suyuq va gaz holatiga oʻtish jarayoni molekulyar-kinetik nazariyada qanday tushuntiriladi?",
+    "A": "Molekulalarning issiqlik harakati kuchayishi va ular orasidagi masofa ortishi bilan.",
+    "B": "Molekulalararo masofa kamayib, tortishish kuchi ortishi natijasida sodir boʻladi.",
+    "C": "Molekulalarning ichki energiya almashinuvi toʻxtab, ularning tartibli joylashuvi natijasida.",
+    "D": "Molekulalarning tezligi kamayishi va ularning sirt taranglik kuchlarining oshishi bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Makroskopik sistema xossalarini tavsiflashda statistik usul nimani oʻz ichiga oladi va uning mohiyati qanday?",
+    "A": "Molekulalarning harakatini aniqlovchi kattaliklarning oʻrtacha qiymatlari orqali tavsiflashni.",
+    "B": "Sistemaning xossalarini uning ichki tuzilishiga e'tibor bermasdan oʻrganishni.",
+    "C": "Sistemada sodir boʻladigan energiyaning oʻzgarish qonunlari orqali tasiflashni.",
+    "D": "Moddalar orasidagi kimyoviy bogʻlanish turlarini va reaksiya tezligini hisoblashni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Universal gaz doimiysi R ning son qiymati (SI birliklar sistemasida) nimaga teng?",
+    "A": "R = 8,31 J/(mol·K) qiymatiga ega boʻlib, energetik birliklarni oʻz ichiga oladi.",
+    "B": "R = 6,02 · 10²³ J/(mol·K) qiymatiga ega boʻlib, Avogadro soniga yaqin.",
+    "C": "R = 1,38 · 10⁻²³ J/K qiymatiga ega boʻlib, Boltsman doimiysiga teng.",
+    "D": "R = 1,013 · 10⁵ Pa·m³/(mol·K) qiymatiga ega boʻlib, atmosferik bosim bilan bogʻliq.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maksvell taqsimot funksiyasi f(ν)dν nimani ifodalaydi va u qanday ma'noga ega?",
+    "A": "Tezliklari ν va ν+dν oraligʻida boʻlgan molekulalarning umumiy sonining qanday qismini.",
+    "B": "Gaz molekulalarining umumiy sonini va ularning oʻrtacha tezligini ifodalaydi doim.",
+    "C": "Tezliklari ν va ν+dν oraligʻida boʻlgan molekulalarning umumiy sonini aniqlaydi.",
+    "D": "Molekulaning faqat bir sekunddagi toʻqnashishlar sonini ifodalaydi har doim.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gaz molekulalarining ehtimol tezligi (ν_e) uchun qaysi formula toʻgʻri hisoblanadi?",
+    "A": "ν_e = √(2kT/m₀) formulasi ehtimoliy eng katta tezlikni hisoblashda qoʻllaniladi.",
+    "B": "ν_e = √(3kT/m₀) formulasi oʻrtacha kvadratik tezlikni ifodalashda ishlatiladi.",
+    "C": "ν_e = √(8kT/(πm₀)) formulasi oʻrtacha arifmetik tezlikni aniqlashda qoʻllaniladi.",
+    "D": "ν_e = √(kT/m₀) formulasi har qanday molekulaning minimal tezligini beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Izotermik jarayonda termodinamikaning birinchi qonuni qanday koʻrinishni oladi va uning jismoniy ma'nosi nimada?",
+    "A": "dQ = dA koʻrinishini oladi, chunki harorat oʻzgarmagani uchun gazning ichki energiyasi ham oʻzgarmaydi (dU=0).",
+    "B": "dU = 0 koʻrinishini oladi, chunki issiqlik almashinishi va ish bajarilishi nolga teng boʻladi.",
+    "C": "dQ = dU + PdV koʻrinishini oladi, chunki harorat oʻzgarmas boʻlsa ham bosim va hajm doimiy emas.",
+    "D": "dA = -dU koʻrinishini oladi, chunki tizimga berilgan issiqlik ichki energiyani kamaytirishga sarflanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Izoxorik jarayonda (V=const) termodinamikaning birinchi qonuni qanday koʻrinishni oladi va bu nimani anglatadi?",
+    "A": "dQ = dU koʻrinishini oladi, chunki gaz hajmi oʻzgarmagani uchun mexanik ish bajarilmaydi (dA=0).",
+    "B": "dQ = dA koʻrinishini oladi, chunki bu jarayonda ichki energiya oʻzgarishi nolga teng hisoblanadi.",
+    "C": "dU + dA = 0 koʻrinishini oladi, chunki issiqlik almashmaydi va ish ichki energiya hisobiga bajariladi.",
+    "D": "dQ = P(V₂ - V₁) koʻrinishini oladi, chunki bosim doimiy boʻlgani uchun issiqlik faqat ishga sarflanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismning solishtirma issiqlik sigʻimi qanday ta'riflanadi va u qaysi birliklarda oʻlchanadi?",
+    "A": "1 kg modda temperaturasini 1 K ga koʻtarish uchun zarur boʻlgan issiqlik miqdoriga aytiladi (J/kg·K).",
+    "B": "1 mol modda temperaturasini 1 K ga oshirish uchun kerak boʻlgan issiqlik miqdoriga aytiladi (J/mol·K).",
+    "C": "Jism temperaturasini bir gradusga oshirish uchun kerak boʻlgan issiqlik miqdoriga aytiladi (J/grad).",
+    "D": "Ma'lum miqdordagi issiqlikni oʻzgartirish natijasida hajmning oʻzgarishi bilan aniqlanadi (m³/J).",
+    "javob": "A"
+  },
+  {
+    "savol": "Adiabatik jarayonda termodinamikaning birinchi qonuni qanday koʻrinishga ega boʻladi va bu nimani anglatadi?",
+    "A": "dU + dA = 0 koʻrinishini oladi, chunki tashqi muhit bilan hech qanday issiqlik almashinmaydi (dQ=0).",
+    "B": "dQ = dU koʻrinishini oladi, chunki bu jarayonda gaz hajmi doimiy boʻlib, ish bajarilmaydi (dA=0).",
+    "C": "dQ = dA koʻrinishini oladi, chunki ichki energiya oʻzgarishi nolga teng, harorat doimiy qoladi (dU=0).",
+    "D": "Q = H₂ - H₁ koʻrinishini oladi, chunki bu jarayon entalpiyaning oʻzgarishi orqali belgilanadi, bosim oʻzgarmas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Termodinamika fanining asosiy vazifasi nimadan iborat?",
+    "A": "Turli jarayonlardagi molekulalarning issiqlik harakati bilan aniqlanuvchi energiyaning miqdoriy oʻzgarish qonunlarini oʻrganish.",
+    "B": "Faqat gazlarning hajmi va bosimining oʻzgarishi bilan bogʻliq boʻlgan mexanik ishlarni tahlil qilishni o'z ichiga oladi.",
+    "C": "Elektr va magnit maydonlarning moddalararo ta'sirini faqat potensial energiya oʻzgarishlari nuqtai nazaridan o'rganish.",
+    "D": "Kimyoviy reaksiyalar natijasida yuzaga keladigan energiyaning turli xil shakllarining sifat jihatlarini tadqiq etish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Izotermik jarayonda (T = const) gazning ichki energiyasi qanday oʻzgaradi?",
+    "A": "Oʻzgarmaydi, chunki ichki energiya faqat temperaturaga bogʻliq va temperatura doimiy bo'ladi.",
+    "B": "Ortadi, chunki gaz kengayganda tashqi kuchlarga qarshi ish bajaradi va bu ichki energiyani oshiradi.",
+    "C": "Kamayadi, chunki izotermik siqilishda gaz ustida ish bajariladi va bu energiya tashqariga ajralib chiqadi.",
+    "D": "Faqat gazning bosimiga bogʻliq ravishda oʻzgaradi, hajm oʻzgarishi ichki energiyaga ta'sir qilmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Issiqlik mashinasining foydali ish koeffitsienti (f.i.k.) qaysi formula bilan aniqlanadi?",
+    "A": "η = (Q₁ - Q₂) / Q₁ = 1 - Q₂ / Q₁, bu yerda Q₁ issiqlik miqdori va Q₂ berilgan issiqlik.",
+    "B": "η = (A + Q₂) / Q₁, bu yerda A bajarilgan ish va Q₂ sovutgichga berilgan issiqlik.",
+    "C": "η = (Q₁ + Q₂) / (A + Q₂), bu yerda Q₁ isitgichdan, Q₂ sovutgichdan issiqlik miqdori.",
+    "D": "η = (Q₂ - Q₁) / A = 1 + Q₂ / Q₁, bu yerda Q₂ olingan issiqlik, A bajarilgan ishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Termodinamikaning ikkinchi qonuniga koʻra, issiqlik oʻz-oʻzidan qanday yoʻnalishda oʻtmaydi?",
+    "A": "Issiqlik hech qachon oʻz-oʻzidan temperaturasi past jismdan yuqori jismga oʻtmaydi.",
+    "B": "Issiqlik hech qachon oʻz-oʻzidan yuqori temperaturali jismdan past jismga oʻtmaydi.",
+    "C": "Issiqlik har doim yuqori potensial energiyali hududdan past potensialga qarab oʻtadi.",
+    "D": "Issiqlik faqat tashqi kuch ta'sirida past jismdan yuqori jismga koʻchishi mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "Entropiya (S) ning oʻzgarishi (ΔS) qaytuvchan jarayonlar uchun qanday ifodalanadi?",
+    "A": "Qaytuvchan jarayonlar uchun entropiyaning oʻzgarishi nolga teng, ya'ni ΔS = 0 boʻladi.",
+    "B": "Qaytuvchan jarayonlar uchun entropiya har doim ortadi, ya'ni ΔS &gt; 0 boʻladi.",
+    "C": "Qaytuvchan jarayonlar uchun entropiya kamayadi, ya'ni ΔS &lt; 0 boʻladi.",
+    "D": "Qaytuvchan jarayonlar uchun entropiya faqat ish miqdoriga bogʻliq, ΔS = A / T.",
+    "javob": "A"
+  },
+  {
+    "savol": "Termodinamikaning ikkinchi qonunining statistik ma'nosi Boltsman formulasi boʻyicha qanday ifodalanadi?",
+    "A": "S = k ln W, bu yerda S entropiya, k Boltsman doimiysi, W termodinamik ehtimollik.",
+    "B": "S = -k (T₁ - T₂), bu yerda S entropiya, k temperatura koeffitsienti, T₁ va T₂ harorat.",
+    "C": "S = k / (V₁ - V₂), bu yerda S entropiya, k hajmga bogʻliq koeffitsient, V₁ va V₂ hajmlar.",
+    "D": "S = W ln k, bu yerda S entropiya, W ish miqdori, k relaksatsiya vaqti oʻlchovi hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Issiqlik oʻtkazuvchanlik koeffitsienti (χ) ning birligi qanday?",
+    "A": "Joule/(meter·second·Kelvin) [J/(m·s·K)] birligida oʻlchanadi, energiya almashinuvini bildiradi.",
+    "B": "Kilogramm/(meter·second) [kg/(m·s)] birligida oʻlchanadi, massa almashinuvini bildiradi.",
+    "C": "Meters²/second [m²/s] birligida oʻlchanadi, diffuziya tezligini ifodalaydi.",
+    "D": "Pascal·second [Pa·s] birligida oʻlchanadi, yopishqoqlikni xarakterlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Klauzius tengsizligi (ΔS ≥ 0) qanday termodinamik jarayonlarni tavsiflaydi va uning mohiyati nimada?",
+    "A": "Berk sistemada entropiya qaytmas jarayonlarda oʻsishi yoki qaytuvchan jarayonlarda oʻzgarmas qolishi mumkin.",
+    "B": "Har qanday ochiq sistemada entropiya vaqt oʻtishi bilan doimiy ravishda nolga intilishini koʻrsatadi.",
+    "C": "Sistemaning issiqlik miqdori uning temperaturasi bilan teskari proporsional bogʻliqlikda boʻlishini belgilaydi.",
+    "D": "Tizimning muvozanat holatiga erishishida bajarilgan ishning maksimal qiymatini aniqlashga xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Van-der-Vaals ideal gaz tenglamasiga qanday ikki asosiy tuzatish kiritgan, real gazlarni tavsiflash uchun?",
+    "A": "Molekulalarning xususiy hajmini hisobga olish va molekulalararo tortishish kuchlarini e'tiborga olish.",
+    "B": "Sistemaning umumiy entropiyasini hisoblash va temperaturaning mutlaq shkalasini yaratishdir.",
+    "C": "Molekulalarning kinetik energiyasini oʻrtacha qiymatini aniqlash va ularning tezliklarining taqsimotini.",
+    "D": "Tizimning ichki energiyasini va uning isitgich bilan sovutgich orasidagi issiqlik almashinuvini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektr zaryadining saqlanish qonuni nimani ta'kidlaydi?",
+    "A": "Izolyatsiyalangan jismlar sistemasining umumiy zaryad miqdorining algebraik yig'indisi o'zgarmasdir.",
+    "B": "Elektr zaryadi faqat bir jismdan ikkinchisiga o'zgarganda o'z-o'zidan yo'qolib ketishi mumkin bo'ladi.",
+    "C": "Elektr zaryadi moddalar orasida hech qanday bog'liqlik yo'q holda o'z-o'zidan paydo bo'lishi mumkin.",
+    "D": "Elektr zaryadi vaqt o'tishi bilan o'zgaradi va har doim kamayish tendensiyasiga ega bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kulon qonunining SI sistemasidagi ratsionallashtirilgan ko'rinishi qanday ifodalanadi?",
+    "A": "F = (1/(4πε₀))(q₁q₂/r²), bu yerda ε₀ – absolyut elektrostatik doimiy hisoblanadi.",
+    "B": "F = k(q₁q₂/r), bu yerda k – proporsionallik koeffitsiyenti bo'lib, masofa chiziqli bog'liq.",
+    "C": "F = (1/k)(q₁+q₂)/r², bu yerda k – dielektrik singdiruvchanlikni ifodalaydi.",
+    "D": "F = (1/(4π))k(q₁q₂)/r³, bu yerda k – universal gravitatsion doimiyga teng keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nuqtaviy zaryad maydonining vakuumdagi kuchlanganligi uchun ifoda qaysi?",
+    "A": "E = (1/(4πε₀))(q/r²), bu yerda q – zaryad miqdori, r – masofa, ε₀ – elektr doimiysi.",
+    "B": "E = k(q/r), bu yerda k – proporsionallik koeffitsiyenti, q – zaryad, r – masofa.",
+    "C": "E = (1/(4π))(q/r³), bu yerda q – zaryad miqdori, r – masofa, π – doimiy son.",
+    "D": "E = (F⋅r²)/q, bu yerda F – kuch, r – masofa, q – sinov zaryadi, bu ifoda noto'g'ri.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektr maydoni kuchlanganligi vektorining yo'nalishi qanday belgilanadi?",
+    "A": "Musbat zaryaddan tashqariga, manfiy zaryad uchun esa zaryadga tomon yo'nalgan bo'ladi.",
+    "B": "Har doim elektr zaryadining harakat yo'nalishi bo'ylab, zaryad ishorasidan qat'i nazar yo'naladi.",
+    "C": "Faqatgina maydonni hosil qilgan zaryadning massasi bo'ylab, gravitatsiya kuchi yo'nalishi bilan.",
+    "D": "Elektr maydoni kuchlanganligi vektori har doim perpendikulyar yo'nalishda harakatlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dielektrik singdiruvchanlik (ε) qanday fizik kattalikni ifodalaydi va u nimalarga ta'sir qiladi?",
+    "A": "Moddalarning elektr xususiyatini belgilaydi va zaryadlarning o'zaro ta'sir kuchini kamaytiradi.",
+    "B": "Faqatgina zaryadning o'lchamini belgilaydi va uning elektr maydoni kuchlanishiga ta'sir qilmaydi.",
+    "C": "Elektr maydonining tezligini belgilaydi va zaryadlarning massa xususiyatini o'zgartiradi.",
+    "D": "Moddaning magnit xususiyatini aniqlaydi va elektromagnit to'lqinlarning tarqalishiga ta'sir qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Moddalar qanday xususiyatlariga ko'ra elektrni o'tkazishga qarab tasniflanadi?",
+    "A": "Dielektriklar (izolyatorlar), o'tkazgichlar va yarim o'tkazgichlarga ajratiladi.",
+    "B": "Faqat metallar, yarim metallar va organik birikmalarga bo'linishi mumkin.",
+    "C": "Suyuqliklar, qattiq jismlar va gazlar kabi agregat holatlariga qarab tasniflanadi.",
+    "D": "Magnit o'tkazuvchanligi, optik shaffofligi va termal kengayishiga ko'ra.",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiy dipol maydoni kuchlanganligini hisoblash uchun qaysi formula ishlatiladi?",
+    "A": "E = 1/(4πε₀r³) ⋅ P√1 + 3cos²α formulasi, bu yerda α – dipol o'qi bilan burchak.",
+    "B": "E = Q/(4πε₀r²) formulasi, bu faqatgina nuqtaviy zaryad maydoni uchun qo'llaniladi har doim.",
+    "C": "E = F/qₛ formulasi, bu elektr maydoni kuchlanganligining umumiy ta'rifi bo'ladi faqat.",
+    "D": "E = k ⋅ q₁q₂/r² ifodasi, bu Kulon qonunining moddalardagi ko'rinishiga mos keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gauss teoremasining umumiy ifodasiga ko'ra, istalgan shakldagi berk sirt orqali elektr maydon kuchlanganligi vektorining oqimi nimaga teng bo'ladi?",
+    "A": "Berk sirt o'rab olgan zaryadlar algebraik yig'indisining absolyut elektrostatik doimiysi (ε₀) nisbatiga teng bo'ladi.",
+    "B": "Sirt ichidagi zaryad miqdorining sirt yuzasiga ko'paytmasi va elektr doimiysiga teskari proportsional qiymatiga teng.",
+    "C": "Sirtning yuzasi va maydon kuchlanganligi vektorining normal tashkil etuvchisi ko'paytmasiga teng bo'lib, ε₀ ga bog'liq emas.",
+    "D": "Elektr dipol momentining sirt maydoni bilan integralining yig'indisi sifatida, faqat ochiq sirtlar uchun ishlatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Har xil ishorali tekis zaryadlangan qo'sh tekislik maydonining kuchlanganligi (orasidagi sohada) qanday ifodalanadi?",
+    "A": "E = σ / ε₀, bu yerda σ – sirt zaryad zichligi, ε₀ – elektr doimiysi hisoblanadi.",
+    "B": "E = σ / (2ε₀), bu yerda σ – sirt zaryad zichligi, ε₀ – elektr doimiysi hisoblanadi.",
+    "C": "E = 0, chunki kuchlanganlik chiziqlari bir-birini kompensatsiyalaydi.",
+    "D": "E = q / (4πε₀r²), bu yerda q – umumiy zaryad, r – tekisliklar orasidagi masofadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektr maydoni kuchlanganligi vektorining berk kontur bo'yicha sirkulyatsiyasi nimaga teng va bu nimani anglatadi?",
+    "A": "Nolga teng (∫ E dl = 0), bu esa elektr maydonining potensial maydon ekanligini bildiradi.",
+    "B": "Zaryad miqdori (q) bilan maydon kuchlanganligi (E) ko'paytmasiga teng, ya'ni qE.",
+    "C": "Potensiallar ayirmasiga (Δφ) teng, ya'ni Δφ = φ₁ - φ₂, bu ishga bog'liqdir.",
+    "D": "Vektor oqimiga (Φ_E) teng, bu esa sirt ichidagi umumiy zaryadning miqdori bilan belgilanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nuqtaviy zaryad (q) maydonida elektr potensiali (φ) masofaga (r) qanday bog'liq?",
+    "A": "φ = q / (4πε₀r), ya'ni masofaga teskari proportsional ravishda kamayadi.",
+    "B": "φ = q / (4πε₀r²), ya'ni masofaning kvadratiga teskari proportsional ravishda kamayadi.",
+    "C": "φ = qr / (4πε₀), ya'ni masofaga to'g'ri proportsional ravishda ortadi.",
+    "D": "φ = qE / r, bu yerda E – maydon kuchlanganligi, ya'ni maydonning tezligiga bog'liqdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir jinsli zaryadlangan sferaning tashqarisidagi (r &gt; R) elektr maydoni kuchlanganligi qanday ifodalanadi?",
+    "A": "E(r) = q / (4πε₀r²), bu yerda q – sferaning umumiy zaryadi, r – sferadan tashqi nuqtagacha masofa.",
+    "B": "E(r) = (q / (4πε₀R³)) ⋅ r, bu yerda R – sferaning radiusi, maydon radiusga proporsional.",
+    "C": "E(r) = 0, chunki barcha zaryadlar sferaning ichida joylashgan bo'lib, tashqariga ta'sir etmaydi.",
+    "D": "E(r) = σ / (2ε₀), bu yerda σ – sirt zaryad zichligi, maydon tekislik maydoniga o'xshash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektrostatik maydon kuchlanganligi vektorining berk kontur bo'yicha sirkulyatsiyasi (aylanma integrali) nimaga teng?",
+    "A": "Sirkulyatsiya nolga teng (∮ Edl = 0), bu elektrostatik maydonning potensialligini anglatadi.",
+    "B": "Sirkulyatsiya maydonning umumiy oqimiga to'g'ri proporsional bo'lib, zaryad miqdoriga bog'liq.",
+    "C": "Sirkulyatsiya berk kontur ichidagi zaryadlarning algebraik yig'indisiga teng.",
+    "D": "Sirkulyatsiya konturning uzunligiga va maydon kuchlanganligi moduli kvadratiga to'g'ri proporsional.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektr maydonining potensiali qanday aniqlanadi va u qanday kattalikni ifodalaydi?",
+    "A": "Birlik musbat zaryadning potensial energiyasiga son jihatidan teng bo'lgan skalyar kattalik.",
+    "B": "Maydonning kuchlanganligi vektorining yo'nalishini ko'rsatuvchi va uning moduli bilan bog'liq bo'lgan kattalik.",
+    "C": "Zaryadga ta'sir etuvchi kuchning yo'nalishiga teskari bo'lgan vektor kattalik.",
+    "D": "Elektr maydonining ma'lum bir hajmda tarqalish zichligini aniqlovchi vektor.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qutblanish vektori (P) tushunchasi fizika nuqtai nazaridan qanday aniqlanadi va nimani ifodalaydi?",
+    "A": "Hajm birligidagi dipol momenti vektorining algebraik yig'indisiga son jihatidan teng kattalikdir.",
+    "B": "Dielektrik sirtidagi bog'langan zaryadlar miqdorining hajm birligiga nisbati bilan aniqlanadi.",
+    "C": "Dielektrik modda ichidagi umumiy elektr maydon kuchlanganligi vektorining yo'nalishidir.",
+    "D": "Moddaning elektr maydonini o'tkazish qobiliyatini tavsiflovchi o'zgarmas kattalik hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gauss teoremasiga muvofiq, ixtiyoriy berk sirt orqali elektr induksiya vektorining oqimi nimaga teng?",
+    "A": "U shu sirt bilan chegaralangan zaryadlar algebraik yig'indisiga teng, bu to'g'ri bayonot.",
+    "B": "U sirt orqali o'tgan magnit oqimining teskari ishorasiga teng, bu noto'g'ri ta'rifdir.",
+    "C": "U sirt tashqarisidagi barcha zaryadlar miqdorining yig'indisiga teng, bu xato hisoblanadi.",
+    "D": "U sirt yuzasi va dielektrik kirituvchanlik ko'paytmasiga teng, bu esa boshqa tushunchadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektr zaryadini uzatmaydigan va tarkibida erkin zaryadlari boʻlmagan moddalar qanday ataladi?",
+    "A": "Ular dielektriklar deb yuritiladi, chunki elektr zaryadini oʻtkazmaydi va erkin zaryadlarga ega emas.",
+    "B": "Ular yarimoʻtkazgichlar deb ataladi, chunki maʼlum sharoitlarda zaryadni qisman oʻtkaza oladi.",
+    "C": "Ular oʻtkazgichlar deb hisoblanadi, chunki oʻzida erkin zaryadlarni erkin harakatga keltiradi.",
+    "D": "Ular ferroelektriklar deb nomlanadi, chunki doimiy spontan qutblanishga ega boʻlishi mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qutblanish vektori (𝑃⃗) qanday taʼriflanadi va uni hisoblash uchun qaysi ifoda toʻgʻri?",
+    "A": "U hajm birligidagi dipol momenti vektorining algebraik yigʻindisiga teng: 𝑃⃗ = 𝑃/𝑉.",
+    "B": "U dielektrikdagi umumiy zaryadning hajmga nisbatiga teng: 𝑃⃗ = 𝑄/𝑉.",
+    "C": "U dielektrikning sirtida vujudga kelgan bogʻlangan zaryad zichligiga teng: 𝑃⃗ = 𝜎'.",
+    "D": "U elektr maydon kuchlanganligining dielektrik doimiysiga koʻpaytmasiga teng: 𝑃⃗ = 𝜀𝐸.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dielektrikdagi bogʻlangan zaryadlarning sirt zichligi (𝜎') qutblanish vektori (𝑃) bilan qanday bogʻlangan?",
+    "A": "Bogʻlangan zaryadlarning sirt zichligi qutblanish vektoriga son jihatidan teng: 𝜎' = 𝑃.",
+    "B": "Bogʻlangan zaryadlarning sirt zichligi qutblanish vektorining moduli kvadrati bilan bogʻliq: 𝜎' = 𝑃².",
+    "C": "Bogʻlangan zaryadlarning sirt zichligi qutblanish vektoriga teskari proporsional: 𝜎' = 1/𝑃.",
+    "D": "Bogʻlangan zaryadlarning sirt zichligi qutblanish vektorining integraliga teng: 𝜎' = ∫𝑃𝑑𝑆.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ostrogradskiy-Gauss teoremasiga koʻra, ixtiyoriy berk sirt orqali elektr induksiya vektori (𝐷) oqimi nimaga teng?",
+    "A": "Berk sirt orqali oqim ushbu sirt bilan chegaralangan zaryadlar algebraik yigʻindisiga teng: ∮𝐷𝑑𝑆 = ∑𝑞ᵢ.",
+    "B": "Berk sirt orqali oqim ushbu sirt bilan chegaralangan elektr maydon kuchlanganligi yigʻindisiga teng: ∮𝐸𝑑𝑆 = ∑𝑞ᵢ/𝜀₀.",
+    "C": "Berk sirt orqali oqim ushbu sirtning hajmiga toʻgʻri proporsional va maydon kuchlanganligiga teskari bogʻliq: ∮𝐷𝑑𝑆 = 𝑉/𝐸.",
+    "D": "Berk sirt orqali oqim ushbu sirtning yuzasiga va maydon kuchlanganligiga teskari proporsional: ∮𝐷𝑑𝑆 = 𝑆/𝐸.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yakkalangan oʻtkazgichning elektr sigʻimi (𝐶) qanday aniqlanadi?",
+    "A": "Elektr sigʻimi oʻtkazgichga berilgan zaryad (𝑞) ning potensial (𝜑) ga nisbatiga teng: 𝐶 = 𝑞/𝜑.",
+    "B": "Elektr sigʻimi oʻtkazgichning hajmi (𝑉) va sirt yuzasi (𝑆) nisbatiga teng: 𝐶 = 𝑉/𝑆.",
+    "C": "Elektr sigʻimi oʻtkazgichga berilgan zaryad (𝑞) va uning massasi (𝑚) koʻpaytmasiga teng: 𝐶 = 𝑞 ⋅ 𝑚.",
+    "D": "Elektr sigʻimi oʻtkazgichning elektr qarshiligi (𝑅) va uning hajmi (𝑉) nisbatiga teng: 𝐶 = 𝑅/𝑉.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tok zichligi (j) va zaryad tashuvchilarning tartibli harakat tezligi (ū) orasidagi bog'lanish qanday ifodalanadi?",
+    "A": "Tok zichligi (j) zaryad tashuvchilarning konsentratsiyasi (n), zaryadi (e) va o'rtacha tezligi (ū) ga bog'liq: j = enū.",
+    "B": "Tok zichligi (j) elektr maydon kuchlanganligi (E) va solishtirma qarshilik (ρ) ga teskari bog'liq: j = E/ρ.",
+    "C": "Tok zichligi (j) o'tkazgichning qarshiligi (R) va undagi tok kuchi (I) ning nisbatiga teng: j = I/R.",
+    "D": "Tok zichligi (j) tok kuchining (I) o'tkazgich yuzasiga (S) ko'paytmasi sifatida ifodalanadi: j = IS.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektr yurituvchi kuchi (E), tashqi qarshilik (R) va ichki qarshilik (r) bo'lgan berk zanjirda tok kuchi (I) qanday topiladi?",
+    "A": "Berk zanjirdagi tok kuchi (I) EYuK (E) ning umumiy qarshilik (R+r) yig'indisiga nisbati: I = E/(R+r).",
+    "B": "Berk zanjirdagi tok kuchi (I) faqat tashqi qarshilik (R) va EYuK (E) orasidagi bog'lanish: I = E/R.",
+    "C": "Berk zanjirdagi tok kuchi (I) kuchlanish (U) va ichki qarshilik (r) yig'indisi orqali ifodalanadi: I = U+r.",
+    "D": "Berk zanjirdagi tok kuchi (I) tok zichligi (j) va o'tkazgichning yuzasi (S) ko'paytmasi: I = jS.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tok kuchi (i) vaqt birligi (dt) ichida o'tkazgichning ko`ndalang kesimi yuzidan (dS) o'tayotgan zaryad (dq) miqdori bilan qanday bog'liq?",
+    "A": "Tok kuchi o'tayotgan zaryad miqdorining vaqtga nisbatan o'zgarish tezligiga teng: i = dq/dt.",
+    "B": "Tok kuchi o'tayotgan zaryad miqdorining vaqtga nisbati kvadrati bilan teskari bog'liq.",
+    "C": "Tok kuchi o'tkazgich kesim yuzasining o'tayotgan zaryad miqdoriga ko'paytmasiga teng.",
+    "D": "Tok kuchi o'tayotgan zaryad miqdorining vaqtga nisbati teskari kvadratik bog'liq.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xalqaro birliklar sistemasida tok kuchining birligi qilib qaysi birlik qabul qilingan va uning ta'rifi qanday?",
+    "A": "1 Amper qabul qilingan bo'lib, u vakuumdagi ikki parallel tokli o'tkazgichga 2⋅10⁻⁷ N kuch beradi.",
+    "B": "1 Volt qabul qilingan bo'lib, u elektr maydonida birlik zaryadni ko'chirish uchun bajarilgan ishni bildiradi.",
+    "C": "1 Om qabul qilingan bo'lib, u tok kuchining kuchlanishga nisbati sifatida aniqlanadi.",
+    "D": "1 Kulon qabul qilingan bo'lib, u elektr zaryadining miqdori uchun asosiy o'lchov birligidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kirxgofning birinchi qoidasi tarmoqlangan zanjirdagi tugun uchun qanday ta'riflanadi?",
+    "A": "Tugunda uchrashuvchi toklarning algebraik yig'indisi har doim nolga teng: ΣIᵢ = 0.",
+    "B": "Tugundan chiqayotgan toklarning yig'indisi kirayotgan toklarning yig'indisiga teskari.",
+    "C": "Tugundagi potensiallar farqining yig'indisi undagi elektr yurituvchi kuchga teng.",
+    "D": "Tugun orqali o'tgan zaryadlar miqdori vaqt birligida o'zgarmasdir, ΣIᵢ ≠ 0.",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqt o'tishi bilan o'zining zichligi, kuchi va yo'nalishini o'zgartirmaydigan tok nima deyiladi?",
+    "A": "Bunday tok o'zgarmas tok deb ataladi.",
+    "B": "Bunday tok konveksion tok deb ataladi.",
+    "C": "Bunday tok induksion tok deb ataladi.",
+    "D": "Bunday tok siljish toki deb ataladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xalqaro birliklar sistemasida elektr yurituvchi kuchning birligi nima?",
+    "A": "Uning birligi Volt (V) deb belgilangan va ishlatiladi.",
+    "B": "Uning birligi Amper (A) deb belgilangan va ishlatiladi.",
+    "C": "Uning birligi Om (Ω) deb belgilangan va ishlatiladi.",
+    "D": "Uning birligi Kulon (C) deb belgilangan va ishlatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Metall sirtiga ishqoriy-yer metallari (Ca, Sr, Ba) qoplanganda chiqish ishi qanday o'zgaradi?",
+    "A": "Elektronning chiqish ishi qiymati 2 eV gacha kamayishi kuzatiladi.",
+    "B": "Elektronning chiqish ishi qiymati 5 eV gacha ko'tarilishi aniqlanadi.",
+    "C": "Kristall panjaradagi chiqish ishi miqdori umuman o'zgarmasdan qoladi.",
+    "D": "Sirtqi potensial sakrashi hisobiga chiqish ishi keskin nolga tushadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boguslavskiy – Lengmyur qonunining matematik ifodasi to'g'ri ko'rsatilgan qatorni aniqlang.",
+    "A": "I = B · U³/² ko'rinishida yoziladi.",
+    "B": "I = B · U²/³ ko'rinishida yoziladi.",
+    "C": "I = B · U¹/² ko'rinishida yoziladi.",
+    "D": "I = B · U³ ko'rinishida yoziladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'yinish toki zichligi formulasiga (j_m = C · T² · e^(-A/(kT))) ko'ra to'yinish toki qachon ortadi?",
+    "A": "Katod harorati yuqori bo'lganda hamda chiqish ishi kichik bo'lganda ortadi.",
+    "B": "Katod harorati ancha pasayganda va uning chiqish ishi haddan ziyod oshganda ortadi.",
+    "C": "Katod va anod orasidagi masofa keskin qisqarib chiqish ishi oshgan holatda ortadi.",
+    "D": "Termodinamik harorat nolga yaqinlashib moddaning chiqish ishi kattalashganda ortadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sof volframdan yasalgan katod harorati 1000 K dan 3000 K gacha ko'tarilsa, to'yinish toki qanday o'zgaradi?",
+    "A": "To'yinish tokining zichligi taxminan 10¹⁶ marta ortishi kuzatiladi.",
+    "B": "To'yinish tokining zichligi atigi 3 marta ko'payishi tajribada ko'riladi.",
+    "C": "To'yinish tokining zichligi qariyb 10⁸ marta kamayib ketishi aniqlanadi.",
+    "D": "To'yinish tokining zichligi umuman o'zgarmasdan dastlabki holatda qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiqish ishlari bir xil bo'lib, erkin elektronlar konsentratsiyasi turlicha (n₂ < n₁) bo'lgan metallar tutashganda kontakt potensiallar farqi qanday ifodalanadi?",
+    "A": "Δφ₁₂ = (k · T / e) · ln(n₁ / n₂) formulasi orqali aniqlanadi.",
+    "B": "Δφ₁₂ = (e / (k · T)) · ln(n₂ / n₁) formulasi orqali aniqlanadi.",
+    "C": "Δφ₁₂ = (k · T / e) · (n₁ - n₂) formulasi orqali aniqlanadi.",
+    "D": "Δφ₁₂ = (e · T / k) · ln(n₁ · n₂) formulasi orqali aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Buyumlar sirtini zanglamaydigan va oksidlanmaydigan metallar bilan yupqa qoplash usuli qanday ataladi?",
+    "A": "Galvanostegiya usuli deb yuritiladi.",
+    "B": "Galvanoplastika jarayoni deb aytiladi.",
+    "C": "Termoelektron qoplash deb nomlanadi.",
+    "D": "Elektrolitik dissotsiatsiya deyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kinematika bo‘limi mexanikaning boshqa sohalaridan qaysi jihati bilan tubdan farq qiladi?",
+    "A": "Harakat sabablarini hisobga olmasdan jismlarning fazodagi harakatini tavsiflaydi",
+    "B": "Jismlarga ta’sir qiluvchi kuchlar va ularning massalari o‘zaro nisbatini tahlil qiladi",
+    "C": "Moddiy nuqtalarning dinamik o‘zaro ta’sirlari hamda statik muvozanatini o‘rganadi",
+    "D": "Fazo va vaqt oralig‘ida vujudga keluvchi barcha gravitatsion to‘lqinlarni tekshiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jism o‘z harakati davomida fazoda qoldirgan uzluksiz chizig‘i qanday ataladi?",
+    "A": "Harakat traektoriyasi",
+    "B": "Koordinatalar to‘plami",
+    "C": "Ko‘chish vektor fazosi",
+    "D": "Harakatlanish masofasi",
+    "javob": "A"
+  },
+  {
+    "savol": "To‘g‘ri chiziqli tekis harakatda bosib o‘tilgan S yo‘l qaysi formula yordamida hisoblanadi?",
+    "A": "S = 𝜐 · t",
+    "B": "S = a · t",
+    "C": "S = 𝜐 / t",
+    "D": "S = a / t",
+    "javob": "A"
+  },
+  {
+    "savol": "Egri chiziqli harakatdagi normal (markazga intilma) tezlanish aₙ qanday ifodalanadi?",
+    "A": "aₙ = 𝜐² / R",
+    "B": "aₙ = 𝜐 / R²",
+    "C": "aₙ = 𝜐² · R",
+    "D": "aₙ = 𝜐 · R²",
+    "javob": "A"
+  },
+  {
+    "savol": "Vertikal yuqoriga v₀ boshlang‘ich tezlik bilan otilgan jismning maksimal ko‘tarilish balandligi qaysi?",
+    "A": "H = v₀² / 2g",
+    "B": "H = v₀ / 2g",
+    "C": "H = 2v₀² / g",
+    "D": "H = v₀² / 4g",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismning harakat qonuni S = 15t + 0.4t² ko‘rinishida berilgan. Jismning boshlang‘ich tezligi va tezlanishi nimaga teng?",
+    "A": "v₀ = 15 m/s, a = 0.8 m/s²",
+    "B": "v₀ = 15 m/s, a = 0.4 m/s²",
+    "C": "v₀ = 30 m/s, a = 0.8 m/s²",
+    "D": "v₀ = 15 m/s, a = 0.2 m/s²",
+    "javob": "A"
+  },
+  {
+    "savol": "Harakatlanish tenglamasi S = 20t + 0.2t² bilan ifodalangan moddiy nuqtaning tezlanishi qanchaga teng?",
+    "A": "a = 0.4 m/s²",
+    "B": "a = 0.2 m/s²",
+    "C": "a = 0.8 m/s²",
+    "D": "a = 0.1 m/s²",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismning ilgarilanma harakat dinamikasi fani nimani oʻrganadi?",
+    "A": "Bu jismga ta'sir etayotgan kuchlar va jismning harakati oʻrtasidagi bogʻliqlikni oʻrganuvchi fizika boʻlimidir.",
+    "B": "Bu faqat jismlarning ichki tuzilishi va atom darajasidagi oʻzgarishlarni oʻrganuvchi fizika boʻlimidir.",
+    "C": "Bu jismlarning xususiy issiqlik sigʻimi va harorat oʻzgarishlarini oʻrganuvchi fizika boʻlimidir.",
+    "D": "Bu jismlarning faqat tashqi shakli va hajmining oʻzgarishini oʻrganuvchi fizika boʻlimidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nyutonning birinchi qonuni (Inersiya qonuni)ga koʻra, tashqi kuchlar boʻlmaganda jism qanday harakat qiladi?",
+    "A": "Jism tinch holatda boʻladi yoki toʻgʻri chiziqli tekis harakatni davom ettiradi, tezligini oʻzgartirmaydi.",
+    "B": "Jism faqat tinch holatda boʻladi va harakatlanishga mutlaqo qodir emas, bu uning asosiy holatidir.",
+    "C": "Jism tezligini doimiy ravishda oshirib boradi, chunki uning ichki energiyasi uzluksiz ortadi.",
+    "D": "Jism doimiy ravishda aylana boʻylab harakatlanadi, chunki bu uning uchun eng barqaror yoʻldir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nyutonning uchinchi qonuni (Harakatga qarshi ta'sir) nimani anglatadi?",
+    "A": "Har qanday ta'sirga (kuchga) unga teng, ammo teskari yoʻnalgan qarshi kuch mavjud boʻladi, F₁ = -F₂.",
+    "B": "Har qanday kuch faqat bir yoʻnalishda ta'sir qiladi va unga qarshi kuch mavjud boʻlishi mumkin emas.",
+    "C": "Ta'sir kuchi doim qarshi kuchdan katta boʻladi va ularning yoʻnalishi bir xil boʻladi, kuchlar differensialdir.",
+    "D": "Kuchlar faqat tinch holatdagi jismlar orasida ta'sir qiladi, harakatdagi jismlar uchun bu qonun amal qilmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jism impulsi (P) qanday ta'riflanadi va qaysi formula bilan ifodalanadi?",
+    "A": "Jism impulsi (P) jismning massasi (m) va uning tezligi (v) koʻpaytmasiga teng, ya'ni P = mv.",
+    "B": "Jism impulsi (P) kuch (F) va vaqt (t) koʻpaytmasiga teng, ya'ni P = Ft, bu kuch impulsi emas.",
+    "C": "Jism impulsi (P) tezlanish (a) va masofa (S) koʻpaytmasiga teng, ya'ni P = aS, tezlikni oshirish uchun.",
+    "D": "Jism impulsi (P) kinetik energiya (E_k) va masofa (S) nisbatiga teng, ya'ni P = E_k/S.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mexanikada kuch impulsi qanday formula bilan ifodalanadi?",
+    "A": "Kuch impulsi FΔt shaklida ifodalanadi, bu kuchning ma'lum vaqt oraligʻidagi ta'sirini koʻrsatadi.",
+    "B": "Kuch impulsi P = mv shaklida ifodalanadi, bu jismning massasi va tezligi bilan bogʻliq impulsi.",
+    "C": "Kuch impulsi A = FS shaklida ifodalanadi, bu kuchning bajargan ishini ifodalaydi, ish miqdoridir.",
+    "D": "Kuch impulsi E_p = mgh shaklida ifodalanadi, bu potensial energiya, kuch bilan bogʻliq emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elastiklik kuchi (F_el) qanday formula bilan ifodalanadi?",
+    "A": "Elastiklik kuchi F_el = -kx formulasi bilan ifodalanadi, bu yerda k — bikrlik, x — deformatsiyadir.",
+    "B": "Elastiklik kuchi F_el = μmg formulasi bilan ifodalanadi, bu ishqalanish kuchi, elastiklik emasdir.",
+    "C": "Elastiklik kuchi F_el = mgh formulasi bilan ifodalanadi, bu potensial energiya, kuch formulasi emas.",
+    "D": "Elastiklik kuchi F_el = P/t formulasi bilan ifodalanadi, bu quvvat formulasi, kuchni ifodalamaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Impulsning saqlanish qonuni Nyutonning ikkinchi qonuniga koʻra qanday ifodalanadi?",
+    "A": "Impulsning oʻzgarishi kuch impulsiga teng: FΔt = Δ(mv) yoki F = d(mv)/dt differensial koʻrinishdadir.",
+    "B": "Impulsning oʻzgarishi ishga teng: A = Δ(mv), chunki ish ham energiya, ham impuls bilan bogʻliqdir.",
+    "C": "Impulsning oʻzgarishi faqat jismning tezlanishiga bogʻliq: ΔP = ma, kuch va massa miqdori orasida.",
+    "D": "Impuls doimo oʻzgarmas qoladi, tashqi kuchlar ta'sirida ham, bu uning asosiy xususiyatidir, hisoblanmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Inersiya momenti (I) nima va uning aylanma harakatdagi roli qanday tavsiflanadi?",
+    "A": "Inersiya momenti (I) aylanma harakatdagi jismning \"qarshilik\" oʻlchovi boʻlib, massaning aylanishga ta'sirini bildiradi.",
+    "B": "Inersiya momenti (I) jismga ta'sir etuvchi kuchning jismni toʻgʻri chiziq boʻylab siljitish qobiliyatidir, u harakatni boshlaydi.",
+    "C": "Inersiya momenti (I) jismning burchak tezligining vaqt boʻyicha oʻzgarish tezligini aniqlaydigan skalyar kattalikdir.",
+    "D": "Inersiya momenti (I) jismning energiyasini oʻlchaydi va uning haroratini oʻzgartirish uchun zarur boʻlgan kuchdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Moddiy nuqtaning biror aylanish o'qiga nisbatan inersiya momenti qaysi formula bilan ifodalanadi, agar m — massa va r — masofa boʻlsa?",
+    "A": "Inersiya momenti I = mr² formulasi bilan aniqlanadi, bu yerda m — nuqta massasi, r — masofa.",
+    "B": "Inersiya momenti I = m/r formulasi bilan aniqlanadi, bu yerda m — nuqta massasi, r — masofa.",
+    "C": "Inersiya momenti I = m+r² formulasi bilan aniqlanadi, bu yerda m — nuqta massasi, r — masofa.",
+    "D": "Inersiya momenti I = mr³ formulasi bilan aniqlanadi, bu yerda m — nuqta massasi, r — masofa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kuchning biror aylanish o'qiga nisbatan momenti (M) qaysi formula bilan ifodalanadi, agar F — kuch va d — masofa boʻlsa?",
+    "A": "Moment M = F ⋅ d formulasi bilan ifodalanadi, bu yerda F — kuch, d — aylanish o'qidan kuchgacha masofa.",
+    "B": "Moment M = F + d formulasi bilan ifodalanadi, bu yerda F — kuch, d — aylanish o'qidan kuchgacha masofa.",
+    "C": "Moment M = F / d formulasi bilan ifodalanadi, bu yerda F — kuch, d — aylanish o'qidan kuchgacha masofa.",
+    "D": "Moment M = F² ⋅ d formulasi bilan ifodalanadi, bu yerda F — kuch, d — aylanish o'qidan kuchgacha masofa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aylanma harakat qilayotgan jismning kinetik energiyasi (Eₖ) qaysi formula bilan hisoblanadi?",
+    "A": "Aylanma harakatdagi jismning kinetik energiyasi Еₖ = (Iω²)/2 formulasi bilan hisoblanadi.",
+    "B": "Aylanma harakatdagi jismning kinetik energiyasi Еₖ = mv²/2 formulasi bilan hisoblanadi.",
+    "C": "Aylanma harakatdagi jismning kinetik energiyasi Еₖ = Iω formulasi bilan hisoblanadi.",
+    "D": "Aylanma harakatdagi jismning kinetik energiyasi Еₖ = I²ω formulasi bilan hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uzunligi ℓ boʻlgan ingichka bir jinsli sterjenning oʻrtasidan tik oʻtgan o'qqa nisbatan inersiya momenti qanday formula bilan beriladi?",
+    "A": "Ingichka sterjenning oʻrtasidan tik oʻtgan o'qqa nisbatan inersiya momenti I = (1/12)mℓ² formulasi bilan aniqlanadi.",
+    "B": "Ingichka sterjenning oʻrtasidan tik oʻtgan o'qqa nisbatan inersiya momenti I = (1/3)mℓ² formulasi bilan aniqlanadi.",
+    "C": "Ingichka sterjenning oʻrtasidan tik oʻtgan o'qqa nisbatan inersiya momenti I = mℓ² formulasi bilan aniqlanadi.",
+    "D": "Ingichka sterjenning oʻrtasidan tik oʻtgan o'qqa nisbatan inersiya momenti I = (1/2)mℓ² formulasi bilan aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "G'ildirakning burchak tezlanishi (α) qaysi formulalar yordamida hisoblanadi, agar dastlabki va oxirgi burchak tezliklar (ω₁, ω₂) va vaqt (t) berilgan boʻlsa?",
+    "A": "G'ildirakning burchak tezlanishi α = (ω₂ - ω₁)/t formulasi yordamida hisoblanadi, bu burchak tezlikdagi oʻzgarishni bildiradi.",
+    "B": "G'ildirakning burchak tezlanishi α = (ω₂ + ω₁)/t formulasi yordamida hisoblanadi, bu burchak tezlikdagi oʻzgarishni bildiradi.",
+    "C": "G'ildirakning burchak tezlanishi α = ω₁ ⋅ t formulasi yordamida hisoblanadi, bu burchak tezlikdagi oʻzgarishni bildiradi.",
+    "D": "G'ildirakning burchak tezlanishi α = (ω₂ ⋅ ω₁)/t formulasi yordamida hisoblanadi, bu burchak tezlikdagi oʻzgarishni bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mexanik tebranishlarda 'Amplituda' atamasi nimani anglatadi?",
+    "A": "Amplituda bu tebranma harakatda jismning muvozanat vaziyatidan eng katta ogʻishi hisoblanadi.",
+    "B": "Amplituda tebranishlarning tezligini aniqlovchi asosiy fizik kattaliklardan biridir.",
+    "C": "Amplituda tebranishlarning sodir boʻlish vaqtini belgilaydigan muhim qiymatdir.",
+    "D": "Amplituda tebranish paytida muhitning zichligini ifodalovchi parametr boʻlib keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davr (T) fizik kattaligi qanday ma'noni ifodalaydi?",
+    "A": "Davr (T) bu bitta to'liq tebranish uchun ketgan vaqtni ifodalovchi fizik kattalikdir.",
+    "B": "Davr (T) tebranishning maksimal tezligini ko'rsatadigan asosiy koʻrsatkichdir.",
+    "C": "Davr (T) tebranishlarning umumiy sonini aniqlash uchun ishlatiladigan qiymatdir.",
+    "D": "Davr (T) tebranish paytida jismning maksimal joylashishini belgilaydigan oʻlchovdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davr (T) va chastota (ν) oʻrtasidagi toʻgʻri munosabatni koʻrsating.",
+    "A": "Davr (T) va chastota (ν) oʻrtasidagi munosabat T = 1/ν yoki ν = 1/T formulasi bilan beriladi.",
+    "B": "Davr (T) va chastota (ν) oʻrtasidagi munosabat T = ν · λ formulasi bilan notoʻgʻri hisoblanadi.",
+    "C": "Davr (T) va chastota (ν) oʻrtasidagi munosabat T = 2πν formulasi bilan xato koʻrsatiladi.",
+    "D": "Davr (T) va chastota (ν) oʻrtasidagi munosabat T = ω / (2π) formulasi bilan tasvirlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'lqin uzunligi (λ) qanday fizik kattalikni ifodalaydi?",
+    "A": "To'lqin uzunligi (λ) bu bir to'liq tebranish vaqtida to'lqin bosib o'tgan masofadir.",
+    "B": "To'lqin uzunligi (λ) bu to'lqinning maksimal amplitudasi bilan oʻlchanadigan kattalikdir.",
+    "C": "To'lqin uzunligi (λ) bu to'lqinning tezligi va davri oʻrtasidagi nisbatga tengdir.",
+    "D": "To'lqin uzunligi (λ) bu to'lqin tarqalish yoʻnalishidagi zarrachalar tezligidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'lqin tezligi (v) qaysi formulalar yordamida hisoblanadi?",
+    "A": "To'lqin tezligi (v) λ·ν yoki λ/T formulalari yordamida hisoblanishi mumkin.",
+    "B": "To'lqin tezligi (v) faqat T/λ formulasi orqali aniqlanadigan xato kattalikdir.",
+    "C": "To'lqin tezligi (v) faqat λ+ν formulasi orqali ifodalanadigan noaniq miqdordir.",
+    "D": "To'lqin tezligi (v) faqat T·ν formulasi bilan hisoblanadigan notoʻgʻri parametrdan iborat.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bo'ylama to'lqinlar qanday xususiyatga ega va unga misol keltiring.",
+    "A": "Bo'ylama to'lqinlarda zarrachalar tebranishi to'lqin yo'nalishiga parallel boʻladi, masalan, tovush.",
+    "B": "Bo'ylama to'lqinlarda zarrachalar tebranishi to'lqin yo'nalishiga tik boʻladi, masalan, yorugʻlik.",
+    "C": "Bo'ylama to'lqinlarda zarrachalar tebranishi mavjud emas, faqat energiya uzatiladi.",
+    "D": "Bo'ylama to'lqinlar suv sathidagi to'lqinlar kabi misollarda namoyon boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "So'nuvchi tebranishlarning asosiy belgisi nimadan iborat?",
+    "A": "So'nuvchi tebranishlarda tashqi energiya manba bo'lmasa, amplituda vaqt o'tishi bilan kamayadi.",
+    "B": "So'nuvchi tebranishlarda amplituda vaqt o'tishi bilan doimiy ravishda ortib boradi.",
+    "C": "So'nuvchi tebranishlarda tashqi energiya manbai boʻlishi majburiy hisoblanadi.",
+    "D": "So'nuvchi tebranishlar faqat muvozanat vaziyatida sodir boʻladigan holatdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Termodinamika fanining asosiy oʻrganish obyekti nima?",
+    "A": "Issiqlik va ish oʻrtasidagi bogʻliqlikni hamda energiyaning saqlanish qonunlarini tadqiq etadi.",
+    "B": "Moddalarning kimyoviy tarkibini va elementlarning davriy jadvaldagi oʻrnini oʻrganadi va ularni tavsiflaydi.",
+    "C": "Yulduzlar evolyutsiyasini va koinotning kengayish qonuniyatlarini tushuntirishni asosiy maqsad qiladi.",
+    "D": "Elementar zarrachalarning fundamental xossalarini va ularning oʻzaro taʼsirlarini chuqur tekshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Avogadro soni (N_A) ning qiymati qanchaga teng?",
+    "A": "N_A = 6.02 × 10²³ mol⁻¹, bu bir mol moddadagi zarrachalar sonini koʻrsatadi.",
+    "B": "N_A = 9.81 m/s², bu erkin tushish tezlanishining oʻrtacha qiymatidir, fundamental fizik konstantadir.",
+    "C": "N_A = 3.00 × 10⁸ m/s, bu yorugʻlikning vakuumdagi tezligini ifodalaydi, universal fizik konstantadir.",
+    "D": "N_A = 1.38 × 10⁻²³ J/K, bu Boltsman doimiysining qiymatidir, termodinamik konstantaning qiymatidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Termodinamikaning birinchi qonuni energiyaning qaysi xossasini ifodalaydi?",
+    "A": "Energiyaning saqlanish qonunini, yaʼni energiya yoʻqdan bor boʻlmaydi va yoʻqolmaydi, balki shaklini oʻzgartiradi.",
+    "B": "Energiyaning har doim tizimda tartibsizlik (entropiya) oshishi bilan bogʻliq ekanligini, bu ikkinchi qonundir.",
+    "C": "Energiyaning faqatgina mexanik ishga aylanishini, issiqlik energiyasini hisobga olmaydi, bu ham notoʻgʻri.",
+    "D": "Energiyaning tizim ichida har doim pasayib borishini, atrof-muhitga tarqalishini nazarda tutadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gazlar kinetik nazariyasining asosiy tenglamasi (P = (2/3)n⟨E⟩) dagi ⟨E⟩ nimani anglatadi?",
+    "A": "Bitta molekula ilgarilanma harakatining oʻrtacha kinetik energiyasini ifodalaydi, molekula tezligi bilan bogʻliq.",
+    "B": "Tizimning umumiy ichki energiyasini ifodalaydi, barcha molekulalarning kinetik va potensial yigʻindisidir.",
+    "C": "Gaz molekulalari orasidagi potensial oʻzaro taʼsir energiyasini anglatadi, bu faqat tortishish kuchlari taʼsiridir.",
+    "D": "Tashqi kuchlar tomonidan tizim ustida bajarilgan ish miqdorini ifodalaydi, energiya almashinuvining boshqa shaklidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oltingugurt gazi (SO₂) V=25 L hajmni egallaydi. Agar harorat t=27° C, bosim P=1⋅10⁵ N/m² ga teng boʻlsa, gazning massasi (m) qancha boʻladi?",
+    "A": "Taxminan 0.064 kg ni tashkil etadi, Mendeleev-Klapeyron tenglamasi orqali aniqlanadi.",
+    "B": "Taxminan 0.032 kg ni tashkil etadi, bu gazning zichligi va hajmining yigʻindisi orqali hisoblanadi.",
+    "C": "Taxminan 0.128 kg ni tashkil etadi, bu faqatgina harorat va bosimning koʻpaytmasi bilan bogʻliq.",
+    "D": "Taxminan 0.016 kg ni tashkil etadi, gazning turiga bogʻliq boʻlmagan universal konstantadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Adiabatik jarayonning asosiy xususiyati nimadan iborat?",
+    "A": "Tizim va tashqi muhit oʻrtasida issiqlik almashinuvi sodir boʻlmaydi (Q = 0), energiyaning boshqa shakllari oʻzgaradi.",
+    "B": "Tizimning hajmi doimiy boʻlib qoladi (V = const), bosim va harorat oʻzgarishi mumkin.",
+    "C": "Tizimning bosimi oʻzgarmas (P = const) boʻladi, hajm va harorat erkin oʻzgarishi mumkin.",
+    "D": "Tizimning harorati oʻzgarmas (T = const) boʻladi, issiqlik almashinuvi erkin kechadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Hajmi V=10 m³, bosimi P=1⋅10⁵ N/m², harorati t=17° C boʻlgan gazli idishda qancha kilomol gaz bor?",
+    "A": "Taxminan 0.415 kilomol gaz mavjud, Mendeleev-Klapeyron tenglamasi asosida hisoblanadi.",
+    "B": "Taxminan 41.5 kilomol gaz mavjud, bu qiymat gazning oʻziga xos issiqlik sigʻimi bilan bogʻliqdir.",
+    "C": "Taxminan 4.15 kilomol gaz mavjud, bu qiymat faqatgina bosim va hajmning koʻpaytmasi bilan bogʻliq hisoblanadi.",
+    "D": "Taxminan 0.0415 kilomol gaz mavjud, bu notoʻgʻri hisob-kitob natijasida kelib chiqqan qiymatdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kulon qonuni asosiy vazifasi boʻyicha nimani tasvirlaydi?",
+    "A": "Ikki nuqtaviy zaryad orasidagi oʻzaro ta'sir kuchini.",
+    "B": "Neytral jismlar orasidagi tortishish kuchining tavsifini.",
+    "C": "Zaryadlangan zarrachalarning magnit maydondagi yoʻlini.",
+    "D": "Oʻtkazgichdagi elektr tokining yoʻnalishini tushuntiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektr maydon kuchlanganligi (E) ning standart Xalqaro birliklar tizimidagi (SI) birliklari qaysi?",
+    "A": "N/C yoki V/m",
+    "B": "J/C yoki V·m",
+    "C": "C/N yoki m/V",
+    "D": "A/m yoki T·s",
+    "javob": "A"
+  },
+  {
+    "savol": "Formulalarda qayd etilgan elektr doimiysi (erkin fazoning dielektrik singdiruvchanligi, ε₀) ning qiymati va birligi qaysi?",
+    "A": "ε₀ = 8,85·10⁻¹² F/m",
+    "B": "ε₀ = 9·10⁹ N·m²/C²",
+    "C": "ε₀ = 1,6·10⁻¹⁹ C",
+    "D": "ε₀ = 6,022·10²³ mol⁻¹",
+    "javob": "A"
+  },
+  {
+    "savol": "Xulosaga koʻra, elektrostatikaning fundamental asosini qaysi ikki tushuncha tashkil etadi?",
+    "A": "Kulon qonuni va Elektr maydon kuchlanganligi.",
+    "B": "Om qonuni va Kirxgof qoidalari.",
+    "C": "Magnit oqimi va Elektromotor kuch.",
+    "D": "Gravitatsion kuch va Yadroviy kuch.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zanjirdan 2 A tok oʻtayotgan boʻlsa va uning uchlaridagi kuchlanish 12 V boʻlsa, zanjirning qarshiligi qancha?",
+    "A": "6 Ω",
+    "B": "24 Ω",
+    "C": "0.167 Ω",
+    "D": "10 Ω",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektr qurilma 110 V kuchlanishda ishlaydi. Agar uning qarshiligi 55 Ω boʻlsa, undan oʻtadigan tok kuchi qancha?",
+    "A": "2:00 AM",
+    "B": "0.5 A",
+    "C": "165 A",
+    "D": "55 A",
+    "javob": "A"
+  },
+  {
+    "savol": "Ushbu amaliy mashg`ulotning \"REJA\" (Reja) qismida birinchi boʻlib qaysi band koʻrsatilgan?",
+    "A": "Mavzu haqida qisqacha ta`riflar.",
+    "B": "Mustaqil ishlash uchun masalalar.",
+    "C": "Masala yechish namunalari.",
+    "D": "Asosiy formulalar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oʻzgarmas tokning asosiy ta’rifi qanday, uni qanday xususiyatlar bilan ajratish mumkin?",
+    "A": "Oʻzgarmas tok bu vaqt o'tishi bilan oʻzgarishsiz, bir xil yo'nalishda oqib turadigan elektr tokidir.",
+    "B": "Oʻzgarmas tok bu yo'nalishi va kuchi davriy ravishda oʻzgarib turadigan elektr toki hisoblanadi.",
+    "C": "Oʻzgarmas tok bu faqat ma’lum bir vaqt oralig'ida oqib, soʻngra yo'qoladigan elektr tokidir.",
+    "D": "Oʻzgarmas tok bu kuchlanish manbai tomonidan nazorat qilinmaydigan, tartibsiz oqadigan tokdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Volt-Amper qonuni nimani ifodalaydi va u qanday kattaliklar o'rtasidagi bog'lanishni tasvirlaydi?",
+    "A": "Volt-Amper qonuni tok kuchi, kuchlanish va qarshilik oʻrtasidagi bog'lanishni toʻgʻri ifodalaydi.",
+    "B": "Volt-Amper qonuni elektr quvvati, energiya va vaqtning oʻzaro munosabatini aniqlab beradi.",
+    "C": "Volt-Amper qonuni magnit oqimi, induktivlik va tokning oʻzgarish tezligi orasidagi aloqadir.",
+    "D": "Volt-Amper qonuni zaryad, elektr maydon kuchi va potensiallar farqini bevosita bog'laydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektr toki kuchining ta’rifi va uni hisoblash formulasi qanday, agar zaryad va vaqt berilgan bo'lsa?",
+    "A": "Tok kuchi – vaqt birligida oʻtgan zaryad miqdori boʻlib, I = dq/dt formulasi bilan hisoblanadi.",
+    "B": "Tok kuchi – o'tkazgichning uzunligi va kesim yuzasi nisbati boʻlib, I = L/S formulasi berilgan.",
+    "C": "Tok kuchi – qarshilikning kuchlanishga nisbati boʻlib, I = R/U formulasi yordamida aniqlanadi.",
+    "D": "Tok kuchi – maydon kuchining zaryadga koʻpaytmasi boʻlib, I = E⋅q formulasi orqali topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻliq zanjir uchun Om qonunida E, R va r qanday fizik kattaliklarni ifodalaydi?",
+    "A": "E – elektromotor kuchi, R – tashqi qarshilik va r – manbaning ichki qarshiligi.",
+    "B": "E – elektr quvvati, R – reaktiv qarshilik va r – tokning zichligi kabi kattaliklardir.",
+    "C": "E – elektr maydon kuchi, R – sirt qarshiligi va r – hajmiy qarshilik hisoblanadi.",
+    "D": "E – ajralgan issiqlik, R – magnit qarshilik va r – elektr o'tkazuvchanlikdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Joul-Lens qonuni formulasidagi Q, I, R va t harflari qaysi fizik kattaliklarni anglatadi?",
+    "A": "Q – ajralgan issiqlik, I – tok kuchi, R – qarshilik, t – tok oqishi uchun sarflangan vaqt.",
+    "B": "Q – elektr zaryadi, I – elektr induksiya, R – reaktivlik, t – elektromagnit toʻlqin davri.",
+    "C": "Q – elektr quvvati, I – impuls, R – radiatsiya, t – temperaturaning o'zgarishi darajasi.",
+    "D": "Q – magnit oqim, I – yorug'lik intensivligi, R – radiusi, t – issiqlik o'tkazuvchanligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oʻtkazgichning elektr qarshiligi (R) qanday fizik kattaliklarga bog'liq boʻladi?",
+    "A": "Oʻtkazgich materialiga, uzunligiga (l) va kesim yuzasiga (S) bogʻliqdir.",
+    "B": "Oʻtkazgichdagi kuchlanish (U), tok kuchi (I) va ajralgan issiqlik (Q) ga bogʻliqdir.",
+    "C": "Oʻtkazgichning zichligi, uning massasi va magnit maydon kuchiga bevosita bog'liqdir.",
+    "D": "Oʻtkazgichning harorati, tashqi bosim va o'tkazuvchanlik chastotasiga bog'liq boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar o'tkazgichning ko'ndalang kesimi orqali 1 minut davomida 30 mKl elektr zaryad oqib oʻtsa, undagi tok kuchi qancha boʻladi?",
+    "A": "Tok kuchi 0.5 mA (0.0005 A) ga teng, chunki I = (30×10⁻³ C) / 60 s.",
+    "B": "Tok kuchi 0.05 mA (0.00005 A) ga teng, chunki I = (30×10⁻³ C) / 600 s.",
+    "C": "Tok kuchi 5 mA (0.005 A) ga teng, chunki I = (30 C) / 60 s.",
+    "D": "Tok kuchi 50 mA (0.05 A) ga teng, chunki I = (30×10⁻³ C) / 6 s.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oʻlchash jarayoni nimani aniqlashga qaratilgan asosiy vazifani ifodalaydi?",
+    "A": "Biror narsa yoki hodisaning miqdorini, hajmini, uzunligini va boshqa xususiyatlarini aniqlash jarayonidir.",
+    "B": "Faqatgina fizikaviy ob'ektlarning haroratini nazorat qilish va qayd etish bilan cheklanadigan amaliyotdir.",
+    "C": "Ixtiyoriy moddiy ob'ektning faqatgina og'irligini tekshirishga mo'ljallangan aniqlash usulidir.",
+    "D": "Olingan ma'lumotlarni ilmiy asosda tahlil qilish uchun ishlatiladigan nazariy hisoblashdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xalqaro birliklar tizimi (SI) boʻyicha uzunlikning asosiy birligi qaysi?",
+    "A": "Uzunlik metrda, massani kilogrammda, vaqtni esa sekundda oʻlchanadi.",
+    "B": "Santimetr uzunlik uchun, gramm massa uchun va daqiqa vaqtni ifodalaydi.",
+    "C": "Kilometr uzunlikni, tonna massani va soat vaqtni ko'rsatuvchi birliklardir.",
+    "D": "Millimetr uzunlik uchun, milligramm massa uchun va milisondiya vaqtga mos keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tasodifiy xatoliklarni kamaytirish uchun qanday usul samarali hisoblanadi?",
+    "A": "O'lchashning aniq natijasini olish uchun bir necha marta o'lchovlarni amalga oshirish va o'rtacha olish.",
+    "B": "Faqatgina eng qimmat va eng yangi turdagi o'lchov asboblaridan foydalanishni talab qilish.",
+    "C": "O'lchov jarayonini tezkorlik bilan bajarish va natijalarni darhol qabul qilish amaliyoti.",
+    "D": "Asboblarning kalibrlanishini bir marta, o'lchovlar boshlanishidan oldin to'liq o'tkazish.",
+    "javob": "A"
+  },
+  {
+    "savol": "P = F/S formulasi fizikaviy kattaliklar yordamida qanday jarayonni ifodalaydi?",
+    "A": "Bu formula bosimni (P) kuch (F) va yuza (S) nisbati orqali matematik tarzda ifodalaydi.",
+    "B": "Bu haroratning o'zgarishini moddaning hajmi bilan bog'liq holda aniqlash usulidir.",
+    "C": "Bu jismning tezligini va uning massasini hisobga olgan holda kinetik energiyasini topishdir.",
+    "D": "Bu ishning bajarilish vaqtini va sarflangan quvvatni belgilovchi bog'liqlikni aks ettiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bevosita o'lchash usuli deganda nimani tushunish mumkin?",
+    "A": "O'lchash asboblari yordamida aniqlash lozim bo'lgan o'lchamga to'g'ridan-to'g'ri erishishdir.",
+    "B": "Ma'lumotlarni matematik hisob-kitoblar orqali olish, aniqroq natijaga erishish uchun.",
+    "C": "Faqatgina kompyuter dasturlari yordamida ma'lumotlarni qayta ishlash va tahlil qilish.",
+    "D": "Bir nechta turli o'lchov usullarini bir vaqtning o'zida qo'llash va ularni umumlashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bilvosita (vositali) o'lchash qanday amalga oshiriladi?",
+    "A": "Bevosita o'lchangan kattaliklar ustidan matematik operatsiyalar bajarib natijaga erishiladi.",
+    "B": "Faqatgina bitta o'lchash asbobi yordamida to'g'ridan-to'g'ri qiymatni aniqlash usuli bilan.",
+    "C": "O'lchash jarayonida faqatgina vizual kuzatishlarga tayanib xulosalar chiqarish orqali.",
+    "D": "Laboratoriya sharoitida hech qanday asbob ishtirokisiz taxminiy natijalarni olish usuli.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'rtacha arifmetik qiymat (ā) qanday formula bilan hisoblanadi, agar a₁, a₂, a₃ uchta o'lcham bo'lsa?",
+    "A": "ā = (a₁ + a₂ + a₃) / 3 formulasi bo'yicha hisoblanib, natijalar o'rtachasini beradi.",
+    "B": "ā = a₁ × a₂ × a₃ formulasi yordamida ko'paytma hosil qilib aniqlanadi.",
+    "C": "ā = |a₁ - a₂| / a₃ formulasi bo'yicha ikkilik ayirmani uchinchisiga bo'lish orqali topiladi.",
+    "D": "ā = √(a₁² + a₂² + a₃²) formulasi bo'yicha geometrik o'rtachani aks ettiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliy ish qaysi universitet va kafedra tomonidan tayyorlanganligi ko'rsatilgan?",
+    "A": "Osiyo Xalqaro Universiteti, \"Umumtexnik fanlar\" kafedrasi tomonidan tasdiqlangan.",
+    "B": "Toshkent Davlat Texnika Universiteti, \"Amaliy fizika\" bo'limi tomonidan berilgan.",
+    "C": "Samarqand Davlat Universiteti, \"Mexanika asoslari\" bo'limi tomonidan tayyorlangan.",
+    "D": "Buxoro Davlat Pedagogika Instituti, \"Ixtisoslik fanlari\" kafedrasi tomonidan tuzilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishning maqsadi doirasida po'lat sharchaning qaysi parametrlariga e'tibor qaratilgan?",
+    "A": "Maksimal ko'tarilish balandligi va uchish uzoqligi bilan boshlang'ich tezligiga bog'liqligi.",
+    "B": "Materialning egiluvchanlik moduli va mustahkamlik chegarasining o'zgarishi borasidagi ma'lumotlar.",
+    "C": "Jismning ishqalanish koeffitsienti hamda massasining o'zgarishi natijalari va ularni hisoblash.",
+    "D": "Ob'ektning termal kengayish koeffitsienti va issiqlik sig'imi qiymatlarini aniqlash usullari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishning maqsadi yakunida po'lat sharchaning qaysi xarakteristikasi aniqlanishi rejalashtirilgan?",
+    "A": "Sharchaning uchish tezligini aniqlash ishlari muhim bosqichlardan birini tashkil etadi.",
+    "B": "Sharchaning sirt ishqalanish koeffitsientini aniqlash jarayonlari amalga oshirilishi talab etiladi.",
+    "C": "Sharchaning zichlik qiymatini aniqlash uchun uning hajmi ehtiyotkorlik bilan hisoblanadi.",
+    "D": "Sharchaning aylanish burchak tezligini aniqlash uchun aniq asboblar qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"REJA\" bo'limining birinchi bandida qaysi ma'lumot keltirilganligi aniq ko'rsatilgan?",
+    "A": "Ishning maqsadi.",
+    "B": "Kerakli asbob va uskunalar ro'yxati.",
+    "C": "Nazariy qismning asosiy prinsiplari.",
+    "D": "Ishni bajarish tartibi bosqichlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tajribada qo'llaniladigan po'lat sharchaning diametri qanday o'lchamga ega?",
+    "A": "d=19mm diametrli po'lat sharcha eksperiment uchun tanlab olingan.",
+    "B": "d=25mm diametrli alyuminiy sharcha sinovlarda ishlatilishi lozim.",
+    "C": "d=10mm diametrli shisha sharcha maxsus ishlarda qo'llanilishi mumkin.",
+    "D": "d=30mm diametrli bronza sharcha kuchli zarbalar uchun mo'ljallangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gorizontga nisbatan otilgan jismning gorizontal ko'chishi (X) uchun to'g'ri formulani toping.",
+    "A": "X = v₀cos(φ₀)t.",
+    "B": "Y = v₀sin(φ₀)t − (gt²)/2.",
+    "C": "S = v₀cosφ * (2v₀sinφ)/g.",
+    "D": "h = (v₀²sin²φ₀)/(2g).",
+    "javob": "A"
+  },
+  {
+    "savol": "Jismning maksimal ko'tarilish balandligi (h) qaysi formula orqali aniqlanadi?",
+    "A": "h = (v₀²sin²φ₀)/(2g).",
+    "B": "S = v₀cosφ * (2v₀sinφ)/g.",
+    "C": "t_um = (2v₀sinφ)/g.",
+    "D": "v_oy = v₀sinφ − gt.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ballistik mayatnik tajribasi uchun zarur bo'lgan asbob va uskunalar qatoriga qaysi biri kiradi?",
+    "A": "Ballistik mayatnik, diametri d=19 mm li po'lat sharcha, 5V/2,5A li tok manbai.",
+    "B": "Spektrofotometr, lazer nurlanuvchisi, haroratni o'lchash uchun termometr va timer.",
+    "C": "Vol'tmetr, ampermetr, reostat, to'g'irlagich, o'zgaruvchan tok manbai, kondensator.",
+    "D": "Mikroskop, santrifuga, pH metr, elektron tarozilar, distillangan suv va shisha idishlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mayatnikning potensial energiyasini hisoblash uchun Eₚ=(m+M)g(1-cosφ)r formulasida φ nimani bildiradi?",
+    "A": "Mayatnikning muvozanat holatidan maksimal og'ish burchagini ko'rsatadi.",
+    "B": "Sharchaning massasi va mayatnikning massasi orasidagi nisbatni belgilaydi.",
+    "C": "Tashqi kuch ta'sirida mayatnikning tezlanishini ifodalovchi o'lchamdir.",
+    "D": "Mayatnikning uzunligi va sharchaning radiusining yig'indisini ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'qnashuvdan keyin topilgan potensial energiya kinetik energiyaga teng bo'lishi kerakligi qaysi qonunni anglatadi?",
+    "A": "Bu energiya saqlanish qonunining qo'llanilishi va uning muhim shartini bildiradi.",
+    "B": "Bu impulsning saqlanish qonunining mutlaq ustunligini ko'rsatuvchi qoidadir.",
+    "C": "Bu harakat miqdori o'zgarishi formulasining asosiy tamoyillariga zid keladi.",
+    "D": "Bu harakat tezligining doimiy ekanligini tasdiqlovchi Nyuton qonunidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tajriba yakunida qaysi ikki parametr orasidagi bog'lanish grafigini chizish talab etiladi?",
+    "A": "cosφ va sharchaning v tezligi orasidagi bog'lanish grafigini chizish kerak.",
+    "B": "Mayatnikning massasi va uning harakatlanish davri orasidagi grafikni tuzish.",
+    "C": "Potensial energiya va kinetik energiya qiymatlari orasidagi farq grafigi.",
+    "D": "Havoning qarshiligi va harorat o'zgarishi orasidagi munosabatlar grafigi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tajriba natijalarini qayd etish uchun jadvalda m (kg) ustuni nimani anglatadi?",
+    "A": "Sharchaning kilogrammlarda ifodalangan massasini ko'rsatuvchi qiymatdir.",
+    "B": "Mayatnikning harakatlanish momentini ifodalovchi asosiy fizik parametrdir.",
+    "C": "Mayatnikning uzunligini metrlarda aks ettiruvchi o'lcham hisoblanadi.",
+    "D": "Tajriba qurilmasining umumiy og'irligini ifodalovchi umumiy massadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kinetik energiya Eₖ (J) ustunidagi 'J' birligi nimani anglatadi?",
+    "A": "Energiya birligi Joule (Joul) ni anglatadi, bu energiyaning SI birligidir.",
+    "B": "KiloJoulning qisqartmasi bo'lib, energiya miqdorini katta o'lchovda ko'rsatadi.",
+    "C": "Massaning o'zgarishini ifodalovchi birlik bo'lib, kimyoviy jarayonlarda qo'llaniladi.",
+    "D": "Kuchning SI birligi Nyutonning qisqartmasi bo'lib, mexanikada ishlatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "P (kg·m/s) ustunidagi birlik nimani ifodalaydi va u qaysi fizik miqdorga tegishli?",
+    "A": "Impuls birligi (kilogramm metr/sekund) bo'lib, harakat miqdorini ifodalaydi.",
+    "B": "Quvvat birligi (kilo vatt) bo'lib, ishning bajarilish tezligini ko'rsatadi.",
+    "C": "Bosim birligi (Paskal) bo'lib, sirt birligiga ta'sir qiluvchi kuchni belgilaydi.",
+    "D": "Tezlanish birligi (metr/sekund²) bo'lib, tezlik o'zgarishini aks ettiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maksvel mayatnigi yordamida qattiq jismning inersiya momentini aniqlash tajribasining asosiy maqsadi nimadan iborat?",
+    "A": "Qattiq jismning inersiya momentini tajriba yo‘li bilan topish va nazariy formulaga asosan hisoblash.",
+    "B": "Qattiq jismning tezligini o‘lchash hamda uning massasini aniqlash uchun usulni o‘rganish.",
+    "C": "Mayatnikning tebranish davrini o‘rganish va uning amplitudasi qanday o‘zgarishini kuzatish.",
+    "D": "Jismning erkin tushish tezlanishini tajriba asosida aniqlash va xatoliklarni tekshirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maksvel mayatnigi tajribasida diskning tushish vaqtini o‘lchash uchun qaysi asbobdan foydalaniladi?",
+    "A": "Diskning tushish vaqtini aniq o‘lchash uchun sekundomer asbobi qo‘llaniladi.",
+    "B": "Balandlikni o‘lchash hamda uzunlikni aniqlash maqsadida lineyka ishlatiladi.",
+    "C": "Diskning radiusini o‘lchash uchun o‘lchov sirklidan foydalanish zarur hisoblanadi.",
+    "D": "Jismning massasini o‘lchash va og‘irligini topish uchun tarozi kerak bo‘ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maksvel mayatnigi qanday fizik qurilma hisoblanadi va uning asosiy xususiyati nimada namoyon bo‘ladi?",
+    "A": "Markazida disk joylashgan, ikkita simga osilgan va erkin aylana oladigan qurilma.",
+    "B": "Massasi o‘zgaruvchan bo‘lgan, ipga osilgan oddiy mayatnik, faqat tebranishlar qiladi.",
+    "C": "Elektr toki bilan ishlaydigan, doimiy harakatda bo‘luvchi maxsus elektromagnit mexanizm.",
+    "D": "Bosim ostida ishlaydigan, suyuqlik orqali harakat uzatuvchi murakkab gidravlik sistema.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maksvel mayatnigi tajribasida har bir holat uchun necha martadan o‘lchov olish va nima hisoblash tavsiya etiladi?",
+    "A": "Har bir holatda 3 martadan o‘lchov olib, o‘rtacha qiymatini hisoblash tavsiya qilinadi.",
+    "B": "Kamida 5 marta o‘lchov olinadi, keyin olingan natijalarning standart og‘ishini topish.",
+    "C": "Faqatgina bitta aniq o‘lchov olish kifoya, ortiqcha takrorlash shart emasdir.",
+    "D": "Ikkita o‘lchov olib, ularning orasidagi farqni aniqlash va xatolikni baholash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maksvel mayatnigi tajribasini bajarish tartibidagi so‘nggi qadamda nima qilish kerakligi ko‘rsatilgan?",
+    "A": "Olingan natijalarni jadval shaklida to‘liq rasmiylashtirish va taqdim etish.",
+    "B": "Barcha o‘lchovlarni takroran bajarish va xatoliklar mavjudligini qayta tekshirish.",
+    "C": "Yangi formulani keltirib chiqarish hamda nazariy qismini qayta tahlil qilish.",
+    "D": "Tajriba uchun ishlatilgan asboblarni to‘g‘ri joylashtirish va saqlashni ta’minlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilarning qaysi biri Maksvel mayatnigi tajribasi uchun kerakli asbob va uskunalar ro‘yxatiga kirmaydi?",
+    "A": "Termometr (harorat o‘lchash uchun) yoki barometr (bosim o‘lchash uchun) kerak emas.",
+    "B": "Sekundomer (vaqt o‘lchash uchun) va kalkulyator (hisob-kitoblar uchun) albatta kerak.",
+    "C": "Maksvel mayatnigi qurilmasi va massani o‘lchash tarozisi asosiy asboblar hisoblanadi.",
+    "D": "Chizma asboblari (lineyka, sirkul) uzunlik va radiusni o‘lchashda zarurdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Diskning inersiya momenti 'I' ni aniqlash uchun quyidagi formulalardan qaysi biri Maksvel mayatnigi tajribasida qo‘llaniladi?",
+    "A": "I = (m ⋅ g ⋅ R² ⋅ t²) / (2 ⋅ h) – m ⋅ R²",
+    "B": "I = m ⋅ R² ⋅ t / (g ⋅ h) + m ⋅ R",
+    "C": "I = (2 ⋅ h ⋅ m) / (g ⋅ R² ⋅ t²) + R²",
+    "D": "I = m ⋅ g ⋅ R ⋅ t² ⋅ h / 2 + m ⋅ R²",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri berilgan tajribani o'tkazish uchun zarur bo'lgan asboblar ro'yxatida mavjud emas?",
+    "A": "Tajriba vazifasi doirasida maxsus voltmetr asbobi talab etilmaydi.",
+    "B": "Harakat davomiyligini o'lchash uchun zamonaviy sekundomer kerak bo'ladi.",
+    "C": "Massaga ega sharcha eksperimentning ajralmas qismi hisoblanadi.",
+    "D": "Mayatnikning osilgan qismi vaznsiz ip yordamida ta'minlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mayatnik kichik burchak ostida tebranganda u qanday turdagi harakatni amalga oshiradi?",
+    "A": "U doimiy ravishda garmonik tebranish harakatini samarali bajaradi.",
+    "B": "Kichik burchaklarda mayatnik tezlanuvchan rotatsion harakatda bo'ladi.",
+    "C": "U faqatgina katta amplitudali tartibsiz to'lqinli harakatni ko'rsatadi.",
+    "D": "Mayatnik bu sharoitda faqat elliptik trajetoriyali harakatni namoyon etadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik mayatnikning tebranish davrini (T) aniqlash uchun to'g'ri formula qaysi?",
+    "A": "Tebranish davri T = 2π√(L/g) munosabati bilan hisoblanadi.",
+    "B": "Tebranish davri T = 2π√(g/L) matematik ifodasi orqali topiladi.",
+    "C": "Tebranish davri T = (1/2π)√(L/g) formulasi bilan belgilanadi.",
+    "D": "Tebranish davri T = (1/2π)√(g/L) algebraik bog'liqlikni ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mayatnikning tebranish davri formulasidagi \"g\" harfi nimani va qaysi o'lchov birligini anglatadi?",
+    "A": "\"g\" harfi erkin tushish tezlanishini (m/s² birligida) ifodalaydi.",
+    "B": "\"g\" harfi massani (kilogrammda) va gravitatsiya kuchini (Nyutonda) anglatadi.",
+    "C": "\"g\" harfi chiziqli tezlikni (m/s) va bosimni (Paskalda) ko'rsatadi.",
+    "D": "\"g\" harfi ishni (Joul birligida) va quvvatni (Vattda) ifodalab beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tajriba ishini bajarish tartibida o'lchashlar kamida necha marta takrorlanishi zarurligi ko'rsatilgan?",
+    "A": "Berilgan ko'rsatmalarga muvofiq, o'lchashlar kamida uch marta takrorlanadi.",
+    "B": "Tajriba natijalarining aniqligi uchun o'lchashlar kamida ikki marta qaytariladi.",
+    "C": "Jarayonning ishonchliligi uchun o'lchashlar kamida to'rt marta amalga oshiriladi.",
+    "D": "Eng yuqori aniqlikni ta'minlash uchun o'lchashlar besh martadan kam bo'lmasligi shart.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ichki va tashqi radiuslar (R₁ va R₂) qaysi o'lchash asbobi yordamida o'lchanishi belgilangan?",
+    "A": "Bu o'lchashlar aniqlik bilan shtangentsirkul asbobi yordamida amalga oshiriladi.",
+    "B": "Katta uzunliklarni o'lchash uchun maxsus ruletka lenta o'lchagichdan foydalaniladi.",
+    "C": "Kichik massalarni tortish uchun elektron tarozi asbobidan foydalanilishi talab qilinadi.",
+    "D": "Boshqa parametrlarni o'lchash uchun universal mikrometr qo'llanilishi ko'zda tutilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima uchun tajriba tartibida o'lchashlarni kamida uch marta takrorlash zarurligi ta'kidlangan?",
+    "A": "Natijalarning ishonchliligini va aniqligini oshirish, xatolarni kamaytirish uchun.",
+    "B": "Tajribaning umumiy davomiyligini qisqartirish va vaqtdan tejash maqsadida.",
+    "C": "Turli xil o'lchash asboblarini birgalikda sinab ko'rish uchun shunday qilinadi.",
+    "D": "Eksperimental natijalarni grafik shaklda yanada chiroyli tasvirlash uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ushbu tajriba ishini qaysi oʻqituvchi tayyorlagan?",
+    "A": "S.Z.Jo`raqulov, Umumtexnik fanlar kafedrasi oʻqituvchisi sifatida.",
+    "B": "A.B.Karimov, Fizika va mexanika fakulteti dotsenti tomonidan.",
+    "C": "M.X.Ibrohimov, Materialshunoslik boʻyicha professor tomonidan.",
+    "D": "D.R.Alimov, Elektrotexnika kafedrasi assistenti tomonidan oʻrgatilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jism sirpanish holatiga kelganda ishqalanish koeffitsiyenti (μ) qanday formula orqali topiladi?",
+    "A": "Ishqalanish koeffitsiyenti μ = tan(α) formulasi orqali aniqlanadi.",
+    "B": "Ishqalanish koeffitsiyenti μ = sin(α) formulasi bilan hisoblanadi.",
+    "C": "Ishqalanish koeffitsiyenti μ = cos(α) formulasi bilan belgilanadi.",
+    "D": "Ishqalanish koeffitsiyenti μ = m⋅g formulasi yordamida topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ushbu tajribada ishlatiladigan asboblar orasida qaysi biri burchaklarni oʻlchash uchun moʻljallangan?",
+    "A": "Burchak oʻlchagich yoki transportir burchaklarni oʻlchash uchun.",
+    "B": "Dinamometr yoki lineyka oʻlchash uchun qoʻllaniladi.",
+    "C": "Yuk (massali jism) burchak oʻlchashga yaramaydi.",
+    "D": "Qiya tekislik (sozlanadigan sirt) burchakni oʻlchashga xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishqalanish kuchi (F) normal reaksiya kuchi (N) va ishqalanish koeffitsiyenti (μ) orqali qanday ifodalanadi?",
+    "A": "Ishqalanish kuchi F = μ⋅N formulasi bilan toʻgʻri ifodalanadi.",
+    "B": "Ishqalanish kuchi F = N / μ formulasi bilan koʻrsatiladi.",
+    "C": "Ishqalanish kuchi F = μ + N formulasi yordamida aniqlanadi.",
+    "D": "Ishqalanish kuchi F = N - μ formulasi orqali hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Natija\" jadvalida ishqalanish koeffitsiyentining oʻrtacha qiymati qaysi ustunda koʻrsatilgan?",
+    "A": "Oʻrtacha qiymat μ̅ ustunida aks ettirilganligi koʻrsatilgan.",
+    "B": "Oʻrtacha qiymat μ ustunida aks ettirilganligi yozilgan.",
+    "C": "Oʻrtacha qiymat Δμ ustunida qayd etilganligi kuzatilgan.",
+    "D": "Oʻrtacha qiymat ε % ustunida koʻrsatilganligi bayon etilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Qiya tekislik yordamida ishqalanish koeffitsiyentini aniqlash\" tajribasi qaysi fan boʻlimiga tegishli ekanligi taxmin qilinadi?",
+    "A": "Mexanika va fizika fanlari sohasiga bevosita tegishli hisoblanadi.",
+    "B": "Kimyo va materialshunoslik fanlari doirasiga kiritiladi.",
+    "C": "Biologiya va ekologiya kabi tabiiy fanlar bilan bogʻliqdir.",
+    "D": "Matematika va statistika yoʻnalishidagi tadqiqotlarga kiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishqalanish kuchining toʻliq formulasi (μ, m, g, α qatnashgan holda) qanday yoziladi?",
+    "A": "F = μ⋅m⋅g⋅cos(α) formulasi ishqalanish kuchini toʻliq ifodalaydi.",
+    "B": "F = μ⋅m⋅g⋅sin(α) formulasi ishqalanish kuchini koʻrsatadi.",
+    "C": "F = m⋅g⋅tan(α) formulasi ishqalanish kuchini aniqlaydi.",
+    "D": "F = N + m⋅g⋅sin(α) formulasi ishqalanish kuchiga tegishli emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tajriba ishini bajarishda qanday o'lchamli silindrik shisha idishdan foydalanish talab etiladi?",
+    "A": "Uzunligi 1–1,5 m va diametri 3–4 sm bo'lgan silindrik shisha idishdan foydalanish zarur deb ko'rsatilgan.",
+    "B": "Uzunligi 0,5–1 m va diametri 5–6 sm bo'lgan plastik idishdan foydalanish tavsiya etiladi, chunki bu eng qulay hisoblanadi.",
+    "C": "Uzunligi 2–2,5 m va diametri 1–2 sm bo'lgan metall idishdan foydalanish zaruriy talab sifatida belgilanadi.",
+    "D": "Uzunligi 1,5–2 m va diametri 7–8 sm bo'lgan katta hajmli shisha idishni qo'llash majburiy hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Suyuqlikning ichki ishqalanish koeffitsiyenti harorat ortishi bilan qanday o'zgaradi?",
+    "A": "Harorat ko'tarilishi bilan molekulalarning 'sakrash' tezligi ortadi va ichki ishqalanish koeffitsiyenti tez kamayadi.",
+    "B": "Harorat ko'tarilishi bilan molekulalararo tortishish kuchayadi va ichki ishqalanish koeffitsiyenti sezilarli darajada oshadi.",
+    "C": "Harorat o'zgarishi suyuqlikning molekulyar harakatiga ta'sir qilmaydi, shu sababli ichki ishqalanish koeffitsiyenti o'zgarmas qoladi.",
+    "D": "Harorat ortishi suyuqlikning faqat zichligiga ta'sir etib, ichki ishqalanish koeffitsiyenti bilan to'g'ridan-to'g'ri bog'liqlikni namoyon etmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishni bajarish tartibining birinchi bosqichida qanday o'lchovlar amalga oshiriladi?",
+    "A": "Shisha idish devorlaridagi belgilar orasidagi masofa chizg'ich yordamida o'lchanadi va suyuqlik zichligi aniqlanadi.",
+    "B": "Suyuqlikning harorati termometr yordamida o'lchanadi hamda atrof-muhit bosimi barometr bilan qayd etiladi.",
+    "C": "Tajriba uchun ishlatiladigan sharchalarning umumiy massasi tortish asbobida o'lchanadi va ularning hajmi aniqlanadi.",
+    "D": "Suyuqlikning qovushoqlik koeffitsiyenti to'g'ridan-to'g'ri viskozimetr yordamida o'lchanib, dastlabki natija jadvalga kiritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tajriba natijalarini qanday usulda qayd etish tavsiya etiladi?",
+    "A": "O'lchash va hisoblash natijalarini jadvalga yozish orqali tartibli ravishda qayd etish tavsiya qilinadi.",
+    "B": "O'lchash va hisoblash natijalarini grafik shaklida kompyuter dasturi yordamida chizish orqali aks ettirish maqsadga muvofiqdir.",
+    "C": "O'lchash va hisoblash natijalarini qisqa eslatma sifatida yozib olish va og'zaki tarzda hisobot berish muhim hisoblanadi.",
+    "D": "O'lchash va hisoblash natijalarini fotosuratga olib, raqamli fayl sifatida saqlash eng zamonaviy yechimdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tajribaning 'Nazariy qism'ida suyuqlik molekulalarining harakati qanday tasvirlanadi?",
+    "A": "Ular qo'shni molekulalar orasida tebranma harakat qilib, 'o'troq' hayot kechiradi, vaqti-vaqti bilan o'z o'rnini o'zgartirib turadi.",
+    "B": "Ular erkin va tartibsiz harakat qiladi, gaz molekulalari kabi butun hajm bo'ylab tezlik bilan tarqaladi va to'qnashadi.",
+    "C": "Ular ma'lum bir tartibda joylashgan panjara hosil qilib, faqat o'z o'qi atrofida doimiy ravishda aylanish harakatini bajaradi.",
+    "D": "Ular doimiy ravishda bir joydan ikkinchi joyga yuqori tezlikda o'tadi, energiyani uzatish uchun tez-tez to'qnashuvga kirishadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tajribada suyuqlikka tushiriladigan sharcha uchun necha marotaba takrorlash tavsiya etiladi?",
+    "A": "Tajriba 5-7 ta sharcha uchun takrorlanadi, bu natijalarning ishonchligini oshiradi.",
+    "B": "Tajriba faqat bir marotaba amalga oshiriladi, chunki bu eng tez va samarali usul hisoblanadi.",
+    "C": "Tajriba kamida 10-12 ta sharcha uchun takrorlanadi, bu esa eng to'g'ri natijalarni beradi.",
+    "D": "Tajriba har bir sharcha uchun 2-3 marotaba takrorlanadi, bu vaqtni tejashga yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Suyuqlikka tushiriladigan sharcha pinsit yordamida qanday joylashtirilishi lozim?",
+    "A": "Sharcha mumkin qadar silindr o'qiga va suyuqlik sirtiga yaqin tashlanishi lozim.",
+    "B": "Sharcha idish devorlariga iloji boricha yaqin joylashtirilishi va tezda pastga tushirilishi kerak.",
+    "C": "Sharcha idishning o'rtasiga va suyuqlik ostiga bir oz cho'ktirilgan holda tushirilishi tavsiya etiladi.",
+    "D": "Sharcha suyuqlik sirtidan ancha balandlikdan tashlanishi, shu bilan unga qo'shimcha tezlik berilishi kerak.",
+    "javob": "A"
+  },
+  {
+    "savol": "Osiyo Xalqaro Universiteti qaysi kafedra o'qituvchisi S.Z.Jo`raqulov tomonidan ushbu tajriba ishi o'tkaziladi?",
+    "A": "Umumtexnik fanlar kafedrasi o'qituvchisi, mutaxassislik bo'yicha ma'ruza qilingan xodimdir.",
+    "B": "Fizika va astronomiya kafedrasi professori, amaliy mexanika bo'yicha tadqiqotlar olib boradi.",
+    "C": "Kimyo va biotexnologiya kafedrasi dotsenti, organik sintez bo'yicha ma'ruzalar o'qiydi.",
+    "D": "Matematika va informatika kafedrasi katta o'qituvchisi, algoritmlar nazariyasi bilan shug'ullanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tajriba ishining rejasi beshta asosiy qismdan iborat. Quyidagilardan qaysi biri bu rejaga kiradi?",
+    "A": "Ishning maqsadi, kerakli asbob va uskunalar, nazariy qism, ishning bajarish tartibi va natija.",
+    "B": "Kirish, adabiyotlar tahlili, metodologiya, muhokama, xulosalar va kelgusi rejalar kabi boblar.",
+    "C": "Muammo bayoni, tadqiqot savollari, gipotezalar, tajriba dizayni, ma'lumotlarni yig'ish va tahlil.",
+    "D": "Dastlabki nazorat, amaliy topshiriqlar, hisobot yozish, yakuniy himoya va ballarni baholash tizimi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Havoning suv bug'i bilan tuyinganligi darajasini xarakterlovchi tushuncha qanday nomlanadi va u qaysi harf bilan belgilanadi?",
+    "A": "Bu nisbiy namlik deb ataladi va odatda 'f' harfi yoki ba'zan 'φ' belgisi bilan ifodalanadi.",
+    "B": "Bu harorat gradiyenti deb ataladi va '∇T' belgisi orqali ob-havo o'zgarishlarini ko'rsatadi.",
+    "C": "Bu bug'lanish bosimi deb ataladi va 'Pᵥ' belgisi bilan suvning qaynash nuqtasini belgilaydi.",
+    "D": "Bu kondensatsiya koeffitsienti deb ataladi va 'Kᶜ' harfi bilan suv tomchilarining shakllanishini ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nisbiy namlik formulasi f = (L/E) ⋅ 100% da 'E' nimani ifodalaydi?",
+    "A": "E - bu maksimal namlikni, ya'ni berilgan temperaturada 1m³ havodagi tuyingan suv bug'i miqdoridir.",
+    "B": "E - bu energiya darajasini, ya'ni havodagi issiqlik energiyasining umumiy miqdorini Joularda ko'rsatadi.",
+    "C": "E - bu shamol tezligini, ya'ni havo oqimining harakat tezligini metr/sekundda anglatadi.",
+    "D": "E - bu atmosfera bosimini, ya'ni havo ustunining sirtga ta'sirini millimetr simob ustunida ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Havoning nisbiy namligini aniqlash formulasida t₁ nimani anglatadi?",
+    "A": "t₁ bu quruq havoning temperaturasi bo'lib, standart termometr bilan o'lchanadigan ko'rsatkichdir.",
+    "B": "t₁ bu nam havoning temperaturasi bo'lib, maxsus namlangan termometr yordamida aniqlanadi.",
+    "C": "t₁ bu atmosfera bosimining o'rtacha qiymati bo'lib, barometr yordamida o'lchanadigan parametrdir.",
+    "D": "t₁ bu havo massasining zichligi bo'lib, uning hajmi va og'irligi orasidagi nisbatni belgilaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Havoning nisbiy namligini aniqlash formulasida t₂ nimani anglatadi?",
+    "A": "t₂ bu nam havoning temperaturasi bo'lib, namlangan termometr bilan aniqlanadigan ko'rsatkichdir.",
+    "B": "t₂ bu quruq havoning temperaturasi bo'lib, to'liq quruq sharoitda o'lchanadigan harorat qiymatidir.",
+    "C": "t₂ bu suv bug'ining qisman bosimi bo'lib, havodagi suv miqdorining bosimga ta'sirini ifodalaydi.",
+    "D": "t₂ bu shudring nuqtasi temperaturasi bo'lib, suv bug'ining kondensatsiyalana boshlash nuqtasini ko'rsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima uchun psixrometrda quruq va nam havoning harorati o'lchanadi?",
+    "A": "Chunki harorat farqi (psixrometrik farq) havo tarkibidagi suv bug'i miqdori bilan bevosita bog'liqdir.",
+    "B": "Chunki bu ikki harorat havo zichligining o'zgarishini aniqlash uchun fundamental parametrlardir.",
+    "C": "Chunki bu o'lchovlar havoning umumiy massa-energetik balansini hisoblash uchun asos bo'ladi.",
+    "D": "Chunki bu haroratlar atmosfera bosimining o'zgarishini aniqlashda muhim rol o'ynaydi va ularni o'lchash zarur.",
+    "javob": "A"
+  }
+]

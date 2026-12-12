@@ -1,0 +1,1538 @@
+[
+  {
+    "savol": "Sanoat va ishlab chiqarish korxonalarida AKT qanday maqsadlarda qoʻllanilmoqda?",
+    "A": "Ishlab chiqarishni rejalashtirish va boshqarish tizimlari (ERP), avtomatlashtirilgan boshqaruv tizimlari, robototexnika va 'aqlli fabrika' konsepsiyalari orqali xomashyo va resurslardan samarali foydalanish hamda mahsulot sifatini oshirish maqsadida qoʻllanilmoqda.",
+    "B": "Asosan marketing strategiyalarini ishlab chiqish va yangi bozorlarni oʻrganish uchun, ishlab chiqarish jarayonlariga toʻgʻridan-toʻgʻri ta'sir koʻrsatmaydigan yoʻnalishlarda foydalanilmoqda.",
+    "C": "Faqatgina xodimlarning ish vaqtini nazorat qilish va ularning mehnat unumdorligini pasaytirish uchun moʻljallangan tizimlarda qoʻllanilmoqda.",
+    "D": "An'anaviy qogʻoz-qalam hisob-kitoblarini davom ettirish va ishlab chiqarish jarayonlarida inson aralashuvini butunlay oshirish uchun foydalanilmoqda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tranzaksion xarajatlarni kamaytirishda AKTning roli qanday ifodalangan?",
+    "A": "Shartnomalar tuzish, maʼlumot qidirish va hamkorlar bilan aloqa oʻrnatish kabi jarayonlarni minimal vaqt va mablagʻ sarflab amalga oshirish imkonini berish orqali xarajatlarni sezilarli darajada kamaytiradi.",
+    "B": "Tranzaksion xarajatlarni oshiradi, chunki yangi texnologiyalarni joriy etish va ularni saqlash uchun yuqori investitsiyalar talab etiladi.",
+    "C": "Tranzaksion xarajatlarga hech qanday ta'sir koʻrsatmaydi, chunki ular asosan an'anaviy logistika va transport harajatlariga bogʻliq.",
+    "D": "Faqatgina yirik xalqaro kompaniyalar uchun xarajatlarni kamaytirib, kichik biznes subyektlarining tranzaksion xarajatlarini oshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot-kommunikatsion texnologiyalar (AKT) deganda nima tushuniladi?",
+    "A": "Axborotni yigʻish, saqlash, qayta ishlash, uzatish va undan foydalanish jarayonlarini ta'minlovchi texnik vositalar majmuasi.",
+    "B": "Faqat kompyuter va dasturiy ta'minotdan iborat boʻlgan, aloqa tarmoqlarini qamramaydigan tizimlar.",
+    "C": "Asosan telekommunikatsiya tarmoqlarini oʻz ichiga oluvchi, axborotni qayta ishlashni nazarda tutmaydigan texnologiyalar.",
+    "D": "Ma'lumotlarni faqat saqlash va uzatishga qaratilgan, lekin ularni yigʻish va qayta ishlash imkoniyatlaridan mahrum vositalar.",
+    "javob": "A"
+  },
+  {
+    "savol": "XXI asrda axborot resursining iqtisodiyotdagi ahamiyati qanday ifodalanadi?",
+    "A": "Axborot ishlab chiqarish vositasi, boshqaruv quroli va bozor mahsuloti sifatida muhim rol o'ynaydi.",
+    "B": "Axborot faqatgina xomashyolarni qayta ishlash jarayonini tezlashtiruvchi yordamchi omil vazifasini bajaradi.",
+    "C": "Axborot asosan an'anaviy tarmoqlarning madaniy merosini saqlash uchun ishlatiladigan resurs hisoblanadi.",
+    "D": "Axborot faqatgina turistik xizmatlarni ilgari surishga yo'naltirilgan reklama materiallari manbai bo'lib qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oʻzbekistonda AKT sohasini rivojlantirish siyosatida kiberxavfsizlikka oid qanday vazifa belgilangan?",
+    "A": "Kiberxavfsizlik va shaxsiy maʼlumotlarni himoya qilish tizimini mustahkamlash, raqamli tahdidlarga qarshi kurashish.",
+    "B": "Faqatgina davlat tashkilotlarida kiberxavfsizlik choralarini to'liq bekor qilish va ma'lumotlar ochiqligini ta'minlash.",
+    "C": "Axborotni ochiq holda saqlash va uning himoyasini ta'minlashga e'tiborni kamaytirish, ma'lumotlar almashinuvini cheklash.",
+    "D": "Shaxsiy ma'lumotlarni yig'ish va ularni uchinchi shaxslarga cheksiz taqdim etish uchun sharoit yaratish, konfidensiallikni inkor etish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxona darajasida Enterprise Resource Planning (ERP) tizimlarining asosiy vazifasi nimadan iborat?",
+    "A": "Moliya, ishlab chiqarish, ta'minot, kadrlar va savdo boʻlimlarining faoliyatini yagona axborot maydonida birlashtirish.",
+    "B": "Mijozlar bilan munosabatlarni boshqarish va sotuvlarni prognoz qilishni avtomatlashtirish.",
+    "C": "Murakkab, tuzilmagan masalalarni modellashtirish orqali rahbarlarga qaror qabul qilishda yordam berish.",
+    "D": "Xomashyo va tayyor mahsulot oqimini optimallashtirish uchun logistika jarayonlarini boshqarishni ta'minlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot tizimlari yordamida korxona boshqaruvida qanday muhim oʻzgarish yoki tendensiya kuzatiladi?",
+    "A": "\"Reaktiv\" usuldan \"proaktiv\" (hodisalarni oldindan bashorat qilishga tayyorgarlik) usuliga oʻtilishi.",
+    "B": "Faqat mavjud muammolarga javob berishga qaratilgan boshqaruv usulining yanada mustahkamlanishi.",
+    "C": "Korxonaning barcha faoliyatini to'liq avtomatlashtirish va inson omilini butunlay yo'q qilish.",
+    "D": "Boshqaruv qarorlarini faqatgina intuitiv tajriba asosida qabul qilishga qaytish tendensiyasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matn boʻyicha, “Axborot tizimi” (AT) tushunchasi quyidagilardan qaysi birini anglatadi?",
+    "A": "Boshqaruv qarorlarini qabul qilish uchun ma'lumotlarni yigʻish, saqlash va uzatishni amalga oshiruvchi oʻzaro bogʻliq elementlar majmuidir.",
+    "B": "Faqatgina texnik vositalardan tashkil topgan, ma'lumotlarni tezkor saqlashni ta'minlovchi raqamli platforma hisoblanadi.",
+    "C": "Iqtisodiy faoliyatni tartibga soluvchi va moliyaviy hisobotlarni avtomatlashtiruvchi faqat dasturiy ta'minot yigʻindisidir.",
+    "D": "Mijozlar bilan aloqalarni boshqarishga moʻljallangan, tarmoqdagi barcha ma'lumotlarni oʻz ichiga oluvchi keng qamrovli tizim.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy modellarning “tavsifiy (deskriptiv) modellar” va “optimallashtiruvchi (normativ) modellar” oʻrtasidagi asosiy farq nima?",
+    "A": "Tavsifiy modellar mavjud holatni tasvirlasa, optimallashtiruvchi modellar eng maqbul yechimni topishga xizmat qiladi.",
+    "B": "Tavsifiy modellar faqat miqdoriy ma'lumotlarni tahlil qilsa, optimallashtiruvchi modellar faqat sifatli koʻrsatkichlarni baholaydi.",
+    "C": "Tavsifiy modellar faqat uzoq muddatli prognozlarga moʻljallangan, optimallashtiruvchi modellar esa qisqa muddatli qarorlar uchun ishlatiladi.",
+    "D": "Tavsifiy modellar dinamik oʻzgarishlarni hisobga olsa, optimallashtiruvchi modellar faqat statik vaziyatlarni koʻrib chiqadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oʻzbekistonda iqtisodiy boshqaruvda axborot tizimlaridan foydalanish boʻyicha qaysi jarayonlar bosqichma-bosqich raqamli tizimlarga oʻtkazilmoqda?",
+    "A": "Davlat byudjetini shakllantirish, soliq ma'muriyatchiligi va statistik hisobotlarni yigʻish jarayonlari raqamlashmoqda.",
+    "B": "Alohida korxonalarning xodimlar boshqaruvi, ichki hujjat aylanishi va tovar-moddiy zaxiralarini hisobga olish jarayonlari.",
+    "C": "Xalqaro savdo operatsiyalari, valyuta ayirboshlash va tashqi iqtisodiy aloqalarni tartibga solish tizimlari.",
+    "D": "Ta'lim muassasalarining oʻquv jarayonlari, ilmiy-tadqiqot ishlari va talabalarning oʻzlashtirishini nazorat qilish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot tizimlaridan foydalanib iqtisodiy jarayonlarni modellashtirish va boshqarish sohasidagi mavjud muammolardan biri qaysi?",
+    "A": "Turli davlat organlari va tashkilotlar axborot tizimlarining oʻzaro integratsiyalashuv darajasining pastligi.",
+    "B": "Zarur boʻlgan texnik vositalar va dasturiy ta'minotning narxi juda yuqori boʻlib, ularga kirish imkoniyatining cheklanganligi.",
+    "C": "Iqtisodiy jarayonlarni modellashtirish uchun metodologiya va standartlarning yetarli darajada rivojlanmaganligi.",
+    "D": "Mavjud axborot tizimlarining haddan tashqari murakkabligi va ularni boshqarish uchun juda koʻp xodim talab etilishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonaning moliya, ishlab chiqarish, ta’minot, kadrlar va savdo kabi barcha bo‘limlarini yagona axborot maydonida birlashtiruvchi tizim qaysi?",
+    "A": "Resurslarni rejalashtirish tizimlari (ERP dasturiy platformalari).",
+    "B": "Mijozlar bilan aloqalarni boshqarish tizimlari (CRM modullari).",
+    "C": "Ta’minot zanjirini muvofiqlashtiruvchi tizimlar (SCM paketlari).",
+    "D": "Avtomatlashtirilgan bank hisob-kitob tizimlari (ABS yechimlari).",
+    "javob": "A"
+  },
+  {
+    "savol": "Savdo va marketing jarayonlarini samarali boshqarish hamda mijozlar bazasi bilan ishlashga ixtisoslashgan dasturiy vositalar qanday ataladi?",
+    "A": "Mijozlar bilan munosabatlarni boshqarish tizimlari (CRM).",
+    "B": "Ta’minot zanjiri boshqaruvini amalga oshirish tizimlari (SCM).",
+    "C": "Korporativ resurslarni rejalashtirish tizimlari (ERP vositasi).",
+    "D": "Banklararo avtomatlashtirilgan to‘lov o‘tkazish tizimlari (ABS).",
+    "javob": "A"
+  },
+  {
+    "savol": "FinTechning hozirgi, ya’ni to‘rtinchi bosqichi o‘ziga xos qanday texnologik tendensiya bilan ajralib turadi?",
+    "A": "Sun’iy intellekt, katta ma’lumotlar tahlili va blokcheynning chuqur integratsiyalashuvi.",
+    "B": "Bank va nobank tashkilotlar o‘rtasidagi huquqiy hamda operatsion to‘siqlarning kuchayishi.",
+    "C": "Mobil ilovalardan butunlay voz kechilib, faqat an’anaviy bank filiallariga tayanilishi.",
+    "D": "Raqamli to‘lov tizimlarining xalqaro savdo hisob-kitoblaridan to‘liq chiqarib tashlanishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bank vositachiligisiz, qarz beruvchi va oluvchini bevosita bog‘lovchi moliyaviy texnologik model qanday ataladi?",
+    "A": "Tengdoshlararo (Peer-to-peer / P2P) kreditlash platformalari.",
+    "B": "Korporativ resurslarni rejalashtirish tizimlari (ERP yechimi).",
+    "C": "Mijozlar bilan aloqalarni boshqarish platformalari (CRM turi).",
+    "D": "Tartibga soluvchi organlar nazorati tizimlari (RegTech turi).",
+    "javob": "A"
+  },
+  {
+    "savol": "Sun’iy intellekt algoritmlari yordamida shaxsiy investitsiya portfelini avtomatik shakllantirish va boshqarish xizmati nima deyiladi?",
+    "A": "Robo-advisory xizmatlari.",
+    "B": "Open Banking dasturlari.",
+    "C": "InsurTech ilovalari tizimi.",
+    "D": "RegTech monitoring tizimi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tijorat banklarining asosiy operatsiyalarini (mijozlar hisobi, kredit va depozit boshqaruvi) bajaruvchi kompleks dastur qanday ataladi?",
+    "A": "Avtomatlashtirilgan bank tizimi (ABS).",
+    "B": "Mijozlar oqimini boshqarish tizimi (CRM).",
+    "C": "Ta’minot logistikasini yuritish (SCM).",
+    "D": "Tartibga solish texnologiyalari (RegTech).",
+    "javob": "A"
+  },
+  {
+    "savol": "Kelajakda qaysi texnologiyalar asosida yangi avlod moliyaviy mahsulotlarining keng joriy etilishi kutilmoqda?",
+    "A": "Sun’iy intellekt, blokcheyn texnologiyasi va ochiq bank tizimlariga asoslangan yechimlar.",
+    "B": "Faqatgina lokal oflayn serverlar va qog‘oz hujjat aylanishini kengaytiruvchi an’anaviy modullar.",
+    "C": "Markaziy bankning to‘liq nazoratidagi chek daftarchalari va qog‘oz kassa orderlari tizimi.",
+    "D": "Teleks aloqa vositalari hamda magnit tasmali kartochkalar bazasiga asoslangan hisob-kitoblar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oddiy matn muharrirlariga quyida keltirilganlardan qaysilari misol boʻla oladi va ularning asosiy xususiyati nimada?",
+    "A": "Notepad, Notepad++, Vim; ular formatlashsiz, \"toza\" matnni saqlaydi va asosan kod uchun.",
+    "B": "Microsoft Word, Google Docs; ular murakkab formatlash va grafik elementlar bilan ishlash imkonini beradi.",
+    "C": "Overleaf, Typora; ular matematik formulalar va ilmiy maqolalar tayyorlash uchun moʻljallangan.",
+    "D": "Visual Studio Code, Sublime Text; ular dasturiy loyihalarni boshqarish va xatolarni aniqlashga ixtisoslashgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "2000-yillarning ikkinchi yarmidan boshlab matn muharrirlari sohasida qanday muhim rivojlanish tendensiyasi kuzatildi?",
+    "A": "Bulutli matn muharrirlarining (Google Docs kabi) paydo boʻlishi va hamkorlikda ishlash imkoniyatining kengayishi.",
+    "B": "Matn muharrirlarini faqat mahalliy kompyuterlarda ishlatishga qaratilgan yangi dasturiy ta'minotlar yaratilishi.",
+    "C": "Qogʻoz hujjatlarni elektron shaklga oʻtkazish uchun yangi skanerlash texnologiyalarining ommalashuvi.",
+    "D": "Dasturchilar uchun maxsus kod muharrirlarining ishlab chiqilishi va ularning funksionalligi oshirilishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matn bilan ishlash inson faoliyatining eng qadimiy va ommaviy shakllaridan biridir; elektron matn muharrirlari rivojlanishidan oldin, ushbu jarayonni amalga oshirishda qaysi vosita asosiy rol oʻynagan edi?",
+    "A": "Yozuv mashinkasi matnni yaratish, tahrirlash va rasmiylashtirishda markaziy asbob hisoblangan.",
+    "B": "Faqatgina qalam va qogʻozdan foydalanilgan holda barcha hujjatlar qoʻlda tayyorlangan edi.",
+    "C": "Faqat murakkab matn protsessorlari mavjud boʻlib, ular an'anaviy vositalarni toʻldirardi.",
+    "D": "Bosma dastgohlar yordamida cheklangan miqdordagi matnlar nashr etilgan va koʻpaytirilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy matn muharrirlarining asosiy funksiyalaridan biri sifatida imlo va grammatikani avtomatik tekshirish nimani ta'minlaydi?",
+    "A": "Matndagi xatolarni aniqlash va ularni tuzatish boʻyicha tavsiyalar berishni ta'minlaydi.",
+    "B": "Matnni avtomatik ravishda turli tillarga tarjima qilish imkoniyatini yaratadi.",
+    "C": "Faqatgina hujjatning umumiy tuzilishini avtomatik ravishda formatlashga xizmat qiladi.",
+    "D": "Rasmlarni avtomatik ravishda joylashtirish va ularning hajmini sozlashni amalga oshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ta'lim tizimida matn muharrirlari qanday vazifalarni bajarishda asosiy vosita hisoblanadi?",
+    "A": "Oʻquv materiallari, kurs ishlari, ilmiy maqolalar va bitiruv ishlarini tayyorlashda.",
+    "B": "Talabalarning kompyuter oʻyinlarini oʻynash qobiliyatlarini rivojlantirish uchun.",
+    "C": "Oʻqituvchilarning dars jadvallarini avtomatik tuzish va oʻzgartirishda ishlatiladi.",
+    "D": "Faqatgina talabalarning uy vazifalarini tekshirish va ularga baho qoʻyishda yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"What You See Is What You Get\" (WYSIWYG) tamoyili matn muharrirlariga nisbatan nimani anglatadi?",
+    "A": "Hujjat ekranda qanday koʻrinsa, chop etilganda ham aynan shunday boʻlishini taʼminlaydi.",
+    "B": "Dasturiy kodni yozish va uning natijasini real vaqtda koʻrish imkoniyatini bildiradi.",
+    "C": "Buyruqlar satri orqali kiritilgan matnni tahrirlash jarayonining soddaligini anglatadi.",
+    "D": "Foydalanuvchi preferensiyalariga koʻra interfeysni avtomatik sozlash prinsipidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jadval muharririda saralash va filtrlashning asosiy maqsadi nimadan iborat?",
+    "A": "Ma'lumotlardagi muhim tendensiyalarni tahlil qilish va aniqlash uchun.",
+    "B": "Jadvalga yangi ma'lumotlarni tez kiritish va saqlash uchun qulaylik yaratish.",
+    "C": "Faqatgina diagrammalar yaratish va vizuallashtirish uchun qoʻllaniladi.",
+    "D": "Matematik hisob-kitoblarni avtomatik ravishda bajarish uchun xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Excel dasturida formula qanday belgi bilan boshlanadi va bu nimani anglatadi?",
+    "A": "Formula har doim \"=\" (tenglik) belgisi bilan boshlanadi, bu dasturga hisob-kitob qilishni buyuradi.",
+    "B": "Formula \"#\" (panjara) belgisi bilan boshlanadi, bu katakda xatolik mavjudligini bildiradi.",
+    "C": "Formula \"@\" (at) belgisi bilan boshlanadi, bu elektron pochta manzilini ko'rsatish uchun ishlatiladi.",
+    "D": "Formula \"$\" (dollar) belgisi bilan boshlanadi, bu absolyut manzilni belgilash uchun qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy masalalarni yechishda sof foyda qanday formula orqali hisoblanadi?",
+    "A": "Sof foyda = Tushum – Xarajat, ya'ni umumiy daromaddan umumiy xarajatlarni ayirish orqali.",
+    "B": "Sof foyda = Tushum + Xarajat, ya'ni umumiy daromadga umumiy xarajatlarni qo'shish orqali.",
+    "C": "Sof foyda = Tushum × Rentabellik, ya'ni daromadni rentabellik foiziga ko'paytirish orqali.",
+    "D": "Sof foyda = Rentabellik / Tushum, ya'ni rentabellikni umumiy tushumga bo'lish orqali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy faoliyatda jadval muharrirlaridan foydalanishning asosiy ahamiyati nimadan iborat?",
+    "A": "Hisob-kitoblarni avtomatlashtirish, inson xatosini kamaytirish va turli variantlarni tez solishtirishga yordam beradi.",
+    "B": "Korxona hujjatlarini elektron arxivlash va ularni qogʻoz shaklida saqlash ehtiyojini butunlay yoʻq qilishga xizmat qiladi.",
+    "C": "Kompyuter tarmoqlarining xavfsizligini ta'minlash va ma'lumotlarni ruxsatsiz kirishdan himoyalashning asosiy vositasi hisoblanadi.",
+    "D": "Ishlab chiqarish jarayonlarini toʻliq robotlashtirish va mahsulot sifati nazoratini avtomatik ravishda amalga oshirishga imkon beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jadval muharrirlarida \"Shartli formatlash\" (Conditional Formatting) nima uchun qoʻllaniladi?",
+    "A": "Koʻrsatkichlarni belgilangan shart boʻyicha avtomatik ajratib koʻrsatadi (masalan, yuqori foyda, oshgan xarajatlar).",
+    "B": "Ma'lumotlarni alifbo tartibida yoki sonlarning kamayish tartibida qayta joylashtirish uchun foydalaniladi, bu asosiy tartiblash vositasidir.",
+    "C": "Katta hajmdagi ma'lumotlar bazalaridan faqat kerakli qismini ajratib olish va ularni tahlil qilish imkonini beradi.",
+    "D": "Har xil turdagi diagrammalarni yaratish va ularni hisobotlarga qoʻshish orqali ma'lumotlarni vizuallashtirishni ta'minlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ustunli diagramma iqtisodiy ma'lumotlarni vizuallashtirishda asosan qanday maqsadlarda qoʻllaniladi?",
+    "A": "Davrlar boʻyicha tushum yoki xarajatlarni solishtirishda, ya'ni turli kategoriyalar oʻrtasidagi farqni koʻrsatishda.",
+    "B": "Ma'lumotlardagi tendensiyalar va dinamik oʻzgarishlarni vaqt oʻtishi bilan kuzatishda, uzluksiz oʻzgarishlarni aks ettiradi.",
+    "C": "Umumiy hajmdagi har bir komponentning ulushini ifodalashda, butunning qismlarga boʻlinishini aniq koʻrsatishda.",
+    "D": "Ikki oʻzgaruvchi orasidagi bogʻliqlikni koʻrsatishda, masalan, narx va talab oʻrtasidagi korrelyatsiyani aniqlashda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Inson miyasi axborotni qaysi shaklda samaraliroq qabul qilishi taqdimotlarning ahamiyatini belgilaydi?",
+    "A": "Vizual axborotni matnga nisbatan tezroq va samaraliroq qabul qilishi.",
+    "B": "Audio materiallarni boshqa turdagi ma'lumotlardan koʻra afzal koʻrishi.",
+    "C": "Faqat jadvallar va raqamlarni bir zumda osonlik bilan oʻzlashtirishi.",
+    "D": "Yozma matnlarni oʻqish orqali ma'lumotni tezroq oʻrganish qobiliyati.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdimot ishlab chiqish vositalarining rivojlanishidagi dastlabki bosqich qachon boshlangan?",
+    "A": "1980-yillarning boshlarida birinchi kompyuter dasturlari paydo boʻlganida.",
+    "B": "2000-yillarda internet texnologiyalari keng tarqalishi bilan boshlangan.",
+    "C": "1990-yillarning oʻrtalarida Microsoft Office tizimining kiritilishi bilan.",
+    "D": "2010-yillarda sun'iy intellektga asoslangan vositalar rivojlanganda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Microsoft PowerPoint dasturining yaratilishi taqdimot vositalari tarixida qanday oʻzgarish yasadi?",
+    "A": "Taqdimot dasturlari rivojlanishida muhim burilish nuqtasi boʻlib xizmat qildi.",
+    "B": "Faqat Apple qurilmalari uchun moʻljallangan maxsus vositani yaratdi.",
+    "C": "Internet orqali real vaqtda hamkorlikni birinchi boʻlib taqdim etdi.",
+    "D": "Ochiq manbali va barcha uchun bepul dasturlar toifasiga kiritildi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Samarali taqdimot tuzishda matn hajmini minimal darajada saqlashning asosiy sababi nima?",
+    "A": "Asosiy gʻoyani vizual elementlar (grafik, rasm) orqali kuchaytirish uchun.",
+    "B": "Tinglovchilarning diqqatini faqat matnga qaratishni qat'iy ta'minlash uchun.",
+    "C": "Slaydlarning rang palitrasini oʻzgartirishga koʻproq erkin joy qoldirish uchun.",
+    "D": "Animatsiya va oʻtish effektlarini qoʻllashni cheklash maqsadida bajariladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdimot vositalaridan foydalanishda mavjud muammolardan biri nimadan iborat?",
+    "A": "Foydalanuvchilarning dizayn va vizual kommunikatsiya asoslari boʻyicha bilim yetishmasligi.",
+    "B": "Taqdimot dasturlarining barcha ilgʻor funksiyalaridan doimiy ravishda foydalanmaslik.",
+    "C": "Bulutli taqdimot vositalarida internet aloqasiga bog'liqlik va maʼlumotlar xavfsizligi.",
+    "D": "Litsenziyalangan dasturiy ta'minotning yuqori narxi bilan bogʻliq moliyaviy cheklovlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdimot vositalarining kelajakdagi rivojlanish istiqbollaridan biri nimani oʻz ichiga oladi?",
+    "A": "Sun'iy intellekt bilan chuqurroq integratsiyalashuv va VR/AR elementlarining kiritilishi.",
+    "B": "Faqat matnni qayta ishlash va imloni tekshirish funksiyalarini tubdan yaxshilash.",
+    "C": "Barcha platformalarda faqat offline rejimda ishlash imkoniyatini yaratish.",
+    "D": "Slaydlarni qoʻlda chizish uchun yangi vositalarni joriy etishga qaratilganlik.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron pochta Internetning asosiy xizmatlaridan biri sifatida qanday vazifani bajaradi va asosan nima uchun qoʻllaniladi?",
+    "A": "U ish yozishmalari, hujjatlar va bildirishnomalarni masofadan turib tez va samarali yuborish uchun xizmat qiladi.",
+    "B": "Asosan veb-sahifalarni yaratish va ularni internetda nashr etish orqali biznesni kengaytirish uchun ishlatiladi.",
+    "C": "Faqatgina onlayn toʻlovlarni amalga oshirish va bank operatsiyalarini boshqarish uchun moʻljallangan moliyaviy vositadir.",
+    "D": "Katta hajmdagi fayllarni bulutli saqlash va ularni turli qurilmalar orasida sinxronizatsiya qilishga yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mehnat unumdorligi koʻrsatkichi nimani bildiradi va uning hisoblash namunasi qanday ifodalangan?",
+    "A": "U bir xodimga toʻgʻri keladigan natijani aks ettiradi va Natija / Xodimlar soni formulasi bilan hisoblanadi.",
+    "B": "U raqamlashtirishdan oldingi va keyingi xarajatlar farqini koʻrsatadi hamda Eski xarajat - Yangi xarajat formulasi bilan ifodalanadi.",
+    "C": "U jami savdodagi onlayn kanal orqali amalga oshirilgan ulushni koʻrsatadi va Onlayn savdo / Jami savdo × 100% formulasi orqali topiladi.",
+    "D": "U saytga tashrif buyuruvchilarning xaridorga aylanish foizini koʻrsatadi va Xaridlar / Tashriflar × 100% formulasi yordamida aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "LAN, MAN va WAN kabi tarmoq turlarini bir-biridan farqlashda qaysi mezon asosiy rol oʻynaydi?",
+    "A": "Tarmoq qamrovi va uning geografik doirasi, ulanish tezligi va uzatish masofasi kabi omillar.",
+    "B": "Foydalaniladigan dasturiy ta'minotning turi, ma'lumotlarni saqlash usullari va hajmi.",
+    "C": "Tarmoqqa ulangan foydalanuvchilarning shaxsiy soni hamda ularning individual malaka darajasi.",
+    "D": "Tarmoq infratuzilmasining jismoniy komponentlari, masalan, kabellar va ulagichlarning narxi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Internetning iqtisodiy ahamiyati uning qaysi asosiy xususiyati orqali namoyon boʻladi?",
+    "A": "Axborot va xizmatlarni keng auditoriyaga juda tez va samarali tarzda yetkazib berish imkoniyati.",
+    "B": "Faqat davlat tashkilotlari uchun cheklangan moliyaviy tranzaktsiyalarni xavfsiz amalga oshirish funksiyasi.",
+    "C": "Texnik xodimlar uchun murakkab dasturiy ta'minotni ishlab chiqishga moʻljallangan platforma.",
+    "D": "Aloqa liniyalarini faqat bir tomonlama ma'lumot uzatish uchun ishlatadigan statik tizim.",
+    "javob": "A"
+  },
+  {
+    "savol": "Internet xizmatlaridan foydalanish orqali korxonalardagi xarajatlarni qanday yoʻllar bilan kamaytirish mumkin?",
+    "A": "Operatsion xarajatlarni optimallashtirish, masofaviy ish tashkil qilish va qogʻozsiz hujjat aylanishini joriy etish.",
+    "B": "Faqatgina jismoniy reklamaga sarmoya kiritish va raqamli reklama kanallaridan butunlay voz kechish.",
+    "C": "Xodimlarning ish joyiga yetib kelishi uchun transport xarajatlarini oshirish va sayohatlarni ragʻbatlantirish.",
+    "D": "Axborot xavfsizligi tizimlariga investitsiyalarni toʻliq toʻxtatish va ma'lumotlarni ochiq saqlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Raqamli iqtisodiyotda tarmoq texnologiyalarining bozor va mijozlar bilan aloqa qilishdagi asosiy afzalligi nimada?",
+    "A": "Ular bozor va mijozlar bilan tezkor aloqa oʻrnatishga, savdo samaradorligini oshirishga yordam beradi.",
+    "B": "Ular faqatgina biror mahsulotni ishlab chiqarish tannarxini sezilarli darajada oshirishga xizmat qiladi.",
+    "C": "Bu texnologiyalar an'anaviy reklama usullarini butunlay bekor qilib, mijozlarga aloqani cheklaydi.",
+    "D": "Asosan, korxonaning ichki audit jarayonlarini murakkablashtirib, axborot almashinuvini sekinlashtiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nuqtali diagramma iqtisodiy tahlilda nimani tahlil qilishga yordam beradi?",
+    "A": "Ikki oʻzgaruvchi oʻrtasidagi bog'liqlikni vizual tarzda koʻrsatishga yordam beradi.",
+    "B": "Har bir segmentning umumiy yigʻindiga nisbatan ulushini aniq aks ettirish uchun.",
+    "C": "Ma'lumotlarning vaqt boʻyicha rivojlanish tendensiyalarini tahlil qilish maqsadida.",
+    "D": "Bir nechta elementlarning mutlaq qiymatlarini samarali tarzda solishtirishga.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Rentabellik\" (Profitability) iqtisodiy koʻrsatkichi nimani anglatadi?",
+    "A": "Foydaning xarajat yoki tushumga nisbatini ifodalovchi muhim moliyaviy koʻrsatkichdir.",
+    "B": "Sotish yoki xizmatlardan olingan umumiy mablagʻni ifodalovchi asosiy koʻrsatkichdir.",
+    "C": "Mahsulot yoki xizmatni yaratish va sotish uchun qilingan umumiy sarflarning yigʻindisidir.",
+    "D": "Korxona sotuvining bozor umumiy hajmidagi ulushini koʻrsatuvchi muhim omil.",
+    "javob": "A"
+  },
+  {
+    "savol": "Onlayn jadval va hamkorlikda ishlash, shuningdek birgalikdagi tahlil uchun qaysi vosita maqsadga muvofiq?",
+    "A": "Google Sheets, bulutli ishlash va birgalikda tahrirlash imkoniyatlarini taqdim etadi.",
+    "B": "Power BI, interaktiv dashboardlar va koʻp manbali ma'lumotlar bilan ishlash uchun.",
+    "C": "Tableau, murakkab vizual hisobotlar va kuchli interaktivlikni ta'minlashga moʻljallangan.",
+    "D": "Microsoft Excel, asosan moliyaviy hisob-kitoblar va tezkor tahlil uchun qoʻllanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qachon ustunli diagrammadan foydalanish maqsadga muvofiq bo'ladi?",
+    "A": "Alohida obyektlar yoki davrlar boʻyicha qiymatlarni solishtirish uchun bu diagramma juda qulaydir.",
+    "B": "Vaqt davomida sodir bo'ladigan oʻzgarishlarni koʻrsatishda asosan ustunli diagramma ishlatiladi.",
+    "C": "Jami koʻrsatkich tarkibidagi ulushlarni ifodalashda ustunli diagrammadan foydalaniladi.",
+    "D": "Ikki oʻzgaruvchi oʻrtasidagi bog'liqlikni koʻrsatish uchun ustunli diagramma afzaldir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar korxona bir oyda 120 mln soʻm savdo qilishni rejalashtirgan boʻlib, amalda 135 mln soʻm savdo qilgan boʻlsa, reja bajarilish foizi qancha bo'ladi?",
+    "A": "Reja bajarilishi = (135 / 120) × 100 = 112,5%, ya'ni reja 12,5% ga ortigʻi bilan bajarilgan.",
+    "B": "Reja bajarilishi = (120 / 135) × 100 = 88,89%, ya'ni reja 11,11% ga bajarilmagan.",
+    "C": "Reja bajarilishi = (135 - 120) / 135 × 100 = 11,11%, ya'ni reja 11,11% ga oshgan.",
+    "D": "Reja bajarilishi = (120 + 135) / 2 × 100 = 127,5%, bu esa oʻrtacha natijani koʻrsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlil va Business Intelligence kontekstida dashboard nima degan ma'noni anglatadi?",
+    "A": "Bir nechta muhim koʻrsatkichlarni bitta ekranda jamlab, ma'lumotlarni filtrlash imkonini beruvchi tahliliy panel.",
+    "B": "Faqat ma'lumotlarni jadval koʻrinishida taqdim etuvchi statik hisobot, hech qanday interaktiv funksiyasiz tizim.",
+    "C": "Ma'lumotlarni saqlash va ularni keyinchalik qayta ishlash uchun ishlatiladigan dasturiy ta'minotning bir turi.",
+    "D": "Faqat grafiklar va diagrammalardan iborat boʻlgan, ammo matnli izohlar mavjud boʻlmagan hisobot shakli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ma'lumotlar bazasi deganda nimani tushunasiz va uning asosiy vazifasi qaysi jihatlarda namoyon bo'ladi?",
+    "A": "Ma'lumotlarni tartibli saqlash, izlash, yangilash va qayta ishlashga mo'ljallangan to'plam bo'lib, markazlashgan boshqaruvni ta'minlaydi.",
+    "B": "Faqatgina kompyuter xotirasida vaqtinchalik saqlanadigan ma'lumotlar majmuasi bo'lib, har qanday tartibsizlikda foydalanishga mo'ljallangan.",
+    "C": "Tashkilotlarning shaxsiy kompyuterlarida alohida fayllarda joylashgan axborotlar to'plami bo'lib, bog'lanishlarsiz ishlaydi.",
+    "D": "Qog'oz ko'rinishida yuritiladigan hujjatlar tizimi bo'lib, ularni faqatgina qo'lda qayta ishlash uchun xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ma'lumotlar bazasini boshqarish tizimi (MBBT) nima va uning asosiy funksiyalari qaysilardan iborat?",
+    "A": "Ma'lumotlar bazasini yaratish, saqlash va boshqarishga xizmat qiluvchi dasturiy vositalar majmuasi hisoblanadi.",
+    "B": "Faqatgina ma'lumotlarni qidirish va saralash uchun mo'ljallangan apparat qismlarining umumiy nomi bilan ataladi.",
+    "C": "Tarmoqdagi har bir kompyuterda alohida ishlaydigan dasturlar to'plami bo'lib, markaziy nazoratsiz faoliyat yuritadi.",
+    "D": "Ma'lumotlarni faqatgina o'qish imkonini beruvchi, ularni yangilash yoki o'chirish funksiyasiga ega bo'lmagan tizimdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "NoSQL ma'lumotlar bazalari relyatsion jadvallar bilan cheklanmasdan qanday ma'lumotlar saqlash modellarini qo'llaydi?",
+    "A": "Hujjatli, kalit-qiymat, ustunli va graf kabi turli xil moslashuvchan modellardan foydalanadi.",
+    "B": "Faqatgina murakkab matematik formulalar va algoritmik mantiqiy tuzilmalar asosidagi modellar bilan ishlaydi.",
+    "C": "Faqatgina bir o'lchamli massivlar va ikki o'lchamli matritsalar shaklidagi qat'iy relyatsion modellar qo'llaydi.",
+    "D": "Faqatgina qog'oz ko'rinishida saqlanadigan ma'lumotlarni boshqarishga mo'ljallangan modellar bilan cheklanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "NoSQL ma'lumotlar bazalaridan 'Key-Value' modeli nimani anglatadi va u qaysi turdagi ilovalarda samarali qo'llaniladi?",
+    "A": "Har bir ma'lumotni kalit va qiymat juftligi sifatida saqlaydi, tezkor kesh va qiymatlarga murojaat uchun Redis misol bo'ladi.",
+    "B": "Ma'lumotlarni murakkab jadval tuzilmalarida saqlaydi, va Microsoft SQL Server unga oid muhim misol hisoblanadi.",
+    "C": "Ma'lumotlarni bog'lanishlar grafikasi shaklida joylashtiradi, Neo4j ushbu modelning mashhur namunasidir.",
+    "D": "Asosan katta hajmdagi ustunlar oilasida saqlanadi, va MongoDB bunday turdagi yondashuvni qo'llab-quvvatlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tizimlarda mijozlar, mahsulotlar va sotuvlar haqidagi ma'lumotlar yagona bazada saqlanishining asosiy afzalligi nimada?",
+    "A": "Hisobotlarni avtomatlashtirish, takroriy ma'lumotlarni kamaytirish va kerakli axborotni tez topishga yordam beradi.",
+    "B": "Faqatgina har bir bo'lim uchun alohida ma'lumotlarni saqlashga imkon beradi, bu esa ma'lumotlar almashinuvini murakkablashtiradi.",
+    "C": "Ma'lumotlarning xavfsizligini pasaytiradi, chunki bitta nuqtada to'plangan barcha axborotga kirish osonlashadi.",
+    "D": "Hisobotlarni faqatgina qo'lda tayyorlashni talab qiladi va avtomatik tahlil qilish imkoniyatlarini cheklaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "NoSQL ma'lumotlar bazalari relyatsion jadvallardan farqli o'laroq qanday modellarni qo'llaydi?",
+    "A": "Hujjatli, kalit-qiymat, ustunli va graf kabi ma'lumotlarni saqlash modellarini qo'llaydi.",
+    "B": "Faqat ierarxik tuzilmani qo'llab-quvvatlaydi va ma'lumotlarni kataloglar shaklida samarali saqlaydi.",
+    "C": "Qat'iy belgilangan sxemaga ega bo'lgan jadvalli modellarni to'liq o'zgartiradi va ularga asoslanmaydi.",
+    "D": "Matnli fayllar va XML formatidagi ma'lumotlarni maxsus strukturada saqlashga ustuvorlik beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ma'lumotlar bazasining asosiy vazifalaridan biri sifatida \"qidirish, saralash va filtrlash\" nimani anglatadi?",
+    "A": "Baza ichidan kerakli ma'lumotlarni topish, ularni ma'lum tartibda joylashtirish va saralab olish.",
+    "B": "Ma'lumotlarni turli manbalarga eksport qilish va ularni boshqa tizimlarga xavfsiz uzatish.",
+    "C": "Yangi ma'lumotlar kiritish yoki mavjud ma'lumotlarni to'liq o'zgartirish operatsiyalarini bajarish.",
+    "D": "Ma'lumotlar bazasining fizik joylashuvini o'zgartirish va uning diskda hajmini kamaytirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron hukumatda foydalanuvchilar tasnifiga ko‘ra 'G2C' modeli qanday ma’noni anglatadi?",
+    "A": "Davlat organlarining bevosita fuqarolarga yo‘naltirilgan elektron xizmat ko‘rsatish tizimi.",
+    "B": "Davlat muassasalarining tadbirkorlik subyektlari bilan o‘zaro hamkorlik qilish yo‘nalishi.",
+    "C": "Davlat tashkilotlarining o‘zaro ichki idoralararo axborot almashinuvini ta’minlash mexanizmi.",
+    "D": "Davlat boshqaruvi tizimi va unda xizmat qilayotgan xodimlar o‘rtasidagi raqamli munosabat.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron identifikatsiya va autentifikatsiya tushunchalari o‘rtasidagi asosiy farq nimadan iborat?",
+    "A": "Identifikatsiya shaxsning kimligini aniqlaydi, autentifikatsiya esa uning haqiqiyligini tekshiradi.",
+    "B": "Identifikatsiya xizmat narxini to‘lash, autentifikatsiya esa arizani ro‘yxatdan o‘tkazish bosqichidir.",
+    "C": "Identifikatsiya biometrik tekshiruv sanalsa, autentifikatsiya faqat login va parolni kiritish demakdir.",
+    "D": "Identifikatsiya davlat organi tomonidan, autentifikatsiya esa faqat foydalanuvchi tomonidan qilinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron raqamli imzo (ERI) qanday asosiy vazifalarni bajarish uchun xizmat qiladi?",
+    "A": "Elektron hujjat muallifini tasdiqlash va hujjatning butunligi o‘zgartirilmaganligini kafolatlash.",
+    "B": "Foydalanuvchining kompyuteriga viruslar va tashqi kiberhujumlar kirib kelishining oldini olish.",
+    "C": "Elektron to‘lov tizimlarida hisob raqamini bepul ochish va mablag‘larni avtomatik konvertatsiya qilish.",
+    "D": "Davlat xizmatlari portalida shaxsiy ma’lumotlarni cheklovlarsiz ochiq Internetga joylashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat xizmatlari yo‘nalishlaridan 'Nazorat va kuzatuv' xizmatining amaliy mazmuni nimani bildiradi?",
+    "A": "Yuborilgan ariza yoki murojaatning joriy holatini tizim orqali tekshirib borishni.",
+    "B": "Kerakli ma’lumotnoma va arxiv ko‘chirmalarini elektron shaklda qabul qilib olishni.",
+    "C": "Davlat boji va boshqa majburiy to‘lovlarni onlayn tarzda to‘liq amalga oshirishni.",
+    "D": "Yuridik shaxsni yoki yakka tartibdagi tadbirkorni reyestrga rasman kiritishni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron hujjat aylanishi tizimida qanday jarayonlar raqamli shaklda amalga oshiriladi?",
+    "A": "Hujjatlarni yaratish, ro‘yxatga olish, yuborish, kelishish, imzolash, saqlash va arxivlash.",
+    "B": "Faqatgina qog‘oz hujjatlarni skanerlab shaxsiy kompyuter xotirasida vaqtincha saqlab turish.",
+    "C": "Barcha rasmiy ma’lumotlarni elektron pochtaga yuborib, so‘ng asl nusxasini chop etish.",
+    "D": "Idora xodimlarining oylik maoshini hisoblash va faqat moliyaviy audit ishlarini yuritish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron davlat xizmatlarining keng joriy etilishi qanday bevosita natijaga olib keladi?",
+    "A": "Qog‘oz hujjatlar aylanishi qisqaradi va xizmat ko‘rsatishga ketadigan vaqt ancha kamayadi.",
+    "B": "Davlat idoralarida navbatlar soni ortadi va xizmat ko‘rsatish jarayoni murakkablashadi.",
+    "C": "Fuqarolarning shaxsiy murojaatlarini ko‘rib chiqish muddati noma’lum muddatga cho‘ziladi.",
+    "D": "Idoralararo ma’lumot almashish tezligi sekinlashib, texnik xatoliklar soni ko‘payadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gibrid bulutning asosiy xususiyati nimadan iborat?",
+    "A": "Xususiy va ommaviy bulut imkoniyatlarining birgalikdagi qoʻllanilishi orqali moslashuvchan yechimlarni taqdim etadi.",
+    "B": "Faqat bir tashkilotning ichki tarmoqlarida joylashgan serverlardan foydalanishga asoslangan bulut modelidir.",
+    "C": "Foydalanuvchilar uchun faqatgina ma'lum bir geografik mintaqada joylashgan serverlarda ma'lumotlarni saqlashga ruxsat beradi.",
+    "D": "Barcha ma'lumotlarni faqat bitta provayderning serverlarida saqlab, xavfsizlikni maksimal darajada ta'minlashga qaratilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Google Drive'ning asosiy funksiyalaridan biri sifatida quyidagilardan qaysi biri koʻrsatilgan?",
+    "A": "Papka yaratish, fayl yuklash va faylga ulashish huquqlarini belgilash, jumladan, ruxsat darajasini boshqarish imkoniyati.",
+    "B": "Faqat virtual serverlarni boshqarish va dasturiy ta'minotni joylashtirish uchun platforma taqdim etishga ixtisoslashgan xizmat.",
+    "C": "Onlayn ofis dasturlarini yaratish va ularni foydalanuvchilarning oʻz qurilmalarida ishlatish uchun litsenziyalar berish.",
+    "D": "Fayllarni faqat mahalliy tarmoqda saqlash va ularni boshqa foydalanuvchilar bilan shaxsiy ulanish orqali boʻlishish tizimi.",
+    "javob": "A"
+  },
+  {
+    "savol": "PaaS (Platforma xizmat sifatida) modelining asosiy vazifasi va u dasturchilar uchun qanday qulaylik yaratadi?",
+    "A": "Dastur ishlab chiqish, sinash va joylashtirish uchun tayyor platforma bilan ta'minlashdir.",
+    "B": "Foydalanuvchiga virtual serverlar va tarmoq resurslarini xizmat sifatida taqdim etish.",
+    "C": "Tayyor dasturiy ta'minotni internet orqali foydalanishga topshirish imkonini berish.",
+    "D": "Ma'lumotlar xavfsizligini ta'minlash va faqat lokal qurilmalarda saqlash imkoniyatini berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri bulutli saqlash xizmatlarining asosiy amallariga kirmaydi?",
+    "A": "Jismoniy server uskunasini o'rnatish va uni boshqarish, bu infratuzilma vazifasidir.",
+    "B": "Fayl va papka yaratish, yuklash va yuklab olish kabi amallarni bajarish.",
+    "C": "Fayllarni boshqa foydalanuvchilar bilan ulashish imkoniyatini ta'minlash.",
+    "D": "Versiyalarni koʻrish, tiklash va keraksiz fayllarni o'chirishni boshqarish.",
+    "javob": "A"
+  },
+  {
+    "savol": "OneDrive xizmatining Microsoft ekotizimi bilan integratsiyalashganligi nimani anglatadi va uning afzalliklari nimalarda?",
+    "A": "Microsoft 365 hujjatlari bilan ishlash va fayllarni sinxronlash imkoniyatini taqdim etadi.",
+    "B": "Faqatgina Google mahsulotlari bilan ishlashga mo'ljallangan mustaqil bulut xizmatidir.",
+    "C": "Hech qanday boshqa dasturiy ta'minot bilan integratsiyalashmagan, mustaqil saqlash xizmati.",
+    "D": "Faqat rasmlar va videolarni saqlash uchun mo'ljallangan, matnli hujjatlarni qo'llab-quvvatlamaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ta'limda bulutli xizmatlardan foydalanishning asosiy imkoniyatlari nimalardan iborat?",
+    "A": "Oʻquv materiallarini saqlash, topshiriqlarni yuborish, guruh boʻlib hujjat tayyorlash va masofaviy hamkorlikni amalga oshirish.",
+    "B": "Faqatgina talabalarning shaxsiy ma'lumotlarini markaziy serverda saqlash, ularni oʻquv jarayonida ishlatishni butunlay cheklash.",
+    "C": "An'anaviy darsliklarni raqamli formatga oʻtkazish va ularni faqatgina offline rejimda oʻqish imkoniyatini ta'minlash.",
+    "D": "Ta'lim muassasalarining moliyaviy hisobotlarini boshqarish va xodimlarning ish vaqtini nazorat qilish uchun yagona tizim yaratish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Blokcheyn arxitekturasining an’anaviy markazlashgan tizimlardan tub farqi nimada?",
+    "A": "Tizim ma’lumotlari yagona server o‘rniga bir nechta ishtirokchida saqlanishida.",
+    "B": "Tizim ma’lumotlari doimiy ravishda bitta boshqaruvchi tashkilotda to‘planishida.",
+    "C": "Tizim ma’lumotlari faqatgina tarmoq ma’muri ruxsati bilan ochiq saqlanishida.",
+    "D": "Tizim ma’lumotlari qog‘oz hujjatlar shaklida arxivga xavfsiz joylashtirilishida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Blokcheyn tarmog‘ida xesh qanday asosiy vazifani bajarish uchun qo‘llaniladi?",
+    "A": "Kriptografik hisob-kitob orqali ma’lumotlar yaxlitligini tekshirish uchun xizmat qiladi.",
+    "B": "Tarmoq foydalanuvchilariga operatsiyalarni bekor qilish vakolatini to‘liq taqdim etadi.",
+    "C": "Barcha bloklardagi amaliy ma’lumotlarni avtomatik ravishda qisqartirishga yo‘naltirilgan.",
+    "D": "Aloqa kanallarida uzatilayotgan barcha tranzaksiyalarning umumiy hajmini cheklab turadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Blokcheyn tarmog‘ida yangi blok qanday tartibda umumiy zanjirga qo‘shiladi?",
+    "A": "Tranzaksiya qoidalarga tekshirilib, blokka olinadi va konsensus orqali qo‘shiladi.",
+    "B": "Tranzaksiya faqat bosh administrator buyrug‘i bilan darhol umumiy tarmoqqa yoziladi.",
+    "C": "Tranzaksiya tekshiruvdan o‘tmasdan alohida fayl ko‘rinishida bulutga joylashtiriladi.",
+    "D": "Tranzaksiya dastlab qog‘ozda tasdiqlanib, keyin avtomatik ravishda serverga kiritiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Smart-kontrakt tushunchasining mazmuni qaysi javobda to‘g‘ri ifodalangan?",
+    "A": "Ma’lum shartlar bajarilganda avtomatik ravishda ishga tushuvchi maxsus dasturiy koddir.",
+    "B": "Qog‘oz shaklidagi rasmiy bitimlarning notarius tomonidan tasdiqlangan nusxalaridir.",
+    "C": "Faqat bank rahbari tomonidan tasdiqlanadigan yillik kredit shartnomalari tizimidir.",
+    "D": "Dasturchilar o‘rtasidagi mehnat munosabatlarini qayd etuvchi elektron ro‘yxat turidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ta’minot zanjirida blokcheyn texnologiyasidan foydalanish qanday imkoniyat beradi?",
+    "A": "Mahsulotning ishlab chiqaruvchidan iste’molchigacha bo‘lgan yo‘lini shaffof kuzatish.",
+    "B": "Mahsulot tannarxini hisoblashda inson omilini butunlay yo‘q qilib, narxni pasaytirish.",
+    "C": "Ombordagi barcha tovarlarni avtomatik ravishda soliq to‘lovlaridan ozod qilish tizimi.",
+    "D": "Tovarlarning jismoniy harakatini faqat sun’iy yo‘ldosh orqali masofadan to‘xtatib turish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Blokcheyn texnologiyasining asosiy afzalliklaridan biri qaysi javobda keltirilgan?",
+    "A": "Ma’lumotlar tarixini to‘liq kuzatish va taqsimlangan saqlash imkoniyati mavjudligi.",
+    "B": "Tranzaksiyalarni qayta ishlash tezligi har doim oddiy ma’lumotlar bazasidan yuqoriligi.",
+    "C": "Tarmoqda qilingan barcha xato to‘lovlarni foydalanuvchi istalgan payt bekor qilishi.",
+    "D": "Foydalanuvchi maxfiy kalitini yo‘qotganda hisobga kirishni osonlik bilan tiklashi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot xavfsizligi bo‘yicha blokcheyndan foydalanganda nimalarga rioya qilish kerak?",
+    "A": "Maxfiy kalitlarni asrash, kodni tekshirish hamda manzil va miqdorni nazorat qilish.",
+    "B": "Foydalanuvchi parollarini barcha ommaviy forumlarda ochiq e’lon qilib borish lozim.",
+    "C": "Barcha smart-kontraktlarni faqat markaziy server ma’murining ruxsati bilan yaratish.",
+    "D": "Har bir tranzaksiyadan so‘ng kompyuterning operatsion tizimini to‘liq qayta o‘rnatish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron savdo bosqichlari ketma-ketligida to'g'ri tartib qaysi javobda ko'rsatilgan?",
+    "A": "Qidirish, buyurtma berish, elektron to'lov, logistika hamda mijozni qo'llab-quvvatlash tizimi.",
+    "B": "Mahsulotni yetkazish, buyurtma shakllantirish, tovar qidirish va so'ngra to'lovni tasdiqlash.",
+    "C": "Elektron to'lov qilish, mijozni ro'yxatdan chiqarish, tovar tanlash va logistika kuzatuvi.",
+    "D": "Qayta aloqa o'rnatish, to'lovni qaytarish, tovar qidirish va buyurtmani bekor qilish jarayoni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron biznesda CRM tizimlarining bajaradigan asosiy vazifasi nimalardan iborat?",
+    "A": "Mijozlar ma'lumotlarini boshqarish, murojaatlarni qayd etish va aloqalarni muvofiqlashtirish.",
+    "B": "Barcha tovarlarning fizik omborlardagi qoldiqlarini hisoblab chiqish va qayta joylashtirish.",
+    "C": "Faqatgina xodimlarning oylik ish haqlarini avtomatlashtirilgan tarzda taqsimlab to'lash.",
+    "D": "Veb-saytning xavfsizlik devorini tashqi kiberhujumlardan mutlaq himoya qilish jarayoni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mobil ilovalardagi Push-bildirishnomalar biznes uchun qanday asosiy imkoniyatni taqdim etadi?",
+    "A": "Chegirma va aksiyalar to'g'risida tezkor xabar berib, mijozlarni qayta jalb etish imkonini.",
+    "B": "Serverdagi ma'lumotlar bazasining zaxira nusxasini avtomatik ravishda yaratish vazifasini.",
+    "C": "Foydalanuvchining hisobidagi mablag'larni avtomatik tarzda majburiy yechib olish usulini.",
+    "D": "Logistika tizimida yetkazib beruvchi kuryerning yo'l xaritasini sun'iy ravishda o'zgartirishni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron tijoratdagi 'Konversiya' ko'rsatkichi nimani anglatadi?",
+    "A": "Saytga tashrif buyuruvchilarning umumiy xaridni amalga oshirganlar ulushiga aylanish darajasi.",
+    "B": "Tanlangan muayyan hisobot davrida xaridorlar tomonidan rasmiylashtirilgan buyurtmalar soni.",
+    "C": "Bitta buyurtma doirasida to'langan pul mablag'larining o'rtacha arifmetik qiymati miqdori.",
+    "D": "Mijoz tomonidan buyurtma berilgan daqiqadan unga tovar yetkazib berilguncha ketgan vaqt.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron biznes faoliyatida 'O'rtacha chek' ko'rsatkichi qanday hisoblanadi yoki nimani bildiradi?",
+    "A": "Bitta buyurtmaning o'rtacha qiymatini (masalan, 185 000 so'm) ifodalovchi moliyaviy ko'rsatkich.",
+    "B": "Mijozlarning qayta xarid qilish ehtimoli darajasini ko'rsatuvchi nisbiy statistik birlik.",
+    "C": "Oy davomida veb-saytga tashrif buyurgan jami yangi foydalanuvchilarning umumiy miqdori.",
+    "D": "Kuryerlik xizmati orqali tovarlarni yetkazib berish uchun sarflanadigan o'rtacha kunlar soni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot xavfsizligini ta'minlashda ikki bosqichli autentifikatsiyaning vazifasi nima?",
+    "A": "Foydalanuvchi hisobiga kirishda paroldan tashqari qo'shimcha tasdiqlash kodi orqali himoyalash.",
+    "B": "Foydalanuvchining hisob raqamidagi pullarni avtomatik tarzda ikki xil valyutaga maydalab berish.",
+    "C": "Saytdagi tovarlar rasmlarini yuklash jarayonini ikki marotaba tezlashtirib optimallashtirish.",
+    "D": "Katalogdagi mahsulotlar ro'yxatini ikki xil xorijiy tillarga avtomatik tarzda tarjima qilish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Biznes modelini loyihalash bosqichlaridan biri bo'lgan 'Platforma' tanlash qanday natijaga olib keladi?",
+    "A": "Mahsulot qayerda sotilishini belgilab, aniq veb-sayt yoki mobil ilova turini tanlash natijasiga.",
+    "B": "Xaridorlar to'lovni qanday to'lashini hal qilib, bank plastik kartasi turini kiritish natijasiga.",
+    "C": "Mijozlarni jalb qilish uchun mo'ljallangan yillik reklama strategiyasini to'liq tasdiqlashiga.",
+    "D": "Tovarlar qanday transport vositalarida yetkazilishini ifodalovchi marshrutlar xaritasiga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustahkamlovchi o‘qitish (Reinforcement learning) jarayoni qanday tamoyil asosida amalga oshiriladi?",
+    "A": "Tizim tomonidan bajarilgan harakatlar va ularning yakuniy natijalari asosida muayyan strategiyani o‘rganadi.",
+    "B": "O‘tmishdagi barcha tozalangan jadval ma’lumotlarini faqat oldindan berilgan tayyor javoblar bilan solishtiradi.",
+    "C": "Mijozlarning yosh toifalarini hisobga olmasdan, ularni o‘xshash sarf-xarajatlar bo‘yicha to‘dalarga jamlaydi.",
+    "D": "Kredit qaytarish ehtimolini aniqlash uchun faqatgina shaxsiy ma’lumotlarning arxividan nusxa ko‘chiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mashinali o‘qitishdagi tasniflash (classification) vazifasining tub mohiyati nimani anglatadi?",
+    "A": "Obyektlarni oldindan belgilangan aniq sinflarga, masalan, operatsiyalarni oddiy yoki shubhaliga ajratishni.",
+    "B": "Kelgusi oylarda kutilayotgan mahsulot tannarxining o‘zgarishini aniq sonli ko‘rsatkichlarda hisoblab chiqishni.",
+    "C": "O‘xshash xususiyatli yangi tovarlarni hech qanday boshlang‘ich mezonlarsiz erkin guruhlarga taqsimlashni.",
+    "D": "Korxonaning yillik moliyaviy balans hisobotlarini avtomatik tarzda chop etish va arxivda saqlashni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bank tizimida firibgarlikni aniqlash (fraud detection) modellari qanday vazifani bajaradi?",
+    "A": "Ko‘plab tranzaksiyalar orasidan odatiy xatti-harakatlardan chetga chiquvchi shubhali holatlarni aniqlaydi.",
+    "B": "Barcha mijozlarning omonat hisobvaraqlariga foizlarni avtomatik hisoblab, to‘lovlarni amalga oshiradi.",
+    "C": "Mijozlarning istaklariga mos yangi kredit turlarini yaratib, ularni ommaviy axborot vositalarida yoyadi.",
+    "D": "Bank xodimlarining oylik ish samaradorligini baholab, lavozimlarini oshirish to‘g‘risida buyruq tuzadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Logistika jarayonlarida ma’lumotlarga asoslangan modellar qaysi masalalarni optimallashtiradi?",
+    "A": "Talabni prognozlash, yetkazib berish vaqtini baholash va eng maqbul transport yo‘nalishlarini aniqlashni.",
+    "B": "Faqat haydovchilarning shaxsiy salomatlik ko‘rsatkichlarini nazorat qilib, tibbiy ko‘riklarni belgilashni.",
+    "C": "Yo‘l harakati qoidalarini mustaqil ravishda o‘zgartirish va transport vositalarini ro‘yxatga olishni.",
+    "D": "Korxonaning yillik moliyaviy auditini o‘tkazib, soliq idoralariga topshiriladigan hujjatlarni yozishni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Buxgalteriya va moliyaviy tahlilda sun’iy intellekt vositalarining o‘rni nimadan iborat?",
+    "A": "Raqamli ma’lumotlardagi takroriy operatsiyalarni aniqlash va muntazam jarayonlarni avtomatlashtirishdir.",
+    "B": "Barcha moliyaviy qarorlarni inson aralashuvisiz, mustaqil ravishda yakuniy ijro uchun qabul qilishdir.",
+    "C": "Korxonaning pul mablag‘larini hech qanday ruxsatsiz xorijiy qimmatli qog‘ozlar bozoriga joylashtirishdir.",
+    "D": "Faqatgina xodimlarning ishga kelish va ketish vaqtlarini belgilovchi turniket tizimini boshqarishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sun’iy intellekt texnologiyalarining asosiy cheklovlari va zaif jihatlari qaysi javobda ko‘rsatilgan?",
+    "A": "Natijalarni tushuntirish qiyinligi, ma’lumot sifatiga qaramlik hamda mutaxassislar talab qilinishidir.",
+    "B": "Tizimning juda tez ishlashi, inson omilining yo‘qolishi va katta hajmdagi xotiraning bo‘sh qolishidir.",
+    "C": "Faqat iqtisodiyot sohasida qo‘llanishi mumkinligi va boshqa fan tarmoqlariga mutlaqo to‘g‘ri kelmasligidir.",
+    "D": "Hisoblash quvvatlarining keraksiz darajada arzonligi hamda xalqaro standartlarning yo‘qligi hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Generativ sun’iy intellektdan iqtisodiy faoliyatda foydalanishning to‘g‘ri yondashuvi qanday bo‘lishi lozim?",
+    "A": "Hisobot loyihalarini tayyorlashda foydalanib, olingan natijalarni faktlar bo‘yicha tekshirish zarur.",
+    "B": "Yaratilgan har qanday moliyaviy hisobotni mutaxassis ko‘rigisiz zudlik bilan rasmiy hujjat qilish kerak.",
+    "C": "Korxonaning butun buxgalteriya hisobini generativ modelga topshirib, inson nazoratini to‘xtatish kerak.",
+    "D": "Faqat badiiy matnlar tuzish bilan cheklanib, iqtisodiy ko‘rsatkichlar bilan ishlashga ruxsat bermaslikdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Foydalanuvchining kimligini tekshirish jarayoni xavfsizlik terminologiyasida qanday nomlanadi?",
+    "A": "Autentifikatsiya jarayoni",
+    "B": "Avtorizatsiya boshqaruvi",
+    "C": "Hisobdorlik nazorati tiz",
+    "D": "Kriptografiya algoritmi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tizimda foydalanuvchiga qaysi resurslardan foydalanish mumkinligini belgilash jarayoni qanday ataladi?",
+    "A": "Avtorizatsiya jarayoni deb yuritiladi",
+    "B": "Autentifikatsiya amali deb yuritiladi",
+    "C": "Monitoring vositasi deb hisoblanadi",
+    "D": "Xesh-funksiya hisobi deb hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Foydalanuvchini aldab uning login, parol yoki maxfiy ma'lumotlarini olishga qaratilgan hujum turi nima?",
+    "A": "Fishing hujumlari",
+    "B": "Ransomware dasturi",
+    "C": "Shifrlash usullari",
+    "D": "Monitoring tizimi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tizimdagi xodimlarga faqat o'z vazifasini bajarishi uchungina ruxsat berish qaysi qoidaga asoslanadi?",
+    "A": "Eng kam imtiyoz tamoyiliga",
+    "B": "Yaxlitlikni tekshirishga",
+    "C": "Doimiy monitoring o'tkazish",
+    "D": "Ochiq kalitli kriptotizimga",
+    "javob": "A"
+  },
+  {
+    "savol": "Simmetrik shifrlash algoritmining o'ziga xos xususiyati nimadan iborat?",
+    "A": "Shifrlash va deshifrlash uchun aynan bir xil kalit qo'llanilishi",
+    "B": "Ochiq va yopiq kalitlar juftligidan birgalikda foydalanilishi",
+    "C": "Ma'lumotlar hajmini o'zgartirmasdan faqat uning nusxasini olish",
+    "D": "Kalit ishlatmasdan ma'lumotni to'g'ridan-to'g'ri himoyalash usuli",
+    "javob": "A"
+  },
+  {
+    "savol": "Hujjatning muallifini tasdiqlash va uning o'zgarmaganligini nazorat qilish uchun nima ishlatiladi?",
+    "A": "Elektron raqamli imzo",
+    "B": "Antivirus skanerlari",
+    "C": "Tarmoqlararo firewall",
+    "D": "Masofaviy ekran qulfi",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot xavfsizligini ta'minlashning tashkiliy usullariga qaysi chora tegishli hisoblanadi?",
+    "A": "Axborot xavfsizligi siyosatini ishlab chiqish va qoidalarni joriy etish",
+    "B": "Kompyuterga eng so'nggi rusumdagi antivirus dasturini o'rnatib qo'yish",
+    "C": "Tarmoq marshrutizatoriga yangi texnik xavfsizlik vositasini ulash ishi",
+    "D": "Barcha elektron xatlarni avtomatik tarzda simmetrik usulda shifrlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot-kommunikatsion texnologiyalar tushunchasi qaysi ikkita asosiy tarkibiy qismni o'zida birlashtiradi?",
+    "A": "Axborot texnologiyalari hamda telekommunikatsiya texnologiyalarini",
+    "B": "Iqtisodiy tahlil vositalari hamda buxgalteriya hisobi dasturlarini",
+    "C": "Mikroiqtisodiy modellar hamda ishlab chiqarish monitoring tizimini",
+    "D": "Boshqaruv strategiyalari hamda xodimlarni rag'batlantirish usulini",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishlab chiqarish korxonalarida umumiy resurslarni rejalashtirish va boshqarish uchun qo'llaniladigan tizim qaysi?",
+    "A": "ERP (Enterprise Resource Planning) tizimi",
+    "B": "CRM (Customer Relationship Management) tizimi",
+    "C": "SEO (Search Engine Optimization) majmuasi",
+    "D": "GPS (Global Positioning System) xizmatlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo'jaligida 'aniq dehqonchilik' (precision agriculture) texnologiyasi qanday vazifani bajarishga yo'naltirilgan?",
+    "A": "Tuproq va ekinlar holatini masofadan monitoring qilish hamda sug'orishni avtomatlashtirishga",
+    "B": "Faqatgina qishloq xo'jaligi mahsulotlarini xorijiy davlatlarga sotish bo'yicha shartnomalar tuzishga",
+    "C": "Fermer xo'jaliklaridagi ishchilar sonini sun'iy tarzda oshirib yangi ish o'rinlarini ko'paytirishga",
+    "D": "Mineral o'g'itlarni hech qanday me'yorsiz barcha yer maydonlariga bir xilda doimiy ravishda sepishga",
+    "javob": "A"
+  },
+  {
+    "savol": "AKTdan samarali iqtisodiy samara olish uchun texnik infratuzilmadan tashqari yana nimalar talab etiladi?",
+    "A": "Institutsional islohotlar, huquqiy baza va kadrlar malakasini uyg'un tarzda rivojlantirish",
+    "B": "Faqat xorijiy texnologik uskunalarni katta miqdordagi mablag' evaziga muntazam xarid qilish",
+    "C": "Korxonadagi barcha boshqaruv vakolatlarini butunlay sun'iy intellekt nazoratiga topshirish",
+    "D": "Iqtisodiyotning an'anaviy tarmoqlaridagi korxonalarni butunlay yopib IT sohasiga o'tkazish",
+    "javob": "A"
+  },
+  {
+    "savol": "O'zbekistonda milliy iqtisodiyotni raqamlashtirish qaysi strategik hujjat doirasida amalga oshirilmoqda?",
+    "A": "\"Raqamli O'zbekiston – 2030\" strategiyasi doirasida",
+    "B": "\"Sanoatni modernizatsiya qilish – 2025\" konsepsiyasida",
+    "C": "\"Elektron tijoratni kengaytirish – 2022\" dasturi asosida",
+    "D": "\"Telekommunikatsiyani rivojlantirish – 2040\" rejasida",
+    "javob": "A"
+  },
+  {
+    "savol": "Kelajakda milliy iqtisodiyot raqobatbardoshligini oshiruvchi istiqbolli texnologik yo'nalishlar qatoriga nimalar kiradi?",
+    "A": "Sun'iy intellekt, katta ma'lumotlar tahlili, buyumlar interneti va 5G aloqa tizimlari",
+    "B": "Qo'lda hisoblash jadvallari, analogli aloqa vositalari hamda mexanik yozuv mashinkalari",
+    "C": "Mahalliy kabel televideniyesi tarmoqlari va ovozli peyjer aloqasini qayta joriy qilish",
+    "D": "Banklararo hujjat almashinuvida faqat qog'oz kuryerlik xizmatlariga qaytish mexanizmi",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot tizimi deganda maʼlumotlarni yigʻish, saqlash, izlash, qayta ishlash, uzatish va foydalanuvchiga taqdim etishni ta'minlaydigan nima tushuniladi?",
+    "A": "Oʻzaro bogʻlangan vositalar, dasturlar, ma'lumotlar va tashkiliy jarayonlar majmuasi.",
+    "B": "Faqatgina ma'lumotlar bazasi va unda saqlanadigan barcha turdagi axborotlar toʻplami.",
+    "C": "Korxona ichki jarayonlarini avtomatlashtiruvchi barcha kompyuter tarmoqlari.",
+    "D": "Rahbarlarning kundalik qaror qabul qilishida yordam beruvchi xizmatlar yigʻindisi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron jadvallarda iqtisodiy modellarni qanday tashkil etish mumkin va bu jarayon qanday amalga oshiriladi?",
+    "A": "Ustun nomlari kiritilib, boshlang'ich ma'lumotlar joylashtiriladi, formulalar yordamida hisoblanadi.",
+    "B": "Faqatgina grafiklar va diagrammalar yordamida vizualizatsiya qilinadi, jadvallar ishlatilmaydi.",
+    "C": "Maxsus dasturlash tillaridan foydalanib, murakkab algoritmlar yaratiladi, so'ngra ishga tushiriladi.",
+    "D": "Faqatgina matnli ma'lumotlarni kiritish orqali tahlil qilish, raqamli formulalarsiz amalga oshiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqt omili boʻyicha modellar qanday turlarga bo'linadi va ularning farqi nimada?",
+    "A": "Statik model ma'lum bir vaqt holatini ifodalasa, dinamik model koʻrsatkichlarning vaqt davomida oʻzgarishini koʻrsatadi.",
+    "B": "Statik model faqat kelajakni prognoz qiladi, dinamik model esa hozirgi holatni tahlil qiladi.",
+    "C": "Dinamik model aniq formulalar asosida ishlaydi, statik model esa faqat taxminlarga asoslanadi.",
+    "D": "Statik va dinamik modellar orasida katta farq yo'q, ular bir xil ma'lumotlarni turli koʻrinishda taqdim etadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot tizimi tushunchasi nimani anglatadi?",
+    "A": "Ma'lumotlarni yigʻish, saqlash, izlash va qayta ishlashni ta'minlovchi vositalar majmuasi.",
+    "B": "Faqatgina ma'lumotlarni saqlash va ularni hisobot shaklida taqdim etishga qaratilgan usul.",
+    "C": "Korxona faoliyatini toʻliq avtomatlashtirishga xizmat qiladigan texnik qurilmalar.",
+    "D": "Tashkilot ichidagi kommunikatsiyalarni boshqarishga moʻljallangan dasturlar yigʻindisi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot tizimi boshqaruv qarorlarini qabul qilishda qanday yordam beradi?",
+    "A": "Ma'lumotlarni tezroq yigʻish, qayta ishlash va tahlil qilib, asosli qarorlar uchun asos yaratadi.",
+    "B": "Faqatgina moliyaviy hisobotlarni avtomatik tarzda shakllantirish orqali yordam beradi.",
+    "C": "Xodimlarning ish faoliyatini nazorat qilish va ularning samaradorligini baholashda yordam beradi.",
+    "D": "Yangi texnologiyalarni joriy qilish va korxonaning infratuzilmasini modernizatsiya qilish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron jadvallarda iqtisodiy modellarni qanday tashkil etish mumkin?",
+    "A": "Ustun nomlari kiritilib, boshlangʻich ma'lumotlar joylashtirilib, formulalar orqali hisoblanadi.",
+    "B": "Faqatgina barcha ma'lumotlarni bitta katakka kiritish va ularni qoʻlda tahlil qilish orqali.",
+    "C": "Maxsus dasturlash tilidan foydalanib, murakkab algoritmlarni yozish va ularni kompilyatsiya qilish.",
+    "D": "Bir nechta alohida fayllarni yaratib, har bir faylda ma'lumotlarning bir qismini saqlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy jarayonlarni modellashtirishning asosiy maqsadi nima?",
+    "A": "Iqtisodiy jarayonni tushuntirish, holatini baholash, variantlarni solishtirish va qarorlarni asoslash.",
+    "B": "Faqatgina ma'lumotlarni yigʻish va ularni statistik usullar bilan tahlil qilish orqali prognozlar tuzish.",
+    "C": "Kompyuterda turli dasturlash tillarini oʻrganish va ulardan amaliy loyihalarda foydalanish.",
+    "D": "Axborot xavfsizligini ta'minlash, ma'lumotlarni shifrlash va ularga ruxsatsiz kirishni oldini olish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy dasturiy mahsulotlar tushunchasining asosiy mazmun-mohiyati nimalardan iborat?",
+    "A": "Xo‘jalik sub’yektlarining faoliyatini yuritish, tahlil qilish va boshqarish tizimidir.",
+    "B": "Faqatgina davlat soliq idoralari uchun hisobotlarni yuboruvchi dasturiy vositalardir.",
+    "C": "Banklararo transchegaraviy xalqaro hisob-kitoblarni amalga oshirish mexanizmidir.",
+    "D": "Korxonaning texnik xavfsizlik va ichki aloqa tizimini ta’minlovchi platformasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Korxonaning barcha bo‘limlarini yagona axborot maydonida birlashtiruvchi dasturiy ta’minot qaysi?",
+    "A": "ERP tizimlari (korxona resurslarini kompleks rejalashtirish dasturlari).",
+    "B": "CRM tizimlari (faqatgina xaridorlar bazasini shakllantiruvchi vositalar).",
+    "C": "SCM tizimlari (xomashyo va tayyor mahsulot ta’minotini boshqaruvchilar).",
+    "D": "ABS tizimlari (tijorat banklarining mijozlar bilan hisob-kitob dasturi).",
+    "javob": "A"
+  },
+  {
+    "savol": "Mijozlar bilan munosabatlarni boshqarish dasturiy vositalari qaysi qisqartma bilan yuritiladi?",
+    "A": "CRM tizimlari.",
+    "B": "ERP vositalari.",
+    "C": "SCM platformasi.",
+    "D": "ABS dasturlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "FinTech rivojlanishining birinchi bosqichi (XX asr ikkinchi yarmi) qaysi voqealar bilan belgilanadi?",
+    "A": "Elektron hisob-kitoblar, bankomatlar va to‘lov kartalarining paydo bo‘lishi bilan.",
+    "B": "Mobil ilovalar, blokcheyn tizimlari hamda sun’iy intellektning kirib kelishi bilan.",
+    "C": "Internet orqali xizmat ko‘rsatish va onlayn brokerlikning yo‘lga qo‘yilishi bilan.",
+    "D": "Markazlashmagan moliya (DeFi) va aqlli kontraktlar platformasi yaratilishi bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi kriptovalyuta (Bitcoin) nechanchi yilda FinTech sohasida yangi paradigma sifatida yuzaga keldi?",
+    "A": "2009-yilda.",
+    "B": "2000-yilda.",
+    "C": "2015-yilda.",
+    "D": "1998-yilda.",
+    "javob": "A"
+  },
+  {
+    "savol": "RegTech (tartibga solish texnologiyalari) yo‘nalishining asosiy vazifasi nima hisoblanadi?",
+    "A": "Moliyaviy institutlarning qonunchilik talablariga rioya etishini avtomatlashtirish.",
+    "B": "Mijozlar uchun eng arzon iste’mol kreditlarini qidirib topish va ajratish.",
+    "C": "Aksiyadorlik jamiyatlari aksiyalari narxini sun’iy ravishda oshirishni ta’minlash.",
+    "D": "Mobil ilovalar orqali o‘zaro bepul xabar almashish tizimlarini yo‘lga qo‘yish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ochiq bank tizimi (Open Banking) konsepsiyasi qanday amaliy imkoniyatni taqdim etadi?",
+    "A": "Moliyaviy xizmat ko‘rsatuvchilar o‘rtasida xavfsiz ma’lumot almashinuvini ta’minlaydi.",
+    "B": "Mijozlarning bankdagi barcha hisoblarini mutlaqo sir saqlanmasdan e’lon qiladi.",
+    "C": "Tijorat banklarining faoliyatini to‘liq to‘xtatib, ularni bir tizimga birlashtiradi.",
+    "D": "Kredit qarzdorliklarini to‘lamagan fuqarolarning hisoblarini avtomatik yopadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oddiy matn muharrirlari (plain text editors) va matn protsessorlarining asosiy farqi nimada?",
+    "A": "Oddiy muharrirlar faqat matnni saqlaydi, protsessorlar esa formatlash imkonini beradi.",
+    "B": "Oddiy muharrirlar bulutda saqlanadi, protsessorlar esa faqat lokal tarzda o‘rnatiladi.",
+    "C": "Oddiy muharrirlar grafik interfeysga ega, protsessorlar esa matnli buyruqda ishlaydi.",
+    "D": "Oddiy muharrirlar faqat jadvallar tuzadi, protsessorlar esa dasturiy kodlarni yozadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat muassasalarida dasturiy ta’minot litsenziyasi xarajatlarini kamaytirish uchun qaysi dasturlar tavsiya etiladi?",
+    "A": "LibreOffice Writer hamda OpenOffice Writer dasturlari",
+    "B": "Microsoft Word va WordStar kabi pullik tizimlar bazasi",
+    "C": "Visual Studio Code hamda Sublime Text dasturiy to‘plami",
+    "D": "Notion va Obsidian kabi jamoaviy bilimlar bazasi tizimi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bulutli matn muharrirlaridan foydalanishda yuzaga kelishi mumkin bo‘lgan asosiy xavf yoki cheklov nima?",
+    "A": "Internet aloqasiga bog‘liqlik va ma’lumotlar maxfiyligi bilan bog‘liq xavotirlar",
+    "B": "Shriftlar va jadvallar bilan ishlashda formatlash imkoniyatlarining yo‘qligi",
+    "C": "Hujjatlarning avtomatik tarzda PDF formatiga eksport qilinish imkoni yo‘qligi",
+    "D": "Kompyuter xotirasiga o‘rnatilmasdan bir nechta nusxalarni birga yurita olmaslik",
+    "javob": "A"
+  },
+  {
+    "savol": "Sun’iy intellekt asosidagi matn muharrirlaridan foydalanishda foydalanuvchilar qaysi masalaga alohida e’tibor qaratishlari lozim?",
+    "A": "Matnning haqiqiyligi, axborotning ishonchliligi hamda mualliflik huquqlariga",
+    "B": "Sahifa chetidagi kolontitullar va shrift o‘lchamining doimiy mosligiga qat’iy",
+    "C": "Kompyuter monitorining ranglar spektri hamda displey yangilanish chastotasiga",
+    "D": "Hujjatlar hajmining fayl tizimida egallagan diskdagi umumiy baytlar miqdoriga",
+    "javob": "A"
+  },
+  {
+    "savol": "Dastlabki matn muharrirlari (1960–1970-yillar) qanday o‘ziga xos xususiyatga ega bo‘lgan?",
+    "A": "Grafik interfeysga ega bo‘lmagan va buyruqlar faqat matn ko‘rinishida kiritilgan",
+    "B": "Foydalanuvchilarga sichqoncha vositasida menyulardan erkin foydalanish berilgan",
+    "C": "Katta hajmdagi rasmlar va diagrammalarni avtomatik tarzda kiritish yo‘naltirilgan",
+    "D": "Bulutli serverlar orqali bir necha xodimning masofadan birga ishlashini ta’minlagan",
+    "javob": "A"
+  },
+  {
+    "savol": "Matn muharrirlarida \"versiyalarni boshqarish va o‘zgarishlarni kuzatish\" funksiyasi qanday amaliy imkoniyatni beradi?",
+    "A": "Tahrirlar tarixini saqlash, taklif kiritish hamda izohlar qoldirish",
+    "B": "Barcha matnlarni chet tillariga avtomatik va tezkor tarjima qilish",
+    "C": "Shriftlarning o‘lchami va ranglarini bir zumda to‘liq qayta tiklash",
+    "D": "Faqat dasturiy kodlar uchun sintaktik qoidalarni tekshirishni yoqish",
+    "javob": "A"
+  },
+  {
+    "savol": "Ta’lim tizimida o‘qituvchi va talabalar uchun matn muharrirlarining qaysi imkoniyati katta qulaylik yaratadi?",
+    "A": "Bitiruv malakaviy ishlarida mundarija va bibliografiyani avtomatik tuzish",
+    "B": "Dasturiy ta’minotning boshlang‘ich kodini mustaqil ravishda qayta yozish",
+    "C": "Operatsion tizimlarni yangilash jarayonini bevosita dastur ichidan boshlash",
+    "D": "Barcha hisoblash mashinalarini yagona lokal tarmoq serveriga tezkor ulash",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron jadvallar tarixida shaxsiy kompyuterlar uchun yaratilgan ilk dastur qaysi hisoblanadi?",
+    "A": "1979-yilda moliyaviy hisob-kitoblar uchun taqdim qilingan VisiCalc dasturi.",
+    "B": "1980-yillarda hisobchilarga mo‘ljallab ommalashgan Lotus 1-2-3 dasturi.",
+    "C": "1985-yilda bozorga chiqarilgan grafik interfeysli Microsoft Excel dasturi.",
+    "D": "2000-yillarning ikkinchi yarmida ishlab chiqilgan Google Sheets dasturi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Katta jadvallardan mahsulot kodi orqali uning narxini tezkor topishda qaysi funksiyalar ishlatiladi?",
+    "A": "Ma’lumotlar bazasidan qidirish vazifasini bajaruvchi VLOOKUP yoki XLOOKUP.",
+    "B": "Barcha musbat sonli elementlarning yig‘indisini hisoblovchi SUMIF amali.",
+    "C": "Jadvaldagi bo‘sh bo‘lmagan barcha yacheykalarni sanovchi COUNTA usuli.",
+    "D": "Bozor dinamikasining istiqbolini hisoblab beruvchi FORECAST formulasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Muayyan shart bajarilgandagina ma’lumotlar yig‘indisini hisoblash uchun qaysi funksiya qo‘llaniladi?",
+    "A": "Belgilangan mezonga asosan hisob-kitobni amalga oshiruvchi SUMIF funksiyasi.",
+    "B": "Barcha oraliqdagi kataklarning oddiy arifmetik o‘rtachasini topuvchi AVERAGE.",
+    "C": "Faqat investitsiya loyihasining o‘zini qoplash muddatini baholovchi IRR amali.",
+    "D": "Berilgan qatordagi maksimal miqdorni ko‘rsatib beruvchi standart MAX amali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Cheklangan resurslar sharoitida maksimal foyda olish rejasini tuzishda qaysi maxsus vosita qo‘llanadi?",
+    "A": "Matematik dasturlash usullariga tayanuvchi Solver optimallashtirish vositasi.",
+    "B": "Faqat satrlarni alifbo tartibida to‘g‘rilab beruvchi saralash mexanizmi.",
+    "C": "Har bir katakdagi ma’lumot turini cheklovchi validatsiya parametrlari to‘plami.",
+    "D": "Diagrammalarning tashqi dizaynini avtomatik sozlovchi grafik elementlar paneli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jadval muharririda optimallashtirish masalasini yechishda foydalanuvchi qanday parametrlarni kiritadi?",
+    "A": "Maqsad funksiyasini, boshqariluvchi o‘zgaruvchilarni hamda mavjud cheklovlarni.",
+    "B": "Faqat kataklarning shrift o‘lchamini, fon ranglarini va jadvalning chiziqlarini.",
+    "C": "Amal qilish muddatini, hujjat muallifining ismini va chop etish sahifa sonini.",
+    "D": "Buxgalteriya schyotlar raqamini, soliq stavkalarini va hisobchi parollarini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Jadval muharrirlari sohasining kelajakdagi rivojlanish yo‘nalishlariga nimalar kiradi?",
+    "A": "Sun’iy intellekt vositalari integratsiyasi va bulutli hamkorlikning kengayishi.",
+    "B": "Faqat bir foydalanuvchiga mo‘ljallangan oflayn dasturlar tizimiga qaytilishi.",
+    "C": "Murakkab matematik formulalardan butunlay voz kechilib matnga o‘tilishi.",
+    "D": "Foydalanuvchilar malakasini talab qilmaydigan cheklangan modellar yaratilishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "1987-yilda taqdimot dasturlari rivojlanishida qanday muhim burilish yuz berdi?",
+    "A": "Microsoft PowerPoint dasturining yaratilishi sodir bo‘ldi",
+    "B": "Google Slides bulutli dasturining amaliyotga kiritilishi",
+    "C": "Canva onlayn platformasining keng jamoatchilikka taqdimi",
+    "D": "Prezi tizimining dinamik zum funksiyasi tatbiq etilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "LibreOffice Impress dasturidan foydalanishning asosiy iqtisodiy sababi nima?",
+    "A": "Ochiq manbali va bepul bo‘lib litsenziya xarajatlarini tejash",
+    "B": "Murakkab pullik obunalar orqali yuqori daromad olish imkoni",
+    "C": "Tijoriy reklama bannerlarini avtomatik slaydga joylashtirish",
+    "D": "Faqat qimmatbaho serverlarda yopiq formatda faoliyat yuritish",
+    "javob": "A"
+  },
+  {
+    "savol": "Samarali taqdimot tuzishda bitta slaydning mazmuniy hajmiga qanday talab qo‘yiladi?",
+    "A": "Har bir slayd faqat bitta asosiy fikrni aks ettirishi lozim",
+    "B": "Har bir slaydda mavzuning barcha tafsilotlari bo‘lishi lozim",
+    "C": "Har bir slayd maydoni to‘liq matnlar bilan to‘ldirilishi lozim",
+    "D": "Har bir slaydda kamida beshta mustaqil g‘oya berilishi lozim",
+    "javob": "A"
+  },
+  {
+    "savol": "Sun’iy intellektga asoslangan zamonaviy taqdimot vositalarining asosiy funksiyasi nimadan iborat?",
+    "A": "Matn asosida avtomatik ravishda slaydlar tuzilmasini tezkorlik bilan yaratish",
+    "B": "Notiqning jonli audio nutqini butunlay bekor qilib inson o‘rniga so‘zlash",
+    "C": "Taqdimotdagi faktik ma’lumotlarni muallif ruxsatisiz butunlay o‘chirib yuborish",
+    "D": "Faqat internet tarmog‘isiz ishlaydigan murakkab operatsion tizimlar tuzish",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron pochta (e-mail) xizmatining asosiy qoʻllanish maqsadi nima?",
+    "A": "Ish yozishmalari, hujjatlar va turli bildirishnomalarni tezkor yuborish uchun keng qoʻllaniladi.",
+    "B": "Faqat onlayn oʻyinlar va koʻngilochar dasturlarni yuklab olish imkoniyatini ta'minlaydi.",
+    "C": "Veb-saytlarni yaratish va ularni internetda joylashtirish uchun dasturlash vositasi sifatida ishlatiladi.",
+    "D": "Faqatgina masofaviy uchrashuvlar va videokonferensiyalarni tashkil etishga xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xarajat tejalishi koʻrsatkichini aniqlashda qaysi hisoblash namunasidan foydalaniladi?",
+    "A": "Eski xarajat - Yangi xarajat formulasi raqamlashtirish natijasida kamaygan xarajatlarni ifodalaydi.",
+    "B": "Onlayn savdo / Jami savdo × 100% formulasi umumiy savdodagi onlayn savdo hissasini koʻrsatadi.",
+    "C": "Natija / Xodimlar soni formulasi bir xodimga toʻgʻri keladigan natijani aniqlash uchun ishlatiladi.",
+    "D": "Xaridlar / Tashriflar × 100% formulasi sayt tashriflaridan xaridga o'tish darajasini oʻlchaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "WAN (Wide Area Network) tarmogʻi qaysi turdagi hududlarni qamrab oladi?",
+    "A": "Katta hududlarni va mamlakatlarni qamrab oluvchi, uzoq masofalardagi ofis va filiallar oʻrtasidagi aloqani ta'minlaydigan tarmoq.",
+    "B": "Faqat bir binodagi ish stansiyalarini oʻzaro bogʻlaydigan, ma'lumot uzatish tezligi yuqori boʻlgan kichik miqyosdagi tarmoq.",
+    "C": "Bitta shahar ichidagi universitet kampuslari yoki davlat idoralarini birlashtiruvchi, oʻrtacha masofali aloqani ta'minlaydigan tizim.",
+    "D": "Cheklangan geografik hududda, faqat bir tashkilotning ichki kommunikatsiyalarini boshqarish uchun moʻljallangan, yopiq tarmoq.",
+    "javob": "A"
+  },
+  {
+    "savol": "Videokonferensiya xizmati asosan qanday maqsadlarda ishlatiladi?",
+    "A": "Masofaviy uchrashuvlar, onlayn darslar va biznes muzokaralarini amalga oshirish, real vaqt rejimida samarali muloqot qilish uchun.",
+    "B": "Katta hajmdagi ma'lumotlarni internet orqali xavfsiz saqlash va ularga turli qurilmalar orqali istalgan vaqtda kirish imkoniyatini ta'minlash.",
+    "C": "Elektron pochta orqali rasmiy hujjatlarni almashish va xabarnomalarni yuborish uchun asosiy aloqa kanali sifatida samarali xizmat qilish.",
+    "D": "Tovarlar va xizmatlar uchun toʻlovlarni onlayn shaklda amalga oshirish, bank kartalari yoki elektron hamyonlar orqali pul oʻtkazish vositasi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar korxonaning an'anaviy savdosi 72 000 000 soʻm, onlayn savdosi 48 000 000 soʻmni tashkil etsa, onlayn savdoning jami savdodagi ulushi qancha?",
+    "A": "40% (Jami savdo = 72 000 000 + 48 000 000 = 120 000 000 soʻm. Onlayn savdo ulushi = 48 000 000 / 120 000 000 × 100% = 40%)",
+    "B": "30% (Jami savdo = 72 000 000 + 48 000 000 = 120 000 000 soʻm. Onlayn savdo ulushi = 48 000 000 / 120 000 000 × 100% = 40%)",
+    "C": "60% (Jami savdo = 72 000 000 + 48 000 000 = 120 000 000 soʻm. Onlayn savdo ulushi = 48 000 000 / 120 000 000 × 100% = 40%)",
+    "D": "50% (Jami savdo = 72 000 000 + 48 000 000 = 120 000 000 soʻm. Onlayn savdo ulushi = 48 000 000 / 120 000 000 × 100% = 40%)",
+    "javob": "A"
+  },
+  {
+    "savol": "Internet xizmatlaridan foydalanish qanday xarajatlarni kamaytirishga yordam berishi mumkin?",
+    "A": "Operatsion xarajatlarni, transport xarajatlarini va qogʻoz hujjat aylanishi bilan bogʻliq boʻlgan xarajatlarni sezilarli kamaytirishga yordam beradi.",
+    "B": "Faqat xodimlarning maoshlarini kamaytirish orqali korxonaning mehnat xarajatlarini tejashga, shuningdek, asosiy kapital xarajatlarini optimallashtirishga.",
+    "C": "Mahsulot ishlab chiqarish uchun sarflanadigan xomashyo narxlarini pasaytirishga, energetika resurslariga boʻlgan ehtiyojni kamaytirishga yordam beradi.",
+    "D": "Marketing kampaniyalariga sarflanadigan jami xarajatlarni faqat an'anaviy reklama usullaridan voz kechish hisobiga toʻliq yoʻqotishga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy tahlil jarayonida vizualizatsiyaning eng asosiy vazifasi nimadan iborat?",
+    "A": "Tahlil qilinayotgan jarayon mazmunini tushunarli hamda aniq yetkazish",
+    "B": "Hisobot jadvallarini faqat bezakdor va rang-barang shakllarda ko‘rsatish",
+    "C": "Barcha iqtisodiy raqamlarni qisqartirib faqat matnli ma’lumotga aylantirish",
+    "D": "Boshqaruv xodimlarining analitik hisoblashlardagi ishtirokini to‘xtatish",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqt davomida sodir bo‘ladigan dinamik o‘zgarishlarni kuzatish uchun qaysi grafik mos keladi?",
+    "A": "Davrlar kesimidagi tendensiyalarni izchil ko‘rsatuvchi chiziqli grafik",
+    "B": "Ko‘rsatkichlarning umumiy miqdordagi ulushini beruvchi doiraviy grafik",
+    "C": "Qiymatlarning oraliqlar bo‘yicha tarqalishini aks ettiruvchi gistogramma",
+    "D": "Ikki turli omil orasidagi o‘zaro korrelyatsiyani ochuvchi nuqtali grafik",
+    "javob": "A"
+  },
+  {
+    "savol": "Nuqtali diagramma iqtisodiy tahlil amaliyotida asosan qanday maqsadlarda qo‘llaniladi?",
+    "A": "Ikki o‘zgaruvchi ko‘rsatkich o‘rtasidagi o‘zaro bog‘liqlikni ifodalashda",
+    "B": "Yillik sof daromadning davriy o‘sish sur’atlarini bosqichma-bosqich yoritishda",
+    "C": "Korxona xarajatlarining ichki tarkibiy qismlarining nisbatini baholashda",
+    "D": "Bajarilgan reja foizlarini bitta umumiy ko‘rsatkich ko‘rinishida ajratishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Ish haqi qiymatlarining guruhlar bo‘yicha taqsimotini aks ettirish uchun qaysi vosita mos keladi?",
+    "A": "Miqdoriy oraliqlar bo‘yicha taqsimot chastotasini yorituvchi gistogramma",
+    "B": "Reja ko‘rsatkichlarining bajarilish foizini ko‘rsatuvchi indikator kartasi",
+    "C": "Bir necha yillik moliyaviy barqarorlikni kuzatuvchi tekis chiziqli grafik",
+    "D": "Bozor ulushlarining segmentlar bo‘yicha taqsimotini beruvchi doiraviy grafik",
+    "javob": "A"
+  },
+  {
+    "savol": "«Data Storytelling» (ma’lumotlar bilan hikoya qilish) yondashuvining asosiy mohiyati nima?",
+    "A": "Raqamli tahlil natijalarini mantiqiy ketma-ketlik va iqtisodiy xulosalar bilan berish",
+    "B": "Grafiklarni qiziqarli badiiy ertaklar hamda chiroyli tasvirlar yordamida bezatish",
+    "C": "Hisobot jadvallaridagi barcha raqamlarni og‘zaki nutq shaklida audio yozib olish",
+    "D": "Statistik ko‘rsatkichlarning asl manbalarini yashirib faqat umumiy g‘oyani aytish",
+    "javob": "A"
+  },
+  {
+    "savol": "Rejadagi savdo 120 mln so‘m, amaldagi savdo 135 mln so‘m bo‘lsa, reja necha foizga bajarilgan?",
+    "A": "112,5% darajasida bajarilgan (reja 12,5% miqdorida ortig‘i bilan ta’minlangan)",
+    "B": "108,0% darajasida bajarilgan (reja 8,0% miqdorida ortig‘i bilan ta’minlangan)",
+    "C": "115,5% darajasida bajarilgan (reja 15,5% miqdorida ortig‘i bilan ta’minlangan)",
+    "D": "120,0% darajasida bajarilgan (reja 20,0% miqdorida ortig‘i bilan ta’minlangan)",
+    "javob": "A"
+  },
+  {
+    "savol": "Rejadagi savdo 150 mln so‘m, amaldagi natija 138 mln so‘m bo‘lsa, reja bajarilishi qancha bo‘ladi?",
+    "A": "92,0% ko‘rsatkichiga teng bo‘lib, rejadan 8% orqada qolish mavjudligini bildiradi",
+    "B": "88,0% ko‘rsatkichiga teng bo‘lib, rejadan 12% orqada qolish mavjudligini bildiradi",
+    "C": "94,5% ko‘rsatkichiga teng bo‘lib, rejadan 5,5% orqada qolish mavjudligini bildiradi",
+    "D": "90,0% ko‘rsatkichiga teng bo‘lib, rejadan 10% orqada qolish mavjudligini bildiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "SQL tilida ma’lumotlar bazasidagi jadvalga yangi yozuv kiritish uchun qaysi buyruq qo‘llaniladi?",
+    "A": "INSERT buyrug‘i orqali jadvalga yangi yozuvlar kiritiladi",
+    "B": "SELECT buyrug‘i orqali jadvallardan yozuvlar saralanadi",
+    "C": "UPDATE buyrug‘i orqali mavjud yozuvlar qayta yangilanadi",
+    "D": "DELETE buyrug‘i orqali keraksiz yozuvlar butunlay o‘chiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Big Data ning 5V konsepsiyasidagi \"Variety\" xususiyati qanday ma’noni anglatadi?",
+    "A": "Ma’lumotlarning turli xil formatlarda va tuzilmalarda kelishini",
+    "B": "Tizimga uzatilayotgan ma’lumotlarning ishonchli va aniq bo‘lishini",
+    "C": "Katta ma’lumotlardan biznes uchun olinadigan yakuniy qiymatni",
+    "D": "Axborot oqimlarining real vaqt rejimida qayta ishlash tezligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Big Data ning 5V konsepsiyasidagi \"Veracity\" xususiyatining mohiyati nimadan iborat?",
+    "A": "Qayta ishlanayotgan ma’lumotlarning aniqligi va ishonchliligini ta’minlash",
+    "B": "Yig‘ilayotgan barcha ma’lumotlar massivining umumiy jismoniy hajmini o‘lchash",
+    "C": "Turli manbalardan kelayotgan ma’lumotlarni kesh xotiraga tezkor joylashtirish",
+    "D": "Ma’lumotlar bazasidagi jadvallararo aloqalarni relyatsion shaklda birlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "NoSQL ma’lumotlar bazalarida tezkor kesh va kalit-qiymat (Key-Value) modeli uchun qaysi tizim qo‘llaniladi?",
+    "A": "Redis tizimi tezkor xotira va kalit-qiymat ma’lumotlariga tezkor murojaatni ta’minlaydi",
+    "B": "Cassandra tizimi katta hajmdagi taqsimlangan ustunli ma’lumotlar to‘plamini saqlaydi",
+    "C": "MongoDB tizimi moslashuvchan tuzilishga ega ierarxik hujjatlar massivini shakllantiradi",
+    "D": "SQLite tizimi lokal kompyuterda yengil relyatsion jadvallar majmuini boshqarib boradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab bog‘lanishlarni tahlil qilishga mo‘ljallangan graf (Graph) modelidagi NoSQL tizimi qaysi?",
+    "A": "Neo4j tizimi tugunlar va ularning o‘zaro bog‘lanishlarini chuqur tahlil qiladi",
+    "B": "Redis tizimi kalit va qiymatlarni tezkor xotirada keshlab qidirishni tezlashtiradi",
+    "C": "MySQL tizimi standart jadvallar tuzilmasida relyatsion bog‘lanishlarni yuritadi",
+    "D": "Hadoop tizimi fayllarni klaster bo‘ylab taqsimlab saqlash vazifasini bajaradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bulutli texnologiyalardan foydalanish korxonaga qanday asosiy texnik va iqtisodiy qulaylikni beradi?",
+    "A": "Server infratuzilmasini sotib olish o‘rniga resurslardan xizmat sifatida foydalanishni",
+    "B": "Barcha axborot tizimlarini butunlay internetga ulanmagan oflayn rejimga o‘tkazishni",
+    "C": "Xodimlarning oylik maoshini hisoblashda inson omilini butunlay bartaraf etishni",
+    "D": "Ma’lumotlar bazasidagi jadvallarning normalizatsiya talablarini bekor qilishni",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron hukumat doirasida 'G2C' modeli qanday munosabat turini anglatadi?",
+    "A": "Davlat organlarining bevosita fuqarolarga xizmat ko‘rsatish yo‘nalishidagi tizimi",
+    "B": "Davlat idoralarining faqat biznes tuzilmalari bilan hamkorlik qilish jarayonlari",
+    "C": "Turli davlat muassasalarining o‘zaro elektron axborot almashinuvi mexanizmlari",
+    "D": "Davlat tashkilotlarining o‘z xodimlari bilan ichki munosabatlarini tartibga solish",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron hukumat doirasidagi 'G2E' modeli qanday ma’noni anglatadi?",
+    "A": "Davlat tizimi va uning xodimlari o‘rtasidagi raqamli munosabatlar va xizmatlar",
+    "B": "Davlat organlarining ta’lim sohasidagi nodavlat tashkilotlari bilan aloqalari",
+    "C": "Tadbirkorlarning o‘z ishchilari bilan o‘zaro elektron hisob-kitob qilish tizimi",
+    "D": "Xalqaro ekspertlarning davlat xizmatlarini baholashga qaratilgan platformasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron raqamli imzo (ERI) qanday asosiy vazifani bajarishga mo‘ljallangan?",
+    "A": "Hujjat muallifini tasdiqlash va uning butunligi o‘zgarmaganligini tekshirish",
+    "B": "Serverdagi ortiqcha ma’lumotlarni o‘chirish orqali xotira hajmini kengaytirish",
+    "C": "Foydalanuvchining internet tezligini oshirib beruvchi maxsus protokollarni ochish",
+    "D": "Onlayn to‘lovlar amalga oshirilganda naqd pul mablag‘larini konvertatsiya qilish",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron hujjat aylanishi tizimining asosiy qulayligi nimadan iborat?",
+    "A": "Hujjatlar harakatini to‘liq nazorat qilish va ularni qidirishni yengillashtirish",
+    "B": "Barcha yozishmalarni qog‘ozga bosib chiqarib, maxsus jildlarda saqlash talabi",
+    "C": "Xodimlarga ish vaqtidan tashqari davlat xizmatlaridan foydalanishni taqiqlash",
+    "D": "Idoralararo ma’lumot almashinuvida faqat pochta jo‘natmalaridan foydalanish",
+    "javob": "A"
+  },
+  {
+    "savol": "Onlayn davlat xizmatidan foydalanish jarayonining yakuniy (8-bosqichi) qaysi?",
+    "A": "Xizmat natijasini elektron shaklda olish yoki belgilangan tartibda qabul qilish",
+    "B": "Identifikatsiya vositalari yordamida ro‘yxatdan o‘tib, yangi profil ochish",
+    "C": "Bosh sahifaga qaytib, ko‘rsatilgan xizmatlar yuzasidan izoh qoldirib ketish",
+    "D": "Barcha to‘ldirilgan ma’lumotlarni o‘chirib tashlash va tizimdan to‘liq chiqish",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron hukumat infratuzilmasining asosiy tarkibiy elementiga qaysi biri kiradi?",
+    "A": "Ma’lumotlar bazalari, registrlar va integratsiya platformalari",
+    "B": "Faqat mahalliy hokimiyat binolaridagi qog‘oz arxiv jildlari",
+    "C": "Aholi o‘rtasida tarqatiladigan an’anaviy bosma bukletlar majmui",
+    "D": "Barcha fuqarolarga tegishli shaxsiy kompyuterlar to‘plamlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron hukumatda axborot xavfsizligini ta’minlashning muhim chorasi qaysi?",
+    "A": "Ko‘p bosqichli autentifikatsiya, shifrlash va zaxira nusxalarini yaratish",
+    "B": "Foydalanuvchi parollarini barcha uchun ochiq server jurnallariga joylash",
+    "C": "Davlat portallariga faqat ish kunlari soat 9:00 dan 18:00 gacha kirish ruxsati",
+    "D": "Xavfsizlik tizimlarini tekshirishda faqat qo‘lda yozilgan daftarlardan foydalanish",
+    "javob": "A"
+  },
+  {
+    "savol": "Bulutli texnologiyalarning afzalliklaridan biri nima?",
+    "A": "Ma'lumotlarga turli qurilmalar orqali kirish imkoniyatini taqdim etishi va ularni samarali boshqarish tizimini qo'llab-quvvatlash.",
+    "B": "Ma'lumotlarni faqat bitta qurilmadan foydalangan holda kirishni cheklab qo'yishni ta'minlash hamda boshqa kirish usullarini taqiqlash.",
+    "C": "Har qanday ma'lumotni faqat lokal tarmoq ichida saqlash va ulardan uzoqdan turib foydalana olmaslik cheklovlarini joriy etish.",
+    "D": "Ma'lumotlarni xavfsizligi past bo'lgan, tez-tez buziladigan serverlarda saqlash usulini ilgari surish, bu esa xavfni oshiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "SaaS (Dasturiy ta'minot xizmat sifatida) modelining asosiy tamoyili qanday?",
+    "A": "Tayyor dasturiy ta'minotdan internet orqali brauzer yoki ilova yordamida foydalanishni taklif qiladi, ya'ni dasturni ijaraga berish.",
+    "B": "Dastur ishlab chiqish uchun to'liq platformani taqdim etishga qaratilgan, tayyor dasturlarni o'z ichiga olmaydigan xizmat modeli.",
+    "C": "Virtual serverlar va saqlash resurslarini taqdim etish orqali infratuzilmani boshqarishni optimallashtiradi, dastur emas, balki resurs beradi.",
+    "D": "Faqat lokal tarmoqda o'rnatilgan dasturlardan foydalanishni qo'llab-quvvatlaydi, internetga bog'liq emas va masofadan kirish imkoniyati yo'q.",
+    "javob": "A"
+  },
+  {
+    "savol": "Gibrid bulut nima degani?",
+    "A": "Xususiy va ommaviy bulut imkoniyatlarining birgalikdagi qo'llanilishi bo'lib, moslashuvchanlikni oshirishga xizmat qiladi.",
+    "B": "Faqat bitta tashkilot ehtiyojlari uchun ajratilgan infratuzilma bo'lib, boshqa bulut turlari bilan integratsiyalanmaydi.",
+    "C": "Xizmatlar provayderning umumiy infratuzilmasi orqali taqdim etiladigan, ko'p foydalanuvchilar uchun ochiq bulut hisoblanadi.",
+    "D": "Ma'lumotlarni faqat jismoniy serverlarda saqlash va ulardan internetga ulanmagan holda foydalanish tizimini anglatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "OneDrive bulutli saqlash xizmatining asosiy xususiyati nima?",
+    "A": "Microsoft ekotizimi bilan to'liq integratsiyalashganligi, fayllarni saqlash va sinxronlash imkoniyatlari asosiy xususiyatidir.",
+    "B": "Faqat mustaqil ravishda ishlaydigan, boshqa tizimlar bilan integratsiyalanmagan yopiq bulutli xizmat turi hisoblanadi.",
+    "C": "Asosan dastur ishlab chiqaruvchilar uchun platforma taqdim etuvchi, fayl saqlashga ixtisoslashmagan xizmatdir.",
+    "D": "Faqat qisqa muddatli ma'lumotlarni saqlash uchun mo'ljallangan, doimiy saqlash funksiyasi yo'q xizmat.",
+    "javob": "A"
+  },
+  {
+    "savol": "IaaS (Infrastructure as a Service) bulut modeli qanday mazmunni anglatadi va u nimani xizmat sifatida taqdim etadi?",
+    "A": "Virtual server, saqlash va tarmoq resurslarini xizmat sifatida taqdim etishni anglatadi, foydalanuvchi infratuzilmani boshqaradi.",
+    "B": "Ilova ishlab chiqish va joylashtirish uchun tayyor platformani taqdim etish bo'lib, dasturchi kodga e'tibor qaratadi.",
+    "C": "Tayyor dasturdan internet orqali foydalanish imkonini beruvchi, oxirgi foydalanuvchiga yo'naltirilgan xizmatdir.",
+    "D": "Faqat jismoniy serverlarni sotib olish va ularni tashkilot ichida o'rnatishni talab qiluvchi, bulutga aloqador bo'lmagan usul.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ommaviy bulut (Public Cloud) modelining asosiy xarakteristikasi nima va u resurslardan qanday foydalanishni anglatadi?",
+    "A": "Xizmatlar provayderning umumiy infratuzilmasi orqali ko'plab foydalanuvchilarga taqdim etiladi va resurslar bo'linadi.",
+    "B": "Bitta tashkilot ehtiyojlari uchun ajratilgan, boshqa foydalanuvchilardan butunlay izolyatsiya qilingan infratuzilmani ifodalaydi.",
+    "C": "Xususiy va ommaviy bulut imkoniyatlarining birgalikdagi qo'llanilishini o'z ichiga olgan murakkab gibrid yechimdir.",
+    "D": "Foydalanuvchilar o'zlarining jismoniy serverlarini sotib olib, ularni o'zlari boshqaradigan an'anaviy server yechimidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bulutli xizmatlarda ikki bosqichli autentifikatsiya (Two-Factor Authentication) nima maqsadda qo'llaniladi?",
+    "A": "Hisobga kirish xavfsizligini oshirish va ruxsatsiz kirishning oldini olish uchun qo'shimcha himoya qatlami yaratish.",
+    "B": "Foydalanuvchilarga parollarini eslab qolishni osonlashtirish va kirish jarayonini soddalashtirish uchun mo'ljallangan.",
+    "C": "Barcha foydalanuvchilarga bir xil parollardan foydalanish imkoniyatini berish va ularni o'zgartirish zaruratini yo'qotish.",
+    "D": "Faqat bitta qurilmadan hisobga kirishga ruxsat berish va boshqa qurilmalardan kirishni butunlay cheklash maqsadida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Blokcheyn texnologiyasining asosiy xususiyatlaridan biri qaysi?",
+    "A": "Ma'lumotlarning taqsimlangan holda saqlanishi va tranzaksiyalar tarixining ketma-ket qayd etilishi.",
+    "B": "Ma'lumotlarni faqatgina bitta ishtirokchida saqlash va ularning oʻzgarishini markaziy organ tomonidan boshqarish.",
+    "C": "Faoliyatning tezligini oshirish maqsadida barcha ma'lumotlarni qisqa muddatga saqlash va keyin oʻchirish.",
+    "D": "Faqatgina kriptoaktivlar bilan bog'liq bo'lgan operatsiyalarni qoʻllab-quvvatlash va boshqa ma'lumot turlarini rad etish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Blokcheyn texnologiyasi yordamida 'raqamli aktivlar' qanday ifodalanadi?",
+    "A": "Muayyan huquq yoki aktiv raqamli token shaklida ifodalanadi va ular bilan bog'liq operatsiyalar qayd qilinadi.",
+    "B": "Faqatgina fizik aktivlarning elektron nusxalari raqamli aktivlar sifatida tasdiqlanib, blokcheynda saqlanadi.",
+    "C": "Raqamli aktivlar faqatgina bir markaziy boshqaruv organi tomonidan beriladigan, foydalanish muddati cheklangan litsenziyalardir.",
+    "D": "Faqat yuridik shaxslarga tegishli bo'lgan, tarmoqda shifrlanmagan holda saqlanadigan va erkin aylanmaydigan ma'lumotlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oddiy ma'lumotlar bazasi va blokcheyn oʻrtasidagi 'ma'lumot yozish' mezoni boʻyicha farq nima?",
+    "A": "Oddiy MBBda vakolatli foydalanuvchi oʻzgartirishi mumkin, blokcheynda konsensus qoidalari asosida yoziladi.",
+    "B": "Oddiy MBBda ma'lumotlar faqatgina bir marta yoziladi va oʻzgartirilmaydi, blokcheynda esa ma'lumotlar doimiy oʻzgaradi.",
+    "C": "Oddiy MBBda ma'lumot yozish faqatgina tarmoqning tezligiga bog'liq, blokcheynda esa har qanday ishtirokchi yozishi mumkin.",
+    "D": "Oddiy MBBda ma'lumot yozish uchun maxsus kriptografik kalitlar talab qilinadi, blokcheynda esa bunday cheklov yo'q.",
+    "javob": "A"
+  },
+  {
+    "savol": "Raqamli aktiv va token tushunchalari qanday bog'langan va ularning blokcheyndagi o'rni qanday?",
+    "A": "Raqamli aktivlar mavjudligi va ular bilan bog'liq operatsiyalar tarixini qayd qilish uchun blokcheyn ishlatiladi; token muayyan huquqni raqamli shaklda ifodalaydi.",
+    "B": "Raqamli aktivlar faqatgina jismoniy narsalarning elektron nusxasi bo'lib, tokenlar esa ularning savdosi uchun valyuta sifatida xizmat qiladi.",
+    "C": "Tokenlar raqamli aktivlarning shaxsiy egalik huquqini belgilaydi, ammo blokcheyn ularni faqatgina hisobga olish uchun ishlatiladi, boshqa aloqasi yo'q.",
+    "D": "Raqamli aktivlar blokcheyn tizimidan tashqarida mavjud bo'ladi, tokenlar esa faqat tizimning ichki operatsiyalarini avtomatlashtirish uchun qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Blokcheyn texnologiyasining asosiy afzalliklari nimalardan iborat, uning qanday ustunliklari mavjud?",
+    "A": "Ma'lumotlar tarixini kuzatish, yagona markazga bog'liqlikni kamaytirish, yaxlitlikni nazorat qilish va jarayonlarni avtomatlashtirish.",
+    "B": "Faqatgina tarmoqdagi tezlikni oshirish va tranzaksiyalarni qayta ishlash xarajatlarini kamaytirish asosiy afzalliklar hisoblanadi.",
+    "C": "Mijozlarga yuqori darajadagi shaxsiy anonimlikni ta'minlash va barcha ma'lumotlarni butunlay sir saqlash uning asosiy ustunligidir.",
+    "D": "Blokcheyn faqatgina yuridik hujjatlarni tasdiqlash va ularning haqiqiyligini tekshirish uchun mo'ljallangan, boshqa afzalliklari yo'q.",
+    "javob": "A"
+  },
+  {
+    "savol": "Blokcheynning markazlashtirilmagan arxitekturasi an'anaviy tizimlardan qanday farq qiladi va bu nimani ta'minlaydi?",
+    "A": "Ma'lumotlar nusxalari bir nechta ishtirokchilarda saqlanadi va tasdiqlanadi, bitta markaziy server yoki boshqaruvchi tashkilotga bog'liqlik yo'q.",
+    "B": "Ma'lumotlarning barchasi bitta asosiy serverda joylashgan bo'ladi va faqat bitta tashkilot tomonidan nazorat qilinadi, bu esa uni tezkor qiladi.",
+    "C": "Blokcheyn arxitekturasi ma'lumotlarga kirishni cheklash va ularni faqatgina tasdiqlangan yuridik shaxslarga taqdim etish uchun mo'ljallangan.",
+    "D": "Har bir ishtirokchi o'zining shaxsiy ma'lumotlar bazasini yaratishga qodir, ammo bu ma'lumotlar boshqa ishtirokchilar bilan almashinmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tokenlashtirish jarayonida muayyan huquq yoki aktivning raqamli token shaklida ifodalanishi nimani anglatadi?",
+    "A": "Tokenlashtirishda huquqiy maqom, egalik qoidalari va foydalanish shartlari token orqali aniqlanadi, bu ularning raqamli shaklida ifodalanishidir.",
+    "B": "Tokenlashtirish jarayoni faqatgina moliyaviy aktivlarni boshqa valyutalarga almashtirishga qaratilgan va huquqiy jihatlarga taalluqli emas.",
+    "C": "Tokenlashtirish deganda faqatgina jismoniy aktivlarning suratlarini blokcheynga yuklash va ularni raqamli tarzda saqlash tushuniladi.",
+    "D": "Tokenlashtirish tarmoqning ichki operatsiyalarini avtomatlashtirishga qaratilgan texnik jarayon bo'lib, huquqiy yoki egalik jihatlari bilan bog'liq emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron biznes va elektron tijorat oʻrtasidagi asosiy farq nimada, ularning qamrovi boʻyicha qanday tafovutlar mavjud?",
+    "A": "Elektron tijorat elektron biznesning savdo operatsiyalarini qamrab oluvchi tarkibiy qismi boʻlib, biznesning umumiy jarayonlaridan biridir.",
+    "B": "Elektron biznes faqatgina mahsulot sotish bilan cheklanadi, elektron tijorat esa korxonaning barcha ichki boshqaruvini oʻz ichiga oladi.",
+    "C": "Elektron tijorat jismoniy do'konlarda amalga oshiriladigan savdolarga qaratilgan boʻlsa, elektron biznes faqat mobil ilovalar orqali ishlaydi.",
+    "D": "Elektron biznes faqat xizmat koʻrsatishga ixtisoslashgan, elektron tijorat esa ishlab chiqarish jarayonlarini toʻliq nazorat qiladi va boshqaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron savdoning asosiy bosqichlaridan biri 'Buyurtmani shakllantirish' nima degani va bu bosqichda mijoz qanday harakatni amalga oshiradi?",
+    "A": "Mijoz tanlagan mahsulotlarni xarid savatiga qoʻshib, oʻzining xarid roʻyxatini yakunlash va toʻlovga tayyorlash jarayonini ifodalaydi.",
+    "B": "Mahsulotni qidirish va uning tavsiflarini oʻqish bilan bogʻliq boʻlgan dastlabki qadamni anglatadi, bu bosqichda xarid amalga oshirilmaydi.",
+    "C": "Yetkazib berish usulini tanlash va kuryerlik xizmati bilan muzokaralar olib borishni oʻz ichiga olgan, faqat logistika bilan bogʻliq vazifadir.",
+    "D": "Toʻlovni amalga oshirish va bank kartasi ma'lumotlarini kiritish jarayonini, shu bilan birga tranzaksiyani tasdiqlashni oʻz ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron toʻlov jarayonida foydalanuvchini autentifikatsiya qilish va tranzaksiyani tekshirish nima uchun muhim hisoblanadi?",
+    "A": "Toʻlovning xavfsizligini ta'minlash, firibgarlikning oldini olish va ma'lumotlarni himoyalash uchun juda muhimdir.",
+    "B": "Faqatgina mahsulotning rangini va hajmini tasdiqlash uchun kerak, toʻlov jarayoniga bevosita aloqasi yoʻq.",
+    "C": "Kuryerning yetkazib berish manzilini aniqlash va yuk tashish xarajatlarini hisoblash uchun zarur boʻlgan yagona mexanizmdir.",
+    "D": "Mijozning shaxsiy ma'lumotlarini ommaga oshkor qilish va ularni reklama maqsadlarida ishlatish uchun asosiy vosita hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron biznesda 'Ikki bosqichli autentifikatsiya' (2FA) qanday vazifani bajaradi va uning xavfsizlikka ta'siri qanday?",
+    "A": "Foydalanuvchi akkauntining xavfsizligini sezilarli darajada oshiradi, chunki kirish uchun qoʻshimcha tasdiqlash talab etiladi.",
+    "B": "Faqatgina mijozlarning shaxsiy ma'lumotlarini reklama kompaniyalari bilan boʻlishish uchun ishlatiladigan vositadir.",
+    "C": "Toʻlov jarayonini sekinlashtiradi va mijozlarning xarid qilish istagini pasaytiradi, shuning uchun tavsiya etilmaydi.",
+    "D": "Mahsulotlarni yetkazib berish vaqtini qisqartirish va logistika xarajatlarini optimallashtirishga yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron biznes modelini ishlab chiqishda 'Maqsadli auditoriyani aniqlash' qanday muhim bosqich hisoblanadi va nima uchun u birinchi oʻringa qoʻyiladi?",
+    "A": "Xizmat kim uchun yaratilayotganini belgilash, mahsulotlarni toʻgʻri segmentlarga yoʻnaltirish va samarali marketing strategiyasini shakllantirish uchun muhimdir.",
+    "B": "Toʻlov tizimlarini tanlash va ularni integratsiyalash jarayonini boshlashning yagona yoʻli boʻlib, u mahsulotni aniqlashdan oldin amalga oshiriladi.",
+    "C": "Yetkazib berish modelini belgilash va logistika kompaniyalari bilan hamkorlik shartlarini tuzish uchun eng muhim qadam hisoblanadi.",
+    "D": "Faqatgina korxonaning ichki xodimlarining malakasini oshirish va ularning ish unumdorligini baholashga xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron biznesda CRM tizimlari mijozlar bilan munosabatlarni boshqarishda nima uchun muhim?",
+    "A": "Mijozlar ma'lumotlarini boshqarish, aloqalarni tashkil etish va savdo jarayonini kuzatish uchun.",
+    "B": "Faqatgina yangi mahsulotlarni ishlab chiqarish va ularning sifatini nazorat qilish maqsadida.",
+    "C": "Korxona ichidagi xodimlarning ish jadvalini tuzish va ularning faoliyatini tahlil qilish uchun.",
+    "D": "Moliyaviy hisobotlarni avtomatlashtirish va soliqlarni toʻgʻri hisoblash tizimini yaratish uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron biznesning asosiy afzalliklaridan biri qaysi boʻlib, kompaniyalarga qanday imkon beradi?",
+    "A": "Bozor geografiyasini sezilarli darajada kengaytirish va yangi hududlarga chiqish imkoniyati.",
+    "B": "Faqatgina lokal mijozlar bilan ishlash va kichik doʻkonlar tarmogʻini rivojlantirish zarurati.",
+    "C": "An'anaviy savdo usullarini saqlab qolish va ularni toʻliq oʻzgartirmasdan ishlatish.",
+    "D": "Doimiy ravishda jismoniy doʻkonlar sonini oshirish va ularning joylashuvini qayta koʻrib chiqish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sun'iy intellekt (SI) nima deb ta'riflanadi?",
+    "A": "Kompyuter tizimlarining ma'lumotlarni tahlil qilish, naqshlarni aniqlash va murakkab vazifalarni bajarishiga imkon beruvchi usullar majmuasidir.",
+    "B": "Inson aqliga taqlid qiluvchi va oddiy vazifalarni avtomatlashtiruvchi faqatgina dasturiy ta'minot yig'indisi hisoblanadi.",
+    "C": "Faqatgina sonli ma'lumotlarni qayta ishlaydigan va prognozlar yaratadigan matematik algoritmlar yig'indisidan iboratdir.",
+    "D": "Robotlar va avtomatlashtirilgan mexanik qurilmalar ishlab chiqarishga qaratilgan ilg'or muhandislik sohasi sanaladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mashinali oʻqitish (Machine Learning) deganda nima tushuniladi?",
+    "A": "Kompyuter tizimining ma'lumotlar asosida qonuniyatlarni oʻrganishi va yangi ma'lumotlar uchun bashorat natijasini shakllantiruvchi usullar.",
+    "B": "Faqatgina katta ma'lumotlar to'plamini qo'lda tahlil qilish va ulardan xulosalar chiqarish jarayonini bildiradi.",
+    "C": "Dasturlash tillarini o'rganish va kompyuter tizimlariga insoniy intuitsiyani kiritish bo'yicha texnologiya.",
+    "D": "Axborot tizimlarida ma'lumotlarni saqlash va ularga tezkor kirishni ta'minlashga qaratilgan texnologik yechimlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya usuli iqtisodiyotda qanday masalalarni hal qilish uchun qoʻllaniladi?",
+    "A": "Sonli qiymatlarni prognozlashda, masalan, kelgusi oy sotuv hajmi yoki xarajat miqdorini baholashda.",
+    "B": "Obyektlarni oldindan belgilangan, sifatli bo'lmagan sinflarga ajratish va ularni toifalashtirishda.",
+    "C": "O'xshash obyektlarni avtomatik ravishda guruhlarga ajratish va ularning umumiy xususiyatlarini aniqlashda.",
+    "D": "Faqatgina mijozlarning xarid odatlarini aniqlash va ularga mos mahsulotlarni tavsiya qilish tizimlarini yaratishda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tasniflash (Classification)ning asosiy vazifasi nimadan iborat?",
+    "A": "Obyektlarni oldindan belgilangan aniq sinflarga ajratish, masalan, mijozlarning risk darajasini aniqlash.",
+    "B": "Noma'lum ma'lumotlar to'plamida yashirin guruhlarni topish va ularning o'rtasidagi bog'liqliklarni o'rganish.",
+    "C": "Sonli qiymatlarni, ya'ni biror ko'rsatkichning kelajakdagi miqdorini prognozlash va ularni bashorat qilish.",
+    "D": "Ma'lumotlardagi har xil turdagi naqshlarni mustaqil ravishda aniqlash va ulardan yangi ma'lumotlarni yaratish.",
+    "javob": "A"
+  },
+  {
+    "savol": "SI tizimlarida ma'lumotlar xavfsizligi va maxfiyligi nima uchun muhim?",
+    "A": "Mijozlarning shaxsiy va moliyaviy ma'lumotlari qayta ishlanishi sababli, ularni himoyalash va noto'g'ri foydalanishning oldini olish.",
+    "B": "Faqatgina tizimning samaradorligini oshirish va tez ishlashini ta'minlash uchun ma'lumotlarga cheksiz kirishni ruxsat etish.",
+    "C": "Ma'lumotlarni to'plash va saqlash jarayonlarini murakkablashtirmaslik uchun har qanday foydalanuvchiga to'liq kirish imkoniyatini berish.",
+    "D": "Tizimning faqatgina texnik xususiyatlarini ta'minlash va ma'lumotlarning mazmuniga e'tibor bermasdan avtomatlashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron tijoratda sun'iy intellekt asosidagi tavsiya tizimining asosiy vazifasi nima?",
+    "A": "Mijozlarga ularning oldingi xaridlari va qiziqishlariga mos mahsulotlarni taklif qilish.",
+    "B": "Ombor zaxiralarini avtomatik tarzda nazorat qilish va yangi mahsulotlar uchun buyurtmalar berish.",
+    "C": "Faqat mahsulot narxlarini doimiy ravishda o'zgartirish va eng optimal chegirmalarni belgilash.",
+    "D": "Mahsulotlarni sotuvchilar orasida taqsimlash va logistika jarayonlarini samarali optimallashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sun'iy intellekt modelining natijalarini nima uchun doimiy tekshirib borish muhim?",
+    "A": "Model natijasi iqtisodiy qarorlarning yagona asosi boʻlmasligi va mutaxassis nazorati zarurligi sababli.",
+    "B": "Model har doim ham to'liq to'g'ri natijalar bermasligi va unga butunlay ishonmaslik kerakligi sababli.",
+    "C": "Model faqatgina eng yangi ma'lumotlar bilan ishlashi va avvalgi ma'lumotlarni hisobga olmasligi sababli.",
+    "D": "Modelni amaliy tizimga joriy qilishdan avval uni butunlay qayta ko'rib chiqish kerakligi sababli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maxfiylik tamoyili axborot xavfsizligida nimani anglatadi?",
+    "A": "Ma'lumotlardan faqat vakolatli shaxslar foydalanishini ta'minlashni nazarda tutadi.",
+    "B": "Ma'lumotlarning ruxsatsiz oʻzgartirilmasligini toʻliq kafolatlashni ifodalaydi.",
+    "C": "Ma'lumotlarga kerakli vaqtda doimiy kirish mumkinligini anglatadi.",
+    "D": "Ma'lumotlarning aniqligi va butunligini doimiy ravishda saqlashni bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fishing hujumi deganda asosan qanday harakatlar tushuniladi?",
+    "A": "Foydalanuvchini aldab, login, parol yoki boshqa maxfiy ma'lumotlarni olishga urinish.",
+    "B": "Tizimdagi fayllarni shifrlab, ularni qayta tiklash uchun toʻlov talab qilish usuli.",
+    "C": "Serverga haddan tashqari soʻrovlar yuborib, uning ishdan chiqishiga sabab boʻlish.",
+    "D": "Kompyuterga ruxsatsiz kirib, ma'lumotlarni oʻzgartirish yoki yo'q qilishga harakat qilish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kriptografik himoyaning asosiy vazifasi va maqsadi nimadan iborat?",
+    "A": "Axborotni maxsus matematik usullar yordamida himoyalash va uni shifrlash.",
+    "B": "Tarmoqqa kirishni nazorat qilish va shubhali trafikni toʻliq bloklashni ta'minlash.",
+    "C": "Foydalanuvchining kimligini ishonchli tarzda tekshirish tizimini rivojlantirish.",
+    "D": "Zararli dasturlarni aniqlash va ularni yo'q qilish uchun samarali usullarni qo'llash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Foydalanuvchi huquqlarini boshqarishdagi \"eng kam imtiyoz\" tamoyili nimani anglatadi?",
+    "A": "Eng kam imtiyoz tamoyili har bir foydalanuvchiga oʻz vazifasini bajarishi uchun zarur boʻlgan minimal darajadagi ruxsatlarni berishni anglatadi.",
+    "B": "Eng kam imtiyoz tamoyili har bir foydalanuvchiga administrator huquqlarini berishni nazarda tutadi, bu esa tizimga to'liq kirish imkoniyatini yaratadi.",
+    "C": "Eng kam imtiyoz tamoyili barcha foydalanuvchilarga ma'lumotlarni o'chirish yoki o'zgartirish huquqini cheklashni anglatadi, boshqa huquqlarni ta'sir qilmaydi.",
+    "D": "Eng kam imtiyoz tamoyili tizimdagi barcha foydalanuvchi faoliyatini jurnalga yozib borishni va ularning harakatlarini doimiy kuzatib borishni talab qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot xavfsizligini ta'minlashning kompleks modeli qanday usullarni birlashtiradi?",
+    "A": "Kompleks model texnik vositalar, dasturiy himoya, tashkiliy choralar va foydalanuvchi madaniyatini birgalikda tizimli qoʻllashni o'z ichiga oladi.",
+    "B": "Kompleks model faqatgina kuchli parol siyosati va ikki bosqichli autentifikatsiyadan foydalanishni talab qiladi, boshqa choralarni cheklaydi.",
+    "C": "Kompleks model faqatgina antivirus dasturlari va firewall o'rnatishni nazarda tutadi, chunki bu eng samarali himoya usullari hisoblanadi.",
+    "D": "Kompleks model ma'lumotlarni muntazam zaxiralashni va kirish huquqlarini cheklashni o'z ichiga oladi, lekin foydalanuvchilarni o'qitishni o'z ichiga olmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot xavfsizligi sohasida \"xavfsizlik bir martalik tadbir emas\" degan jumla nimani bildiradi?",
+    "A": "Bu jumla tahdidlar va texnologiyalar doimiy oʻzgarib borishi sababli himoya choralarini muntazam tekshirish, yangilash va doimiy monitoring qilish zarurligini bildiradi.",
+    "B": "Bu jumla axborot xavfsizligi tizimi bir marta o'rnatilgach, unga boshqa aralashish shart emasligini, chunki u avtomatik ravishda ishlayotganini bildiradi.",
+    "C": "Bu jumla xavfsizlik faqatgina yirik korxonalar uchun muhimligini, kichik tashkilotlar bir martalik choralarni qo'llasa kifoya ekanligini bildiradi.",
+    "D": "Bu jumla xavfsizlikni ta'minlashda faqatgina texnik vositalardan foydalanish kerakligini, tashkiliy va inson omillari muhim emasligini bildiradi.",
+    "javob": "A"
+  }
+]

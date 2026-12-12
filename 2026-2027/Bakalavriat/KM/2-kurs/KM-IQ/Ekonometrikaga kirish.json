@@ -1,0 +1,1602 @@
+[
+  {
+    "savol": "An'anaviy ekonometrik metodologiyaning eng birinchi bosqichida qanday amaliyot bajariladi?",
+    "A": "Iqtisodiy nazariya yoki tadqiqot gipotezasi aniq qo'yiladi",
+    "B": "Ekonometrik modelning noma'lum parametrlari baholab chiqiladi",
+    "C": "Tuzilgan statistik modelning barcha qoldiqlari tekshiriladi",
+    "D": "Hisoblangan model asosida kelgusi davr bashorati qilinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrikada korrelyatsiya koeffitsienti qanday qiymatlar oralig'ida o'zgaradi va nimani aniqlaydi?",
+    "A": "-1 va 1 oralig'ida bo'lib, bog'liqlikning kuchi va yo'nalishini ko'rsatadi",
+    "B": "0 va 1 oralig'ida bo'lib, o'zgaruvchilarning faqat o'sish sur'atini ko'rsatadi",
+    "C": "-∞ va +∞ oralig'ida bo'lib, regressiya parametrining qiymatini ko'rsatadi",
+    "D": "0 va 100 oralig'ida bo'lib, olingan ma'lumotlarning aniqligini ko'rsatadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Lotincha \"modulus\" so'zining tub ma'nosi qaysi javobda to'g'ri keltirilgan?",
+    "A": "O'lchov, me'yor degan ma'nolarni anglatadi",
+    "B": "Cheklov, taqiq degan ma'nolarni anglatadi",
+    "C": "Shakl, ko'rinish degan ma'nolarni anglatadi",
+    "D": "Nisbat, foizlar degan ma'nolarni anglatadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Verifikatsiya bosqichida ekonometrik modelning sifati qaysi ko'rsatkichlar yordamida baholanadi?",
+    "A": "Ko'plikdagi korrelyatsiya va determinatsiya koeffitsientlari yordamida",
+    "B": "O'rtacha geometrik qiymat hamda dispersiyalar nisbati ko'rsatkichi bilan",
+    "C": "Avtokorrelyatsiya koeffitsienti va gomokedastiklik mezonlari orqali",
+    "D": "Tanlanmaning xatolik variatsiyasi va garmonik o'rtacha qiymatlar orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "«Eng kichik kvadratlar usuli»ning bajarilish shartlarini tekshirishda qaysi mezondan foydalaniladi?",
+    "A": "Darbin-Uotson mezoni qo'llaniladi",
+    "B": "Kolmogorov-Smirnov testi olinadi",
+    "C": "Gaus-Markov qoidasi ishlatiladi",
+    "D": "Kraskal-Uollis mezoni olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Q = a − bP ko'rinishidagi talab funksiyasida 'b' parametri nimani ifodalaydi?",
+    "A": "Narx bir birlikka oshganda talab miqdori qanchaga kamayishini",
+    "B": "Narx nolgacha tushganda iste'molchilarning maksimal talabini",
+    "C": "Mahsulot bozorga chiqarilganda kutilayotgan umumiy daromadni",
+    "D": "Taklif hajmi oshishi natijasida yuzaga keladigan sof tannarhni",
+    "javob": "A"
+  },
+  {
+    "savol": "Ideal modellarning asosiy xususiyati qaysi javobda to'g'ri ifodalangan?",
+    "A": "Real obyektni formulalar, tenglamalar va nazariy tushunchalar orqali tasvirlaydi",
+    "B": "Haqiqiy obyektning qisqartirilgan fizik nusxasini moddiy materiallarda yaratadi",
+    "C": "Jarayonlarni bevosita laboratoriya xonalarida ko'rgazmali asboblar bilan o'rgatadi",
+    "D": "Obyektlarning tashqi o'lchamlarini tabiiy yog'och yoki metall materialda aks ettiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Stoxastik bog'liqlik formulasi bo'lgan Y = F(x₁, x₂, ..., xₙ) + e ifodasida 'e' nimani bildiradi?",
+    "A": "Nazorat qilib bo'lmaydigan tasodifiy omillarning natijaga ta'sir miqdorini",
+    "B": "Olingan barcha omillar bo'yicha hisoblangan o'rtacha arifmetik qiymatni",
+    "C": "Modelga aniq kiritilgan determinatsiyalangan iqtisodiy omillar vaznini",
+    "D": "Natijaviy ko'rsatkichning o'rganilayotgan bazaviy davrdagi boshlang'ichini",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrika fanida iqtisodiy model tushunchasiga qanday ilmiy ta’rif berilgan?",
+    "A": "Iqtisodiy obyekt va jarayonlarning soddalashtirilgan nusxasidir",
+    "B": "Statistik ma’lumotlarning to‘liq jamlangan sonli hisobotlaridir",
+    "C": "Bozor munosabatlarini cheklovchi me’yoriy qonunlar to‘plamidir",
+    "D": "Eksperiment jarayonida qo‘llaniladigan barcha vositalar tizimidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Q = a − bP chiziqli talab funksiyasidagi «a» doimiy parametrining iqtisodiy talqini nima?",
+    "A": "Narx nolga teng bo‘lgandagi boshlang‘ich maksimal talab miqdorini bildiradi",
+    "B": "Narx bir birlikka oshganda talabning qanchaga qisqarishini aks ettiradi",
+    "C": "Bozor muvozanatini ta’minlashga xizmat qiluvchi mahsulot taklifini bildiradi",
+    "D": "Narx indeksining o‘zgarishiga nisbatan iste’molchilarning moyilligini o‘lchaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyida keltirilganlardan qaysi biri moddiy modellarga xos misol bo‘la oladi?",
+    "A": "Binoning arxitektura modeli yoki shahar rejasining maketi",
+    "B": "Daromad va iste’mol o‘rtasidagi chiziqli regressiya tenglamasi",
+    "C": "Talab va taklif qonuniyatlarini tushuntiruvchi mavhum farazlar",
+    "D": "Iqtisodiy jarayonlar rivojini ifodalovchi matematik funksiyalar",
+    "javob": "A"
+  },
+  {
+    "savol": "Ideal modellar o‘zining yaratilish shakli va mohiyatiga ko‘ra qanday tavsiflanadi?",
+    "A": "Matematik, mantiqiy yoki nazariy ifoda shaklidagi modellar bo‘ladi",
+    "B": "Tabiiy va sun’iy materiallar vositasida aks ettiriladigan obyektlar",
+    "C": "Laboratoriya sharoitida yaratilgan dvigatellarning kichik nusxalari",
+    "D": "Haqiqiy obyektning amaliyotda ko‘z bilan ko‘riladigan moddiy shakli",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modelni verifikatsiyalashda Darbin-Uotson mezonining asosiy vazifasi nima?",
+    "A": "Eng kichik kvadratlar usulining bajarilish shartlarini tekshiradi",
+    "B": "Parametrlarning statistik jihatdan ishonchlilik darajasini baholaydi",
+    "C": "Kuzatilayotgan ko‘rsatkichlar o‘rtasidagi sababiy bog‘liqlikni topadi",
+    "D": "Tadqiq qilinayotgan to‘plamning bir jinsli ekanligini isbotlab beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri ekonometrik tadqiqotlarning rasmiy statistik ma’lumotlar bazasiga kiradi?",
+    "A": "Markaziy bank va davlat statistika qo‘mitalarining ma’lumotlari",
+    "B": "Ijtimoiy tarmoqlardagi so‘rovnomalar va mustaqil blogerlar fikri",
+    "C": "Xususiy savdo do‘konlaridagi norasmiy hisob-kitoblar daftarchasi",
+    "D": "Ayrim fuqarolarning shaxsiy daromadlari haqidagi og‘zaki bayonoti",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy-statistik modellashtirishdagi «modelli noaniqlik» qanday holatda yuzaga keladi?",
+    "A": "Ko‘rsatkichlar va dalillar o‘rtasidagi bog‘lanish shakllaridan noto‘g‘ri foydalanilganda",
+    "B": "Statistik axborotlarning xatoligi va ko‘rsatkichlar majmuining yetarli emasligida",
+    "C": "O‘rganilayotgan tizimda hali aniqlanmagan obyektiv xilma-xilliklar mavjud bo‘lganda",
+    "D": "Hisoblash jarayonida moddiy resurslar va texnik vositalarning yetishmasligi oqibatida",
+    "javob": "A"
+  },
+  {
+    "savol": "Identifikatsiya masalalarining approksimatsiya masalalaridan asosiy farqi nimada namoyon bo‘ladi?",
+    "A": "Unda oldindan o‘zgaruvchan bog‘lanishning tarkibi berilgan bo‘ladi",
+    "B": "Unda parametrlar har doim mazmunsiz va mavhum xususiyat kasb etadi",
+    "C": "Unda statistik ma’lumotlarning sonli miqdorlari e’tiborga olinmaydi",
+    "D": "Unda omillar sonining kuzatuvlar hajmiga hech qanday bog‘liqligi yo‘q",
+    "javob": "A"
+  },
+  {
+    "savol": "Ehtimollar nazariyasi fanining asosiy predmeti va o‘rganish obyekti nimadan iborat?",
+    "A": "Tasodifiy hodisalarning qonuniyatlari hamda ular bilan bog‘liq miqdorlar qiymatlarini tadqiq etish",
+    "B": "Iqtisodiy resurslarni taqsimlash mexanizmlari va bozor muvozanati holatlarini tahlil qilib borish",
+    "C": "Faqatgina determinik jarayonlar va qatʼiy qonuniyatga ega bo‘lgan hodisalar dinamikasini hisoblash",
+    "D": "Korxonaning moliyaviy barqarorligi va buxgalteriya hisoboti ko‘rsatkichlarini amaliy baholash",
+    "javob": "A"
+  },
+  {
+    "savol": "Ehtimollikni aniqlashning statistik usuli qanday asosiy tamoyilga tayangan holda ishlaydi?",
+    "A": "Uzoq muddatli takroriy tajribalar natijasida olingan amaliy chastotaga",
+    "B": "Alohida ekspertlarning shaxsiy qarashlari va subyektiv tahliliy bahosiga",
+    "C": "Teng imkoniyatli natijalarning umumiy soni va qulayliklar nisbatiga",
+    "D": "Faqat bir marta o‘tkazilgan yakka sinovning yakuniy raqamli ko‘rsatkichiga",
+    "javob": "A"
+  },
+  {
+    "savol": "B hodisa sodir bo‘lgan shartda A hodisaning shartli ehtimolligi qaysi formula orqali hisoblanadi?",
+    "A": "P(A|B) = P(A ∩ B) / P(B), P(B) &gt; 0",
+    "B": "P(A|B) = P(A ∪ B) / P(B), P(B) &gt; 0",
+    "C": "P(A|B) = P(A ∩ B) · P(B), P(B) ≠ 0",
+    "D": "P(A|B) = P(A) / P(A ∩ B), P(B) &gt; 0",
+    "javob": "A"
+  },
+  {
+    "savol": "Diskret tasodifiy miqdorning matematik kutilishi qaysi matematik formula orqali aniqlanadi?",
+    "A": "E(X) = Σ xᵢ·P(X = xᵢ)",
+    "B": "E(X) = Σ xᵢ / P(X = xᵢ)",
+    "C": "E(X) = Σ (xᵢ − x̄)²·nᵢ",
+    "D": "E(X) = Π xᵢ·P(X = xᵢ)",
+    "javob": "A"
+  },
+  {
+    "savol": "Olti qirrali zar bir marta tashlanganda tushgan ochkolarning matematik kutilishi nechaga teng?",
+    "A": "O‘rtacha qiymat 3.5 ga teng",
+    "B": "O‘rtacha qiymat 3.0 ga teng",
+    "C": "O‘rtacha qiymat 4.0 ga teng",
+    "D": "O‘rtacha qiymat 2.5 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Talab elastikligi tahlil qilinganda narxga bog‘liq elastiklik koeffitsienti qanday qaraladi?",
+    "A": "Hisoblashda manfiy ishora chiqadi, ammo tahlilda uning absolyut moduli olinadi",
+    "B": "Hisoblashda doimo musbat ishora chiqadi va hech qachon manfiy bo‘la olmaydi",
+    "C": "Hisoblash natijasida hosil bo‘lgan manfiy sonning faqat teskari qiymati olinadi",
+    "D": "Uning faqat kvadrati olinadi va dispersiya ko‘rsatkichiga aylantirib o‘rganiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mutlaq noelastik talab (E = 0) mavjud bo‘lganda tovar narxining o‘zgarishi xaridga qanday ta’sir qiladi?",
+    "A": "Tovar xaridi narxning har qanday o‘zgarishiga mutlaqo bog‘liq bo‘lmaydi",
+    "B": "Narx biroz ko‘tarilganda tovar xarididan butunlay va mutlaqo voz kechiladi",
+    "C": "Narx tushgan paytda mahsulotning xarid hajmi cheksiz darajada oshib ketadi",
+    "D": "Narx o‘sish surati bilan xarid pasayish surati o‘zaro mutlaqo teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistikada 'variatsiya' va 'variant' tushunchalariga berilgan to‘g‘ri ta’rif qaysi javobda keltirilgan?",
+    "A": "Variatsiya — belgining o‘zgarishi, variant esa o‘zgaruvchi belgining konkret ifodasidir",
+    "B": "Variatsiya — tanlanma to‘plam birligi, variant esa barcha elementlarning o‘rtacha qiymatidir",
+    "C": "Variatsiya — o‘rganilayotgan xususiyat, variant esa kuzatishlar sonining umumiy yig‘indisidir",
+    "D": "Variatsiya — matematik kutilma, variant esa tasodifiy miqdorning kvadratik og‘ishidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Juft omilli regressiya modeli quyidagi qaysi tarkibiy tuzilishga egaligi bilan tavsiflanadi?",
+    "A": "Bitta bog‘liq va bitta mustaqil o‘zgaruvchiga",
+    "B": "Ikkita bog‘liq va bitta mustaqil ko‘rsatkichga",
+    "C": "Bitta bog‘liq va ko‘plab erkli o‘zgaruvchilarga",
+    "D": "Faqatgina ekzogen ko‘rsatkichlar to‘plamiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsion bog‘lanish tushunchasining asosiy mazmuni qaysi ta’rifda to‘g‘ri bayon etilgan?",
+    "A": "Omil qiymatiga natijaning har xil qiymatlari to‘g‘ri kelishi",
+    "B": "Bitta omilga natijaning faqat bitta aniq qiymati mos kelishi",
+    "C": "O‘zgaruvchilar o‘rtasida mutlaqo bog‘liqlikning bo‘lmasligi",
+    "D": "Barcha ko‘rsatkichlarning qat’iy matematik formula bo‘lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsiya koeffitsienti (r) qiymati qaysi sonli oraliqda o‘zgarishi mumkin?",
+    "A": "–1 dan +1 gacha bo‘lgan sonli oraliqda",
+    "B": "0 dan +1 gacha bo‘lgan musbat oraliqda",
+    "C": "–1 dan 0 gacha bo‘lgan manfiy oraliqda",
+    "D": "0 dan cheksizlikkacha bo‘lgan oraliqda",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar korrelyatsiya koeffitsienti r = 0 qiymatga teng bo‘lsa, bu qanday holatni anglatadi?",
+    "A": "Omillar orasida chiziqli bog‘lanish yo‘q",
+    "B": "Omillar o‘rtasida to‘g‘ri bog‘liqlik mavjud",
+    "C": "Omillar orasida qat’iy funksional aloqa bor",
+    "D": "Hodisalar orasida kuchli teskari aloqa bor",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsiya koeffitsienti 0,2 dan 0,4 gacha oraliqda bo‘lsa, zichlik qanday tavsiflanadi?",
+    "A": "O‘rtacha zichlikdan kuchsizroq bog‘lanish",
+    "B": "O‘rtacha me’yordan ancha zichroq munosabat",
+    "C": "Mutlaqo to‘liq funksional bog‘liq munosabat",
+    "D": "Juda kuchli teskari xarakterli munosabat",
+    "javob": "A"
+  },
+  {
+    "savol": "Approksimatsiya tushunchasining ilmiy-amaliy mohiyati quyidagilardan qaysi birida berilgan?",
+    "A": "Empirik ma’lumotlarning funksiya ko‘rinishidagi taxminiy ifodasi",
+    "B": "Barcha mustaqil o‘zgaruvchilarning o‘zaro yig‘indisini ifodalash",
+    "C": "Kuzatuvdagi chetga chiqish xatolarining mutlaq nolga tenglashuvi",
+    "D": "Statistik jadval ustunlarini o‘zaro nisbatlar bo‘yicha taqsimlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsion tahlil bilan regression tahlil o‘rtasidagi muhim farq nimalardan iborat?",
+    "A": "Korrelyatsiya zichlikni, regressiya esa shaklni aniqlaydi",
+    "B": "Korrelyatsiya shaklni, regressiya esa faqat zichlikni topadi",
+    "C": "Regressiya faqat manfiy, korrelyatsiya musbat sonlarda bo‘ladi",
+    "D": "Ular mutlaqo bir xil bo‘lib, bir-biridan aslo farq qilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Lotincha «correlation» so‘zining lug‘aviy ma’nosi qaysi javobda to‘g‘ri ifodalangan?",
+    "A": "O‘zaro munosabat, muvofiqlik va bog‘liqlik",
+    "B": "Taqsimot qonuniyati, o‘lchov va miqdorlar",
+    "C": "Sababiy chetlanish, dispersiya va tebranish",
+    "D": "Tizimli modellashtirish hamda tekshiruvlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Juft omilli (oddiy) regressiya modelining tarkibiy tuzilishi qanday belgilardan iborat bo‘ladi?",
+    "A": "1 ta bog‘liq va 1 ta mustaqil o‘zgaruvchidan",
+    "B": "2 ta bog‘liq va 1 ta mustaqil o‘zgaruvchidan",
+    "C": "1 ta bog‘liq va ko‘p mustaqil omilliklardan",
+    "D": "Faqat bir xil toifadagi erkin ko‘rsatkichdan",
+    "javob": "A"
+  },
+  {
+    "savol": "Ijtimoiy-iqtisodiy jarayonlar tizimida «natijaviy belgilar» qanday tavsiflanadi?",
+    "A": "Boshqa parametrlarga bog‘liq bo‘lgan ko‘rsatkich sanaladi",
+    "B": "Tashqi ta’sirlardan butunlay mustaqil erkin omil hisoblanadi",
+    "C": "Barcha omillarning o‘zgarish dinamikasini belgilab beradi",
+    "D": "Tenglamadagi tasodifiy xatolikni ifodalovchi miqdor bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Statistik tadqiqotlarda korrelyatsion tahlil usulining bosh vazifasi nimani aniqlashdan iborat?",
+    "A": "Hodisalar orasidagi bog‘lanish zichlik darajasini baholash",
+    "B": "Hodisalar orasidagi analitik bog‘lanish shaklini aniqlash",
+    "C": "O‘zgaruvchilarning optimal matematik modelini ishlab chiqish",
+    "D": "Tasodifiy miqdorlarning taqsimot funksiyasini modellashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi ta’riflardan qaysi biri funksional bog‘lanishning mazmunini aniq ifodalaydi?",
+    "A": "X ning har bir qiymatiga Y ning bitta aniq qiymati mos keladi",
+    "B": "X o‘zgarganda Y faqat tasodifiy ehtimollar bilan o‘zgaradi",
+    "C": "X va Y parametrlari o‘rtasida hech qanday aniq bog‘lanish yo‘q",
+    "D": "X ning yagona qiymatiga Y ning cheksiz ko‘p qiymatlari mosdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsiya koeffitsiyenti 0,2 dan 0,4 gacha bo‘lgan oraliqni tashkil etsa, bu qanday bog‘lanish hisoblanadi?",
+    "A": "O‘rtacha zichlikdan kuchsizroq darajadagi bog‘lanish",
+    "B": "O‘rtachadan zichroq bo‘lgan kuchli toifadagi bog‘lanish",
+    "C": "Muntazam ravishda zich bo‘lgan funksional bog‘lanish",
+    "D": "Mutlaqo mavjud bo‘lmagan asimptotik erkin munosabat",
+    "javob": "A"
+  },
+  {
+    "savol": "Juft regressiyada analitik bog‘lanish turini tanlash qaysi uchta usul orqali amalga oshiriladi?",
+    "A": "Grafik, analitik va eksperimental usullar orqali",
+    "B": "Balans, indeks hamda guruhlash usullari orqali",
+    "C": "Mantiqiy, induktiv hamda deduktiv usullar orqali",
+    "D": "Ehtimollik, variatsion va dispanser usullar orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli juft regressiya modelining umumiy matematik tenglamasi qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "y = a₀ + a₁·x ko‘rinishidagi analitik tenglama",
+    "B": "y = a₀ · a₁ˣ ko‘rinishidagi darajali tenglama",
+    "C": "y = a₀ + a₁/x ko‘rinishidagi giperbolik model",
+    "D": "y = a₀ · xᵃ¹ ko‘rinishidagi eksponentsial shakl",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya tahlilining asosiy maqsadi va mohiyati qaysi javobda to‘g‘ri ifodalangan?",
+    "A": "Mustaqil va bog‘liq o‘zgaruvchilar o‘rtasidagi statistik bog‘lanishni aniqlashdir",
+    "B": "Faqat bir xil turdagi iqtisodiy o‘zgaruvchilarning dispersiya darajasini aniqlashdir",
+    "C": "Tasodifiy miqdorlarning taqsimot qonuniyatlarini o‘zaro tenglashtirib tekshirishdir",
+    "D": "O‘zgaruvchilar orasidagi dinamik qatorlarning avtokorrelyatsiyasini hisoblashdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqsiz regressiya tushunchasining mazmuni qaysi javobda to‘liq ko‘rsatilgan?",
+    "A": "Natijaviy va omil o‘zgaruvchilari orasidagi bog‘lanish egri chiziq orqali ifodalanishi",
+    "B": "O‘zgaruvchilar orasidagi nisbat faqatgina qat’iy to‘g‘ri chiziq ko‘rinishida berilishi",
+    "C": "Barcha ko‘rsatkichlar faqat o‘zgarmas parametrlar yig‘indisi shaklida ifodalanishi",
+    "D": "Omillar orasidagi har qanday bog‘liqlik faqat tekis yuzada to‘g‘ri proporsional bo‘lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiyotda talabning narxga bog‘liqligini o‘rganishda ko‘pincha qaysi modeldan foydalaniladi?",
+    "A": "Logarifmik regressiya modelidan",
+    "B": "Giperbolik regressiya modelidan",
+    "C": "Kvadratik regressiya modelidan",
+    "D": "Eksponensial regressiya modelidan",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniqlanuvchi parametrlar bo‘yicha chiziqsiz bo‘lgan eksponensial regressiya tenglamasi qaysi?",
+    "A": "y = eᵃ⁺ᵇˣ × ε",
+    "B": "y = a + b/x + ε",
+    "C": "y = a × bˣ + ε",
+    "D": "y = a + bx² + ε",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi darajali parabolaning parametrlarini baholashda qaysi usul qo‘llaniladi?",
+    "A": "Eng kichik kvadratlar usuli (EKKU)",
+    "B": "Faqat grafik ekstrapolyatsiya usuli",
+    "C": "Ekspert baholash va so‘rov usullari",
+    "D": "Dispersiyani taqqoslash sinov usuli",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi darajali parabolaning EKKU normal tenglamalar sistemasining birinchi tenglamasi qaysi?",
+    "A": "∑y = n·a + b·∑x + c·∑x²",
+    "B": "∑y·x = a·∑x + b·∑x² + c·∑x³",
+    "C": "∑y·x² = a·∑x² + b·∑x³ + c·∑x⁴",
+    "D": "∑y = a·∑x + b·∑x² + c·∑x³",
+    "javob": "A"
+  },
+  {
+    "savol": "Parabolik model parametrlarini topishda hosil bo‘lgan tenglamalar tizimi qanday usullarda yechiladi?",
+    "A": "Matritsa usuli yoki o‘rniga qo‘yish usuli orqali",
+    "B": "Faqat grafik usul yoki taqribiy tanlash orqali",
+    "C": "Faqat eksponensial tekislash algoritmi orqali",
+    "D": "Interpolyatsiya yoki qatorli integrallash orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Nega Y = a + bX + cX² + ε modelini oddiy eng kichik kvadratlar usuli bilan baholash mumkin?",
+    "A": "Chunki u o‘zgaruvchiga nisbatan egri bo‘lsa ham, parametrlarga nisbatan chiziqlidir",
+    "B": "Chunki undagi barcha o‘zgaruvchilar faqat logarifmik shaklga keltirilgan bo‘ladi",
+    "C": "Chunki modelning grafigi har qanday oraliqda mutlaqo to‘g‘ri chiziqni aks ettiradi",
+    "D": "Chunki unda ozod had nolga teng deb olinadi va koeffitsiyentlar hisobga olinmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinatsiya koeffitsienti R² = 0.8 ga teng bo‘lishi nimani bildiradi?",
+    "A": "Y natijaning 80% o‘zgarishi X omil ta’siri bilan tushuntiriladi",
+    "B": "X omilning 80% tebranishi Y natija orqali to‘liq aniqlanadi",
+    "C": "Regressiya modelidagi xatoliklar ulushi 80% ekanligini anglatadi",
+    "D": "O‘rganilayotgan ko‘rsatkichlar orasidagi bog‘liqlik 20% ni tashkil etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsion bog‘lanish tushunchasiga berilgan to‘g‘ri ta’rifni aniqlang.",
+    "A": "Omilning har bir qiymatiga natijaning har xil qiymatlari mos kelishi",
+    "B": "Omilning har bir qiymatiga natijaning qat’iy bitta qiymati mos kelishi",
+    "C": "Ikki hodisa o‘rtasida hech qanday miqdoriy munosabatning bo‘lmasligi",
+    "D": "Natijaviy belgining faqat tasodifiy omillar ta’sirida o‘zgarib borishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Lotincha 'correlation' so‘zining o‘zbek tilidagi lug‘aviy ma’nosi to‘g‘ri keltirilgan qatorni ko‘rsating.",
+    "A": "O‘zaro muvofiqlik, munosabat yoki bog‘liqlik",
+    "B": "Kuzatish, tajriba o‘tkazish va tasniflash",
+    "C": "Xatoliklarni kamaytirish va o‘rtacha qiymat",
+    "D": "Ehtimollik nazariyasi hamda taqsimot qonuni",
+    "javob": "A"
+  },
+  {
+    "savol": "Juft regressiya va ko‘p omilli regressiya modellarining asosiy farqi nimada?",
+    "A": "Modelda qatnashayotgan mustaqil omillar sonida",
+    "B": "Natijaviy belgining o‘lchov birligi turlarida",
+    "C": "Hisoblashda qatnashgan kuzatuvlar umumiy sonida",
+    "D": "Qo‘llaniladigan parametrlar ishoralarining xilida",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsion tahlil usulining bosh vazifasi nimadan iborat?",
+    "A": "Hodisalar orasidagi bog‘lanish zichlik darajasini baholash",
+    "B": "Model parametrlarining eng kichik kvadratlarini hisoblash",
+    "C": "Mustaqil omilning kelajakdagi aniq miqdorini bashorat qilish",
+    "D": "Tasodifiy og‘ishlarning matematik kutilmasini aniqlab olish",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyida keltirilgan modellardan qaysi biri chiziqsiz regressiya modeliga kirmaydi?",
+    "A": "Juft to‘g‘ri chiziqli regressiya modeli",
+    "B": "Logarifmik ko‘rinishdagi regressiya modeli",
+    "C": "Eksponensial shakldagi regressiya modeli",
+    "D": "Giperbolik funksiyali regressiya modeli",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar bir o‘zgaruvchi kamayganda ikkinchi o‘zgaruvchi ham kamaysa, bu qanday bog‘lanish hisoblanadi?",
+    "A": "To‘g‘ri (musbat) bog‘lanish",
+    "B": "Teskari (manfiy) bog‘lanish",
+    "C": "Egrivariatsion munosabatlar",
+    "D": "Chiziqsiz uzluksiz jarayon",
+    "javob": "A"
+  },
+  {
+    "savol": "Oddiy juft chiziqli regressiya tenglamasida (Y = a + bX + e) 'Y' belgisi nimani ifodalaydi?",
+    "A": "Natijaviy yoki bog‘liq o‘zgaruvchini",
+    "B": "Erkli yoki mustaqil o‘zgaruvchini",
+    "C": "Tenglamaning ozod parametr qiymatini",
+    "D": "Tasodifiy xatolikning o‘rtacha hadini",
+    "javob": "A"
+  },
+  {
+    "savol": "Oddiy chiziqli modeldan ko‘p omilli regressiya modelining asosiy farqli jihati nimada?",
+    "A": "Bitta bog‘liq o‘zgaruvchiga bir nechta mustaqil o‘zgaruvchilarning ta’siri o‘rganiladi",
+    "B": "Bir nechta bog‘liq o‘zgaruvchiga faqat bitta erkin omilning ta’siri tadqiq qilinadi",
+    "C": "Model parametrlarini baholashda eng kichik kvadratlar usuli umuman ishlatilmaydi",
+    "D": "Tasodifiy xatolik hadi matematik jihatdan butunlay chiqarib tashlangan bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya tahlilida Fisher mezoni (F-test) qanday asosiy maqsad uchun qo‘llaniladi?",
+    "A": "Mustaqil omillarning birgalikda modelni tushuntirishdagi umumiy ahamiyatliligini tekshirish",
+    "B": "Faqatgina bitta erkin parametrning nolga tengligini alohida tekshirib ko‘rsatish uchun",
+    "C": "Kuzatuvlar sonining tanlanma hajmiga nisbatan yetarliligini matematik jihatdan aniqlash",
+    "D": "Mustaqil o‘zgaruvchilar o‘rtasida to‘liq chiziqli bog‘liqlik yo‘qligini isbotlash uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "F-test doirasida tekshiriladigan nol gipoteza (H₀) qanday matematik ko‘rinishga ega?",
+    "A": "H₀: β₁ = β₂ = … = βₖ = 0 (barcha omillar samarasiz, model ahamiyatsiz)",
+    "B": "H₀: kamida bitta βᵢ ≠ 0 (omillardan biri ta’sirli, model ishonchli)",
+    "C": "H₀: β₁ + β₂ + … + βₖ = 1 (barcha koeffitsiyentlar yig‘indisi birga teng)",
+    "D": "H₀: β₁ = β₂ = … = βₖ > 1 (barcha parametrlar birlikdan katta qiymatda)",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya modellarida ko‘p kollinearlik (multicollinearity) muammosi nima sababdan kelib chiqadi?",
+    "A": "Mustaqil o‘zgaruvchilar o‘rtasida o‘zaro juda yuqori korrelyatsiya mavjud bo‘lsa",
+    "B": "Bog‘liq o‘zgaruvchi va bitta mustaqil omil o‘rtasida teskari bog‘liqlik paydo bo‘lsa",
+    "C": "Regressiya modelidagi kuzatuvlar soni omillar sonidan sezilarli darajada oshganda",
+    "D": "Tasodifiy xatolar taqsimoti normal taqsimot qonuniyatiga to‘liq mos kelgan holatda",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustaqil o‘zgaruvchilar o‘rtasida yuqori kollinearlik mavjud bo‘lishining salbiy oqibati nima?",
+    "A": "Regressiya koeffitsiyentlarining aniqligi pasayadi va standart xatolar kattalashadi",
+    "B": "Modeldagi F-statistikasi qiymati nolga aylanib, determinatsiya koeffitsiyenti tushadi",
+    "C": "Bog‘liq o‘zgaruvchining dispersiyasi sun’iy ravishda keskin kamayishiga olib keladi",
+    "D": "Barcha mustaqil o‘zgaruvchilar avtomatik tarzda musbat ishorali qiymatlarni oladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Student mezoni hisoblanganda uning absolyut qiymati |t| ≈ 2 bo‘lishi nimani anglatadi?",
+    "A": "Parametr 5% ahamiyatlilik darajasida statistik jihatdan ahamiyatli ekanligini",
+    "B": "Parametrning nol gipotezasi to‘liq qabul qilinib, model ishonchsiz ekanligini",
+    "C": "Mustaqil omilning natijaviy ko‘rsatkichga ta’siri shubhali va noaniq ekanligini",
+    "D": "Omillar o‘rtasida kuchli chiziqli ko‘p kollinearlik mavjud bo‘lib qolganligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya modelining to‘g‘ri va ishonchli bo‘lishi uchun tekshirilishi shart bo‘lgan statistik taxminlar qaysilar?",
+    "A": "Chiziqlilik, gomokedastiklik (homoskedastiklik), mustaqillik va normal taqsimot",
+    "B": "Multikollinearlik, geteroskedastiklik, qoldiqlar avtokorrelyatsiyasi va siljish",
+    "C": "Faqatgina omillarning musbatligi, o‘rtacha qiymatlar tengligi va simmetriklik",
+    "D": "Determinatsiya koeffitsiyentining birdan kattaligi hamda dispersiyaning nolligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqtli qator qanday asosiy elementlardan tashkil topadi?",
+    "A": "Vaqt momentlari (davrlari) va ularga mos keluvchi darajalar ko‘rsatkichlaridan tashkil topadi.",
+    "B": "Faqatgina o‘zgaruvchining maksimal hamda minimal oraliqdagi statistik dispersiya qiymatlaridan.",
+    "C": "Erkli omillarning o‘rtacha arifmetik qiymati va ularning standart kvadratik chetlanishlaridan.",
+    "D": "Regressiya tenglamasi koeffitsiyentlari hamda o‘zaro juft korrelyatsiya matritsasi sonlaridan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqtli qatorlardagi tsiklik (C) tebranishlar qanday xususiyatga ega?",
+    "A": "Iqtisodiy sikllar bilan bog‘liq bo‘lib, odatda bir necha yil davom etadigan to‘lqinlardir.",
+    "B": "Faqat bir yil ichida qat’iy kalendar davrlar bo‘yicha takrorlanadigan tebranishlardir.",
+    "C": "Oldindan aytib bo‘lmaydigan, o‘rtacha qiymati nolga teng bo‘lgan tasodifiy jarayonlardir.",
+    "D": "Faqat o‘suvchi chiziqli yo‘nalishga ega bo‘lgan uzoq yillik asriy o‘zgarishlar tendensiyasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mavsumiylik (S) komponentasining asosiy xarakterli jihati nimada?",
+    "A": "Yil ichida ma’lum vaqt oraliqlarida muntazam takrorlanuvchi tebranishlar hisoblanadi.",
+    "B": "Bir necha o‘n yilliklar davomida o‘zgaruvchining uzluksiz o‘sish tendensiyasini beradi.",
+    "C": "Kutilmagan tabiiy yoki siyosiy hodisalar ta’sirida yuz beradigan tartibsiz siljishdir.",
+    "D": "Umumiy iqtisodiy inqiroz va jonlanish bosqichlarining uzoq yillik davriy almashinuvidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqtli qatorlarning additiv modeli qaysi tenglama orqali to‘g‘ri ifodalangan?",
+    "A": "yt = ut + γt + et ko‘rinishida barcha tashkil etuvchi komponentalar yig‘indisi sifatida beriladi.",
+    "B": "yt = ut · γt · et ko‘rinishida barcha tashkil etuvchi komponentalar ko‘paytmasi sifatida beriladi.",
+    "C": "yt = ut / (γt + et) ko‘rinishida asosiy trend qolgan tebranishlar yig‘indisiga nisbati shaklida.",
+    "D": "yt = ut + (γt · et)² ko‘rinishida tasodifiy chetlanishlar kvadratik funksiyasi yig‘indisi sifatida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dikki–Fuller testida nolinchi gipoteza (H0) nimani anglatadi?",
+    "A": "γ = 0, ya’ni vaqtli qatorda birlik ildiz mavjud va ushbu qator statsionar hisoblanmaydi.",
+    "B": "γ < 0, ya’ni vaqtli qatorda birlik ildiz yo‘q va ushbu qator to‘liq statsionar hisoblanadi.",
+    "C": "γ > 0, ya’ni regressiya qoldiqlarida avtokorrelyatsiya to‘liq yo‘qolganligini anglatadi.",
+    "D": "γ = 1, ya’ni vaqtli qator darajalari o‘rtasida mukammal chiziqli bog‘liqlik mavjudligini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Statsionar bo‘lmagan vaqtli qatorni statsionar holatga keltirish uchun qaysi usul qo‘llaniladi?",
+    "A": "Darajalarning birinchi tartibli farqini olish (Δyt), logarifmlash yoki trendni ajratib tashlash.",
+    "B": "Qatordagi barcha kuzatuvlar sonini ikki baravarga oshirish yoki kamaytirish amalini bajarish.",
+    "C": "Faqat juft yillarga tegishli statistik kuzatuv qiymatlarini tahlildan butunlay chiqarib tashlash.",
+    "D": "Model parametrlarini faqat chiziqli bo‘lmagan eng kichik modullar usuli yordamida baholash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Eksponentsial tekislashda α parametrining kichik qilib tanlanishi qanday natijaga olib keladi?",
+    "A": "Tekislangan qator ancha silliq ko‘rinish oladi va umumiy tendensiya aniqroq namoyon bo‘ladi.",
+    "B": "Tekislangan qator haqiqiy qatorning har bir tasodifiy tebranishini aynan takrorlab boradi.",
+    "C": "Eng so‘nggi kuzatuv ma’lumotlarining hisob-kitobdagi hissasi va solishtirma vazni keskin oshadi.",
+    "D": "Vaqtli qatordagi barcha oldingi o‘tmish kuzatuvlarning vazni birdaniga nolga tenglashib qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Analitik tekislashda eng maqbul trend modeli qaysi mezonlarga ko‘ra tanlab olinadi?",
+    "A": "Qoldiq dispersiyasi kichik, determinatsiya koeffitsiyenti (R²) yuqori va iqtisodiy izohlanadigan.",
+    "B": "Qoldiq dispersiyasi eng katta, determinatsiya koeffitsiyenti nolga yaqin va parametrlari kam.",
+    "C": "Faqatgina funksiya darajasi eng yuqori bo‘lgan hamda erkinlik darajasi to‘liq nolga tenglashgan.",
+    "D": "Determinatsiya koeffitsiyenti manfiy bo‘lgan va Fisher F-statistikasi minimal darajaga yetgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqtli qator qanday shartlar bajarilganda qat'iy statsionar jarayon deb hisoblanadi?",
+    "A": "O'rtacha qiymati, dispersiyasi va kovariatsiyasi vaqt o'tishi bilan o'zgarmas bo'lsa",
+    "B": "Faqatgina o'rtacha arifmetik ko'rsatkichi vaqt o'tishi bilan doimiy o'sib borsa",
+    "C": "Qator darajalarida doimiy ravishda yuqori darajadagi mavsumiy tebranishlar bo'lsa",
+    "D": "Tasodifiy og'ishlar miqdori har bir davrda chiziqli qonuniyat bilan ortib borsa",
+    "javob": "A"
+  },
+  {
+    "savol": "Tasodifiy trend (random walk) jarayoni yt = yt-1 + εt qanday muhim xususiyatga ega?",
+    "A": "Birlik ildizga ega bo'lib, birinchi tartibli integrallashgan ya'ni I(1) hisoblanadi",
+    "B": "Dastlabki holatida to'liq statsionar bo'lib, I(0) tartibli qator sifatida qaraladi",
+    "C": "Uzoq muddatli tebranishlari yo'qolib, o'rtacha qiymat atrofida barqaror harakatlanadi",
+    "D": "Dispersiyasi vaqt davomida mutlaqo o'zgarmas saqlanib, doimiy oq shovqin hosil qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkita bog'liq bo'lmagan I(1) qator orasida qurilgan soxta regressiyaning asosiy belgisi nima?",
+    "A": "Determinatsiya koeffitsiyenti yuqori, ammo Durbin–Watson statistikasi juda past bo'ladi",
+    "B": "Determinatsiya koeffitsiyenti nolga teng, ammo Durbin–Watson statistikasi 2 ga yaqinlashadi",
+    "C": "Modelning barcha t-statistikasi nolga teng bo'lib, qoldiqlarda oq shovqin jarayoni yuzaga keladi",
+    "D": "F-statistika ko'rsatkichi ahamiyatsiz bo'lib, qoldiqlarda manfiy avtokorrelyatsiya kuzatiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Frisch–Waugh teoremasiga ko'ra trend ta'sirini bartaraf etishda qaysi xususiyat namoyon bo'ladi?",
+    "A": "Vaqt omilini kiritishdagi parametr trenddan chetlanishlar regressiyasidagi parametrga teng",
+    "B": "Birinchi tartibli farqlar regressiyasidagi parametr dastlabki qatorlar baholariga teng bo'ladi",
+    "C": "Egri chiziqli trend modeli parametrlari doimo chiziqli trend modeli parametrlaridan kichik bo'ladi",
+    "D": "Koxreyn–Orkatt almashtirishidagi baholar oddiy EKK orqali olingan baholar bilan bir xil chiqadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqtli qatorlar regressiyasida birinchi tartibli farqlar usulining asosiy kamchiligi nimadan iborat?",
+    "A": "Qatorlar orasidagi uzoq muddatli munosabatlar yo'qoladi va qoldiqlarda xatolar ortishi mumkin",
+    "B": "Regressiya modelidagi erkinlik darajasi keskin oshib ketib hisoblash hajmini kengaytiradi",
+    "C": "Koeffitsiyentlarning standart xatolari haddan tashqari oshib ketishi natijasida model buziladi",
+    "D": "Qatorlarning birinchi tartibli integrallashganlik holatini sun'iy ravishda I(2) holatiga o'tkazadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya qoldiqlarida avtokorrelyatsiya mavjud bo'lganda EKK baholarida qanday oqibat yuz beradi?",
+    "A": "Baholar siljimagan bo'lib qoladi, ammo ular samarasiz bo'lib standart xatolar kam baholanadi",
+    "B": "Baholar butunlay siljigan bo'lib qoladi va dispersiyalar minimal bo'lish shartini qanoatlantiradi",
+    "C": "Determinatsiya koeffitsiyenti nolga tushib, modelning umumiy ahamiyati keskin pasayib ketadi",
+    "D": "F-statistika va t-statistika mezonlari baholangan koeffitsiyentlarni umuman baholay olmay qoladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Xatolarni tuzatish modelida (ECM) tuzatish tezligi koeffitsiyenti λ qanday shartni qanoatlantirishi kerak?",
+    "A": "Koeffitsiyent manfiy bo'lishi va qat'iy ravishda (−1; 0) sonlar oralig'ida joylashgan bo'lishi lozim",
+    "B": "Koeffitsiyent musbat bo'lishi va qat'iy ravishda (0; 1) sonlar oralig'ida joylashgan bo'lishi lozim",
+    "C": "Koeffitsiyent nolga teng bo'lishi hamda modeldagi t-statistika mezoniga ko'ra ahamiyatsiz bo'lishi lozim",
+    "D": "Koeffitsiyent mutlaq qiymat bo'yicha 1 dan katta bo'lishi va manfiy ishora bilan ifodalanishi lozim",
+    "javob": "A"
+  },
+  {
+    "savol": "Granger sababiylik testida H₀: β₁ = β₂ = … = βm = 0 gipotezasi qaysi mezon yordamida tekshiriladi?",
+    "A": "Cheklangan va cheklanmagan modellar qoldiqlari kvadratlari yig'indisini taqqoslovchi F-mezoni orqali",
+    "B": "Kritik chegaralari jadvaldan olinadigan va noaniqlik zonasiga ega bo'lgan Durbin–Watson mezoni orqali",
+    "C": "Faqatgina bitta alohida koeffitsiyentning ahamiyatliligini tekshiruvchi Styudentning t-mezoni orqali",
+    "D": "Qoldiqlar orasidagi birinchi tartibli korrelyatsiyani baholovchi Koxreyn–Orkatt iteratsiya mezoni orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiy ko'rinishdagi Y = f(X) + ε ekonometrik tenglamasida tasodifiy xato (ε) qanday iqtisodiy ma'noni ifodalaydi?",
+    "A": "Modelga kiritilmagan, ammo natijaviy o'zgaruvchiga ta'sir etuvchi barcha omillar majmuini",
+    "B": "Statistik axborotlarni to'plash va guruhlashda yo'l qo'yilgan matematik hisoblash xatoligini",
+    "C": "Tushuntiruvchi omillar orasidagi chiziqli bog'lanish darajasini belgilovchi parametrlarni",
+    "D": "Regressiya modelining determinatsiya koeffitsiyenti qiymatini kamaytiruvchi omillar sonini",
+    "javob": "A"
+  },
+  {
+    "savol": "C = 120 + 0,75 · Y iste'mol tenglamasida daromad 1 birlikka oshganda jamg'arma miqdori qanchaga ko'payadi?",
+    "A": "0,25 birlikka ortadi, chunki daromadning qolgan qismi jamg'ariladi",
+    "B": "0,75 birlikka ortadi, chunki chegaraviy iste'mol koeffitsiyenti shunday",
+    "C": "1,00 birlikka ortadi, chunki daromad o'sishi bevosita jamg'armaga boradi",
+    "D": "0,50 birlikka ortadi, chunki daromad teng ikkiga taqsimlanishi shart",
+    "javob": "A"
+  },
+  {
+    "savol": "ln Q = 5 − 1,4 · ln P talab modelida narx 1% ga oshsa, mahsulotga bo'lgan talab qanday o'zgaradi?",
+    "A": "Talab miqdori taxminan 1,4% ga kamayadi",
+    "B": "Talab miqdori taxminan 5,0% ga kamayadi",
+    "C": "Talab miqdori taxminan 1,4% ga ko'payadi",
+    "D": "Talab miqdori o'zgarishsiz o'rnida qoladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Talab modeli ln Q = 4 − 0,6 · ln P ko'rinishida berilgan bo'lsa, ushbu tovar bo'yicha talab qanday xarakterlanadi?",
+    "A": "Noelastik talab, chunki elastiklik koeffitsiyentining moduli 1 dan kichik hisoblanadi",
+    "B": "Yuqori elastik talab, chunki koeffitsiyent noldan katta musbat son sifatida olingan",
+    "C": "Mutlaq elastik talab, chunki formuladagi ozod hadning qiymati birdan ancha kattadir",
+    "D": "Birlik elastik talab, chunki narx o'zgarishi mahsulot hajmiga tengma-teng ta'sir etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kobb-Duglasning Y = A · K^α · L^β ishlab chiqarish funksiyasini EKKU bilan baholash uchun nima qilinadi?",
+    "A": "Tenglamaning har ikkala tomoni natural logarifmlanib chiziqli ko'rinishga keltiriladi",
+    "B": "Ishlab chiqarish hajmidan kapital va mehnat resurslari ko'rsatkichlari ayirib tashlanadi",
+    "C": "Texnologiya darajasi ko'rsatkichi avtomatik tarzda nolga teng deb qabul qilib olinadi",
+    "D": "Kapital va mehnat koeffitsiyentlari o'zaro ko'paytirilib yangi bitta o'zgaruvchi tuziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kobb-Duglas modelida α + β = 1 sharti bajarilishi iqtisodiy jihatdan qanday holatni anglatadi?",
+    "A": "Masshtab bo'yicha doimiy qaytim, ya'ni resurslar necha barobar oshsa, hajm ham shuncha oshadi",
+    "B": "Masshtab bo'yicha o'suvchi qaytim, ya'ni resurslar o'sishiga nisbatan mahsulot tezroq ortadi",
+    "C": "Masshtab bo'yicha kamayuvchi qaytim, ya'ni resurslar ko'paygani sari mahsulot o'sishi susayadi",
+    "D": "Ishlab chiqarish jarayonida mehnat va kapital resurslaridan mutlaqo foydalanilmayotganini",
+    "javob": "A"
+  },
+  {
+    "savol": "Filips egri chizig'i (π = a + b · (1/u)) qaysi ikki makroiqtisodiy ko'rsatkich orasidagi bog'lanishni ifodalaydi?",
+    "A": "Inflyatsiya darajasi bilan ishsizlik darajasi orasidagi bog'lanishni",
+    "B": "Davlat byudjeti taqchilligi bilan milliy valyuta kursi bog'lanishini",
+    "C": "Aholi real daromadlari bilan tovarlar importi hajmi bog'lanishini",
+    "D": "Tijorat banklarining foiz stavkasi bilan investitsiyalar bog'lanishini",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modelning butun holda sifatli va statistik ahamiyatli ekanligini baholash uchun qaysi mezon qo'llaniladi?",
+    "A": "Fisherning F-mezonidan foydalaniladi",
+    "B": "Styudentning t-mezonidan foydalaniladi",
+    "C": "Durbin-Uotson mezonidan foydalaniladi",
+    "D": "Elastiklik koeffitsiyentidan foydalaniladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Nazariy iqtisodiy model amaliy ekonometrik modeldan qaysi jihati bilan asosiy farqqa ega?",
+    "A": "Amaliy model real statistik ma'lumotlar orqali ko'rsatkichlar bog'liqligini miqdoran baholaydi",
+    "B": "Amaliy model faqat sifat tahlilini bajarib, jarayonning ehtimoliy umumiy holatlarini ifodalaydi",
+    "C": "Nazariy model parametrlarni aniq hisoblash uchun doimo eng kichik kvadratlar usulini qo'llaydi",
+    "D": "Nazariy model amaliy modeldan farqli o'laroq kelgusi davr ko'rsatkichlarini bevosita bashoratlaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Keynsning iste'mol funksiyasidagi «b» parametri, ya'ni iste'molga chegaraviy moyillik qanday oraliqda qiymat qabul qiladi?",
+    "A": "Har doim nol bilan bir oralig'ida bo'lib, daromad o'sishining iste'molga yo'naltirilgan qismini ko'rsatadi",
+    "B": "Doimo birdan yuqori qiymatga ega bo'lib, iste'mol xarajatlarining daromadga nisbatan tez o'sishini aks ettiradi",
+    "C": "Noldan kichik manfiy qiymatlarni qabul qilib, daromad ortishi bilan xarajatlarning keskin kamayishini bildiradi",
+    "D": "Cheksiz musbat qiymatlarni qabul qilib, jamg'armaning iste'mol bilan mutlaq teng muvozanatini ifodalaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli talab funksiyasi Qd = a − b · P ko'rinishida berilganda «b» koeffitsiyenti oldidagi minus ishorasi nimani anglatadi?",
+    "A": "Narx darajasi oshganda talab qilinadigan tovar miqdorining qonuniy ravishda kamayib borishini",
+    "B": "Tovar narxi pasaygan sari iste'molchilarning unga nisbatan talabi ham mutanosib kamayishini",
+    "C": "Bozordagi raqobat ta'sirida ishlab chiqariladigan tovarlar hajmining keskin qisqarish holatini",
+    "D": "Daromad ortishi natijasida mazkur tovar xaridining to'liq to'xtatilib yangi tovar tanlanishini",
+    "javob": "A"
+  },
+  {
+    "savol": "Talab funksiyasi ln Q = a − b · ln P shaklida yozilganda «b» parametrining asosiy iqtisodiy ustunligi nimada?",
+    "A": "Mazkur koeffitsiyent tovar narxi bo'yicha talab elastikligini bevosita foiz hisobida aniqlab beradi",
+    "B": "Ushbu koeffitsiyent tovar narxining minimal darajasini chegaralab beruvchi erkin had vazifasini o'taydi",
+    "C": "Mazkur parametr xaridorlarning oylik daromadlari elastikligini to'liq ifodalash uchun xizmat qiladi",
+    "D": "Ushbu parametr faqat ishlab chiqarish tannarxining tebranishlarini aks ettiruvchi indikator bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar talab modeli ln Q = 6 − 1,5 · ln P ko'rinishga ega bo'lsa, narxning 1% ga oshishi talab miqdoriga qanday ta'sir ko'rsatadi?",
+    "A": "Talab qilinadigan miqdor taxminan 1,5% ga kamayadi va bu holat talabning elastik ekanligini anglatadi",
+    "B": "Talab qilinadigan miqdor taxminan 1,5% ga oshadi va bu holat talabning noelastik ekanligini ko'rsatadi",
+    "C": "Talab qilinadigan tovar miqdori mutlaqo o'zgarmaydi hamda mutlaq noelastiklik darajasi saqlanib qoladi",
+    "D": "Talab miqdori 6% ga qisqaradi va bu jarayon narx ko'rsatkichining iqtisodiy ta'siri yo'qligini bildiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kobb–Duglas ishlab chiqarish funksiyasi (Y = A · K^α · L^β) modelini EKKU orqali baholash uchun qanday matematik amaldan foydalaniladi?",
+    "A": "Tenglamaning har ikkala tomonini logarifmlash orqali uni chiziqli ekonometrik ko'rinishga keltirish",
+    "B": "Har bir resurs omili bo'yicha hosila olib, differensial tenglamalar sistemasiga aylantirish yo'li",
+    "C": "Tenglama parametrlarini bevosita matritsalar determinantiga bo'lish orqali qiymatlarni soddalashtirish",
+    "D": "O'zgaruvchilarning o'rtacha kvadratik chetlanishlarini integrallash orqali to'g'ridan-to'g'ri hisoblash",
+    "javob": "A"
+  },
+  {
+    "savol": "Filips egri chizig'i modelida (π = a + b · (1/u)) qaysi makroiqtisodiy ko'rsatkichlar orasidagi bog'liqlik o'rganiladi?",
+    "A": "Inflyatsiya darajasi hamda mamlakatdagi ishsizlik darajasi o'rtasidagi o'zaro teskari bog'liqlik",
+    "B": "Yalpi ichki mahsulot hajmi va davlat byudjeti defitsiti o'rtasidagi to'g'ri proportsional nisbat",
+    "C": "Milliy valyuta almashuv kursi bilan eksport-import operatsiyalari hajmi orasidagi o'zaro nisbat",
+    "D": "Banklarning qayta moliyalash stavkasi bilan tijorat kreditlari foizi o'rtasidagi chiziqli bog'liqlik",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuzilgan ekonometrik modelning butun holda umumiy statistik ahamiyatliligi qaysi mezon orqali aniqlanadi?",
+    "A": "Fisherning F-mezoni bo'yicha hisoblangan qiymatni jadval qiymati bilan taqqoslash orqali",
+    "B": "Durbin–Uotson mezoni ko'rsatkichini nolga tenglashtirib ehtimollik darajasini topish orqali",
+    "C": "Faqatgina determinatsiya koeffitsiyentining birdan qat'iy ravishda kattaligini tahlil qilish orqali",
+    "D": "Parametrlarning juft korrelyatsiya matritsasidagi o'rtacha arifmetik qiymatini hisoblash orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Mutaxassislarning fikri, so‘rovnomalar va Delfi usuliga tayanadigan prognozlash guruhi qanday ataladi?",
+    "A": "Ekspert yoki sifat usullari majmuasi deb yuritiladi.",
+    "B": "Ekstrapolyatsiya yoki miqdoriy usullar majmuasidir.",
+    "C": "Sababiy yoki ekonometrik usullar majmuasi deyiladi.",
+    "D": "Kombinatsiyalangan mexanik usullar tizimi sanaladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik prognozlash jarayonida model spetsifikatsiyasi bosqichi nimani anglatadi?",
+    "A": "Modelning matematik turini va unga kiruvchi o‘zgaruvchilar tarkibini tanlashni.",
+    "B": "Barcha statistik ma’lumotlarning qiyosiyligi hamda to‘liqligini qayta tekshirishni.",
+    "C": "Noma’lum parametrlarni eng kichik kvadratlar usuli yordamida aniq hisoblashni.",
+    "D": "Olingan prognoz natijalarini boshqaruv qarorlarini qabul qilishda amalda qo‘llashni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya modellari yordamida prognoz tuzishning eng asosiy amaliy cheklovi nima bilan bog‘liq?",
+    "A": "Omillarning kelajakdagi qiymatlaridagi xatolik natija ko‘rsatkichiga ham o‘tishi bilan.",
+    "B": "Regressiya tenglamasi parametrlari hech qachon EKKU usuli orqali baholanmasligi bilan.",
+    "C": "Regressiya tenglamasi orqali faqat bitta davr uchun hisob-kitob qilish mumkinligi bilan.",
+    "D": "Natijaviy o‘zgaruvchining vaqt o‘tishi bilan mutlaqo o‘zgarmas holatda qolishi bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli regressiya modelida qoldiqlar dispersiyasining doimiylik sharti buzilishi nima deb ataladi?",
+    "A": "Geteroskedastiklik hodisasi deb ataladi.",
+    "B": "Multikollinearlik hodisasi deb ataladi.",
+    "C": "Avtokorrelyatsiya hodisasi deb ataladi.",
+    "D": "Statsionarlik hodisasi deb hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqt (t) ga bog‘liq holda ŷₜ = a · bᵗ ko‘rinishida ifodalangan model qanday trend modeli hisoblanadi?",
+    "A": "Ko‘rsatkichli yoki eksponensial trend modeli hisoblanadi.",
+    "B": "Ikkinchi tartibli parabolik trend modeli hisoblanadi.",
+    "C": "Oddiy birinchi darajali chiziqli trend hisoblanadi.",
+    "D": "Logarifmik egri chiziqli trend modeli hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Avtoregressiya AR(p) modelining mohiyati qaysi ta’rifda aniq ifodalangan?",
+    "A": "Joriy qiymat o‘zining p ta o‘tgan davrdagi qiymatlariga bog‘liq bo‘ladi.",
+    "B": "Joriy qiymat faqat tashqi mustaqil omillarning joriy qiymatlariga bog‘liq.",
+    "C": "Joriy ko‘rsatkich faqat tasodifiy xatoliklarning o‘rtacha qiymatiga bog‘liq.",
+    "D": "Joriy qiymat faqat qatordagi uzoq muddatli chiziqli trendga bog‘liq bo‘ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "ARIMA modelida qoldiqlarning «oq shovqin» (white noise) xususiyatiga egaligi qaysi test bilan tekshiriladi?",
+    "A": "Lyung–Boks diagnostik testi yordamida tekshiriladi.",
+    "B": "Kengaytirilgan Dikki–Fuller usuli orqali aniqlanadi.",
+    "C": "Oddiy Styudent t-taqsimoti mezoni bilan baholanadi.",
+    "D": "Fisherning umumiy dispersiya tahlili orqali o‘lchanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Moliyaviy bozorlarda aktivlar narxining o‘zgaruvchanligi va riskini baholashda qaysi modellar oilasi qo‘llaniladi?",
+    "A": "ARCH va GARCH dispersiya dinamikasi modellari qo‘llaniladi.",
+    "B": "Additiv yoki multiplikativ mavsumiy trend modellari olinadi.",
+    "C": "Ikki bosqichli eng kichik kvadratlar usuli modellari olinadi.",
+    "D": "Oddiy juft chiziqli regressiyaning statsionar modellari olinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Talab funksiyasi bo‘lgan Q = a - bP tenglamasida «b» koeffitsienti nimani ifodalab beradi?",
+    "A": "Narx 1 birlikka oshganda talabning qancha kamayish miqdorini",
+    "B": "Tovarga bo‘lgan minimal talabning eng quyi barqaror chegarasini",
+    "C": "Bozordagi mahsulot tannarxining umumiy o‘rtacha qiymat darajasini",
+    "D": "Ishlab chiqarish hajmining narx bilan mutanosib o‘sish sur’atini",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik model parametrlarini aniqlashda qaysi matematik-statistik usul keng qo‘llaniladi?",
+    "A": "Eng kichik kvadratlar usulidan keng foydalaniladi",
+    "B": "Faqat approksimatsiya xatoligini taqqoslash usulidir",
+    "C": "Oddiy arifmetik o‘rtacha qiymatni hisoblash usulidir",
+    "D": "Klasterli guruhlash hamda ekspert tahlili usulidir",
+    "javob": "A"
+  },
+  {
+    "savol": "Modelning umumiy ahamiyatini statistik jihatdan baholash uchun qaysi mezon xizmat qiladi?",
+    "A": "Fisher mezoni (F-statistika) yordamida amalga oshiriladi",
+    "B": "Korrelyatsiya indeksining mutlaq qiymati asos qilinadi",
+    "C": "Matematik kutilmaning nolga yaqinligi orqali o‘lchanadi",
+    "D": "Faqat ma’lumotlar to‘plamining qamrov darajasi olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modelni sifatli tuzish uchun kuzatuvlar soni omillar sonidan necha marta ko‘p bo‘lishi zarur?",
+    "A": "Kamida 4-5 marta ko‘proq bo‘lishi talab etiladi",
+    "B": "Kamida 1-2 marta ko‘p bo‘lishi to‘liq yetarlidir",
+    "C": "Kamida 10-12 marta ko‘p bo‘lishi shart qilinadi",
+    "D": "Teng bo‘lishi kifoya qiladi, ortig‘i talab etilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Y = F(x₁, x₂, ..., xₙ) + e stoxastik modelida «e» hadining vazifasi nimadan iborat?",
+    "A": "Nazorat qilib bo‘lmaydigan tasodifiy omillar ta’sirini ifodalash",
+    "B": "Erkin o‘zgaruvchilarning natijaga qo‘shadigan umumiy ulushini ko‘rsatish",
+    "C": "Modelning eng yuqori aniqlik chegarasi hamda dispersiyasini ifodalash",
+    "D": "Natijaviy ko‘rsatkichning faqat boshlang‘ich barqaror darajasini belgilash",
+    "javob": "A"
+  },
+  {
+    "savol": "Yunoncha «stochastikos» so‘zining lug‘aviy ma’nosi to‘g‘ri ko‘rsatilgan javobni belgilang.",
+    "A": "Taxmin qiluvchi, ehtimoliy degan ma’noda",
+    "B": "Qat’iy qonuniyatli, aniq degan ma’noni",
+    "C": "O‘zgarmas parametrli degan ma’noni",
+    "D": "Tizimli hisoblagich degan ma’noda",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir vaqt davrida turli xil ob’ektlar bo‘yicha yig‘ilgan ma’lumotlar qanday ataladi?",
+    "A": "Makon bo‘yicha to‘plangan ma’lumotlar deb ataladi",
+    "B": "Vaqt bo‘yicha shakllangan dinamik qatorlar deyiladi",
+    "C": "Doimiy mutlaq qiymatli ko‘rsatkichlar tizimi deyiladi",
+    "D": "Ketma-ket bog‘langan gipotezalar majmui deb yuritiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "C = a + bY ko‘rinishidagi iqtisodiy funksiya qanday nomlanadi?",
+    "A": "Iste’mol funksiyasi deb nomlanadi",
+    "B": "Bozor talabi funksiyasi deyiladi",
+    "C": "Kompaniya xarajatlari tenglamasidir",
+    "D": "Taklifning chiziqli funksiyasidir",
+    "javob": "A"
+  },
+  {
+    "savol": "«Model» atamasining kelib chiqishi va uning lug'aviy ma'nosi to'g'ri ko'rsatilgan javobni aniqlang.",
+    "A": "lotincha «modulus» so'zidan olingan bo'lib, o'lchov, me'yor ma'nosini bildiradi",
+    "B": "yunoncha «paradigma» so'zidan olingan bo'lib, ilmiy namuna ma'nosini bildiradi",
+    "C": "qadimgi arabcha «tasvir» so'zidan olingan bo'lib, shakl, timsol ma'nosini bildiradi",
+    "D": "fransuzcha «modele» so'zidan olingan bo'lib, nusxa, andoza ma'nosini bildiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Moddiy modellarning ideal modellardan tub farqi va asosiy xususiyati nimada aks etadi?",
+    "A": "real obyektlarni tabiiy va sun'iy materiallar vositasida fizik shaklda aks ettiradi",
+    "B": "jarayonlarni inson tafakkurida matematik formulalar orqali mavhum holda tasvirlaydi",
+    "C": "faqat mantiqiy tushunchalar va nazariy qonuniyatlar tizimini o'rganishga xizmat qiladi",
+    "D": "kompyuter dasturlari yordamida tuzilgan sof virtual algoritmlardan iborat bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ideal modellar qanday shaklda namoyon bo'ladi va ularning bosh maqsadi nima hisoblanadi?",
+    "A": "formulalar, tenglamalar va grafiklar vositasida ichki qonuniyatlarni tahlil qilishda",
+    "B": "laboratoriya namunalari, arxitektura maketlari va fizik chizmalarni yaratishda",
+    "C": "ishlab chiqarish korxonalaridagi texnologik liniyalar sxemasini ko'zdan kechirishda",
+    "D": "tabiiy xomashyolardan tayyorlangan ko'rgazmali materiallarni amalda sinab ko'rishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik tadqiqotlar uchun statistik bazaning eng ishonchli rasmiy manbalari qatoriga nimalar kiradi?",
+    "A": "davlat statistika organlari, Markaziy bank, Moliya vazirligi hamda soliq ma'lumotlari",
+    "B": "ijtimoiy tarmoqlar so'rovnomalari, internet bloglari va mustaqil jurnalistlar fikri",
+    "C": "xususiy konsalting agentliklari, xalqaro nashriyotlar va shaxsiy blogerlar hisoboti",
+    "D": "ilmiy-ommabop veb-saytlar, norasmiy e'lonlar doskasi hamda korxona xodimlari og'zaki so'zlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy-statistik modellashtirishdagi «axborotli noaniqlik» holati qanday vaziyatda sodir bo'ladi?",
+    "A": "axborotning xatoligi, uning ko'rsatkichlari, omillar va obyektlar majmuining noaniqligida",
+    "B": "tadqiqot jarayonida o'rganilayotgan to'plamda aniqlanmagan xilma-xilliklarning mavjudligida",
+    "C": "ko'rsatkichlar hamda real dalillar o'rtasidagi bog'lanish shakllaridan noto'g'ri foydalanilganda",
+    "D": "iqtisodiy model parametrlarini hisoblashda matematik tenglamalarning noto'g'ri yechilishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modellarga qo'yiladigan talablarga ko'ra, bog'liq bo'lmagan x omillari o'zaro qanday bo'lishi lozim?",
+    "A": "bog'liq bo'lmagan omillar o'zaro sust (kuchsiz) darajada bog'langan bo'lishi lozim",
+    "B": "bog'liq bo'lmagan omillar o'zaro juda yuqori chiziqli bog'lanishga ega bo'lishi lozim",
+    "C": "bog'liq bo'lmagan omillar natijaviy ko'rsatkich bilan mutlaqo bog'lanmagan bo'lishi lozim",
+    "D": "bog'liq bo'lmagan omillar o'zaro teskari proporsional va to'liq bog'langan bo'lishi lozim",
+    "javob": "A"
+  },
+  {
+    "savol": "Tushuntirish (bashoratlash) modellarida qanday masala hal qilinadi va uning mohiyati nimadan iborat?",
+    "A": "chuqur ma'noli farazlar asosida tuzilgan tenglamalarning parametrlarini qidirib topish",
+    "B": "faqatgina tasodifiy o'zgaruvchilarning tashqi ko'rinishini taxminiy approksimatsiyalash",
+    "C": "parametrlarning iqtisodiy ma'nosiga e'tibor bermasdan chiziqli qatorlarni tekislash",
+    "D": "ko'rsatkichlar o'rtasidagi funksional bog'liqlikni nazariy farazlarsiz aniqlab olish",
+    "javob": "A"
+  },
+  {
+    "savol": "Ehtimollar nazariyasida hodisa ehtimoli P(A) = 0 ga teng bo‘lishi qanday ma’noni bildiradi?",
+    "A": "Berilgan tasodifiy hodisa mazkur sharoitda hech qachon sodir bo‘lmasligini",
+    "B": "Berilgan tasodifiy hodisa muayyan sharoitda qat’iy va muqarrar ro‘y berishini",
+    "C": "Berilgan tasodifiy hodisa ro‘y berishi mumkin, ammo natijasi to‘liq noaniqligini",
+    "D": "Berilgan tasodifiy hodisa faqatgina ma’lum statistik shartlarda kuzatilishini",
+    "javob": "A"
+  },
+  {
+    "savol": "Klassik ehtimollik formulasida m va n harflari qanday kattaliklarni ifodalaydi?",
+    "A": "m – hodisaga qulay natijalar soni, n – barcha teng imkoniyatli natijalar soni",
+    "B": "m – umumiy o‘tkazilgan sinovlar soni, n – yuz bergan noqulay natijalar soni",
+    "C": "m – tajribadagi mutlaq xatolik darajasi, n – olingan o‘rtacha qiymatlar soni",
+    "D": "m – kuzatilgan variantlar chastotasi, n – tanlanma to‘plamning umumiy ko‘lami",
+    "javob": "A"
+  },
+  {
+    "savol": "Yomg‘ir yog‘ishi P(B) = 0.4, yomg‘ir yog‘ib bozor yopilishi P(A∩B) = 0.2 bo‘lsa, P(A|B) nimaga teng?",
+    "A": "0.5 ga teng bo‘lib, yomg‘ir yog‘ganda bozorning yopilish ehtimoli 50% ni tashkil etadi",
+    "B": "0.2 ga teng bo‘lib, yomg‘ir yog‘ganda bozorning yopilish ehtimoli 20% ni tashkil etadi",
+    "C": "0.8 ga teng bo‘lib, yomg‘ir yog‘ganda bozorning yopilish ehtimoli 80% ni tashkil etadi",
+    "D": "0.4 ga teng bo‘lib, yomg‘ir yog‘ganda bozorning yopilish ehtimoli 40% ni tashkil etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Diskret tasodifiy miqdorning matematik kutilishi E(X) qaysi formula orqali hisoblanadi?",
+    "A": "E(X) = Σ xᵢ·P(X = xᵢ) ifodasi orqali aniqlanadi",
+    "B": "E(X) = Σ (xᵢ / P(X = xᵢ)) ifodasi orqali topiladi",
+    "C": "E(X) = Σ (xᵢ + P(X = xᵢ)) ifodasi orqali olinadi",
+    "D": "E(X) = Σ xᵢ²·P(X = xᵢ)² ifodasi orqali hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdimot materialiga muvofiq, iqtisodiyotda regressiya modellari asosan qaysi maqsadda keng qo‘llaniladi?",
+    "A": "Talab va taklifni tahlil qilish hamda daromad va xarajat bog‘liqligini aniqlashda",
+    "B": "Buxgalteriya operatsiyalari bo‘yicha birlamchi hujjatlarni elektron tasdiqlashda",
+    "C": "Korxona xodimlarining oylik ish haqlarini avtomatlashtirilgan tarzda taqsimlashda",
+    "D": "Bozor iqtisodiyotidagi tovar zaxiralarini kundalik vizual inventarizatsiya qilishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik statistika fanining asosiy vazifasi va mohiyati nimalardan iborat deb ta’riflangan?",
+    "A": "Statistik ma’lumotlarni tizimlashtirish, qayta ishlash va ulardan ilmiy-amaliy xulosalar chiqarish",
+    "B": "Korxonalarning buxgalteriya hisobini yuritish hamda soliq deklaratsiyalarini muddatida tayyorlash",
+    "C": "Bozor narxlarini qat’iy belgilash va tovarlarning fizik xususiyatlarini laboratoriyada tekshirish",
+    "D": "Axborot xavfsizligini ta’minlash hamda dasturiy ta’minotning algoritmik xatolarini to‘liq tuzatish",
+    "javob": "A"
+  },
+  {
+    "savol": "Ma’ruza matniga asosan, to‘plam birligining belgilari qaysi ikki asosiy turga bo‘linadi?",
+    "A": "Sonli (miqdoriy) hamda son bilan ifodalab bo‘lmaydigan (atributiv) belgilarga",
+    "B": "Faqatgina o‘suvchi tartibli hamda faqatgina kamayuvchi tasodifiy belgilarga",
+    "C": "Doimiy ravishda aniq bo‘lgan hamda mutlaqo noaniq bo‘lgan mavhum belgilarga",
+    "D": "Chiziqli regressiyaga mos keluvchi hamda nochiziqli bog‘langan belgilarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Juft omilli va ko‘p omilli regressiya o‘rtasidagi asosiy farq nimadan iborat?",
+    "A": "Mustaqil o‘zgaruvchilar soni bilan farqlanadi",
+    "B": "Tasodifiy xatoliklarning belgisi bilan ajraladi",
+    "C": "Koeffitsientlarni hisoblash usuli bilan belgilanadi",
+    "D": "Natijaviy o‘zgaruvchilar soni bilan farq qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Model tashqarisidan modelga kiritiladigan o‘zgaruvchilar qanday nomlanadi?",
+    "A": "Ekzogen o‘zgaruvchilar deb nomlanadi",
+    "B": "Endogen o‘zgaruvchilar deb nomlanadi",
+    "C": "Natijaviy o‘zgaruvchilar deb nomlanadi",
+    "D": "Yordamchi o‘zgaruvchilar deb nomlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ijtimoiy-iqtisodiy tahlilda natijaviy belgilar qanday mohiyatga ega?",
+    "A": "Bog‘liq belgilar bo‘lib, oqibat sifatida namoyon bo‘ladi",
+    "B": "Mustaqil belgilar bo‘lib, sababchi omil vazifasini bajaradi",
+    "C": "Tizim parametrlarini o‘zgartiruvchi boshlang‘ich sababchi",
+    "D": "Modeldan tashqarida shakllanadigan birlamchi ko‘rsatkich",
+    "javob": "A"
+  },
+  {
+    "savol": "Analitik ifodalarning ko‘rinishlariga ko‘ra bog‘lanishlar qanday farqlanadi?",
+    "A": "To‘g‘ri chiziqli va chiziqsiz bog‘lanishlar",
+    "B": "Musbat bog‘lanish va manfiy bog‘lanishlar",
+    "C": "Beqaror bog‘lanish va doimiy bog‘lanishlar",
+    "D": "Bir tomonlama va ko‘p tomonlama aloqalar",
+    "javob": "A"
+  },
+  {
+    "savol": "To‘g‘ri (musbat) korrelyatsion bog‘lanish qaysi qonuniyat bilan tavsiflanadi?",
+    "A": "Bir belgi oshganda ikkinchi belgi ham oshadi",
+    "B": "Bir belgi oshganda ikkinchi belgi kamayib boradi",
+    "C": "Belgilarning biri o‘zgarsa boshqasi o‘zgarmaydi",
+    "D": "Ko‘rsatkichlar qarama-qarshi yo‘nalishda harakatlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari (manfiy) korrelyatsion bog‘lanish qanday xususiyatga ega?",
+    "A": "Bir belgi oshganda ikkinchi belgi kamayadi",
+    "B": "Bir belgi kamayganda ikkinchi belgi ham kamayadi",
+    "C": "Ikkala belgi ham bir xil sur’atda mutanosib o‘sadi",
+    "D": "O‘zgaruvchilar mutlaqo mustaqil ravishda harakatlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bog‘lanish zichlik shkalasiga ko‘ra 0,6 dan 0,8 gacha oraliq qanday baholanadi?",
+    "A": "O‘rtachadan zichroq bog‘lanish",
+    "B": "O‘rtacha zichlikdagi bog‘lanish",
+    "C": "Zichligi kuchsiz bo‘lgan bog‘lanish",
+    "D": "Juda yuqori funksional bog‘lanish",
+    "javob": "A"
+  },
+  {
+    "savol": "Juft regressiyada bog‘lanish turini tanlash qaysi uchta usul orqali bajariladi?",
+    "A": "Grafik, analitik va eksperimental usullar",
+    "B": "Balans, indeks va matematik usullar",
+    "C": "Matritsa, taqqoslash va ekspert usullari",
+    "D": "Ehtimollik, qiyosiy va tasodifiy usullar",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsiya so‘zi lotincha qanday ma’nolarni anglatadi?",
+    "A": "O‘zaro muvofiqlik, bog‘liqlik va munosabatni",
+    "B": "Hodisalar ketma-ketligi va rivojlanishini",
+    "C": "O‘lchov birliklari farqi va mutanosibligini",
+    "D": "Tizimning barqarorligi va muvozanatini",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik model ichida aniqlanadigan o‘zgaruvchilar qanday ataladi?",
+    "A": "Endogen o‘zgaruvchilar",
+    "B": "Ekzogen o‘zgaruvchilar",
+    "C": "Mustaqil o‘zgaruvchilar",
+    "D": "Tasodifiy ko‘rsatkichlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsion tahlil usulining asosiy amaliy vazifasi nima hisoblanadi?",
+    "A": "Hodisalar orasidagi bog‘lanish zichlik darajasini baholash",
+    "B": "Jarayonlarning kelgusi davrlar uchun modelini ishlab chiqish",
+    "C": "Barcha omillarning natijaga nisbatan o‘sish sur’atini topish",
+    "D": "Model ichidagi tasodifiy chetlanishlar miqdorini hisoblash",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli korrelyatsiya koeffitsienti (r) qaysi oraliqdagi qiymatlarni qabul qiladi?",
+    "A": "–1 dan +1 gacha bo‘lgan sonlar oralig‘ida",
+    "B": "0 dan cheksizlikgacha bo‘lgan oraliqda",
+    "C": "–∞ dan +∞ gacha bo‘lgan barcha sonlarda",
+    "D": "0 dan +1 gacha bo‘lgan musbat oraliqda",
+    "javob": "A"
+  },
+  {
+    "savol": "Bog‘lanish zichlik darajasi 0,2 dan 0,4 gacha bo‘lgan oraliqda qanday talqin etiladi?",
+    "A": "O‘rtacha zichlikdan kuchsizroq bog‘lanish",
+    "B": "Yuqori darajadagi eng zich bog‘lanish turi",
+    "C": "To‘liq qat’iy funksional bog‘lanish holati",
+    "D": "O‘rtacha darajadan ancha zichroq bog‘lanish",
+    "javob": "A"
+  },
+  {
+    "savol": "Juft regressiyada analitik bog‘lanish turini tanlashning qaysi uchta usuli mavjud?",
+    "A": "Grafik, analitik hamda eksperimental usullar",
+    "B": "Balans, indeksli hamda statistik so‘rov usuli",
+    "C": "Normativ, ekspert va funksional qiyoslash usuli",
+    "D": "Ehtimolli, tasodifiy va xronologik tahlil usuli",
+    "javob": "A"
+  },
+  {
+    "savol": "Approksimatsiya atamasining mazmuni qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "Empirik ma’lumotlarni funksiya ko‘rinishidagi taxminiy ifodasi",
+    "B": "Statistik ma’lumotlarni bir-biriga nisbatan qat’iy taqsimlash",
+    "C": "Iqtisodiy jarayonlardagi barcha tasodifiy xatoliklarni yo‘qotish",
+    "D": "O‘rganilayotgan omillarni muhimlik darajasiga ko‘ra saralash",
+    "javob": "A"
+  },
+  {
+    "savol": "Analitik ifodalarning ko‘rinishlariga qarab bog‘lanishlar qaysi guruhlarga bo‘linadi?",
+    "A": "To‘g‘ri chiziqli va chiziqsiz bog‘lanishlarga",
+    "B": "Juft omilli va ko‘p omilli bog‘lanishlarga",
+    "C": "Mustaqil va erkin o‘zgaruvchan bog‘liqliklarga",
+    "D": "Funksional hamda tasodifiy o‘zaro aloqalarga",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya tahlilining asosiy iqtisodiy va statistik maqsadi nimadan iborat?",
+    "A": "O‘zgaruvchilar orasidagi bog‘lanish kuchi va yo‘nalishini aniqlash",
+    "B": "Faqatgina o‘rganilayotgan omillarning o‘rtacha qiymatlarini topish",
+    "C": "Iqtisodiy jarayonlardagi tasodifiy xatoliklarni butunlay yo‘qotish",
+    "D": "Barcha ko‘rsatkichlar o‘rtasidagi funksional qat’iylikni belgilash",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi qaysi jarayon chiziqsiz munosabatga misol bo‘la oladi?",
+    "A": "Reklama xarajatlari ortishi dastlab sotuvni tez oshirib, so‘ngra samaradorligi pasayishi",
+    "B": "Tovar narxi oshishi bilan unga bo‘lgan umumiy talabning doimiy bir me’yorda ko‘payishi",
+    "C": "Xomashyo sarfi ko‘payishi bilan umumiy mahsulot ishlab chiqarishning bir xil pasayishi",
+    "D": "Ishlab chiqarish hajmi o‘zgarganda tannarx tarkibining doimo o‘zgarmasdan saqlanishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi funksiyalardan qaysi biri o‘zgaruvchilarga nisbatan chiziqsiz, lekin parametrlar bo‘yicha chiziqli modeldir?",
+    "A": "y = a + bx + cx² + ε",
+    "B": "y = a · xᵇ · ε",
+    "C": "y = a · bˣ · ε",
+    "D": "y = eᵃ⁺ᵇˣ · ε",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniqlanuvchi parametrlar bo‘yicha chiziqsiz bo‘lgan modelni ko‘rsating.",
+    "A": "y = a · xᵇ · ε",
+    "B": "y = a + b/x + ε",
+    "C": "y = a + bx + ε",
+    "D": "y = a + bx + cx² + ε",
+    "javob": "A"
+  },
+  {
+    "savol": "Eksponensial regressiya modeli qanday matematik ko‘rinishga ega?",
+    "A": "y = eᵃ⁺ᵇˣ · ε",
+    "B": "y = a · xᵇ · ε",
+    "C": "y = a + b/x + ε",
+    "D": "y = a + bx + cx³ + ε",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi darajali parabolaning normal tenglamalar sistemasini yechishda qaysi usullardan foydalanish mumkin?",
+    "A": "Matritsa usuli yoki o‘rniga qo‘yish usuli orqali",
+    "B": "Faqatgina grafik chizish va vizual tanlash orqali",
+    "C": "Interpolyatsiya va logarifmik integrallash orqali",
+    "D": "Korrelyatsiya matritsasini bevosita qo‘shish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqsiz regressiyada omil ta’siri chiziqli regressiyadan qanday farq qiladi?",
+    "A": "Chiziqli modelda omil ta’siri doimiy, chiziqsiz modelda esa o‘zgaruvchan bo‘lishi mumkin",
+    "B": "Chiziqli modelda omil ta’siri o‘zgaruvchan, chiziqsiz modelda esa qat’iy doimiy bo‘ladi",
+    "C": "Chiziqsiz modelda omil ta’siri mutlaqo nolga teng bo‘lib, natijaga hech ta’sir etmaydi",
+    "D": "Ikkala modelda ham omil ta’siri mutlaq bir xil bo‘lib, o‘zgaruvchanlikka ega bo‘lmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya modelida b koeffitsientining noldan katta (b > 0) bo‘lishi qanday ma’noni anglatadi?",
+    "A": "X va Y o‘rtasida to‘g‘ri (ijobiy) bog‘liqlik mavjud bo‘lib, X oshsa Y ham oshadi",
+    "B": "X va Y o‘rtasida teskari (manfiy) bog‘liqlik mavjud bo‘lib, X oshsa Y kamayadi",
+    "C": "X va Y o‘rtasida hech qanday statistik bog‘liqlik hamda ta’sir mavjud emasdir",
+    "D": "X o‘zgaruvchining tebranishi natijaviy Y ko‘rsatkichiga mutlaqo ta’sir etmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinatsiya koeffitsienti R² = 0.8 ga teng bo‘lishi amaliyotda qanday izohlanadi?",
+    "A": "Natijaviy Y belgining 80% o‘zgarishlarini mustaqil X omili tushuntirib bera oladi",
+    "B": "Mustaqil X belgining faqat 20% tebranishlarini natijaviy Y omili belgilab beradi",
+    "C": "Qurilgan regressiya modelining aniqlik darajasi nazariy jihatdan 80% ga pasayadi",
+    "D": "Tasodifiy omillarning natijaviy belgiga ko‘rsatadigan umumiy ta’siri 80% ni tashkil etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinatsiya koeffitsienti (R²) va chiziqli korrelyatsiya koeffitsienti (r_xy) o‘rtasidagi bog‘liqlik qanday?",
+    "A": "R² = r_xy²",
+    "B": "R² = √r_xy",
+    "C": "R² = 1 − r_xy",
+    "D": "R² = 2 · r_xy",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsiya koeffitsienti r_xy ≈ −1 ga yaqin bo‘lishi o‘zgaruvchilar orasidagi qanday munosabatni bildiradi?",
+    "A": "O‘zgaruvchilar o‘rtasida kuchli teskari (manfiy) bog‘liqlik mavjud",
+    "B": "O‘zgaruvchilar o‘rtasida kuchli to‘g‘ri (musbat) bog‘liqlik mavjud",
+    "C": "O‘zgaruvchilar o‘rtasida hech qanday statistik bog‘liqlik yo‘qdir",
+    "D": "O‘zgaruvchilar orasidagi bog‘lanish to‘liq nochiziqli xarakterga ega",
+    "javob": "A"
+  },
+  {
+    "savol": "Juft omilli regressiya modeli ko‘p omilli regressiya modelidan qaysi jihati bilan asosiy farqqa ega?",
+    "A": "Mustaqil omil o‘zgaruvchilarining miqdoriy soni bilan",
+    "B": "Faqatgina natijaviy o‘zgaruvchining hisoblash tartibi bilan",
+    "C": "Tasodifiy xatoliklarni baholash metodikasining turi bilan",
+    "D": "Determinatsiya koeffitsientini hisoblash formulasi bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Juft regressiya modeli parametrlarini baholashda qaysi klassik matematik usul qo‘llaniladi?",
+    "A": "Eng kichik kvadratlar usuli",
+    "B": "Ketma-ket yaqinlashish usuli",
+    "C": "Grafik proporsiyalar metodi",
+    "D": "Maksimal taqsimotlar metodi",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksional bog‘lanishning korrelyatsion bog‘lanishdan tub farqi nimada ifodalanadi?",
+    "A": "Bir belgining har bir qiymatiga boshqa belgining aniq bitta qiymati mos kelishida",
+    "B": "Bir belgining har bir qiymatiga boshqa belgining turli ehtimoliy qiymatlari mosligida",
+    "C": "O‘zgaruvchilar orasida hech qanday matematik qonuniyatning mavjud bo‘lmasligida",
+    "D": "Faqatgina sifat ko‘rsatkichlarini hisobga oluvchi subyektiv mezonlar asosidaligida",
+    "javob": "A"
+  },
+  {
+    "savol": "Korrelyatsion tahlilning bosh maqsadi va vazifasi nimadan iborat?",
+    "A": "O‘rganilayotgan hodisalar orasidagi bog‘lanishning zichlik darajasini baholash",
+    "B": "Tenglamalarning erkin hadlarini minimallashtirish yo‘llarini aniqlab chiqish",
+    "C": "Barcha o‘zgaruvchilarni vaqt qatorlari bo‘yicha mutanosib tekislab berish",
+    "D": "Jadval ma’lumotlaridagi chetga chiqish xatolarini to‘liq bartaraf etib turish",
+    "javob": "A"
+  },
+  {
+    "savol": "Stata dasturida ko'p omilli regressiya modellarini baholash uchun qaysi asosiy buyruqdan foydalaniladi?",
+    "A": "regress buyrug'i orqali bog'liq va mustaqil o'zgaruvchilar ketma-ket kiritiladi",
+    "B": "correlate buyrug'i orqali dispersion tahlilning matritsaviy shakli tuziladi",
+    "C": "summarize buyrug'i orqali o'zgaruvchilarning barcha taqsimoti aniqlanadi",
+    "D": "describe buyrug'i orqali modeldagi koeffitsiyentlarning aniqligi o'lchanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Fisher mezoni (F-test) ekonometrik tahlilda qanday asosiy vazifani bajaradi?",
+    "A": "Tuzilgan regressiya modelining butunligicha umumiy ahamiyatlilik darajasini tekshiradi",
+    "B": "Mustaqil omillarning o'zaro chiziqli korrelyatsiya darajasi yuqoriligini aniqlaydi",
+    "C": "Regressiya modelidagi tasodifiy xatoliklarning avtokorrelyatsiyasini aniqlab beradi",
+    "D": "Har bir omilning alohida statistik ishonchliligini nol gipotezaga qarab o'lchaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "F-test doirasida tekshiriladigan nol gipoteza (H₀) qaysi matematik tenglik orqali ifodalanadi?",
+    "A": "H₀: β₁ = β₂ = … = βₖ = 0 (barcha omillar samarasiz, model statistik jihatdan ishonchsiz)",
+    "B": "H₀: β₁ ≠ β₂ ≠ … ≠ βₖ ≠ 0 (kamida bitta omil ta'sirli, model to'liq ishonchli sanaladi)",
+    "C": "H₀: β₁ + β₂ + … + βₖ = 1 (barcha parametrlarning yig'indisi birga qat'iy teng hisoblanadi)",
+    "D": "H₀: β₁ = β₂ = … = βₖ = 1 (barcha koeffitsiyentlar bir xil standart me'yorga ega bo'ladi)",
+    "javob": "A"
+  },
+  {
+    "savol": "F-test tahlilida H₁ muqobil gipotezasi qanday iqtisodiy va statistik ma'noni anglatadi?",
+    "A": "Hech bo'lmaganda bitta parametr nolga teng emas (βᵢ ≠ 0), ya'ni model ishonchli",
+    "B": "Barcha parametrlar aynan nolga teng (βᵢ = 0), ya'ni omillar mutlaqo foydasiz",
+    "C": "Barcha parametrlar faqat musbat qiymatga ega, ya'ni teskari aloqa mavjud emas",
+    "D": "Hech bo'lmaganda bitta omil qoldiqlar dispersiyasini to'liq tushuntirib bera oladi",
+    "javob": "A"
+  },
+  {
+    "savol": "P-qiymat 0.05 va 0.1 oralig'ida bo'lsa (0.05 < P < 0.1), bog'lanish qanday darajada baholanadi?",
+    "A": "Bog'lanish zaif ahamiyatli darajada deb baholanadi",
+    "B": "Bog'lanish kuchli ahamiyatli darajada deb baholanadi",
+    "C": "Bog'lanish to'liq ahamiyatsiz holat deb baholanadi",
+    "D": "Bog'lanish mutlaqo ishonchsiz omil deb baholanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya tahlilida ko'p kollinearlik (multicollinearity) hodisasi nimani anglatadi?",
+    "A": "Mustaqil o'zgaruvchilar o'rtasida o'zaro yuqori darajadagi chiziqli korrelyatsiya mavjudligini",
+    "B": "Bog'liq o'zgaruvchi bilan tasodifiy xatoliklar o'rtasida funksional aloqa mavjudligini",
+    "C": "Model qoldiqlarining o'rtacha arifmetik qiymati noldan sezilarli farq qilayotganligini",
+    "D": "Mustaqil omillarning soni kuzatuvlar umumiy hajmidan ortiq bo'lib ketgan holatini",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar t-statistikaning absolyut qiymati 1 dan kichik bo'lsa (|t| < 1), parametr qanday baholanadi?",
+    "A": "Ushbu parametr statistik jihatdan juda ishonchsiz deb baholanadi",
+    "B": "Ushbu parametr statistik jihatdan 5% darajada ahamiyatli sanaladi",
+    "C": "Ushbu parametr natijaviy omilga juda kuchli ta'sir ko'rsatadi",
+    "D": "Ushbu parametrning ishonchlilik darajasi shubhali deb baholanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "t-statistikaning qaysi qiymatida parametr 5% darajada statistik ahamiyatli (|t| ≈ 2) deb talqin qilinadi?",
+    "A": "Absolyut qiymat taxminan 2 ga teng bo'lgan (|t| ≈ 2) holatda",
+    "B": "Absolyut qiymat qat'iy nolga teng bo'lgan (|t| = 0) barcha holatda",
+    "C": "Absolyut qiymat birdan kichik bo'lgan (|t| < 1) barcha holatda",
+    "D": "Absolyut qiymat o'ndan yuqori bo'lgan (|t| > 10) barcha holatda",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqtli qator tarkibidagi uzoq muddatli barqaror umumiy o‘zgarish yo‘nalishi fanda qanday nomlanadi?",
+    "A": "Trend yoki umumiy asriy tendentsiya deb ataladi",
+    "B": "Oq shovqin yoki tasodifiy o‘zgarish deb ataladi",
+    "C": "Mavsumiy tebranishlar to‘lqini sifatida aytiladi",
+    "D": "Keltirilgan qoldiqlar dispersiyasi deb ataladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqtli qatorning additiv modeli umumiy ko‘rinishda qaysi formulaviy ifoda orqali to‘g‘ri ifodalanadi?",
+    "A": "yₜ = uₜ + γₜ + eₜ ko‘rinishida ifodalanadi",
+    "B": "yₜ = uₜ · γₜ · eₜ ko‘rinishida ifodalanadi",
+    "C": "yₜ = (uₜ + γₜ) / eₜ ko‘rinishida ifodalanadi",
+    "D": "yₜ = uₜ · γₜ + eₜ² ko‘rinishida ifodalanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqtli qatorning multiplikativ modeli umumiy holda quyidagi qaysi algebraik shaklda yoziladi?",
+    "A": "yₜ = uₜ · γₜ · eₜ ko‘rinishida ifodalanadi",
+    "B": "yₜ = uₜ + γₜ + eₜ ko‘rinishida ifodalanadi",
+    "C": "yₜ = uₜ / (γₜ + eₜ) ko‘rinishida ifodalanadi",
+    "D": "yₜ = uₜ² + γₜ · eₜ ko‘rinishida ifodalanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Dinamik qatorlarning ketma-ket darajalari orasidagi o‘zaro korrelyatsion bog‘liqlik qanday nomlanadi?",
+    "A": "Qator darajalarining avtokorrelyatsiyasi deb ataladi",
+    "B": "Qator qoldiqlarining gomokedastikligi deb yuritiladi",
+    "C": "Komponentalarning erkin multikollinearligi sanaladi",
+    "D": "Darajalarning funktsional dispersion nisbati deyiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Faqat bir davr oldingi qiymatga bog‘liq bo‘lgan birinchi tartibli avtoregressiv model qanday yoziladi?",
+    "A": "Yₜ = α + ϕ₁Yₜ₋₁ + εₜ ko‘rinishida to‘liq ifodalanadi",
+    "B": "Yₜ = α + ϕ₁Yₜ₋₁ + ϕ₂Yₜ₋₂ + εₜ shaklida aks etadi",
+    "C": "Yₜ = α · Yₜ₋₁ · εₜ darajasidagi tartibda yoziladi",
+    "D": "Yₜ = α + βt + εₜ ko‘rinishidagi model bilan beriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Eksponentsial tekislash usulida tekislash parametri α qiymati kichik bo‘lsa qanday holat yuz beradi?",
+    "A": "Qator ancha silliq bo‘lib, tendentsiya aniqroq namoyon bo‘ladi",
+    "B": "Tekislangan qator bevosita haqiqiy qatorga juda yaqinlashadi",
+    "C": "Tasodifiy komponentaning dispersiyasi cheksiz darajada ortadi",
+    "D": "Modeldagi avtokorrelyatsiya koeffitsiyenti nol qiymatga tushadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli trend tenglamasi (yₜ = a₀ + a₁t) parametrlarini topishda qaysi normal tenglamalar tizimidan foydalaniladi?",
+    "A": "n·a₀ + a₁·Σt = Σyₜ va a₀·Σt + a₁·Σt² = Σt·yₜ tizimidan",
+    "B": "a₀·n + a₁·Σt² = Σyₜ va a₀·Σt + a₁·Σt³ = Σt²·yₜ tizimidan",
+    "C": "n·a₀ − a₁·Σt = Σyₜ va a₀·Σt − a₁·Σt² = Σt·yₜ tizimidan",
+    "D": "a₀·Σt + a₁·n = Σyₜ va a₀·Σt² + a₁·Σt = Σt·yₜ tizimidan",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya tenglamasi qoldiqlarida avtokorrelyatsiya mavjud bo‘lganda EKK baholari qanday xususiyat kasb etadi?",
+    "A": "Baholar siljimagan holda saqlanib qoladi, biroq ular minimal dispersiyaga ega bo‘lmaydi (samarasiz)",
+    "B": "Baholar o‘zining siljimaganlik va samaradorlik xossasini bir vaqtning o‘zida to‘liq yo‘qotadi",
+    "C": "Baholar mutlaqo yaroqsiz bo‘lib, ularning matematik kutilmasi haqiqiy qiymatdan doimiy chetlashadi",
+    "D": "Baholarning standart xatolari haddan tashqari yuqori baholanadi va t-statistika mezonlari pasayadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Hisoblangan Durbin–Watson statistikasi DW = 0,60 bo‘lsa, regressiya qoldiqlari haqida qanday xulosa qilinadi?",
+    "A": "Model qoldiqlarida birinchi tartibli kuchli musbat avtokorrelyatsiya jarayoni mavjud bo‘ladi",
+    "B": "Model qoldiqlarida birinchi tartibli kuchli manfiy avtokorrelyatsiya jarayoni mavjud bo‘ladi",
+    "C": "Regressiya tenglamasi qoldiqlari o‘zaro bog‘lanmagan bo‘lib, avtokorrelyatsiya kuzatilmaydi",
+    "D": "Kuzatuvlar soni kamligi tufayli mazkur statistika bo‘yicha biror aniq xulosa chiqarib bo‘lmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi holatda Durbin–Watson (DW) mezoni orqali avtokorrelyatsiyani aniqlash uslubiy jihatdan yaroqsiz bo‘lib qoladi?",
+    "A": "Regressiya modelida tushuntiruvchi omil sifatida natijaviy o‘zgaruvchining lagli qiymati yt−1 qatnashsa",
+    "B": "Model tarkibiga mustaqil o‘zgaruvchining joriy davrdagi qiymati bilan birga uning o‘tmish lagi kiritilsa",
+    "C": "Vaqtli qatorlar dastlabki holatda statsionar bo‘lib, kuzatuvlar soni ellikdan ortiq bo‘lgan vaziyatda",
+    "D": "Regressiya tenglamasida ozod had nolga teng deb olinganda va t-taqsimot kritik qiymatlari ishlatilsa",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar ikkita vaqtli qator I(1) bo‘lib, ularning chiziqli kombinatsiyasi I(0) bo‘lsa, bu qanday hodisa deb ataladi?",
+    "A": "Kointegratsiyalashgan qatorlar (ular o‘rtasida uzoq muddatli haqiqiy muvozanat mavjud bo‘ladi)",
+    "B": "Soxta korrelyatsiyali jarayon (ular o‘rtasida hech qanday iqtisodiy asosli bog‘lanish mavjud emas)",
+    "C": "Deterministik trendli jarayon (ular faqat vaqt o‘tishi bilan tasodifiy siljish xususiyatiga ega)",
+    "D": "Geteroskedastik qatorlar (ularning dispersiyasi vaqt bo‘yicha doimiy ravishda oshib boraveradi)",
+    "javob": "A"
+  },
+  {
+    "savol": "Engle–Granger ikki bosqichli kointegratsiya usulining ikkinchi va uchinchi bosqichida nima amalga oshiriladi?",
+    "A": "Uzoq muddatli regressiya baholanib, olingan qoldiqlarning statsionarligi ADF testi bilan tekshiriladi",
+    "B": "Dastlabki qatorlarning birinchi farqlari olinib, Durbin–Watson statistikasi nolga yaqinligi ko‘riladi",
+    "C": "O‘zgaruvchilar logarifmlanadi va ularning avtokorrelyatsiya funksiyalari o‘zaro solishtirib chiqiladi",
+    "D": "Barcha tushuntiruvchi omillarning o‘rtacha elastiklik koeffitsiyentlari bo‘yicha xulosalar qilinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Xatolarni tuzatish modelida (ECM) muvozanatdan chetlanish koeffitsiyenti λ qanday oraliqda bo‘lishi shart?",
+    "A": "U manfiy qiymatga ega bo‘lishi va aniq (−1; 0) sonlar oralig‘ida joylashgan bo‘lishi talab qilinadi",
+    "B": "U musbat qiymatga ega bo‘lishi va qat'iy ravishda (0; 1) sonlar oralig‘ida joylashgan bo‘lishi kerak",
+    "C": "U birdan katta ixtiyoriy haqiqiy son bo‘lishi va uning ishorasi musbat bo‘lishi maqsadga muvofiq",
+    "D": "U aniq nolga teng bo‘lishi va modeldagi t-statistika mezoni ahamiyatlilik darajasini yo‘qotmasligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Xatolarni tuzatish modelida (ECM) baholangan λ = −0,35 parametri qanday iqtisodiy ma’noga ega?",
+    "A": "Muvozanatdan chetlashish yuz berganda, keyingi davrda mavjud nomutanosiblikning 35 foizi tuzatiladi",
+    "B": "Omil bir birlikka oshganda natijaviy ko‘rsatkich qisqa muddatda 35 foizga kamayishini anglatadi",
+    "C": "Uzoq muddatli davrda ko‘rsatkichlar orasidagi korrelyatsiya kuchi 35 foizga teng ekanligini bildiradi",
+    "D": "Qatorlar orasidagi tizimli xatolik har bir davr oralig‘ida 35 foizga ortib borishini ko‘rsatadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqsimlangan lagli modellarda optimal lag uzunligini aniqlash uchun asosan qaysi mezonlar xizmat qiladi?",
+    "A": "Akaike (AIC) va Shvarts (BIC) axborot mezonlari (bunda eng kichik qiymatli model tanlanadi)",
+    "B": "Durbin–Watson (DW) statistikasi hamda Dikki–Fuller mezonining eng yuqori musbat ko‘rsatkichlari",
+    "C": "Faqatgina juft korrelyatsiya matritsasining determinant qiymati va determinatsiya koeffitsiyenti",
+    "D": "Fisher mezonining maksimal chegaralari hamda regressiya qoldiqlarining o‘rtacha arifmetik qiymati",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modelning umumiy Y = f(X) + ε tenglamasida tasodifiy xato (ε) qanday mazmunni anglatadi?",
+    "A": "Modelga kiritilmagan barcha omillarning natijaga umumiy ta'siri",
+    "B": "Faqat statistik hisoblashlarda yo'l qo'yilgan qo'pol matematik xatolik",
+    "C": "O'rganilayotgan tushuntiruvchi omillarning o'zgaruvchanlik ko'rsatkichi",
+    "D": "Natijaviy o'zgaruvchining vaqt o'tishi bilan o'rtacha kamayish darajasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliy ekonometrik modelning nazariy modeldan asosiy farqli jihati nimada?",
+    "A": "Real statistik ma'lumotlarga asoslanib aniq raqamli natija berishida",
+    "B": "Faqat nazariy gipotezalarning to'g'riligini mavhum shaklda ko'rsatishida",
+    "C": "O'rganilayotgan barcha omillar o'rtasidagi nomaqbul xatolarni yashirishida",
+    "D": "Murakkab matematik apparatdan butunlay voz kechib xulosa chiqarishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik model tuzishning omillarni tanlash bosqichida qanday vazifa bajariladi?",
+    "A": "Natijaga ta'sir etuvchi eng muhim tushuntiruvchi ko'rsatkichlar aniqlanadi",
+    "B": "Olingan barcha qoldiq xatolarining avtokorrelyatsiyasi tekshirib chiqiladi",
+    "C": "Parametrlarning statistik ahamiyatliligi Styudent mezoni orqali baholanadi",
+    "D": "Kompyuter dasturlari orqali noma'lum koeffitsiyentlar qiymati hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik model parametrlarini baholashda eng keng qo'llaniladigan standart usul qaysi?",
+    "A": "Eng kichik kvadratlar usuli",
+    "B": "Maksimal noaniqliklar usuli",
+    "C": "Qavariq dasturlash usullari",
+    "D": "Iteratsion yaqinlashuv usuli",
+    "javob": "A"
+  },
+  {
+    "savol": "ln Q = 4 − 1,5 · ln P talab modeliga ko'ra, tovar narxi 1% ga oshsa, talab hajmi qanday o'zgaradi?",
+    "A": "Talab hajmi taxminan 1,5% ga kamayadi",
+    "B": "Talab hajmi taxminan 1,5% ga ko'payadi",
+    "C": "Talab hajmi taxminan 4,0% ga kamayadi",
+    "D": "Talab hajmi o'zgarmasdan saqlanib qoladi",
+    "javob": "A"
+  },
+  {
+    "savol": "ln Q = 6 − 0,6 · ln P ko'rinishidagi talab modeli berilgan bo'lsa, mazkur tovar talabi qanday tavsiflanadi?",
+    "A": "Talab noelastik, chunki elastiklik koeffitsiyenti modul bo'yicha 1 dan kichikdir",
+    "B": "Talab elastikdir, chunki narx koeffitsiyenti noldan katta bo'lgan musbat sondir",
+    "C": "Talab mutlaq noelastik, chunki narx o'zgarishi mahsulot hajmiga ta'sir qilmaydi",
+    "D": "Talab birlik elastik, chunki koeffitsiyent qiymati birga juda yaqin joylashgan",
+    "javob": "A"
+  },
+  {
+    "savol": "Filips egri chizig'i modeli qaysi ikki makroiqtisodiy ko'rsatkich o'rtasidagi bog'liqlikni ifodalaydi?",
+    "A": "Inflyatsiya darajasi va ishsizlik ko'rsatkichi orasidagi",
+    "B": "Aholi daromadlari va umumiy import hajmi orasidagi",
+    "C": "Yalpi ichki mahsulot va byudjet taqchilligi orasidagi",
+    "D": "Foiz stavkasi va xususiy investitsiyalar hajmi orasidagi",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliy ekonometrik modelning nazariy modeldan asosiy farqi qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "Real statistik ma'lumotlar asosida bog'lanishlarning aniq miqdoriy parametrlarini topishida",
+    "B": "Faqat mavhum mantiqiy xulosalar va umumiy iqtisodiy gipotezalar ustiga qurilganligida",
+    "C": "Iqtisodiy jarayonlarni hech qanday matematik formulalarsiz faqat so'z bilan tushuntirishida",
+    "D": "Barcha iqtisodiy ko'rsatkichlar o'rtasida mutlaq determinirlangan bog'lanish o'rnatishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Keynsning iste'mol funksiyasi hisoblangan C = a + b · Y modelida a parametri nimani ifodalaydi?",
+    "A": "Daromad nolga teng bo'lgan holatda ham amalga oshirilishi shart bo'lgan minimal xarajatni",
+    "B": "Daromad bir birlikka oshganda iste'mol xarajatlarining qancha qismga oshish ko'rsatkichini",
+    "C": "Iste'mol xarajatlarining barcha o'zgarishlarini tushuntirib beruvchi determinatsiya ulushini",
+    "D": "Kelajakdagi noaniqliklar sababli oila tomonidan majburiy tarzda jamg'ariladigan mablag'ni",
+    "javob": "A"
+  },
+  {
+    "savol": "Keynsning iste'mol modelida iste'molga chegaraviy moyillik koeffitsiyenti (b) odatda qaysi oraliqda bo'ladi?",
+    "A": "0 &lt; b &lt; 1 oraliqda joylashadi",
+    "B": "-1 &lt; b &lt; 0 oraliqda joylashadi",
+    "C": "1 &lt; b &lt; 2 oraliqda joylashadi",
+    "D": "-∞ &lt; b &lt; 0 oraliqda joylashadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Iste'mol funksiyasi C = 120 + 0,75 · Y ko'rinishida berilgan. Agar daromad (Y) 1000 birlik bo'lsa, iste'mol hajmi qanchaga teng bo'ladi?",
+    "A": "870 birlikka teng bo'ladi",
+    "B": "750 birlikka teng bo'ladi",
+    "C": "120 birlikka teng bo'ladi",
+    "D": "920 birlikka teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "ln Q = 5 - 1,4 · ln P talab modeliga ko'ra tovar narxi 1% ga oshsa, unga bo'lgan talab hajmi qanday o'zgaradi?",
+    "A": "Talab hajmi taxminan 1,4% ga kamayadi",
+    "B": "Talab hajmi taxminan 1,4% ga ko'payadi",
+    "C": "Talab hajmi taxminan 5,0% ga kamayadi",
+    "D": "Talab hajmi taxminan 3,6% ga ko'payadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Filips egri chizig'i modeli qaysi ikki makroiqtisodiy ko'rsatkich orasidagi bog'lanishni ifodalaydi?",
+    "A": "Inflyatsiya darajasi bilan ishsizlik darajasi o'rtasidagi bog'lanishni",
+    "B": "Davlat byudjeti taqchilligi bilan milliy valyuta kursi o'rtasidagi bog'lanishni",
+    "C": "Iste'mol xarajatlari bilan milliy daromad miqdori o'rtasidagi bog'lanishni",
+    "D": "Iqtisodiyotdagi foiz stavkasi bilan investitsiyalar hajmi o'rtasidagi bog'lanishni",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modelning butun holda umumiy statistik ahamiyatliligini baholash uchun qaysi statistik mezon qo'llaniladi?",
+    "A": "Fisherning F-mezoni",
+    "B": "Styudentning t-mezoni",
+    "C": "Durbin-Uotson mezoni",
+    "D": "Pearson korrelyatsiyasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Model qoldiqlarida avtokorrelyatsiya mavjudligini aniqlash uchun qaysi mezon qo'llaniladi?",
+    "A": "Durbin-Uotson mezoni qo'llaniladi",
+    "B": "Styudentning t-mezoni qo'llaniladi",
+    "C": "Fisherning F-mezoni qo'llaniladi",
+    "D": "Determinatsiya koeffitsiyenti qo'llaniladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrikada iqtisodiy prognoz tushunchasiga berilgan eng to‘g‘ri ta’rif qaysi?",
+    "A": "O‘rganilayotgan ko‘rsatkichning kelajakdagi qiymati haqidagi ilmiy xulosadir.",
+    "B": "Bozor subyektlarining kelgusi xatti-harakatlari to‘g‘risidagi tasodifiy taxminidir.",
+    "C": "Iqtisodiy jarayonlarning o‘tmishdagi natijalarini to‘liq tavsiflovchi hisobotdir.",
+    "D": "Davlat idoralari tomonidan belgilab beriladigan qat’iy va o‘zgarmas me’yordir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ekonometrik modellar bajaradigan uch asosiy vazifa to‘g‘ri keltirilgan javobni toping.",
+    "A": "Jarayonlarni tahlil qilish, prognozlash va turli siyosatni simulyatsiya qilish.",
+    "B": "Statistik bazani to‘plash, hisobvaraqlarni yuritish va buxgalteriya balansi.",
+    "C": "Davlat byudjetini tasdiqlash, qonun loyihalarini ishlab chiqish va nazorat.",
+    "D": "Bozor narxlarini belgilash, monopoliyani boshqarish va soliqlarni yig‘ish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Prognoz ufqining uzayib borishi ekonometrik modellashtirish natijasiga qanday ta’sir ko‘rsatadi?",
+    "A": "Noaniqlik darajasi muttasil ortadi va natijada prognoz xatosi kattalashadi.",
+    "B": "Olingan baholarning aniqligi ortib, dispersiya ko‘rsatkichi nolga intiladi.",
+    "C": "Omillarning natijaviy belgiga ko‘rsatadigan ta’siri butunlay barqarorlashadi.",
+    "D": "Tenglamadagi qoldiqlar o‘rtasidagi avtokorrelyatsiya butunlay yo‘qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Regressiya qoldiqlarida avtokorrelyatsiyaning mavjudligini aniqlash uchun qaysi mezon xizmat qiladi?",
+    "A": "Darbin–Uotson statistikasi.",
+    "B": "Styudentning t-statistikasi.",
+    "C": "Determinatsiya koeffitsiyenti.",
+    "D": "Kointegratsiyaning Yohansen testi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Vaqtli qator tarkibiy qismlarining multiplikativ shakldagi modeli qanday ifodalanadi?",
+    "A": "Y = T · S · C · ε ko‘rinishida.",
+    "B": "Y = T + S + C + ε ko‘rinishida.",
+    "C": "Y = a + b·t + c·t² ko‘rinishida.",
+    "D": "Y = a·bᵗ + ε ko‘rinishida.",
+    "javob": "A"
+  },
+  {
+    "savol": "ARIMA modellashtirish jarayonida birlik ildiz testlari (masalan, ADF) nima uchun qo‘llanadi?",
+    "A": "Vaqtli qatorning statsionarlik xususiyatini tekshirish uchun.",
+    "B": "Omillar o‘rtasidagi multikollinearlik darajasini aniqlash uchun.",
+    "C": "Model parametrlarini baholashda eng yaxshi usulni tanlash uchun.",
+    "D": "Tasodifiy xatolarning normal taqsimotga egaligini tekshirish uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kointegratsiyalangan qatorlar tahlilida xatoni tuzatish modeli (ECM) nima uchun qo‘llaniladi?",
+    "A": "Qisqa muddatli o‘zgarishlarni va muvozanatga qaytish tezligini hisobga olish uchun.",
+    "B": "Modeldagi mavsumiy tebranishlarni to‘liq yo‘qotish va qatorni tekislash maqsadida.",
+    "C": "Omillar orasidagi o‘zaro korrelyatsiyani sun’iy ravishda oshirish maqsadida.",
+    "D": "Vaqtli qatorlar uchun tasodifiy xatoliklarning o‘rtacha kvadratini pasaytirish uchun.",
+    "javob": "A"
+  }
+]

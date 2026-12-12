@@ -1,0 +1,1530 @@
+[
+  {
+    "savol": "\"Texnik tizimlarda axborot texnologiyalari\" fanining asosiy predmeti nimadan iborat?",
+    "A": "Texnik tizimlarda axborot jarayonlarini tashkil etish va boshqarish usullarini o‘rganishdan iboratdir",
+    "B": "Ishlab chiqarish korxonalarida texnik vositalarning iqtisodiy foydasini kompleks baholashdan iboratdir",
+    "C": "Energetik uskunalarning mexanik yemirilish darajalarini doimiy nazorat qilish usullaridan iboratdir",
+    "D": "Texnik xodimlarning mehnat xavfsizligini ta’minlash qoidalarini ishlab chiqish jarayonidan iboratdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik tizimlarda axborotni yig‘ish bosqichi qanday asboblar yordamida bajariladi?",
+    "A": "Turli xil sensorlar hamda o‘lchov asboblari vositasida amalga oshiriladi",
+    "B": "Faqat ijro mexanizmlari va elektr dvigatellari vositasida bajariladi",
+    "C": "Boshqaruv markazidagi kompyuter dasturlari orqali shakllantiriladi",
+    "D": "Aloqa kabellari va tarmoq kommutatorlari yordamida uzatib beriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik tizimlarda axborotni qayta ishlash bosqichi qaysi vositalar yordamida kechadi?",
+    "A": "Kompyuter yoki mikroprotsessor yordamida bajariladi",
+    "B": "Gidravlik yoki pnevmatik moslamalar bilan qilinadi",
+    "C": "Mexanik richaglar va harakatlantiruvchi val bilan",
+    "D": "Faqat analog o‘lchov asboblari vositasida kechadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik tizimlarda bevosita boshqaruv bosqichi qaysi vositalar orqali amalga oshiriladi?",
+    "A": "Ijro mexanizmlari orqali texnik jarayon boshqariladi",
+    "B": "Optik sensorlar orqali signallar qabul qilib olinadi",
+    "C": "Mikroprotsessor yordamida yangi dastur kodi yoziladi",
+    "D": "Aloqa simlari vositasida xotira bloklari to‘ldiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Texnik tizimlarda axborot texnologiyalaridan foydalanish qanday afzallik yaratadi?",
+    "A": "Energiya tejamkorligini ta’minlash hamda nosozliklarni oldindan aniqlash",
+    "B": "Qurilmalarning tannarxini oshirish hamda uskunalarni doimiy almashtirish",
+    "C": "Faqat qo‘l mehnatidan foydalanish hamda kompyuterlar rolini cheklash",
+    "D": "Barcha avtomatlashtirilgan dasturlarni mexanik bloklarga almashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Texnik tizimlarda axborot texnologiyalari\" fani qaysi fan bilan uzviy bog‘liq emas?",
+    "A": "Arxeologiya va qadimgi madaniyatlarni o‘rganish fani",
+    "B": "Avtomatika va murakkab tizimlarni boshqarish fani",
+    "C": "Zamonaviy dasturlash asoslari va algoritmlar fani",
+    "D": "Telekommunikatsiya tizimlari va signallarni uzatish",
+    "javob": "A"
+  },
+  {
+    "savol": "Bugungi kunda texnik tizimlar qaysi zamonaviy yo‘nalishda jadal rivojlanmoqda?",
+    "A": "Aqlli ishlab chiqarish (Smart Factory) va Sanoat 4.0 texnologiyalari",
+    "B": "Qo‘lda boshqariladigan dastgohlar va mexanik konveyer liniyalari",
+    "C": "Elektrdan voz kechgan holda bug‘ dvigatellaridan qayta foydalanish",
+    "D": "Raqamli vositalar o‘rniga to‘liq qog‘oz hujjatlar tizimiga qaytish",
+    "javob": "A"
+  },
+  {
+    "savol": "Fanni o‘rganish davomida talabalar qanday amaliy ko‘nikmaga ega bo‘ladilar?",
+    "A": "Avtomatlashtirilgan boshqaruv tizimlarini yaratish ko‘nikmasiga",
+    "B": "Metall buyumlarni bolg‘alash va ularni payvandlash usullariga",
+    "C": "Korxonada xodimlar ish haqini rejalashtirish va taqsimlashga",
+    "D": "Bino konstruksiyalarining arxitektura dizaynini yaratishga",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy muhandis va mutaxassislar uchun axborot texnologiyalarini bilish nima uchun zarur?",
+    "A": "Ishlab chiqarish samaradorligini oshirish va yangi innovatsiyalarni joriy etish uchun",
+    "B": "Uskunalarning mexanik qismlarini qo‘lda muntazam ravishda sozlab turish maqsadida",
+    "C": "Ishlab chiqarish jarayonlarini avtomatlashtirishdan butunlay voz kechish uchun",
+    "D": "Boshqaruv tizimlaridagi raqamli texnologiyalar sonini keskin qisqartirish uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Raqamli iqtisodiyot fan sohasi sifatida qanday asosiy yo‘nalishni o‘rgatadi?",
+    "A": "Raqamli texnologiyalarni amaliy iqtisodiy faoliyat tizimiga keng tatbiq etish usullarini",
+    "B": "Korxonalarda an’anaviy qog‘oz hujjat aylanishini mustahkamlash va nazorat qilish qoidasini",
+    "C": "Faqat dasturlash tillarini o‘rganish orqali yangi kompyuter o‘yinlarini yaratish yo‘llarini",
+    "D": "Bank muassasalarida naqd pullar oqimini tartibga solish va ularni saqlash mexanizmlarini",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri bevosita raqamli texnologiyalar tarkibiga kiritilgan?",
+    "A": "Bulutli saqlash tizimlari hamda sun’iy intellekt va mashina o‘rganish algoritmlari guruhi",
+    "B": "An’anaviy mexanik stanoklar hamda korxona binolarini shamollatish va isitish tarmoqlari",
+    "C": "Qog‘oz shaklidagi arxiv hujjatlari hamda pochta orqali xat-xabarlarni tarqatish tizimlari",
+    "D": "Qo‘lda boshqariladigan konveyerlar hamda tovarlarni omborxonada joylashtirish uskunalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri raqamli iqtisodiyotning asosiy xususiyatlaridan biri sanaladi?",
+    "A": "Katta ma’lumotlarni (Big Data) tahlil qilish va avtomatlashtirilgan boshqaruv tizimlari",
+    "B": "Moliyaviy operatsiyalarni faqat naqd pul vositasida amalga oshirishga ustuvorlik berish",
+    "C": "Barcha xizmat ko‘rsatish jarayonlarini faqatgina an’anaviy usulda shaxsan tashkil etish",
+    "D": "Iste’molchilar bilan muloqotni qat’iy ravishda yozma rasmiy arizalar orqali olib borish",
+    "javob": "A"
+  },
+  {
+    "savol": "Masofadan boshqarish va xizmat ko‘rsatish tizimi qaysi sohaning afzalligi hisoblanadi?",
+    "A": "Iqtisodiy faoliyatga raqamli texnologiyalarni samarali joriy etishning afzalliklariga",
+    "B": "Faqatgina og‘ir mashinasozlik sanoatidagi an’anaviy qo‘l mehnati vositalarining turiga",
+    "C": "Qishloq xo‘jaligida yerlarni faqat an’anaviy usullar bilan o‘rganish va haydash yo‘liga",
+    "D": "Kichik savdo shoxobchalarida xaridorlarga faqat yuzma-yuz xizmat ko‘rsatish tizimiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Matn xulosasiga asosan, raqamli texnologiyalar va raqamli iqtisodiyot qanday bog‘liq?",
+    "A": "Bir-birini to‘ldiruvchi va zamonaviy iqtisodiyotning ishlashi uchun zarur tushunchalar",
+    "B": "Bir-biriga mutlaqo qarama-qarshi bo‘lgan va alohida rivojlanuvchi mustaqil sohalar",
+    "C": "Faqat axborot xavfsizligi sohasida qisqa muddat qo‘llanadigan yordamchi mexanizmlar",
+    "D": "Bir-birining o‘rnini to‘liq bosuvchi va bir vaqtda qo‘llash imkoni bo‘lmagan tizimlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Raqamli texnologiyalar yordamida qanday yangi iqtisodiy tuzilmalar shakllanadi?",
+    "A": "Yangi innovatsion biznes modellari hamda istiqbolli startap ekotizimlari yaratiladi",
+    "B": "Faqatgina qat’iy davlat rejalashtirishiga asoslangan yopiq iqtisodiy tarmoqlar tuziladi",
+    "C": "Eski sanoat korxonalarining faoliyatini to‘xtatib, barcha ishlab chiqarish tugatiladi",
+    "D": "Bozor munosabatlaridan butunlay voz kechilib, natural mahsulot ayirboshlash tiklanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "IoT (Buyumlar interneti) texnologiyasi qaysi jarayonning ajralmas bo‘lagi sifatida qayd etilgan?",
+    "A": "Iqtisodiyot kelajagida sohalarni to‘liq qamrab oluvchi ilg‘or raqamli vositalarning",
+    "B": "Faqat uy-ro‘zg‘or buyumlarini ishlab chiqaruvchi an’anaviy kichik ustaxonalarning",
+    "C": "O‘tgan asrning o‘rtalarida yaratilgan mexanik va elektr hisoblash mashinalarining",
+    "D": "Internet tarmog‘idan butunlay uzilgan holda ishlaydigan maxfiy ma’lumotlar bazasining",
+    "javob": "A"
+  },
+  {
+    "savol": "Intellektual boshqaruv tizimlari (IBT) o‘z faoliyatida asosan qaysi omillarni mujassamlashtiradi?",
+    "A": "Sun’iy intellekt, bilimlarni qayta ishlash, sensorlar va algoritmik modellarni",
+    "B": "Faqatgina relyatsion ma’lumotlar bazasi va an’anaviy mexanik boshqaruv usullarini",
+    "C": "Faqat dasturlash tillari sintaksisi hamda lokal tarmoq uzatish protokollarini",
+    "D": "Operatsion tizim yadrosi, apparat drayverlari hamda qattiq disklarni tahlilini",
+    "javob": "A"
+  },
+  {
+    "savol": "Intellektual boshqaruv tizimlarining 'o‘z-o‘zini o‘rganish' xususiyati qanday jarayonni ifodalaydi?",
+    "A": "Avvalgi tajribalarni tahlil qilib, boshqaruv strategiyasini muntazam yangilashni",
+    "B": "Tizimga yangi tashqi qurilmalar ulanganda drayverlarni avtomatik o‘rnatishni",
+    "C": "Faqat favqulodda vaziyatlarda operatorga ogohlantiruvchi xabarlarni jo‘natishni",
+    "D": "Tizimning barcha apparat vositalarini belgilangan jadval asosida qayta yoqishni",
+    "javob": "A"
+  },
+  {
+    "savol": "IBT tarkibidagi 'Sensorlar va ma’lumot yig‘ish bloki' qanday asosiy vazifani bajaradi?",
+    "A": "Boshqarilayotgan tizim holati va atrof-muhit parametrlari haqida axborot oladi",
+    "B": "Optimal boshqaruv qarorlarini ishlab chiqish uchun hisoblashlarni amalga oshiradi",
+    "C": "Tizimning mexanik ijro mexanizmlariga bevosita boshqaruv signallarini uzatadi",
+    "D": "Foydalanuvchi interfeysidagi grafik elementlar dizaynini avtomatik shakllantiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "IBT arxitekturasidagi 'Ma’lumotlarni qayta ishlash va tahlil qilish bloki'ning vazifasi nima?",
+    "A": "Yig‘ilgan ma’lumotlarni filtrlash, normalizatsiya qilish va holatni baholash",
+    "B": "Faqatgina tizim xotirasidagi ma’lumotlarni zaxira nusxalariga ko‘chirib yozish",
+    "C": "Fizik aktuatorlar vositasida yakuniy mexanik harakatlarni to‘liq amalga oshirish",
+    "D": "Dasturiy ta’minotning foydalanuvchi uchun mo‘ljallangan interfeysini sozlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Neurotarmoq tizimlari intellektual boshqaruvda qanday imkoniyatni taqdim etadi?",
+    "A": "Sun’iy neyron tarmoqlar orqali o‘rganish va kelgusi holatlarni bashorat qilishni",
+    "B": "Loyihaning uch o‘lchamli animatsiyasini yuqori aniqlikda tezkor vizuallashtirishni",
+    "C": "Faqat arxitektura chizmalarini aniq geometrik masshtablarda avtomatik chizishni",
+    "D": "Foydalanuvchi interfeysidagi matnli buyruqlarni boshqa tillarga tarjima qilishni",
+    "javob": "A"
+  },
+  {
+    "savol": "Bulutli intellektual tizimlarning boshqaruvdagi o‘ziga xos asosiy funksiyasi nima?",
+    "A": "Katta hajmdagi ma’lumotlarni real vaqt rejimida qayta ishlash va boshqaruvni ta’minlash",
+    "B": "Dasturlash kodidagi mantiqiy xatoliklarni kompilyatsiya bosqichida tahrirlab borish",
+    "C": "Faqat kompyuter texnikasining sovutish tizimlarini avtomatik nazorat qilib turish",
+    "D": "Chizma va eskizlarni vektor formatdan rastrli formatga tezkorlik bilan o‘tkazish",
+    "javob": "A"
+  },
+  {
+    "savol": "Revit dasturida qanday muhandislik amallarini bajarish imkoniyati mavjud?",
+    "A": "Inshootni yaratish, unga materiallar tayinlash, konstruktiv tahlil va vizual taqdimot",
+    "B": "Faqatgina dasturiy ta’minotning dastlabki kodlarini tahrirlash hamda kompilyatsiya",
+    "C": "Katta hajmdagi video arxivlarni siqish va ularni tashqi serverlarga avtomatik yuklash",
+    "D": "Operatsion tizim reyestrini tozalash va apparat vositalari drayverlarini tekshirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Adobe Photoshop va Illustrator dasturlari vizuallashtirishda nimalarni yaratishga xizmat qiladi?",
+    "A": "UI dizayni, mahsulot logotiplari, bannerlar hamda turli grafik elementlarni yaratishga",
+    "B": "Bino va inshootlarning barcha konstruktiv yuklamalari va seysmik chidamliligini hisobga",
+    "C": "Ishlab chiqarish korxonalaridagi robotlashtirilgan konveyerlarni boshqarish kodlariga",
+    "D": "Mikrokontrollerlar uchun dasturiy ta’minot yozish va ularning registrlarini sozlashga",
+    "javob": "A"
+  },
+  {
+    "savol": "Matn xulosasiga ko‘ra, intellektual tizimlarni loyihalashda qaysi omillar muhim hisoblanadi?",
+    "A": "Axborot xavfsizligi, etik me’yorlar va inson omilini kompleks ravishda hisobga olish",
+    "B": "Faqat grafik kartalarning hisoblash tezligi va ularning elektr energiya sarfini oshirish",
+    "C": "Loyiha hujjatlarini faqat qog‘oz variantda rasmiylashtirish va saqlash talablariga rioya",
+    "D": "Faqat kompyuter tarmog‘i kabellarining fizik parametrlarini yuqori darajada yaxshilash",
+    "javob": "A"
+  },
+  {
+    "savol": "Multimediyaning qaysi elementi asosiy kontseptsiyalarni yetkazishda muhim vosita hisoblanadi?",
+    "A": "Kitoblar, maqolalar va elektron darsliklar kabi shakllardagi matnli ma’lumotlar.",
+    "B": "Diagrammalar, fotosuratlar va infografikalar kabi shakllardagi tasviriy vositalar.",
+    "C": "Musiqiy asarlar, ovoz effektlari va nutq yozuvlari kabi shakllardagi audio vositalar.",
+    "D": "Tugmalar, menyular, o‘yinlar va virtual modellar kabi interaktiv dasturiy bloklar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Multimediya tizimlarida grafik va tasvirlarning asosiy vazifasi nimalardan iborat?",
+    "A": "Murakkab jarayonlarni vizual tarzda tushuntirish va ma’lumotni oson idrok qilishni ta’minlash.",
+    "B": "Axborot xavfsizligini ta’minlash hamda dasturiy ta’minotning yuklanish tezligini oshirish.",
+    "C": "Foydalanuvchi faolligini cheklagan holda faqatgina fon musiqasini moslashtirib berish.",
+    "D": "Elektron hisoblash mashinalarining xotira hajmini tejash va tizim barqarorligini saqlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Biznes va reklama sohasida multimediya vositalaridan qanday maqsadda keng foydalaniladi?",
+    "A": "Mijozlar diqqatini jalb qilish hamda mahsulot va xizmatlarni samarali targ‘ib qilish maqsadida.",
+    "B": "Ishlab chiqarish korxonalarida faqatgina xodimlarning ish vaqtini nazorat qilish maqsadida.",
+    "C": "Kompaniyaning ichki moliyaviy hisobotlarini qayta ishlash va ularni arxivlash maqsadida.",
+    "D": "Barcha tarmoq serverlarining texnik xavfsizlik darajasini sinovdan o‘tkazish maqsadida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Multimediya texnologiyalarining 'Vaqt va resurslarni tejash' afzalligi nimada namoyon bo‘ladi?",
+    "A": "Elektron darsliklar va interaktiv prezentatsiyalarning an’anaviy materiallarga nisbatan samaraliroqligida.",
+    "B": "Foydalanuvchilarga kompyuter texnikasidan butunlay voz kechish imkoniyatini taqdim etishida.",
+    "C": "Barcha turdagi audio va video fayllarning internet tarmog‘isiz avtomatik yuklanishida.",
+    "D": "Murakkab dasturlarni yaratishda dasturchilar mehnatiga ehtiyoj qolmasligida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Multimediya vositalarining 'Global ulanish va masofaviy foydalanish' afzalligi qanday izohlanadi?",
+    "A": "Internet orqali multimediya resurslaridan dunyoning istalgan nuqtasida foydalanish imkoniyati borligida.",
+    "B": "Resurslardan faqatgina muayyan lokal tarmoq ichida cheklangan tarzda foydalanish zarurligida.",
+    "C": "Tizimning barcha foydalanuvchilariga uskunalar sotib olish xarajatlarini to‘liq qoplab berishida.",
+    "D": "Global xavfsizlik protokollari asosida internetga ulanmasdan ishlash majburiyati mavjudligida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kelajakda multimediya sohasida sun’iy intellekt qanday amaliy imkoniyatni taqdim etishi mumkin?",
+    "A": "Foydalanuvchi qiziqishlariga mos kontent yaratish va real vaqtda trening tizimlarini takomillashtirish.",
+    "B": "Foydalanuvchilarning barcha jismoniy harakatlarini cheklab, faqat statik tasvirlarni ko‘rsatish.",
+    "C": "Kompyuter texnikalarining texnik parametrlarini faqatgina matnli buyruqlar orqali boshqarish.",
+    "D": "Multimediya mahsulotlarining narxini oshirish orqali faqatgina tijoriy foydani ko‘paytirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xulosaga ko‘ra, har bir multimedia loyihasining ajralmas qismiga nimalar aylanadi?",
+    "A": "Axborot xavfsizligi qoidalari hamda etik me’yorlarni har tomonlama hisobga olish.",
+    "B": "Faqat an’anaviy darsliklardan nusxa ko‘chirish va ularni chop etish mexanizmi.",
+    "C": "Sun’iy intellekt texnologiyalaridan butunlay voz kechgan holda loyihalash.",
+    "D": "Foydalanuvchilarni faqatgina pulli xizmatlarga majburiy tartibda jalb etish.",
+    "javob": "A"
+  },
+  {
+    "savol": "An’anaviy loyihalash metodlarining murakkab texnik ob’ektlarni yaratishda samarasiz bo‘lishining asosiy sababi nima?",
+    "A": "Qo‘lda bajariladigan hisob-kitoblar hamda chizmalarning xatoliklarga moyilligi va ko‘p vaqt talab etishi",
+    "B": "Moddiy ishlab chiqarish jarayonlarini to‘liq avtomatlashtirish imkoniyatlarining mutlaqo mavjud emasligi",
+    "C": "Xalqaro standartlashtirish talablariga mos keluvchi normativ hujjatlar bazasining yetishmovchiligi",
+    "D": "Muhandislik xodimlarining yetarli malakaga ega emasligi va zamonaviy apparatura turlarining tanqisligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyida keltirilgan dasturiy paketlardan qaysilari CAD sinfiga misol bo‘la oladi?",
+    "A": "AutoCAD, SolidWorks va CATIA dasturiy majmualari",
+    "B": "ANSYS, Abaqus va NASTRAN tahliliy modullari",
+    "C": "Mastercam, PowerMill va Siemens NX CAM tizimlari",
+    "D": "PTC Windchill, Teamcenter va ENOVIA platformalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi dasturlar CAE tizimlariga misol sifatida keltirilgan?",
+    "A": "ANSYS va Abaqus hisoblash majmualari",
+    "B": "AutoCAD va ArchiCAD loyiha paketlari",
+    "C": "Mastercam va NX CAM ishlab chiqarish tizimlari",
+    "D": "PTC Windchill va Autodesk Revit platformalari",
+    "javob": "A"
+  },
+  {
+    "savol": "CAM (Computer-Aided Manufacturing) tizimlarining asosiy amaliy ahamiyati nimada ko‘rinadi?",
+    "A": "CNC dastgohlari va robot liniyalari bilan integratsiyalashib ishlab chiqarishni tezlashtirishda",
+    "B": "Mahsulotning texnik hujjatlarini qog‘oz ko‘rinishida chop etish va arxivlashni avtomatlashtirishda",
+    "C": "Konstruksiyaning aerodinamik xususiyatlarini aerodinamik quvurlarda virtual simulyatsiya qilishda",
+    "D": "Turli mutaxassislar o‘rtasidagi yozishmalar va korporativ kommunikatsiyani tashkil qilish jarayonida",
+    "javob": "A"
+  },
+  {
+    "savol": "Mashinasozlik sohasida 3D modellashtirishning keng tatbiq etilishi qanday iqtisodiy samara beradi?",
+    "A": "Jismoniy prototiplarni yasash xarajatlarini keskin kamaytiradi va loyihalash vaqtini qisqartiradi",
+    "B": "Dastgohlarga xizmat ko‘rsatuvchi operatorlar va ishchilarning oylik maoshlarini bekor qilishni ta’minlaydi",
+    "C": "Xomashyo sotib olish uchun zarur bo‘lgan barcha tashqi logistika xarajatlarini butkul bartaraf etadi",
+    "D": "Konstruktorlarning davlat standartlari va me’yoriy hujjatlariga amal qilish zaruriyatini yo‘qotadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektrotexnika va elektronika sohasida ZALTning qo‘llanilishi qaysi jarayonlarni o‘z ichiga oladi?",
+    "A": "PCB dizayni, elektron sxemalar va mikrosxemalarni tezkor loyihalash hamda variantlarni sinashni",
+    "B": "Katta quvvatli transformator podstansiyalarining faqatgina bino qismini 3D formatda loyihalashni",
+    "C": "Faqat metall korpuslarni payvandlash ishlarining xavfsizlik qoidalariga mosligini tahlil qilishni",
+    "D": "Mijozlarga elektron mahsulotlarni sotish bo‘yicha moliyaviy hisobotlarni tuzish va taqsimlashni",
+    "javob": "A"
+  },
+  {
+    "savol": "Kelajakda ZALT rivojlanishida qanday omillarni hisobga olish doimiy dolzarb masala bo‘lib qoladi?",
+    "A": "Axborot xavfsizligi, intellektual mulk huquqlari va etik me’yorlarni loyihalashda hisobga olish",
+    "B": "Kompyuter dasturlaridan butunlay voz kechib an’anaviy qo‘lda chizish uslublariga qayta o‘tish",
+    "C": "Faqatgina arxitektura va qurilish sohalariga e’tibor qaratib mashinasozlik yo‘nalishini to‘xtatish",
+    "D": "Barcha muhandislik loyihalarini ochiq manbali va himoyalanmagan ma’lumotlar bazasida saqlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi qaysi sababga ko‘ra real tizimlarni tahlil qilishda sonli tahlil usullari zarur hisoblanadi?",
+    "A": "Aksariyat murakkab real tizimlarning aniq analitik yechimga ega bo‘lmasligi tufayli.",
+    "B": "Zamonaviy kompyuterlarning faqatgina algebraik ifodalar bilan ishlash imkoni tufayli.",
+    "C": "Barcha tabiiy jarayonlarning faqat chiziqli differensial shaklda bo‘lishi sababli.",
+    "D": "Fizik tajribalar o‘tkazish jarayonida matematik apparatdan butunlay voz kechish uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdim etilgan matnga asosan differensial tenglamalarni diskret shaklga keltirishda qaysi metodlar keltirilgan?",
+    "A": "Euler va Runge-Kutta metodlari vositasida diskret tenglamalarni tuzish.",
+    "B": "Gauss-Seidel hamda Jacobi usullari asosida tizim ildizlarini aniqlash.",
+    "C": "Nyuton-Rafson va gradient tushish algoritmlarini birgalikda qo‘llash.",
+    "D": "Genetik algoritmlar va sun’iy intellekt tarmoqlaridan foydalanish amali.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tizimni matematik tenglamalar yordamida ifodalash va aniq yechimlarni olish qaysi modellashtirish turiga xos?",
+    "A": "Oddiy va soddalashtirilgan tizimlarda samarali bo‘lgan analitik model.",
+    "B": "Vaqt yoki masofa bo‘yicha qadamlarga asoslanadigan diskret model turi.",
+    "C": "Tasodifiy omillar va noaniqliklarni qamrab oluvchi stoxastik model turi.",
+    "D": "Kompyuter muhitida tizimni imitatsiya qiluvchi simulyatsion model turi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mijoz oqimlari, ishlab chiqarishdagi xatoliklar yoki tabiiy jarayonlarni o‘rganishda qaysi modellashtirish turi qo‘llaniladi?",
+    "A": "Tasodifiy hodisalarni o‘z ichiga oluvchi stoxastik modellashtirish usuli.",
+    "B": "Faqat aniq matematik tenglamalarga asoslanuvchi analitik modellashtirish.",
+    "C": "Tizimning doimiy o‘zgarishsiz muvozanatini tahlil qiluvchi statik yondashuv.",
+    "D": "Vaqt bo‘yicha parametrlar qadamini hisobga oluvchi diskret modellashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Energetika tizimlarida sonli tahlil yordamida qanday ko‘rsatkichlar oldindan baholanadi?",
+    "A": "Tizimning ishlash samaradorligi, mexanik stress va issiqlik taqsimoti darajasi.",
+    "B": "Xomashyo zaxiralari oqimi, iqtisodiy rentabellik hamda logistika xarajatlari.",
+    "C": "Bozordagi talab tebranishi va korxonaning moliyaviy barqarorlik ko‘rsatkichlari.",
+    "D": "Kiberhujumlar xavfi, intellektual mulk himoyasi va dasturiy ta’minot kodi sifati.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik modellashtirishning iqtisodiyot va menejment sohasidagi asosiy qo‘llanilishi nimadan iborat?",
+    "A": "Biznes jarayonlari, resurs taqsimoti va talab hamda taklifni aniq prognozlash.",
+    "B": "Samolyot qanotlarining aerodinamik xususiyatlarini kompyuterda sinovdan o‘tkazish.",
+    "C": "Genetik ma’lumotlarni tahlil qilish va jarrohlik amaliyotlarini simulyatsiya qilish.",
+    "D": "Energetik turbinalarning issiqlik yuklamalari va chidamliligini hisoblab chiqish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tibbiyot va biologiya sohasida matematik va sonli modellardan qaysi maqsadda foydalaniladi?",
+    "A": "Kasallik tarqalishi, dori dozalarini optimallash va jarrohlik simulyatsiyalari.",
+    "B": "Avtomobil zavodlaridagi konveyer liniyalari oqimini rejalashtirish va boshqarish.",
+    "C": "Shahar ko‘chalarida avtotransport tirbandliklarini kamaytirish usullarini ishlab chiqish.",
+    "D": "Elektr stansiyalaridagi turbinalarning tebranish chastotalarini sonli tahlil qilish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik modellashtirishning resurslarni tejashdagi afzalligi qanday ifodalangan?",
+    "A": "Qimmatbaho fizik prototiplar yaratmasdan turib loyihalarni tahlil qilish imkoni.",
+    "B": "Hisoblash jarayonida faqat eng sodda analitik ifodalarni qo‘llash imkoniyati.",
+    "C": "Kompyuter resurslaridan butunlay voz kechib faqat nazariy xulosalar chiqarish.",
+    "D": "Texnik xodimlarni qisqartirib, barcha qarorlarni sun’iy ong ixtiyoriga topshirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geoinformatsion tizimlarning oddiy axborot tizimlaridan asosiy farqi nimada?",
+    "A": "Har bir obyektning aniq geografik joylashuv koordinatalarini qat'iy hisobga olishida",
+    "B": "Ma'lumotlarni faqatgina jadval ko'rinishida qayta ishlab foydalanuvchiga taqdim etishida",
+    "C": "Internet tarmog'iga ulanmasdan turib mustaqil va uzluksiz tartibda ish olib borishida",
+    "D": "Faqat katta hajmli matnli hisobotlarni tezkor formatda chop etishga xizmat qilishida",
+    "javob": "A"
+  },
+  {
+    "savol": "GITda obyektlarning fazoviy ma'lumotlariga qaysi parametrlar kiradi?",
+    "A": "Koordinatalar, obyekt chegaralari va uning shakli",
+    "B": "Hududning nomi, uning aholi soni hamda unumdorligi",
+    "C": "Korxona balansi, mulk egasi va uning telefon raqami",
+    "D": "Mahsulot tannarxi, soliq stavkalari va soliq turlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Vektor modelida chiziqli obyektga qaysi javobda to'g'ri misol keltirilgan?",
+    "A": "Avtomobil yo'llari va daryolar o'zani",
+    "B": "Quduqlar hamda alohida turgan daraxt",
+    "C": "Viloyat chegarasi va ekinzor maydoni",
+    "D": "Sun'iy yo'ldoshning optik tasvirlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Vektor modelida poligon (maydonli obyekt) sifatida nima tasvirlanadi?",
+    "A": "Ma'lum bir ma'muriy hudud yoki ekin yer maydoni",
+    "B": "Kichik gidrotexnik quduq yoki elektr ustuni",
+    "C": "Magisral temir yo'l tarmog'i yoki daryo o'zani",
+    "D": "Sun'iy yo'ldoshdan olingan rastrli katakchalar",
+    "javob": "A"
+  },
+  {
+    "savol": "GITda raster ma'lumotlar modelining asosiy xususiyati nimadan iborat?",
+    "A": "Hududning muntazam katakchalarga bo'linishi",
+    "B": "Ob'yektlarning faqat chiziq bilan chizilishi",
+    "C": "Geografik nuqtalarning alohida saqlanishi",
+    "D": "Faqat atributiv matnli jadvallardan tuzilishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Raster ma'lumotlar modeli ko'proq qaysi sohada keng qo'llaniladi?",
+    "A": "Ekologik monitoring jarayonlarida",
+    "B": "Kadastr chegaralarini belgilashda",
+    "C": "Pochta manzillarini taqsimlashda",
+    "D": "Shahar ko'chalarini nomlash ishida",
+    "javob": "A"
+  },
+  {
+    "savol": "GITning fazoviy tahlil funksiyasi orqali qanday amaliy vazifa bajariladi?",
+    "A": "Eng qisqa yo'lni topish va xavfli zonalarni aniqlash",
+    "B": "Kompyuter operativ xotirasini optimallashtirib borish",
+    "C": "Foydalanuvchilar o'rtasida videoqo'ng'iroqlarni ulash",
+    "D": "Dasturiy ta'minot litsenziyasi muddatini uzaytirib borish",
+    "javob": "A"
+  },
+  {
+    "savol": "Shaharsozlik sohasida GITdan qanday amaliy maqsadda foydalaniladi?",
+    "A": "Infratuzilmani rejalashtirish va kommunal tarmoqlarni monitoring qilish",
+    "B": "Aholining umumiy savodxonlik darajasini elektron test orqali baholash",
+    "C": "Korxonalarning oylik ish haqlarini avtomatlashtirilgan tarzda to'lash",
+    "D": "Qurilishda ishlatiladigan xomashyolarning kimyoviy tarkibini aniqlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Ma’lumotlar bazasini boshqarish tizimi (MBBT) qanday vazifani bajarishga mo‘ljallangan?",
+    "A": "Ma’lumotlar bazasini yaratish, boshqarish hamda ma’lumotlarni qayta ishlashni ta’minlash.",
+    "B": "Lokal tarmoqdagi barcha kompyuterlarning tarmoq kabellari butunligini doimiy tekshirish.",
+    "C": "Faqat kompyuterning operatsion tizimidagi grafik interfeys elementlarini qayta tiklash.",
+    "D": "Global tarmoq orqali uzatilayotgan barcha videofayllar formatini o‘zgartirib uzatish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tarmoq ma’lumotlar bazasi foydalanuvchilarga qanday asosiy imkoniyatni taqdim etadi?",
+    "A": "Masofadan turib ishlash hamda ma’lumotlarni real vaqt rejimida tezkorlik bilan yangilash.",
+    "B": "Faqatgina bitta kompyuter orqali tarmoqqa ulanmasdan turib ma’lumotlarni qidirib topish.",
+    "C": "Tizimdagi serverlarning elektr ta’minotini avtomatik tarzda sozlash va kuchaytirib borish.",
+    "D": "Kompyuterning protsessor quvvatini dasturiy yo‘l bilan bir necha barobarga oshirib berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ierarxik ma’lumotlar modelining asosiy kamchiligi sifatida nima ko‘rsatilgan?",
+    "A": "Tizimning yangi o‘zgarishlarga nisbatan moslashuvchanlik darajasi ancha pastligi.",
+    "B": "So‘rovlarni bajarish vaqtining boshqa barcha modellardan ancha sekin kechishi.",
+    "C": "Daraxtsimon tuzilma sababli ko‘p hajmli axborotlarni mutlaqo saqlay olmasligi.",
+    "D": "Faqat bitta foydalanuvchi ishlashi uchun mo‘ljallangan sodda tuzilishga egaligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tarmoqli (Network) modelning o‘ziga xos asosiy xususiyati nimadan iborat?",
+    "A": "Bitta yozuvning bir nechta yozuvlar bilan o‘zaro murakkab bog‘lana olish imkoniyati.",
+    "B": "Barcha yozuvlarning faqat bitta markaziy tugun orqali bir yo‘nalishda ulanishi.",
+    "C": "Ma’lumotlar bazasida saqlanadigan barcha yozuvlarning faqat matnli bo‘lish talabi.",
+    "D": "Jadvallararo hech qanday mantiqiy yoki fizik bog‘lanish o‘rnatish imkoni yo‘qligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Reliatsion modelda ma’lumotlar qanday tuzilma ko‘rinishida saqlanadi?",
+    "A": "Ustunlar va satrlardan tashkil topgan tartiblangan jadvallar ko‘rinishida saqlanadi.",
+    "B": "Faqat bir-biriga bo‘ysunuvchi shoxlangan daraxt tarmoqlari ko‘rinishida saqlanadi.",
+    "C": "Mantiqiy bog‘lanmagan erkin matnli hujjatlar va tartibsiz fayllar to‘plamida saqlanadi.",
+    "D": "Faqat binar kodlar ketma-ketligidan iborat bo‘lgan maxsus bloklar ko‘rinishida saqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tarmoq ma’lumotlar bazasining ishlash jarayonida ikkinchi bosqich qanday amalga oshadi?",
+    "A": "Foydalanuvchi tomonidan yuborilgan so‘rov tarmoq orqali serverga yetkaziladi.",
+    "B": "Server qidiruv natijalarini to‘liq qayta ishlab yakuniy javobni tayyorlab qo‘yadi.",
+    "C": "Foydalanuvchi o‘z shaxsiy kompyuterida yangi ma’lumotlar jadvalini yaratadi.",
+    "D": "Server ma’lumotlar bazasidagi barcha yozuvlarni to‘liq o‘chirib qayta yuklaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tarmoq ma’lumotlar bazasida xavfsizlikni ta’minlash choralariga qaysi biri kiradi?",
+    "A": "Autentifikatsiya, foydalanuvchi huquqlarini cheklash va ma’lumotlarni shifrlash.",
+    "B": "Serverdagi barcha jadvallarni ochiq formatda umumiy ko‘rish uchun e’lon qilish.",
+    "C": "Foydalanuvchilarga tizimdagi barcha yozuvlarni mustaqil tahrirlashga ruxsat berish.",
+    "D": "Tarmoqdagi himoya vositalari va antivirus tizimlarini muntazam o‘chirib qo‘yish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sog‘liqni saqlash sohasida tarmoq ma’lumotlar bazasi orqali qanday jarayonlar boshqariladi?",
+    "A": "Bemor kartalari, laboratoriya natijalari hamda shifoxona boshqaruvi ma’lumotlari.",
+    "B": "Tovarlar katalogi, buyurtmalar tizimi hamda to‘lov jarayonlarini nazorat qilish.",
+    "C": "Talabalarning darsga qatnashuvi va elektron baholash tizimini shakllantirish.",
+    "D": "Bank mijozlarining hisob raqamlari va moliyaviy tranzaksiyalarini hisoblash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Katta hajmdagi ma’lumotlarni tez qayta ishlashga mo‘ljallangan zamonaviy texnologiya qaysi?",
+    "A": "Bulutli, taqsimlangan (distribyutiv) bazalar, Big Data va NoSQL texnologiyalari.",
+    "B": "Faqat lokal diskda ishlaydigan va tarmoqqa ulanmagan an’anaviy matnli fayllar.",
+    "C": "Faqat disketalarda ma’lumot saqlovchi dastlabki faylli tizim arxitekturalari.",
+    "D": "Qo‘lda kiritiladigan va jadvallarsiz tuziladigan bir pog‘onali relyatsion tizimlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik modellashtirish tushunchasiga berilgan eng to‘liq va to‘g‘ri ta’rifni aniqlang.",
+    "A": "Haqiqiy tizim yoki jarayonning matematik tenglama va formulalar yordamida ifodalanishi",
+    "B": "Konstruksiyaning faqat geometrik parametrlarini chizmalar orqali to‘liq aks ettirilishi",
+    "C": "Muhandislik inshootlarining fizik maketlarini laboratoriya sharoitida to‘liq sinash usuli",
+    "D": "Texnik tizimlardagi barcha nosozliklarni avtomat tarzda bartaraf etishning dasturiy kodi",
+    "javob": "A"
+  },
+  {
+    "savol": "Muhandislik masalalarini modellashtirish jarayonining boshlang‘ich bosqichi qaysi?",
+    "A": "Tizim haqida batafsil ma’lumot to‘plash, fizik xususiyatlar va talablarni aniqlash",
+    "B": "Murakkab differensial tenglamalarni yechish uchun numerik algoritmlarni ishlab chiqish",
+    "C": "Model parametrlarini tajriba natijalari bilan taqqoslab yakuniy verifikatsiya qilish",
+    "D": "Hisoblash to‘rini generatsiya qilib jism geometriyasini elementlarga qismlarga bo‘lish",
+    "javob": "A"
+  },
+  {
+    "savol": "Modellashtirish bosqichlaridan biri bo‘lgan natijalarni verifikatsiya qilish nimani anglatadi?",
+    "A": "Olingan model natijalarini tajriba yoki nazariy ma’lumotlar bilan solishtirish",
+    "B": "Tizimning geometrik modelini uch o‘lchamli fazoda qaytadan chizib chiqish jarayoni",
+    "C": "Differensial tenglamalarni algebraik shaklga keltirish algoritmini tanlash ishi",
+    "D": "Jism sirtidagi chegaraviy shartlarni nollashtirish orqali hisob-kitobni o‘tkazish",
+    "javob": "A"
+  },
+  {
+    "savol": "COMSOL Multiphysics dasturining boshqa muhandislik dasturlariga nisbatan o‘ziga xos asosiy afzalligi nimada?",
+    "A": "Turli fizik jarayonlarni bir vaqtning o‘zida bog‘liq holda modellashtirish",
+    "B": "Faqat bir o‘lchamli analitik differensial tenglamalar bilan cheklanib qolish",
+    "C": "Hisoblash jarayonida hech qanday chegaraviy shartlarni talab qilmaslik holati",
+    "D": "Murakkab fizik modellarni kompyuter xotirasidan foydalanmasdan hisoblab berish",
+    "javob": "A"
+  },
+  {
+    "savol": "Oddiyroq muhandislik hisoblari, regressiya tahlili va jadvalli ma’lumotlarni qayta ishlashda qaysi dastur qo‘llaniladi?",
+    "A": "Microsoft Excel dasturi",
+    "B": "SolidWorks Simulation",
+    "C": "AutoCAD Mechanical vositasi",
+    "D": "ANSYS Fluent majmuasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mass-spring-damper tebranish tenglamasidagi “k” parametri qanday fizik ma’noga ega?",
+    "A": "Prujinaning mexanik qattiqligi",
+    "B": "Tizimning so‘nish koeffitsiyenti",
+    "C": "Tebranayotgan jismning inersiyasi",
+    "D": "Tashqi davriy kuchning amplitudasi",
+    "javob": "A"
+  },
+  {
+    "savol": "COMSOL dasturida uzluksiz jism geometriyasini kichik hisoblash katakchalariga bo‘lish jarayoni qanday ataladi?",
+    "A": "Tarmoqlash (meshing)",
+    "B": "Vizualizatsiya (rendering)",
+    "C": "Optimizatsiya (tuning)",
+    "D": "Integrallash (solving)",
+    "javob": "A"
+  },
+  {
+    "savol": "plot(t, x(:,1)) buyrug‘i Mass-spring-damper modelining qaysi parametrini vaqt bo‘yicha tasvirlaydi?",
+    "A": "Massaning vaqt bo‘yicha ko‘chish (siljish) grafigini",
+    "B": "Tebranayotgan jismning lahzalik tezlanish grafigini",
+    "C": "Amortizatorga tushayotgan qarshilik kuchi grafigini",
+    "D": "Tizimning to‘liq mexanik energiyasi o‘zgarish grafigini",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab uch o‘lchamli va nolinear muhandislik modellarini kompyuterda hisoblashda qanday cheklovga duch kelinadi?",
+    "A": "Yuqori kompyuter hisoblash quvvati va katta operativ xotiraga ehtiyoj tug‘iladi",
+    "B": "Faqat bir jinsli materiallarning xususiyatlarini tahlil qilish imkoniyati qoladi",
+    "C": "Differensial tenglamalarni sonli algoritmlar orqali integrallab bo‘lmay qoladi",
+    "D": "Natijalarni grafik maydonlar yoki jadvallar ko‘rinishida vizuallashtirib bo‘lmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Loyihalash jarayonida Lumion dasturining asosiy vazifasi nimalardan iborat?",
+    "A": "3D modellarni realistik muhitga joylashtirib vizual tarzda ko'rsatish",
+    "B": "Murakkab bino konstruksiyalarining mustahkamlik darajasini tahlillash",
+    "C": "Foydalanuvchi interfeyslari uchun vektorli piktogrammalar tasvirlash",
+    "D": "Qurilish smetasi va rejaviy loyiha hujjatlarini to'liq shakllantirish",
+    "javob": "A"
+  },
+  {
+    "savol": "MathCAD dasturida matematik ifodalarni kiritish qanday o'ziga xoslikka ega?",
+    "A": "Matematik ifodalar qabul qilingan an'anaviy ko'rinishda ifodalanadi",
+    "B": "Formulalar faqat maxsus matnli qisqartmalar yordamida shakllantiriladi",
+    "C": "Belgilar maxsus dasturlash sintaksisiga aylantirilib qabul qilinadi",
+    "D": "Barcha hisoblashlar faqat matnli operatorlar ketma-ketligida yoziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mathcad dasturi ishga tushganda yangi tayyorlangan hujjat qanday nomlanadi?",
+    "A": "Untitlid:1 deb nomlangan yangi ishchi hujjat",
+    "B": "Document:1 ko'rinishidagi standart matn hujjati",
+    "C": "Worksheet:1 nomi bilan yangi hisoblash varag'i",
+    "D": "Project_1 belgisi ostidagi bo'sh ishchi maydon",
+    "javob": "A"
+  },
+  {
+    "savol": "Foydalanuvchi interfeysi (UI) dizayni, logotiplar va bannerlar yaratishda qaysi dasturlar qo'llaniladi?",
+    "A": "Adobe Photoshop hamda Illustrator dasturlari",
+    "B": "AutoCAD hamda Autodesk 3ds Max dasturlari",
+    "C": "ArchiCAD hamda Graphisoft Revit dasturlari",
+    "D": "Mathcad hamda Maplesoft Maple dasturlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Mathcad dasturida ifodalarni analitik hisoblash imkonini beruvchi panel qanday nomlanadi?",
+    "A": "Символика nomli analitik amallar paneli",
+    "B": "Подсчет nomli tenglamalar yechish paneli",
+    "C": "Калькулятор nomli arifmetika paneli",
+    "D": "Булевый nomli mantiqiy amallar paneli",
+    "javob": "A"
+  },
+  {
+    "savol": "Mathcad dasturida berilganlarga statik qayta ishlov berish bo'yicha qanday amallar mavjud?",
+    "A": "Interpolyatsiya, ekstrapolyatsiya hamda approksimatsiya amallari",
+    "B": "Differensiallash, integrallash hamda limitlarni hisoblash amallari",
+    "C": "Vektorli ko'paytirish, transponirlash va determinantni aniqlashlar",
+    "D": "Trigonometrik soddalashtirish, ildiz chiqarish va modul amallari",
+    "javob": "A"
+  },
+  {
+    "savol": "Mathcad dasturining menyular satrida buyruqlar to'plami qaysi variantda to'g'ri ko'rsatilgan?",
+    "A": "Файл, Правка, Просмотр, Вставка, Форматирование",
+    "B": "Главная, Вставка, Разметка, Ссылки, Рецензирование",
+    "C": "Проект, Сборка, Отладка, Сервис, Администрирование",
+    "D": "Таблица, Рисунок, Макет, Стили, Документирование",
+    "javob": "A"
+  },
+  {
+    "savol": "Vizuallashtirish usulining loyihalash jarayonidagi eng muhim amaliy afzalligi nimada?",
+    "A": "Loyihani ko'rish, tahlil qilish, kamchilik va afzalliklarini tez aniqlash",
+    "B": "Loyihaning moliyaviy xarajatlarini avtomatik ravishda butunlay qisqartirish",
+    "C": "Loyihalashda nazariy va amaliy hisoblashlarni bajarish zaruriyatini yo'qotish",
+    "D": "Muhandislik chizmalarini qog'oz formatida chop etish jarayonini tezlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Mathcad muhitida modellarni dinamik tarzda ko'rsatish uchun qanday vosita mavjud?",
+    "A": "Harakatli kliplar hosil qiluvchi maxsus ichki animatsiya vositasi",
+    "B": "Video montaj qilishga mo'ljallangan tashqi grafik tahrirlovchi",
+    "C": "Uch o'lchamli fazoni loyihalovchi alohida arxitektura plaginlari",
+    "D": "Ovozli tushuntirishlarni yozib oluvchi maxsus audio generatori",
+    "javob": "A"
+  },
+  {
+    "savol": "Karta xususiyatlarini darajalash (ranking) usuli qaysi ma’lumotlarga asoslangan holda bajariladi?",
+    "A": "Karta xususiyatlarining atribut yoki jadval ko‘rinishidagi ma’lumotlarini baholashga.",
+    "B": "Hududning faqat mutlaq balandlik ko‘rsatkichlarini qat’iy mezon asosida belgilashga.",
+    "C": "Tasvirga kiritiladigan shartli belgilarning tashqi geometrik shaklini o‘zgartirishga.",
+    "D": "Faqatgina foydalanuvchining subyektiv qarashi hamda shaxsiy intuitsiyasiga tayanishga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kartadagi ma’lum bir xususiyatlarni belgilash amaliyoti qanday vazifani bajarishga xizmat qiladi?",
+    "A": "Tahlil jarayonida tanlab olingan zarur xususiyatlarni vizual tarzda yorqinlashtirishga.",
+    "B": "Barcha ortiqcha qatlamlarni bazadan butunlay o‘chirib yuborish orqali xotira bo‘shatishga.",
+    "C": "Yangi tematik qatlam yaratib unga faqat raqamli balandlik modelini kiritib qo‘yishga.",
+    "D": "Kartaning masshtab chizig‘ini avtomatik tarzda qayta hisoblash ishlarini yuritishga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qayta tasniflash (reclassification) qanday holatlarda amaliyotga tatbiq etiladi?",
+    "A": "Yangi atribut kiritilganda va foydalanuvchilarning tahliliy so‘rovlari ko‘payganda.",
+    "B": "Faqatgina kartaning qog‘oz nusxasini skanerlab elektron variantga o‘tkazilayotganda.",
+    "C": "Koordinatalar tizimini o‘zgartirmasdan faqat kartaning ramkasi qayta chizilganda.",
+    "D": "Vektor ma’lumotlar yo‘qotilib ularning o‘rniga yangi jadval tuzish talab etilganda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuman kartasidan viloyat kartasini hosil qilish jarayoni qaysi usulga yaqqol misol bo‘ladi?",
+    "A": "Mavjud kartalarni qayta tasniflash orqali yangi umumlashgan ma’lumot qatlami tuzishga.",
+    "B": "Raqamli fotogrammetriya yordamida yorug‘lik burchagini avtomatik hisoblab chiqishga.",
+    "C": "Faqatgina koordinata o‘qlarini siljitish yo‘li bilan xatoliklarni bartaraf etishga.",
+    "D": "Barcha geografik obyektlarni nomlaridan mahrum qilib statistik jadvalga solishga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kartalarni taqqoslash usulining bosh maqsadi nimalardan iborat deb hisoblanadi?",
+    "A": "Ikki yoki undan ortiq kartalar orasidagi bog‘liqlik, o‘xshashlik yoki farqlarni topish.",
+    "B": "Eski qog‘oz kartalarni skanerlash orqali ularni to‘liq vektor shakliga o‘tkazib olish.",
+    "C": "Faqatgina kartaning ramka va annotatsiya qismlarining o‘lchamlarini o‘zaro tenglashtirish.",
+    "D": "Turli yillarda chop etilgan barcha kartalarning shartli belgilarini bittaga keltirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kartalarni dasturiy (matematik) usulda taqqoslashning asosiy afzalligi nimadan iborat?",
+    "A": "Kiritilgan aniq mezonlar asosida obyektiv va avtomatlashgan tahlilni amalga oshirishda.",
+    "B": "Inson intuitsiyasidan to‘liq foydalangan holda subyektiv xulosalarni kengaytirishda.",
+    "C": "Barcha atributiv jadvallarni o‘chirib kompyuter xotirasini tejash imkonini berishida.",
+    "D": "Faqatgina uch o‘lchamli modellarni ikki o‘lchamli qog‘oz formatga tezda o‘tkazishida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Inson tomonidan kartalarni vizual qiyoslash usulining asosiy kamchiligi nima hisoblanadi?",
+    "A": "Farqni ajratish ko‘nikmasi turlicha bo‘lib, subyektiv adashishlar ehtimoli mavjudligidir.",
+    "B": "Kompyuter dasturlariga qaraganda nihoyatda katta hajmdagi elektr energiyasini talabidir.",
+    "C": "Karta masshtabini vizual tahlil vaqtida hech qachon aniqlab bo‘lmaslik xususiyatidir.",
+    "D": "Faqatgina rastr formatidagi kartalarni ko‘rish imkoniyati mavjud bo‘lib boshqasini emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kartaning sxemasidagi (layout) annotatsiyalar tarkibiga qaysi elementlar kiradi?",
+    "A": "Ramka, mavzu nomi, shartli belgilar, masshtab, shartli nomlar va shimol yo‘nalishi.",
+    "B": "Faqat kompyuter protsessori chastotasi va operatsion tizimning versiya raqamlari.",
+    "C": "Faqatgina ma’lumotlar bazasining SQL so‘rovlari hamda dasturiy algoritmlari kodi.",
+    "D": "Faqat skanerning optik o‘lchamlari va qog‘oz sifatini belgilovchi maxsus shtrixlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uch o‘lchamli GATni yaratish va ishlatishda qaysi ma’lumotlar turkumi zarur hisoblanadi?",
+    "A": "Ortogonal tasvirlar, DTM modeli, 3D vektor chiziqlar hamda atributiv ma’lumotlar.",
+    "B": "Faqatgina chop etilgan jadvallar, qo‘lyozma hisobotlar va arxiv hujjatlari fondi.",
+    "C": "Faqat bir o‘lchamli koordinatalar ro‘yxati hamda internet qidiruv natijalari matni.",
+    "D": "Hech qanday fazoviy bog‘liqlikka ega bo‘lmagan ixtiyoriy fotoalbomlar to‘plami.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kriptotahlil yo'nalishi qanday vazifalarni hal etish bilan shug'ullanadi?",
+    "A": "Shifrlash algoritmi yoki kalitini bilmagan holda ma'lumotning asl holatini aniqlash",
+    "B": "Elektron hisoblash mashinalarining dasturiy arxitekturasini sinovdan o'tkazib turish",
+    "C": "Aloqa kanallarida uzatiladigan axborotlarning tezligini muntazam nazorat qilib borish",
+    "D": "Dasturiy ta'minot kodlarini begona ko'zlardan to'liq yashirish uslublarini yaratish",
+    "javob": "A"
+  },
+  {
+    "savol": "Hozirgi zamon kriptografiyasi tarkibiga quyidagi bo'limlardan qaysi biri kirmaydi?",
+    "A": "Ma'lumotlar bazasini optik tolali aloqa kabellari orqali zaxiralash tizimlari",
+    "B": "Simmetrik va nosimmetrik ochiq kalit algoritmiga asoslangan kriptotizimlar",
+    "C": "Elektron raqamli imzo algoritmlari va ularni amalda qo'llash kriptotizimlari",
+    "D": "Kriptobardoshli kalitlarni ishlab chiqish hamda ularni boshqarish vositalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Yozma ma'lumotlar mazmunini yashirish uslublari tarixan qanday guruhlarga bo'linadi?",
+    "A": "Steganografiya, maxfiy belgilar bilan yozish hamda maxsus texnik qurilmalar usullari",
+    "B": "Faqat optik usullar, tovushli shifrlash vositalari va raqamli kompyuter texnikalari",
+    "C": "Statistik modellashtirish, arifmetik amallar hamda dasturiy ta'minot algoritmlari",
+    "D": "Magnitli tasvirlar, biometrik nazorat mexanizmlari va elektron hisoblash tarmoqlari",
+    "javob": "A"
+  },
+  {
+    "savol": "1412-yilda Shixob Al Kashkandi tomonidan yaratilgan qomusiy asar qanday nomlanadi?",
+    "A": "Kriptografiya va kriptotahlilga oid bo'limni o'z ichiga olgan «Shauba Al-Asha» asari",
+    "B": "Arifmetik hisob-kitoblar va tenglamalarga bag'ishlangan «Al-jabr val-muqobala» asari",
+    "C": "Qadimgi yozuvlar va belgilarning sirlarini tushuntiruvchi «Mudofaa haqida» risolasi",
+    "D": "Ko'p alfavitli almashtirishlar nazariyasiga bag'ishlangan «Shifr haqida traktat» kitobi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tarixda ko'p alfavitli almashtirish g'oyasini birinchilardan bo'lib kim taklif etgan?",
+    "A": "Tiklanish davrida ijod qilgan italiyalik mashhur me'mor Leon Batista Alberti",
+    "B": "Kriptografik tizimlar uchun o'z qoidasini kiritgan golland olimi Ogust Kerkxoff",
+    "C": "Bigrammalar orqali shifrlash usulini ishlab chiqqan ingliz olimi Charlz Uitston",
+    "D": "Dastlabki elektrlashtirilgan rotorli shifrlash mashinasini yaratgan Artur Kirx",
+    "javob": "A"
+  },
+  {
+    "savol": "Kriptografiyada Kerkxoff tamoyilining asosiy mazmuni qanday ifodalangan?",
+    "A": "Shifrlarning maxfiyligi algoritm maxfiyligiga emas, kalitning maxfiyligiga asoslanadi",
+    "B": "Shifrlash algoritmining matematik siri begona shaxslardan butunlay yashirin bo'lishi shart",
+    "C": "Faqat apparatli texnik qurilmalar orqali amalga oshirilgan shifrlash tizimi ishonchli bo'ladi",
+    "D": "Xabarni shifrlash jarayonida ochiq va yopiq kalitlar mutlaqo bir xil qiymatga ega bo'lishi kerak",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi jahon urushida keng qo'llanilgan «Enigma» mashinasining tuzilishi nimani eslatardi?",
+    "A": "Uchta shifrdiskdan iborat bo'lib, tuzilishi jihatidan oddiy avtomobil odometrini eslatardi",
+    "B": "Murakkab dasturiy plata bo'lib, zamonaviy elektron hisoblash mashinalarini eslatardi",
+    "C": "Qo'lda boshqariladigan richag bo'lib, mexanik bosmaxona harf terish uskunalarini eslatardi",
+    "D": "Katta o'lchamli hisoblash agregati bo'lib, perfokartali analitik apparatlarni eslatardi",
+    "javob": "A"
+  },
+  {
+    "savol": "Klod Shennonning 1949-yildagi qaysi ilmiy ishi kriptologiyaning ilmiy asosini yaratdi?",
+    "A": "Axborot xavfsizligiga oid «Maxfiy tizimlarda aloqa nazariyasi» nomli ilmiy tadqiqot ishi",
+    "B": "Raqamli tizimlar haqidagi «Elektron signallarni qayta ishlashning matematik usullari» kitobi",
+    "C": "Nosimmetrik shifrlashga bag'ishlangan «Zamonaviy kriptografiyaning yangi yo'nalishlari» ishi",
+    "D": "Kriptotahlil asoslari keltirilgan «Rotorli mashinalarni matematik modellashtirish» risolasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kalit so'zli jadval almashtirish usulida shifrlanadigan matn jadvalni to'liq to'ldirmasa nima qilinadi?",
+    "A": "Jadvalning bo'sh qolgan barcha kataklari oldindan belgilangan bir xil belgi bilan to'ldiriladi",
+    "B": "Matn uzunligiga mos ravishda jadvalning ortiqcha satr va ustunlari butunlay qirqib tashlanadi",
+    "C": "Yetishmagan o'rinlar o'rniga ochiq matndagi dastlabki boshlang'ich so'zlar qaytadan yoziladi",
+    "D": "Shifrlash jarayoni to'xtatilib, yangi uzunlikdagi mos kalit so'z qaytadan tanlab olinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ tilida sinf ta’rifidagi <sinf_tipi> o‘rnida qaysi xizmatchi so‘zlar kelishi mumkin?",
+    "A": "class, struct yoki union xizmatchi so‘zlaridan biri",
+    "B": "public, private yoki protected spetsifikatorlaridan biri",
+    "C": "virtual, inline yoki friend kalit so‘zlaridan biri",
+    "D": "static, const yoki volatile modifikatorlaridan biri",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ tilida har qanday dasturning bajarilishi qaysi funksiyadan boshlanadi?",
+    "A": "Bajarilish har doim return 0 qiymat qaytaruvchi main funksiyasidan boshlanadi",
+    "B": "Bajarilish eng avval sinflar ichida e’lon qilingan konstruktorlardan boshlanadi",
+    "C": "Bajarilish fayl boshida chaqirilgan barcha kutubxona modullaridan boshlanadi",
+    "D": "Bajarilish dinamik tarzda tuzilgan xotirani tozalovchi destruktordan boshlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Java tilida yozilgan kod kompilatsiya qilingandan so‘ng qanday ko‘rinishga keltiriladi?",
+    "A": "Interpretator tomonidan o‘qiladigan oraliq bayt-kod (bytecode) ga o‘tkaziladi",
+    "B": "To‘g‘ridan-to‘g‘ri protsessor tomonidan bajariladigan mashina kodiga o‘tadi",
+    "C": "Barcha platformalar uchun standart hisoblangan assembler matniga aylanadi",
+    "D": "Faqat matnli ma’lumotlar bilan ishlovchi skriptli buyruqlar to‘plamiga o‘tadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturlashda IDE (Integrated Development Environment) atamasi qanday izohlanadi?",
+    "A": "Dasturlash tillari yordamida dastur kodlarini yozish uchun yaxlit qulay muhit",
+    "B": "Faqat kompyuterning operativ xotirasini optimallashtiruvchi alohida yordamchi tizim",
+    "C": "Fayllarni internet orqali xavfsiz uzatishga mo‘ljallangan maxsus tarmoq vositasi",
+    "D": "Dastur kodlarini faqat grafik shaklga aylantiruvchi avtomatlashtirilgan interfeys",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ tilida sinfdan tashqarida aniqlangan usul nomi qanday sintaksis bilan bog‘lanadi?",
+    "A": "<sinf nomi>::<usul nomi>",
+    "B": "<sinf nomi>-><usul nomi>",
+    "C": "<sinf nomi>.<usul nomi>",
+    "D": "<sinf nomi>#<usul nomi>",
+    "javob": "A"
+  },
+  {
+    "savol": "Sinf a’zolariga berilgan private spetsifikatorining asosiy vazifasi nimadan iborat?",
+    "A": "Komponentalarga faqat sinf ichidan murojaatga ruxsat berib, tashqaridan to‘sish",
+    "B": "Komponentalarni butun loyiha doirasidagi barcha sinflar uchun ochiq qilib qo‘yish",
+    "C": "Komponentalarni avtomatik tarzda internet orqali uzatiladigan paketlarga o‘rash",
+    "D": "Komponentalarni faqat kompilyatsiya paytida boshlang‘ich qiymat bilan to‘ldirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Pascal algoritmik tilida tuzilgan har qanday dastur qaysi ikkita asosiy qismdan tashkil topadi?",
+    "A": "Bosh qism (tavsiflash qismi) hamda asosiy qism (dastur tanasi)",
+    "B": "Modulli qism (kutubxona qismi) hamda xizmat qismi (buyruqlar)",
+    "C": "Statik qism (e'lon qilish bo'limi) hamda dinamik qism (bloklar)",
+    "D": "Mantiqiy qism (shartlar bo'limi) hamda siklik qism (takrorlanish)",
+    "javob": "A"
+  },
+  {
+    "savol": "Pascal tilida belgili o'zgarmaslarning yozilish diapazoni qaysi oraliqda bo'lishi belgilangan?",
+    "A": "0 dan boshlanib 255 tagacha bo'lgan simvollar uzunligida yoziladi",
+    "B": "1 dan boshlanib 128 tagacha bo'lgan simvollar uzunligida yoziladi",
+    "C": "0 dan boshlanib 512 tagacha bo'lgan simvollar uzunligida yoziladi",
+    "D": "1 dan boshlanib 1024 tagacha bo'lgan simvollar uzunligida yoziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Pascal tilida dastur bosh qismida o'zgaruvchilar qaysi kalit so'z orqali e'lon qilinadi?",
+    "A": "Var xizmatchi so'zidan foydalanib e'lon qilinadi",
+    "B": "Set xizmatchi so'zidan foydalanib e'lon qilinadi",
+    "C": "Type xizmatchi so'zidan foydalanib e'lon qilinadi",
+    "D": "Uses xizmatchi so'zidan foydalanib e'lon qilinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mantiqiy turdagi o'zgaruvchilar qanday qiymatlarni qabul qila oladi?",
+    "A": "Faqat ikkita qiymatni: \"True\" (chin) va \"False\" (yolg'on)",
+    "B": "Faqat ikkita qiymatni: \"Yes\" (tasdiq) va \"No\" (inkorlash)",
+    "C": "Faqat ikkita qiymatni: 1 (ijobiy) hamda -1 (salbiy son)",
+    "D": "Faqat ikkita qiymatni: \"Null\" (mavjudsiz) va \"Defined\"",
+    "javob": "A"
+  },
+  {
+    "savol": "Pascal tilida SQR(x) va SQRT(x) standart funksiyalarining vazifalari qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "SQR(x) sonning kvadratini, SQRT(x) esa kvadrat ildizini hisoblaydi",
+    "B": "SQR(x) kvadrat ildizni, SQRT(x) esa sonning kvadratini hisoblaydi",
+    "C": "SQR(x) sonning modulini, SQRT(x) esa natural logarifmni hisoblaydi",
+    "D": "SQR(x) sonning kubini, SQRT(x) esa burchakning sinusini hisoblaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ifodalarda amallarning bajarilish ustuvorligiga ko'ra, qaysi amal birinchi bo'lib bajariladi?",
+    "A": "NOT mantiqiy inkorni bajarish amali birinchi o'rinda turadi",
+    "B": "AND mantiqiy ko'paytirish amali birinchi o'rinda turadi",
+    "C": "DIV va MOD qoldiqli bo'lish amallari birinchi o'rinda turadi",
+    "D": "OR mantiqiy qo'shish arifmetik amali birinchi o'rinda turadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Arifmetik amalda qatnashayotgan o'zgaruvchilarning biri Integer va ikkinchisi Real bo'lsa, natija qaysi turda bo'ladi?",
+    "A": "Real turida bo'ladi, chunki oraliq kengroq toifaga keltiriladi",
+    "B": "Byte turida bo'ladi, chunki minimal butun qiymat talab etiladi",
+    "C": "Char turida bo'ladi, chunki qiymat simvol shaklida uzatiladi",
+    "D": "Word turida bo'ladi, chunki xotirada qat'iy standart saqlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "\"150 div 25 mod 5\" ifodasi bajarilganda qanday natija hosil bo'ladi?",
+    "A": "1 qiymati hosil bo'ladi (chunki 6 mod 5 amali 1 ga teng)",
+    "B": "0 qiymati hosil bo'ladi (chunki qoldiqsiz bo'linish chiqadi)",
+    "C": "6 qiymati hosil bo'ladi (chunki butun bo'lish qoldiqsizdir)",
+    "D": "5 qiymati hosil bo'ladi (chunki bo'luvchi qiymati saqlanadi)",
+    "javob": "A"
+  },
+  {
+    "savol": "(15 >= 25) Or (6.3 < 12.4) mantiqiy ifodasining hisoblash natijasi nimaga teng?",
+    "A": "True qiymatiga teng, chunki amalda bitta rost ifoda yetarlidir",
+    "B": "False qiymatiga teng, chunki birinchi shart noto'g'ri bo'ladi",
+    "C": "Null qiymatiga teng, chunki ifodalar turlari bir-biriga mosmas",
+    "D": "Error qiymatiga teng, chunki nomutanosib sonlar qatnashgan",
+    "javob": "A"
+  },
+  {
+    "savol": "E'lon qilingan funksiyani kod blokida to'g'ri ishga tushirish (chaqirish) qanday amalga oshiriladi?",
+    "A": "Funksiya nomidan so'ng qavslarni yozish orqali bajariladi",
+    "B": "Funksiya nomi oldiga chaqirish operatorini qo'yish orqali",
+    "C": "Funksiya nomini faqat burchakli qavslar ichida ko'rsatish",
+    "D": "Funksiya tanasini import direktivasi vositasida yuklash",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaga bir nechta argumentlar uzatilganda ular o'zaro qaysi belgi yordamida ajratiladi?",
+    "A": "Vergul belgisi orqali ajratiladi",
+    "B": "Nuqta belgisi yordamida ajratiladi",
+    "C": "Chiziqcha belgisi vositasida ajratiladi",
+    "D": "Bo'shliq belgisi bilan tartiblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "isPalindrome(x) funksiyasida sonning palindrom ekanligini aniqlash qanday mantiqqa asoslangan?",
+    "A": "Sonning yozilishi oldi va orqa tomondan to'liq bir xil o'qilishiga",
+    "B": "Sonning barcha raqamlari faqat o'sish tartibida joylashgan bo'lishiga",
+    "C": "Sonning juft yoki toq xonali bo'lishidan qat'i nazar musbatligiga",
+    "D": "Sonning faqat ikkiga hamda o'ziga qoldiqsiz bo'linish xususiyatiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdim etilgan satr_uzunlik('Python') funksiyasi bajarilishi natijasida qanday qiymat qaytadi?",
+    "A": "6 qiymati qaytariladi",
+    "B": "5 qiymati qaytariladi",
+    "C": "7 qiymati qaytariladi",
+    "D": "8 qiymati qaytariladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdim etilgan rekursiv factorial(12) funksiyasi chaqirilganda qanday natija chiqariladi?",
+    "A": "479001600 qiymati chop etiladi",
+    "B": "399168000 qiymati chop etiladi",
+    "C": "4790016000 qiymati chop etiladi",
+    "D": "518400000 qiymati chop etiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Fibonachchi ketma-ketligini hisoblovchi funksiyada k = 7 kiritilganda dastur qanday natija beradi?",
+    "A": "13 sonini natija sifatida beradi",
+    "B": "21 sonini natija sifatida ko'rsatadi",
+    "C": "8 sonini natija sifatida chiqaradi",
+    "D": "11 sonini natija sifatida taqdim etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "power(5, 3) funksiyasi rekursiv chaqiruv orqali a ning b darajasini hisoblab qanday natija qaytaradi?",
+    "A": "125 qiymatini hosil qiladi",
+    "B": "243 qiymatini shakllantiradi",
+    "C": "625 qiymatini xulosalaydi",
+    "D": "15 qiymatini chiqarib beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya parametr va argumentlari o'rtasidagi asosiy farq nimadan iborat?",
+    "A": "Parametr ta'rifdagi o'zgaruvchi, argument esa unga uzatiladigan haqiqiy qiymatdir",
+    "B": "Parametr funksiya chaqirilganda beriladi, argument esa faqat funksiya ichida o'rnatiladi",
+    "C": "Parametr har doim sonli bo'ladi, argument esa faqat matnli ma'lumotlarni o'z ichiga oladi",
+    "D": "Parametr global ko'rinishga ega bo'lib, argument esa doim lokal xotirada joylashadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya tanasida return operatorining bajaradigan asosiy vazifasi qaysi javobda to'g'ri ifodalangan?",
+    "A": "Funksiya ishini yakunlab, hisoblangan natijani chaqiruvchi kodga qaytaradi",
+    "B": "Dastur ishini to'xtatib, o'zgaruvchilarni ekranga majburiy tartibda chop etadi",
+    "C": "Funksiyani cheksiz davriy siklga kiritib, barcha resurslarni qayta yuklaydi",
+    "D": "Yangi tashqi modulni ulab, kod strukturasini xotiradan to'liq tozalab tashlaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Cheklangan elementlar tahlilini (CET) o'tkazishning dastlabki birinchi bosqichi qaysi?",
+    "A": "Uch o'lchamli qismli modelni yaratish (CAD geometriyasini to'liq hosil qilish)",
+    "B": "Chegaraviy shartlarni belgilash hamda kuchlanish turlarini tahlilga kiritish",
+    "C": "Konstruksiyaga ta'sir qiluvchi umumiy dinamik yuklanishlarni hisoblab chiqish",
+    "D": "Matematik tenglamalarni analitik usulda yechish orqali natijalarni taqqoslash",
+    "javob": "A"
+  },
+  {
+    "savol": "CET jarayonida tuziladigan matematik model tarkibiga quyidagilarning qaysi biri kirmaydi?",
+    "A": "Tayyor mahsulotni bozorga chiqarish va sotish narxini iqtisodiy rejalashtirish",
+    "B": "Bajariladigan tahlil turini aniqlash hamda unga mos matematik yondashuvni tanlash",
+    "C": "O'rganilayotgan detalning fizik-mexanik va moddiy xususiyatlarini aniq belgilash",
+    "D": "Konstruksiyani fazoda mahkamlash shartlari hamda tushadigan yuklanish vazifalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Harakatlanuvchi qismlar orasidagi o'zaro aloqa bilan bog'liq muammolarda qaysi usul qo'llaniladi?",
+    "A": "Aralash cheklangan elementlar usulidan keng foydalaniladi",
+    "B": "Uzluksiz Galerkin cheklangan elementlar usulidan olinadi",
+    "C": "Kengaytirilgan cheklangan elementlar usulidan ishlatiladi",
+    "D": "Standart chiziqli gipotezalar usulidan to'liq foydalaniladi",
+    "javob": "A"
+  },
+  {
+    "savol": "FEA doirasida 'Verifikatsiya' (Tekshirish) atamasi qanday ma'noni anglatadi?",
+    "A": "Matematik model to'g'ri diskretlashtirilgani va to'g'ri yechilganini tekshirishni",
+    "B": "Yechim natijalari real fizik hodisaning haqiqiy xatti-harakatiga mos kelishini",
+    "C": "Mahsulotning ishlab chiqarish tannarxi va sarflangan xarajatlarni aniqlashni",
+    "D": "Modelning chizma standartlariga to'g'ri formatlanganligini to'liq baholashni",
+    "javob": "A"
+  },
+  {
+    "savol": "Solid Edge dasturida mavjud bo'lgan 3 ta simulyatsiya darajasiga qaysi biri kirmaydi?",
+    "A": "Solid Edge Ultimate Cloud darajasi",
+    "B": "Solid Edge Premium hisoblash darajasi",
+    "C": "Solid Edge Simulation ishchi darajasi",
+    "D": "Solid Edge Simulation Advanced darajasi",
+    "javob": "A"
+  },
+  {
+    "savol": "PTC Creo texnologiyalari muhandislik dasturlari bo'yicha qaysi yetakchi bilan birgalikda yaratilgan?",
+    "A": "ANSYS kompaniyasi bilan hamkorlikda yaratilgan",
+    "B": "Dassault kompaniyasi bilan hamkorlikda yaratilgan",
+    "C": "Autodesk korporatsiyasi bilan birgalikda tuzilgan",
+    "D": "Siemens PLM mutaxassislari bilan ishlab chiqilgan",
+    "javob": "A"
+  },
+  {
+    "savol": "Autodesk Fusion 360 dasturiy ta'minotining o'ziga xos asosiy afzalligi nimada?",
+    "A": "O'rnatilgan bulutli CAD/CAM/CAE yechimi bo'lib, yagona formatga egaligida",
+    "B": "Faqat mahalliy kompyuter quvvatida mustaqil ravishda oflayn ishlashida",
+    "C": "Har qanday murakkab tahlillarni mutlaqo bepul taqdim eta olishidadir",
+    "D": "Faqatgina operatsion tizimi Linux bo'lgan serverlarda qo'llanilishidadir",
+    "javob": "A"
+  },
+  {
+    "savol": "MATLAB dasturidan muhandislik hisoblarida foydalanishning qaysi kamchiligi qayd etilgan?",
+    "A": "Litsenziya qimmatligi, katta ma'lumotlar hajmi va ko'p vaqt talab etishi",
+    "B": "Matritsali operatsiyalarni hisoblash algoritmlarining juda murakkabligi",
+    "C": "Grafik interfeysi orqali signallarni qayta ishlash imkoni yo'qligi sababli",
+    "D": "Zamonaviy kompyuter operatsion tizimlariga mos tushmasligi va sekinligi",
+    "javob": "A"
+  },
+  {
+    "savol": "CEU vositalarining zamonaviy muhandislik tahlilidagi eng inqilobiy yutug'i nima?",
+    "A": "Shakl va funksionallik o'rtasida ochiq tsikldan yopiq tsiklga o'tilishi",
+    "B": "Fizik tajribalar o'rnini to'liq egallab, barcha sinovlarni bekor qilishi",
+    "C": "Muhandislar ishtirokisiz loyihalarni to'liq avtomatik tarzda yaratishi",
+    "D": "Har qanday material xususiyatlarini avtomatik o'zgartira olishidadir",
+    "javob": "A"
+  },
+  {
+    "savol": "ALTning matematik ta'minoti qanday elementlarni o'z ichiga oladi?",
+    "A": "Loyiha masalalarini hal qilishda qo'llaniladigan matematik usullar, modellar va algoritmlarni qamrab oladi.",
+    "B": "Hisoblash markazida mavjud barcha apparat vositalari, kompyuter tarmoqlari hamda kabelli aloqa tizimlarini.",
+    "C": "Loyiha jarayonida ishlatiladigan tizimli operatsion vositalar va barcha amaliy dasturlar bazasini to'liq.",
+    "D": "Korxonaning tarkibiy tuzilishini belgilovchi boshqaruv qarorlari va rasmiy hisobot hujjatlari tizimini.",
+    "javob": "A"
+  },
+  {
+    "savol": "ALTning axborot ta'minotiga berilgan to'g'ri ta'rifni ko'rsating.",
+    "A": "Namunaviy loyiha tartib-qoidalari, yechimlar, komponentlar va ularning standartlari tavsiflari to'plamidir.",
+    "B": "Faqat kompyuter qurilmalarining ichki xotirasida saqlanuvchi dasturlash tillari va ularning kodlari to'plamidir.",
+    "C": "Faqat korxonaning moliyaviy buxgalteriya balansi va iqtisodiy rentabellik hisob-kitoblari majmuasidir.",
+    "D": "Faqat tashqi internet tarmoqlaridan qabul qilinadigan yangiliklar va marketing tadqiqotlari hisobotidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Zeid tomonidan taklif etilgan mahsulot sikli (product cycle) qaysi ikki asosiy qismga bo'linadi?",
+    "A": "Mahsulotni loyihalash jarayoni hamda uni bevosita ishlab chiqarish jarayoni qismlariga bo'linadi.",
+    "B": "Mahsulotning laboratoriya sinovlari hamda uni xorijiy bozorlarga eksport qilish jarayonlariga bo'linadi.",
+    "C": "Korxonani iqtisodiy rejalashtirish hamda ishchilar o'rtasida vazifalarni taqsimlash jarayonlariga bo'linadi.",
+    "D": "Litsenziyalash hamda ishlab chiqarish litsenziyalarining amal qilish muddatlarini kuzatishga bo'linadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Loyihalash jarayoni qanday bosqichdan boshlanadi va qanday yakunlanadi?",
+    "A": "Mijozlar talablaridan boshlanadi va mahsulotning chizma shaklidagi to'liq tavsifi bilan yakunlanadi.",
+    "B": "Tayyor mahsulotni sinovdan o'tkazishdan boshlanadi va uni mijozga yetkazib berish bilan yakunlanadi.",
+    "C": "Materiallarga buyurtma berishdan boshlanadi va texnik qurilmalarni dasturlash bilan yakunlanadi.",
+    "D": "Ishlab chiqarish rejasini tasdiqlashdan boshlanadi va yangi tahrirdagi standartlarni qabul qilish bilan tugaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysilari loyihalashdagi tahlilning asosiy turlariga kiradi?",
+    "A": "Mustahkamlikni tekshirish tahlili, to'qnashuvni aniqlash uchun kesishish tahlili va kinematik tahlil.",
+    "B": "Xodimlarning ish vaqtini tahlil qilish, korxona buxgalteriya auditi va soliq to'lovlari monitoringi.",
+    "C": "Bozordagi raqobatchilar narxlarini solishtirish, reklama xarajatlarini baholash va savdo tahlillari.",
+    "D": "Xomashyo sifatini kimyoviy tahlil qilish, ekologik ekspertiza va chiqindilarni utilizatsiya qilish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geometrik modellash tizimi nima va uning asosiy mohiyati nimadan iborat?",
+    "A": "Uch o'lchamli fazoda obyektlar bilan ishlovchi dasturlar majmuasi bo'lib, avtomatik yaratish analogidir.",
+    "B": "Faqat matnli hujjatlarni taxrirlovchi va ofis statistik ma'lumotlarini hisoblab chiquvchi dasturdir.",
+    "C": "Faqat ikki o'lchamli tekislikda oddiy chiziqlarni chizuvchi mexanik qalamlar boshqaruv moduli hisoblanadi.",
+    "D": "Kompyuter tarmoqlarida viruslarni qidiruvchi va axborot himoyasini kuchaytiruvchi maxsus tizimdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Haqiqiy prototiplarni aks ettiruvchi raqamli maketlarni yaratish faoliyati qanday nomlanadi?",
+    "A": "Bunday raqamli maketlarni yaratish faoliyati virtual prototiplash deb nomlanadi.",
+    "B": "Bunday jarayonlar ishlab chiqarish logistikasini optimallashtirish deb ataladi.",
+    "C": "Mazkur loyiha ishlari an'anaviy metallurgik quyish texnologiyasi deb yuritiladi.",
+    "D": "Ushbu loyiha bosqichi marketing kommunikatsiyalarini boshqarish deb ataladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Fransiyaning Dassault Systemes kompaniyasi tomonidan yaratilgan CATIA tizimi qaysi tilda yozilgan?",
+    "A": "Ushbu tizim mahsulot siklini qamrab oluvchi dastur bo'lib, C++ dasturlash tilida yozilgan.",
+    "B": "Ushbu tizim mahsulot siklini qamrab oluvchi dastur bo'lib, Python dasturlash tilida yozilgan.",
+    "C": "Ushbu tizim mahsulot siklini qamrab oluvchi dastur bo'lib, JavaScript dasturlash tilida yozilgan.",
+    "D": "Ushbu tizim mahsulot siklini qamrab oluvchi dastur bo'lib, Pascal dasturlash tilida yozilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matlab tizimi tarkibiga kiritilgan amaliy dasturlar paketining to'g'ri tarkibini aniqlang.",
+    "A": "Symbolic Math, Control Systems, Signal Processing, Simulink",
+    "B": "Pascal ABC, Delphi Studio, AutoCAD, CorelDRAW, SolidWorks",
+    "C": "MS Access, MS Excel, WordPad, Paint, PowerPoint taqdimoti",
+    "D": "Visual Studio, NetBeans, PyCharm, Android Studio, Eclipse",
+    "javob": "A"
+  },
+  {
+    "savol": "Matlab interfeysidagi 'Workspace' darchasining asosiy vazifasi qaysi javobda to'g'ri berilgan?",
+    "A": "Joriy seansda yaratilgan o'zgaruvchilar va ularning qiymatini ko'rsatish",
+    "B": "Matlab tizimidagi barcha xatoliklarni avtomatik tarzda tuzatib borish",
+    "C": "Faqat tashqi internet tarmoqlariga ulanish parametrlarini sozlab berish",
+    "D": "Foydalanuvchi kiritgan dastur kodlarini matnli fayl shaklida saqlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Matlab dasturida ikki o'lchamli standart grafik chizish uchun qaysi operatordan foydalaniladi?",
+    "A": "plot ifodasi",
+    "B": "mesh buyrug'i",
+    "C": "view operatori",
+    "D": "grid vositasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bitta grafik darchani bir nechta kataklarga bo'lib tasvirlash uchun qaysi buyruq kiritiladi?",
+    "A": "subplot buyrug'i orqali amalga oshiriladi",
+    "B": "partition operatori yordamida bajariladi",
+    "C": "hold on buyrug'i orqali tashkil etiladi",
+    "D": "divide oynasi yordamida yo'lga qo'yiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Figure darchasidagi uch o'lchamli grafikni sichqoncha yordamida fazoda aylantirish qanday bajariladi?",
+    "A": "Aylantirish belgisini aktivlashtirib, chap tugmani bosgan holda burish",
+    "B": "Sichqonchaning o'ng tugmasini ikki marta ketma-ket bosib turish orqali",
+    "C": "Faqat klaviaturadagi yo'nalish strelka tugmalarini bosib harakatlantirish",
+    "D": "Workspace oynasidagi o'zgaruvchilar ustiga sichqonchani ikki marta bosish",
+    "javob": "A"
+  },
+  {
+    "savol": "Simulink kutubxonasining 'Continuous' bo'limida qanday turdagi bloklar to'plami jamlangan?",
+    "A": "Uzluksiz va chiziqli dinamik tizim bloklari",
+    "B": "Raqamli signallarni uzatuvchi diskret bloklar",
+    "C": "Natijalarni ko'rsatuvchi ro'yxatga olish bloklari",
+    "D": "Faqat chiziqli bo'lmagan cheklovchi maxsus bloklar",
+    "javob": "A"
+  },
+  {
+    "savol": "Simulink bibliotekasining 'Sources' bo'limi qanday vazifadagi bloklarni o'z ichiga oladi?",
+    "A": "Signallar va tashqi ta'sirlarni hosil qiluvchi manbalar",
+    "B": "Hisoblangan natijalarni faqat grafik ko'rinishda chizuvchi",
+    "C": "Faqatgina murakkab matematik ildizlarni hisoblovchi bloklar",
+    "D": "Tizimdagi uzluksiz integrallash amallarini bajaruvchi vosita",
+    "javob": "A"
+  },
+  {
+    "savol": "Matlab Simulink modelida o'zgarmas qiymatlarni kiritish uchun qaysi blok operatori qo'llaniladi?",
+    "A": "Sources bo'limidagi Constant bloki",
+    "B": "Sinks bo'limidagi Display bloki",
+    "C": "Continuous bo'limidagi Integrator",
+    "D": "Math bo'limidagi Product operatori",
+    "javob": "A"
+  },
+  {
+    "savol": "Simulinkda yig'ilgan sxemaning sonli natijalarini ekranda ko'rsatish uchun qaysi blok ulanadi?",
+    "A": "Sinks bo'limidagi Display operatori",
+    "B": "Sources bo'limidagi In1 operatori",
+    "C": "Math blogidagi Divide operatori",
+    "D": "Discrete blogidagi Unit Delay bloki",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri axborotga nisbatan sun'iy tasodifiy tahdidlar guruhiga mansub hisoblanadi?",
+    "A": "Foydalanuvchilarning uquvsizligi va mas'uliyatsizligi",
+    "B": "Axborot tizimlariga noqonuniy tarzda xakerlik qilish",
+    "C": "Tizimdagi maxfiy ma'lumotlarni qasddan o'g'irlash holi",
+    "D": "Tabiiy ofatlar oqibatida server xonalarini suv bosishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborotga nisbatan sun'iy xarakterdagi qasddan qilinadigan tahdidlarga qaysi harakat tegishli?",
+    "A": "Tizim ma'lumotlarini qasddan o'g'irlash va xakerlik",
+    "B": "Foydalanuvchi tomonidan bexosdan kiritilgan xatolik",
+    "C": "Kuchli magnitli dovullar natijasida aloqa uzilishi",
+    "D": "Elektr ta'minoti tizimlarida vujudga kelgan nuqsonlar",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnga binoan axborot xavfsizligiga tahdidlar darajasiga ko'ra qaysi toifalarga bo'linadi?",
+    "A": "Shaxs uchun, jamiyat uchun hamda davlat uchun tahdidlar",
+    "B": "Lokal tarmoqlar, global tarmoqlar va mintaqaviy tahdidlar",
+    "C": "Kichik korxonalar, o'rta biznes va yirik kompaniyalar",
+    "D": "Fizik shaxslar, xorijiy fuqarolar va chet el firmalari",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborotlashtirilgan jamiyatni barpo etishga to'sqinlik qilish qaysi darajadagi tahdid hisoblanadi?",
+    "A": "Jamiyat axborot xavfsizligiga qaratilgan xavf-xatarlar guruhiga",
+    "B": "Alohida shaxsning konstitutsiyaviy erkinliklarining buzilishiga",
+    "C": "Faqat texnik tizimlarning ishdan chiqishi bilan bog'liq holga",
+    "D": "Muayyan tijorat banklarining moliyaviy barqarorligiga tahdidga",
+    "javob": "A"
+  },
+  {
+    "savol": "Himoyalangan axborotga begona shaxslarning kirishini taqiqlovchi to'siqlar qaysi tadbirga kiradi?",
+    "A": "Fizik chora-tadbirlar majmuasiga to'liq tegishli hisoblanadi",
+    "B": "Kriptografik shifrlash va kodlash usullariga mansub bo'ladi",
+    "C": "Ma'naviy-etik me'yorlar doirasidagi talablarni aks ettiradi",
+    "D": "Dasturiy vositalar orqali kirishni boshqarish usuliga kiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Foydalana olishlilikni dasturiy chegaralash vositalarini qo'llash qaysi chora-tadbirga kiradi?",
+    "A": "Dasturiy himoya vositalari va choralari tarkibiga kiradi",
+    "B": "Ma'naviy-etik tarbiya va jamoaviy qoidalar tizimiga kiradi",
+    "C": "Fizik to'siqlar va nazorat o'tkazish punktlariga daxldordir",
+    "D": "Qonun chiqaruvchi organlar qabul qiladigan normativ aktlardir",
+    "javob": "A"
+  },
+  {
+    "savol": "Axborot xavfsizligida tahdidlarni boshqarish jarayonining eng oxirgi (8-bosqichi) qaysi?",
+    "A": "Qoldiq tahdidni baholash bosqichi sifatida belgilangan",
+    "B": "Tahlil qilinuvchi asosiy axborot obyektlarini tanlash ishi",
+    "C": "Tizimdagi barcha mavjud aktivlarni identifikatsiyalash davri",
+    "D": "Tegishli himoya choralarini dastlabki tarzda tanlab olish",
+    "javob": "A"
+  },
+  {
+    "savol": "Tahdidlarni boshqarish tizimida aktivlarni identifikatsiyalashdan so'ng qaysi bosqich keladi?",
+    "A": "Tahdid va oqibatlar tahlili hamda zaifliklarni aniqlash",
+    "B": "Tahlil obyekti bo'yicha eng umumiy batafsillikni tanlash",
+    "C": "Qoldiq tahdidlarning yakuniy miqdoriy hisobini yakunlash",
+    "D": "Himoya choralarini amalda to'liq sinovdan o'tkazib ko'rish",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ dasturlash tili kim tomonidan va qaysi davrda yaratilgan?",
+    "A": "1980-yillar boshida Bjarne Stroustrup tomonidan yaratilgan",
+    "B": "1970-yillar boshida Dennis Ritchie tomonidan yaratilgan",
+    "C": "1990-yillar o'rtasida Jeyms Gosling tomonidan yaratilgan",
+    "D": "1985-yillarda Niklaus Wirth guruhi tomonidan yaratilgan",
+    "javob": "A"
+  },
+  {
+    "savol": "Smalltalk tili bilan taqqoslaganda C++ tilining qanday xususiyati gibrid til ekanligini ko'rsatadi?",
+    "A": "Strukturali va obyektga yo'naltirilgan dasturlash imkoniyatlarini birlashtirgani",
+    "B": "Barcha ma'lumotlar turlari faqat sof obyekt ko'rinishida taqdim etilishi bilan",
+    "C": "Interpretatsiya qilinuvchi hamda kompilyatsiya qilinuvchi rejimlarda ishlashi",
+    "D": "Grafik interfeys yaratish uchun maxsus tayyor vizual komponentalarga egaligi",
+    "javob": "A"
+  },
+  {
+    "savol": "#include <stdio.h> va #include \"stdio.h\" direktivalari o'rtasidagi asosiy farq nimada?",
+    "A": "Birinchisi tizim katalogidan, ikkinchisi esa joriy katalogdan faylni qidiradi",
+    "B": "Birinchisi dastur xotirasini tejaydi, ikkinchisi esa barcha fayllarni ulaydi",
+    "C": "Birinchisi C++ standartida ishlaydi, ikkinchisi faqat C tilida qo'llaniladi",
+    "D": "Birinchisi lokal funksiyalarni chaqiradi, ikkinchisi global kodni kiritadi",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ dasturida main() funksiyasining tutgan o'rni qanday belgilangan?",
+    "A": "Dastur bajarilishi aynan shu asosiy funksiyaning birinchi operatoridan boshlanadi",
+    "B": "Dastur yakunida faqat xotirani tozalash va natijalarni chop etish uchun xizmat qiladi",
+    "C": "Faqat grafik kutubxonalar chaqirilganda kiritilishi talab etiladigan qism hisoblanadi",
+    "D": "Qo'shimcha funksiyalar mavjud bo'lmagandagina kiritilishi shart bo'lgan buyruqdir",
+    "javob": "A"
+  },
+  {
+    "savol": "O'zgarmaslar (konstantalar) turiga ko'ra nechta guruhga bo'linadi?",
+    "A": "Beshta: butun, haqiqiy, sanab o'tiluvchi, belgili hamda satrli guruhlarga bo'linadi",
+    "B": "Uchta: mantiqiy shartli, sonli ko'rinishdagi va matnli konstantalarga ajratiladi",
+    "C": "To'rtta: butun sonli, haqiqiy sonli, o'nlik va o'n oltilik tizimlarga ajratiladi",
+    "D": "Oltita: dinamik, statik, massivli, ko'rsatkichli, belgi va so'zli turlarga bo'linadi",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ tilida sakkizlik sanoq sistemasidagi butun o'zgarmas qanday yoziladi?",
+    "A": "Har doim 0 raqami bilan boshlanuvchi sakkizlik raqamlar ketma-ketligi shaklida",
+    "B": "Har doim 0o yoki 0O belgisi bilan boshlanuvchi raqamlar to'plami ko'rinishida",
+    "C": "Raqamlar ketma-ketligi oxiriga maxsus kichik o harfini qo'shib yozish orqali",
+    "D": "Raqam boshida sakkizlik tizim belgisi hisoblangan 8# yozuvi qo'yilishi orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "O'n oltilik sanoq sistemasidagi o'zgarmaslar qanday belgilar bilan boshlanadi?",
+    "A": "Boshlanishida 0x yoki 0X prefiksi bo'lgan raqam va harflar ketma-ketligi sifatida",
+    "B": "Boshlanishida faqat #h yoki $ belgisi keltirilgan belgilar birikmasi sifatida",
+    "C": "Oxirida H yoki h harfi majburiy qo'shilgan sonlar va simvollar tizimi sifatida",
+    "D": "Qo'shtirnoq ichiga olingan hamda oxirida 16 indeksi yozilgan belgilar sifatida",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ tilida \\a escape-ketma-ketligi qanday vazifani bajarish uchun mo'ljallangan?",
+    "A": "Kompyuter dinamiki orqali qisqa tovush signalini berish vazifasini bajaradi",
+    "B": "Matn kursorini ekranning eng birinchi boshlang'ich pozitsiyasiga qaytaradi",
+    "C": "Chop etish qurilmasiga sahifani keyingisiga almashtirish buyrug'ini yuboradi",
+    "D": "Oqimga apostrof belgisini xatosiz va to'g'ri chiqarish amalini ta'minlaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Keltirilgan variantlardan qaysi birida faqat C++ tilining xizmatchi (kalit) so'zlari berilgan?",
+    "A": "class, return, sizeof, typedef, virtual, friend, continue",
+    "B": "include, define, stdio, main, getch, printf, format",
+    "C": "integer, real, program, begin, finish, execute, value",
+    "D": "boolean, loop, function, write, screen, array, string",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ dasturlash tilida murakkab blok operatori qanday belgilar oralig'ida hosil qilinadi?",
+    "A": "Ochiluvchi '{' va yopiluvchi '}' jingalak qavslari oralig'iga olingan holda",
+    "B": "Ochiluvchi '(' va yopiluvchi ')' oddiy dumaloq qavslari oralig'iga olingan holda",
+    "C": "Ochiluvchi '[' va yopiluvchi ']' to'rtburchak qavslari oralig'iga olingan holda",
+    "D": "Ochiluvchi '<' va yopiluvchi '>' burchakli qavslari oralig'iga olingan holda",
+    "javob": "A"
+  },
+  {
+    "savol": "`if (<shart>) <operator1>; else <operator2>;` tuzilmasida `<operator2>` qachon ishga tushadi?",
+    "A": "Tekshirilayotgan shart ifodasi nolga teng ya'ni yolg'on (false) bo'lgan taqdirda",
+    "B": "Tekshirilayotgan shart ifodasi noldan farqli ya'ni rost (true) bo'lgan taqdirda",
+    "C": "Operatorlar bloki xatoliksiz kompilyatsiya qilingan har qanday holat yuz berganda",
+    "D": "Birinchi operator muvaffaqiyatli bajarilib navbatdagi qadamga o'tish yuz berganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvadrat tenglamada diskriminant nolga teng (`D == 0`) bo'lganda yagona ildiz qanday topiladi?",
+    "A": "x1 = -b / (2 * a) ifodasi orqali yagona haqiqiy ildiz qiymati hisoblab topiladi",
+    "B": "x1 = (-b + sqrt(D)) / a ifodasi orqali yagona haqiqiy ildiz qiymati topiladi",
+    "C": "x1 = (b * b - 4 * c) / (2 * a) ifodasi orqali yagona haqiqiy ildiz topiladi",
+    "D": "x1 = -c / (2 * b * a) ifodasi orqali yagona haqiqiy ildiz qiymati hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "`if(j>0) {int i; i=2*j;} else i=-j;` kodidagi xatolikning asosiy sababi nimadan iborat?",
+    "A": "i o'zgaruvchisi blok ichida e'lon qilingani sababli blokdan tashqarida ko'rinmaydi",
+    "B": "Shart tekshiruvi qavslar ichida noo'rin yozilganligi sababli dastur ishlamaydi",
+    "C": "Butun turdagi j o'zgaruvchisiga oldindan boshlang'ich qiymat o'zlashtirilmagan",
+    "D": "else bo'lagida jingalak qavslar to'liq ishlatilmaganligi sababli sintaktik xato",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ tilida uchlik shart amali `?:` ning sintaktik yozilish shakli qanday ko'rinishga ega?",
+    "A": "<shart ifoda> ? <ifoda1> : <ifoda2>; ko'rinishida yoziladi",
+    "B": "<shart ifoda> : <ifoda1> ? <ifoda2>; ko'rinishida yoziladi",
+    "C": "? <shart ifoda> : <ifoda1> : <ifoda2>; ko'rinishida yoziladi",
+    "D": "<ifoda1> ? <shart ifoda> :: <ifoda2>; ko'rinishida yoziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Blokdan keyin nuqta-vergul (`;`) qo'yish qoidasi C++ da qanday belgilangan?",
+    "A": "Blokdan keyin ';' qo'yilmasligi mumkin lekin blok ichidagi har bir ifoda ';' talab etadi",
+    "B": "Blokdan keyin hamisha majburiy ';' qo'yiladi lekin blok ichida ifodalarga shart emas",
+    "C": "Jingalak qavslardan so'ng har doim ikki nuqta qo'yish qat'iy sintaktik qoida sanaladi",
+    "D": "Blok ichidagi va blokdan keyingi barcha belgilarga nuqta-vergul umuman qo'yilmaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ dasturlash tilida shart sifatida ishlatiladigan ifoda odatda qanday amal bo'ladi?",
+    "A": "Qiymatlarni o'zaro solishtiruvchi mantiqiy yoki taqqoslash munosabati amali bo'ladi",
+    "B": "Xotira bloklarini tozalovchi va ko'rsatkichlarni bekor qiluvchi maxsus amal bo'ladi",
+    "C": "O'zgaruvchilar toifasini o'zgartiruvchi va shakllantiruvchi dinamik toifa amali bo'ladi",
+    "D": "Faqatgina matnli simvollarni birlashtiruvchi va qidiruvchi konkatonatsiya amali bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Diskriminant noldan katta (`D > 0`) bo'lgan holatda tenglama nechta ildizga ega bo'ladi?",
+    "A": "Kvadrat tenglama ikkita turli haqiqiy ildizga ega bo'ladi va ularning qiymati chop etiladi",
+    "B": "Kvadrat tenglama faqat bitta haqiqiy ildizga ega bo'ladi va dastur o'z ishini tugatadi",
+    "C": "Kvadrat tenglama haqiqiy ildizga ega bo'lmaydi va xatolik haqida umumiy xabar chiqadi",
+    "D": "Kvadrat tenglama cheksiz ko'p ildizlarga ega bo'ladi va tsiklik jarayon qayta takrorlanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Dastur bajarilishini ma'lum vaqtga kechiktirish (to'xtatib turish) uchun qaysi vositadan foydalanish mumkin?",
+    "A": "Bo'sh tanali takrorlash operatoridan",
+    "B": "Uzluksiz rekursiv funksiya chaqiruvdan",
+    "C": "Faqat tashqi shartli o'tish amallaridan",
+    "D": "Cheksiz dinamik xotira ajratish yo'lidan",
+    "javob": "A"
+  },
+  {
+    "savol": "Keltirilgan faktorial dasturida nima sababdan kiritiladigan son oralig'i a < 33 deb cheklangan?",
+    "A": "Chunki 34! qiymati unsigned long xotira razryadiga sig'maydi",
+    "B": "Chunki 33 dan katta sonlarda for operatori cheksiz aylanadi",
+    "C": "Chunki iostream kutubxonasi 33 dan katta sonlarni o'qimaydi",
+    "D": "Chunki butun sonli o'zgaruvchilar faqat 32 bitgacha ishlaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchta ichma-ich takrorlash operatori bajarilayotganda ichki va tashqi sikllar qanday nisbatda ishlaydi?",
+    "A": "Tashqi siklning har bir qadamida eng ichki sikl to'liq bajariladi",
+    "B": "Tashqi sikl tugaganidan so'nggina ichki sikllar navbati bilan boshlanadi",
+    "C": "Ichki sikl bir marta aylanganda tashqi sikl barcha qadamlarini tugatadi",
+    "D": "Barcha ichma-ich sikllar bir vaqtning o'zida parallel ravishda ishlaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi ifoda bajarilganda qanday natija kuzatiladi: while(1);",
+    "A": "Dasturda to'xtovsiz davom etadigan cheksiz takrorlash yuzaga keladi",
+    "B": "Sikl sharti xato hisoblanib, boshqaruv keyingi qatorga o'tib ketadi",
+    "C": "Dastur faqat bir qadam ishlab, xotiradan to'liq o'chirib tashlanadi",
+    "D": "Kompilyatsiya jarayonida 'noto'g'ri shart' xatoligi paydo bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "while(n--, n2 = n * n, n > 0) siklida qaysi amal takrorlashni davom ettirish sharti hisoblanadi?",
+    "A": "Eng oxirida ko'rsatilgan n > 0 mantiqiy ifodasi",
+    "B": "Eng birinchi yozilgan n-- kamaytirish amali",
+    "C": "O'rtada hisoblanadigan n2 = n * n ko'paytmasi",
+    "D": "Qavs ichidagi barcha amallarning teng yig'indisi",
+    "javob": "A"
+  },
+  {
+    "savol": "Evklid algoritmi orqali natural sonlarning EKUBini topishda qaysi asosiy arifmetik amal takrorlanadi?",
+    "A": "Katta son qiymatidan kichik son qiymatini ayirish amali",
+    "B": "Katta sonni kichik son qiymatiga bo'lib qoldiq olish amali",
+    "C": "Har ikkala sonni ketma-ket ikkiga bo'lib tekshirish amali",
+    "D": "Kichik songa doimiy ravishda katta sonni qo'shish amali",
+    "javob": "A"
+  },
+  {
+    "savol": "Sharti keyin tekshiriladigan operatorlarning boshqa takrorlash operatorlaridan tub farqi nimada?",
+    "A": "Sikl tanasi shartdan qat'i nazar kamida bir marta bajariladi",
+    "B": "Sikl tanasi shart rost bo'lmaguncha umuman ijro etilmaydi",
+    "C": "Ushbu operatorda hech qanday mantiqiy shart ishlatilmaydi",
+    "D": "Sikl faqat hisoblagich qiymatini oshirish uchun xizmat qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ dasturlash tilida do-while operatorining sintaksisi to'g'ri ifodalangan qatorni aniqlang.",
+    "A": "do <operatorlar guruhi>; while (<ifoda>);",
+    "B": "while (<ifoda>) do { <operatorlar guruhi> }",
+    "C": "do (<ifoda>) while { <operatorlar guruhi> };",
+    "D": "repeat <operatorlar guruhi>; until (<ifoda>);",
+    "javob": "A"
+  },
+  {
+    "savol": "Obyektga yo'naltirilgan yondoshuv qanday asosiy tamoyilga tayangan holda dasturiy tizimlarni yaratadi?",
+    "A": "Dasturlash tiliga bog'liq bo'lmagan holda modellardan sistematik foydalanishga tayangan holda ish yuritadi.",
+    "B": "Dastur kodining sintaktik tuzilishini faqatgina bitta aniq platformaga moslashtirish vositasiga tayanadi.",
+    "C": "Faqat kompyuter xotirasidagi baytlar massivini to'g'ridan-to'g'ri qayta ishlash amallariga tayangan bo'ladi.",
+    "D": "Faqat apparat ta'minotining fizik arxitekturasi va mikrokodlar buyruqlari majmuasiga asoslangan bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Obyektga mo'ljallangan yondoshuv yordamida quyidagi qaysi amaliy muammo samarali hal qilinadi?",
+    "A": "Dasturiy ta'minotning murakkabligini pasaytirish va uning ishonchlilik darajasini barqaror oshirish.",
+    "B": "Faqat kompyuter operativ xotirasi sig'imini mikrosxemalar darajasida sun'iy ravishda kengaytirish.",
+    "C": "Dasturning binar kodi hajmini qisqartirish orqali mashina buyruqlari sonini butunlay yo'qotib yuborish.",
+    "D": "Tizimning barcha algoritmlarini faqat chiziqli tuzilmalar yordamida cheksiz sikllar orqali ifodalash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dasturlashda abstraksiya tushunchasining asosiy vazifasi nimadan iborat?",
+    "A": "Murakkab masalani soddalashtirish, ortiqcha detallarni tashlab, faqat eng muhimlarini tanlab olish.",
+    "B": "Tizimdagi barcha elementlarning mayda detallarigacha to'liq modellashtirishni amalga oshirish.",
+    "C": "Dastur kodidagi barcha sinflarni bitta umumiy nom ostida yagona funksiyaga aylantirib birlashtirish.",
+    "D": "Algoritmdagi barcha arifmetik amallarni chetlab o'tib faqat mantiqiy shartlarni tekshirishdan iborat.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sinf tanasida seksiya nomi ko'rsatilmagan taqdirda, C++ kompilyatori a'zolarni qanday qabul qiladi?",
+    "A": "Kompilyator sinfda ko'rsatilmagan seksiyadagi barcha a'zolarni avtomatik tarzda private deb oladi.",
+    "B": "Kompilyator aniqlanmagan barcha xususiyat va metodlarni ochiq holda public turiga tegishli qiladi.",
+    "C": "Kompilyator bunday sinf a'zolarini darhol xatolik deb e'lon qiladi va dasturni to'xtatib qo'yadi.",
+    "D": "Kompilyator barcha noma'lum komponentlarni faqat vorislar uchun protected maqomiga o'tkazadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "C++ tilida sinfning 'protected' seksiyasidagi a'zolariga qanday kirish huquqi belgilangan?",
+    "A": "Faqat shu sinf usullariga va ushbu sinfdan hosil qilingan voris sinf usullariga dostup beriladi.",
+    "B": "Dasturning istalgan joyidagi global funksiyalar va tashqi mustaqil obyektlarga to'liq ochiladi.",
+    "C": "Faqatgina sinfning o'ziga ruxsat berilib, har qanday hosilaviy voris sinflarga kirish yopiladi.",
+    "D": "Faqat standart kutubxona tarkibidagi grafik komponentlarga bevosita murojaat qilish imkonini beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matnga binoan polimorfizmning qaysi uchta asosiy turi mavjud?",
+    "A": "Qo'shilish polimorfizmi, parametrik polimorfizm hamda ortiqcha yuklanish turlari mavjud.",
+    "B": "Statik bog'lanish, dinamik bog'lanish hamda xotirani optimallashtirish turlari mavjud.",
+    "C": "Matnli polimorfizm, binar modellashtirish hamda jadval ko'rinishidagi polimorfizm turlari.",
+    "D": "Xususiy polimorfizm, himoyalangan polimorfizm hamda umumiy kirishli ochiq polimorfizm.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ortiqcha yuklanish (overloading) mexanizmining o'ziga xos asosiy belgisi nimada namoyon bo'ladi?",
+    "A": "Bitta nomli metodlar faqatgina parametrlarining miqdori va turlari bilan o'zaro farqlanadi.",
+    "B": "Barcha metodlar turli xil nomga ega bo'ladi, lekin ularning bajarilish mantig'i bir xil qoladi.",
+    "C": "Metodlar faqat sinf nomini o'zgartirish orqali yangi funksiyalarni xotiraga yuklab beradi.",
+    "D": "Faqat bir xil parametrga ega bo'lgan turli nomdagi global funksiyalarni avtomatik chaqiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Haqiqiy polimorfizmdan dasturlarda keng foydalanishning asosiy kamchiligi nima bilan izohlanadi?",
+    "A": "Dasturni bajarish paytida dinamik tekshiruvlar talab etilib, umumiy unumdorlikning pasayishida.",
+    "B": "Dastur kodi matnining keskin qisqarishi natijasida manba fayllarining butunlay yo'qolishida.",
+    "C": "Faqat bitta sinf yaratishga ruxsat berilib, boshqa barcha sinflarning bloklanib qolishida.",
+    "D": "Dasturning faqat qattiq diskda ishlashi va tezkor xotiradan umuman foydalana olmasligida.",
+    "javob": "A"
+  }
+]

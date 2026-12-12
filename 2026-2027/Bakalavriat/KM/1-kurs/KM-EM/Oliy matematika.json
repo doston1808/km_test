@@ -1,0 +1,1530 @@
+[
+  {
+    "savol": "Bosh diagonalida joylashmagan barcha elementlari nolga teng boʻlgan kvadrat matritsa qanday nomlanadi?",
+    "A": "Diagonal matritsa deb ataladi, faqat asosiy diagonal elementlari nol boʻlmaydi.",
+    "B": "Uchburchak matritsa deb ataladi, diagonalning bir tomonidagi elementlar nolga teng.",
+    "C": "Birlik matritsa deb ataladi, uning bosh diagonali elementlari faqat birga teng.",
+    "D": "Nol matritsa deb ataladi, uning barcha elementlari nolga tengdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsa elementining a_mn shaklidagi belgilanishi nimani anglatadi?",
+    "A": "Bu belgilanish matritsaning m-chi satri va n-chi ustunida joylashgan elementini bildiradi.",
+    "B": "Bu belgilanish matritsaning umumiy tartibini, ya'ni m ta satr va n ta ustunini ko'rsatadi.",
+    "C": "Bu belgilanish matritsaning bosh diagonalida joylashgan m-chi elementini ifodalaydi.",
+    "D": "Bu belgilanish matritsaning yig'indisini hisoblash uchun ishlatiladigan maxsus qiymatdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvadrat matritsaning asosiy xususiyati nimadan iborat?",
+    "A": "Kvadrat matritsada satrlar soni har doim ustunlar soniga teng bo'lishi shartdir.",
+    "B": "Kvadrat matritsada bosh diagonalidan tashqaridagi barcha elementlar nolga teng bo'ladi.",
+    "C": "Kvadrat matritsada faqat bitta satr va bitta ustun mavjud bo'ladi, ya'ni uning tartibi 1x1 dir.",
+    "D": "Kvadrat matritsada satrlar soni ustunlar sonidan doimo katta bo'lishi kerakdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'g'ri burchakli matritsa qanday matritsaga aytiladi?",
+    "A": "Satrlar soni ustunlar soniga teng bo'lmagan matritsaga to'g'ri burchakli matritsa deyiladi.",
+    "B": "Bosh diagonalidagi barcha elementlari noldan iborat bo'lgan maxsus turdagi matritsadir.",
+    "C": "Faqat yagona satr yoki yagona ustundan iborat bo'lgan matritsani ifodalaydi.",
+    "D": "Har bir elementi o'zidan oldingi elementga teng bo'lgan matritsa turi hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nol matritsaning (Q) determinantining qiymati nimaga teng?",
+    "A": "Nol matritsaning determinanti doimo 0 (det Q = 0) ga teng bo'ladi.",
+    "B": "Nol matritsaning determinanti doimo 1 (det Q = 1) ga teng bo'ladi.",
+    "C": "Nol matritsaning determinanti uning tartibiga qarab o'zgarishi mumkin.",
+    "D": "Nol matritsaning determinanti har doim -1 (det Q = -1) ga teng bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsalarni qo'shish qoidasiga ko'ra, ularning yig'indisi qanday hisoblanadi?",
+    "A": "Matritsalarni qo'shishda ularning mos elementlari qo'shiladi va yangi matritsa hosil bo'ladi.",
+    "B": "Matritsalarni qo'shishda faqat birinchi satr va birinchi ustun elementlari qo'shilishi shart.",
+    "C": "Matritsalarni qo'shishda bir matritsaning barcha elementlari ikkinchisining bitta elementiga qo'shiladi.",
+    "D": "Matritsalarni qo'shishda birinchi matritsaning determinantiga ikkinchisining determinanti qo'shiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Misol: Agar A = (⁰ ²₆ ⁻¹) va B = (¹ ³⁻⁵ ¹) bo'lsa, A+B matritsasini toping.",
+    "A": "A+B = (¹ ⁵₁ ⁰)",
+    "B": "A+B = (⁰ ⁶⁻³ ⁻¹)",
+    "C": "A+B = (¹ ²₆ ⁻¹)",
+    "D": "A+B = (⁰ ⁵₁ ⁰)",
+    "javob": "A"
+  },
+  {
+    "savol": "Sarryus usulida 3-tartibli determinantni hisoblashda '−' ishorasi qaysi koʻpaytmalarga qoʻyiladi?",
+    "A": "Yordamchi (teskari) diagonal yoʻnalishidagi elementlar koʻpaytmasiga '−' ishora qoʻyiladi.",
+    "B": "Bosh diagonal yoʻnalishidagi elementlarning koʻpaytmasi doim '−' ishorani oladi.",
+    "C": "Har bir elementning oʻz oʻrni boʻyicha koʻpaytmasi '−' ishora bilan olinadi.",
+    "D": "Asosiy diagonal elementlarining yigʻindisiga doimo '−' ishora qoʻyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar determinantning barcha elementlari biror songa koʻpaytirilsa, determinant qiymati qanday oʻzgaradi?",
+    "A": "Har bir satr yoki ustun uchun determinant shu songa koʻpayadi.",
+    "B": "Determinantning qiymati oʻzgarmasdan qoladi, bu uning xossasi hisoblanadi.",
+    "C": "Determinantning qiymati faqat kvadratga oshadi va shunday aniqlanadi.",
+    "D": "Uning qiymati nolga aylanadi, chunki bu elementlarni oʻzgartirish natijasidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchburchaklar usulida determinantni hisoblashda yordamchi (teskari) diagonalga parallel koʻpaytmalar qanday ishora bilan olinadi?",
+    "A": "Yordamchi (teskari) diagonalga parallel koʻpaytma manfiy ishora bilan olinadi, bu qoida asosiy hisobdir.",
+    "B": "Yordamchi (teskari) diagonalga parallel koʻpaytma musbat ishora bilan olinadi, bu umumiy qoida.",
+    "C": "Yordamchi (teskari) diagonalga parallel koʻpaytma doimo nolga teng boʻladi, asosiy qoida.",
+    "D": "Yordamchi (teskari) diagonalga parallel koʻpaytma oʻzgaruvchan ishora bilan olinadi, qoidaga koʻra.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar determinantning ikkita satri oʻzaro almashtirilsa, determinant qiymatida qanday oʻzgarish sodir boʻladi?",
+    "A": "Determinantning ikkita satri almashtirilganda uning qiymatining ishorasi oʻzgaradi.",
+    "B": "Determinantning ikkita satri almashtirilganda uning qiymati oʻzgarmaydi, xuddi oldingidek qoladi.",
+    "C": "Determinantning ikkita satri almashtirilganda uning qiymati nolga aylanadi, chunki bu oʻziga xos holat.",
+    "D": "Determinantning ikkita satri almashtirilganda uning qiymati ikki baravar kamayadi, bu qoida asosida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kvadrat matritsalar kontekstida determinant nima?",
+    "A": "Kvadrat matritsaning elementlaridan ma'lum qoida asosida hosil qilinadigan maxsus son.",
+    "B": "Matritsaning o'lchamini ifodalaydigan, butun sonli qiymat.",
+    "C": "Matritsaning satr va ustunlari sonini belgilovchi maxsus funksiya.",
+    "D": "Matritsaning elementlari yig'indisini kvadratga oshiruvchi algebraik ifoda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsa A = [[5, 2], [3, 1]] ning determinantini hisoblang.",
+    "A": "Matritsaning determinanti quyidagicha hisoblanadi: 5⋅1 - 3⋅2 = -1.",
+    "B": "Matritsaning determinanti quyidagicha hisoblanadi: 5⋅2 - 3⋅1 = 7.",
+    "C": "Matritsaning determinanti quyidagicha hisoblanadi: 3⋅2 - 5⋅1 = 1.",
+    "D": "Matritsaning determinanti quyidagicha hisoblanadi: 5⋅1 + 3⋅2 = 11.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi C = [[3, 4, -1], [2, 0, 3], [3, -1, 2]] matritsaning determinantini Sarryus qoidasi bilan hisoblang.",
+    "A": "det C = 3⋅0⋅2 + 4⋅3⋅3 + (-1)⋅2⋅(-1) - ((-1)⋅0⋅3) - (4⋅2⋅2) - (3⋅3⋅(-1)) = 31.",
+    "B": "det C = 3⋅0⋅2 - 4⋅3⋅3 + (-1)⋅2⋅(-1) + ((-1)⋅0⋅3) + (4⋅2⋅2) + (3⋅3⋅(-1)) = -1.",
+    "C": "det C = 3⋅0⋅2 + 4⋅3⋅3 - (-1)⋅2⋅(-1) - ((-1)⋅0⋅3) - (4⋅2⋅2) - (3⋅3⋅(-1)) = 29.",
+    "D": "det C = 3⋅0⋅2 + 4⋅3⋅3 + (-1)⋅2⋅(-1) + ((-1)⋅0⋅3) + (4⋅2⋅2) + (3⋅3⋅(-1)) = 53.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aᵢⱼ algebraik to'ldiruvchisi qanday formula yordamida hisoblanadi?",
+    "A": "Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ formulasi bilan hisoblanadi, bu yerda Mᵢⱼ – elementning minori.",
+    "B": "Aᵢⱼ = (1)ⁱ⁺ʲ + Mᵢⱼ formulasi bilan hisoblanadi, bu yerda Mᵢⱼ – elementning o'ziga xos qiymati.",
+    "C": "Aᵢⱼ = (−1)ⁱ⁻ʲ Mᵢⱼ formulasi bilan hisoblanadi, bu yerda Mᵢⱼ – elementning mutlaq qiymati.",
+    "D": "Aᵢⱼ = (1)ⁱ⁻ʲ - Mᵢⱼ formulasi bilan hisoblanadi, bu yerda Mᵢⱼ – elementning algebraik yig'indisi.",
+    "javob": "A"
+  },
+  {
+    "savol": "A₁₃ algebraik to'ldiruvchisi hisoblanganda uning ishorasi qanday aniqlanadi?",
+    "A": "A₁₃ ning ishorasi (−1)¹⁺³ = (−1)⁴ = +1 bo'lgani uchun musbat bo'ladi, ya'ni A₁₃ = M₁₃.",
+    "B": "A₁₃ ning ishorasi (−1)¹⁻³ = (−1)⁻² = +1 bo'lgani uchun musbat bo'ladi, ya'ni A₁₃ = M₁₃.",
+    "C": "A₁₃ ning ishorasi (−1)¹⁺³ = (−1)⁴ = -1 bo'lgani uchun manfiy bo'ladi, ya'ni A₁₃ = -M₁₃.",
+    "D": "A₁₃ ning ishorasi (−1)¹⁺³ = (−1)⁴ = +1 bo'lgani uchun manfiy bo'ladi, ya'ni A₁₃ = -M₁₃.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchinchi tartibli determinantni Laplas usuli bo'yicha birinchi satr elementlari yordamida yoyish qaysi qadamlarni o'z ichiga oladi?",
+    "A": "Har bir elementni unga mos minorga va (−1)ⁱ⁺ʲ ishorasiga ko'paytirib, natijalarni yig'ish.",
+    "B": "Faqatgina asosiy diagonal elementlarini yig'ish va yordamchi diagonal elementlarini ayirish.",
+    "C": "Barcha elementlarni o'ziga xos tarzda ikki barobar ko'paytirish va ularni bir-biriga qo'shish.",
+    "D": "Har bir ustunni uning satridagi elementlarga bo'lish va olingan natijalarni o'rtachalashtirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan matritsa A = |2 3 1; 0 4 -1; 5 -2 0| uchun a₂₃ elementining minori (M₂₃) qaysi ifoda bilan hisoblanadi?",
+    "A": "M₂₃ = |2 3; 5 -2| determinantini hisoblash orqali topiladi va qiymati -19 ga teng.",
+    "B": "M₂₃ = |3 1; 4 -1| determinantini hisoblash orqali topiladi va qiymati -7 ga teng.",
+    "C": "M₂₃ = |2 1; 0 -1| determinantini hisoblash orqali topiladi va qiymati -2 ga teng.",
+    "D": "M₂₃ = |0 4; 5 -2| determinantini hisoblash orqali topiladi va qiymati -20 ga teng.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar M₂₃ = -19 boʻlsa, a₂₃ elementining algebraik toʻldiruvchisi (A₂₃) qiymatini toping.",
+    "A": "A₂₃ = (-1)²⁺³ ⋅ M₂₃ = (-1)⁵ ⋅ (-19) = 19 ga teng boʻladi.",
+    "B": "A₂₃ = (-1)²⁺³ + M₂₃ = (-1)⁵ + (-19) = -20 ga teng boʻladi.",
+    "C": "A₂₃ = M₂₃ / (-1)²⁺³ = (-19) / (-1)⁵ = 19 ga teng boʻladi.",
+    "D": "A₂₃ = (-1)²⁻³ ⋅ M₂₃ = (-1)⁻¹ ⋅ (-19) = 19 ga teng boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qanday hollarda determinantning barcha elementlarini bir songa koʻpaytirish determinant qiymatining shu songa koʻpayishiga olib keladi?",
+    "A": "Faqat bir satr yoki ustunning barcha elementlari m≠0 songa koʻpaytirilganda sodir boʻladi.",
+    "B": "Matritsaning barcha elementlari koʻpaytirilganda sodir boʻladi, bu har doim shundaydir.",
+    "C": "Faqat determinant diagonal elementlari koʻpaytirilganda shunday natija beradi.",
+    "D": "Faqat ikki satrni koʻpaytirish natijasida determinant qiymati shu songa koʻpayadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasining barcha ozod hadlari nolga teng bo'lmasa, bunday sistema qanday nomlanadi?",
+    "A": "Bir jinsli emas sistema deb ataladi, chunki barcha ozod hadlar nolga teng emas.",
+    "B": "Bir jinsli sistema deb ta'riflanadi, bu tushuncha uning ma'nosiga zid keladi.",
+    "C": "Kvadrat sistema sifatida qaraladi, ozod hadlar soniga bevosita bog'liq emas.",
+    "D": "Teng kuchli sistema deb yuritiladi, yechimlar to'plami bir xil bo'lishi kerak.",
+    "javob": "A"
+  },
+  {
+    "savol": "Birgalikda chiziqli tenglamalar sistemasi qachon \"aniq\" sistema deb nomlanadi?",
+    "A": "Agar u yagona yechimga ega bo'lsa, u aniq sistema deb yuritiladi.",
+    "B": "Agar u cheksiz ko'p yechimga ega bo'lsa, bu aniqmaslikni bildiradi.",
+    "C": "Agar tenglamalar soni noma'lumlar sonidan kam bo'lsa, bu holatni anglatadi.",
+    "D": "Agar barcha ozod hadlari nolga teng bo'lsa, bu bir jinslilik belgisidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustaqil bajarish uchun berilgan {-x + 3y = 2; 2x + 4y = 8} tenglamalar sistemasining asosiy determinanti nechaga teng?",
+    "A": "-10 ga teng bo'ladi",
+    "B": "-12 ga teng bo'ladi",
+    "C": "+10 ga teng bo'ladi",
+    "D": "-14 ga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustaqil yechishga berilgan {−x + 3y = 2; 2x + 4y = 8} sistemasining asosiy determinanti Δ nechaga teng?",
+    "A": "Asosiy determinant qiymati −10 ga teng bo‘ladi",
+    "B": "Asosiy determinant qiymati 10 ga teng bo‘ladi",
+    "C": "Asosiy determinant qiymati −2 ga teng bo‘ladi",
+    "D": "Asosiy determinant qiymati 2 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustaqil bajarish uchun berilgan {x − 5y = 2; 3x + y = 1} tenglamalar sistemasining asosiy determinanti qanchaga teng?",
+    "A": "16 ga teng bo‘ladi",
+    "B": "14 ga teng bo‘ladi",
+    "C": "18 ga teng bo‘ladi",
+    "D": "12 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Har qanday a = (x, y, z) vektorning ixtiyoriy λ songa ko'paytmasining koordinatalari qanday topiladi?",
+    "A": "Har bir koordinatasini λ songa ko'paytirishdan hosil bo'ladi, ya'ni λa = (λx, λy, λz).",
+    "B": "Faqat x koordinatasini λ songa ko'paytirishdan hosil bo'ladi, ya'ni λa = (λx, y, z).",
+    "C": "λa = (x + λ, y + λ, z + λ) kabi, λ ni har bir koordinataga qo'shish bilan.",
+    "D": "Vektorning moduli λ ga ko'paytiriladi, yo'nalishi esa o'zgarmas qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Noldan farqli a vektorning birlik vektori (yo'nalishini ko'rsatuvchi) qaysi formula bilan aniqlanadi?",
+    "A": "â = ả / |ả| formulasi bilan, vektorning o'zini moduliga bo'lish orqali.",
+    "B": "â = |ả| / ả formulasi bilan, modulni vektorning o'ziga bo'lish orqali.",
+    "C": "â = ả ⋅ ả formulasi bilan, vektorning o'z-o'ziga skalyar ko'paytmasi orqali.",
+    "D": "â = ả + |ả| formulasi bilan, vektorga uning modulini qo'shish orqali.",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (2; 3) va b = (-1; 0) vektorlar uchun 2b - a ayirmasining koordinatalarini toping.",
+    "A": "2b - a = (-4; -3) bo'ladi, chunki 2(-1;0) - (2;3) = (-2;0) - (2;3).",
+    "B": "2b - a = (0; -3) bo'ladi, chunki (-2-2; 0-3) natijasi noto'g'ri hisoblangan.",
+    "C": "2b - a = (-4; 3) bo'ladi, chunki (2*(-1)-2; 2*0-3) hisob-kitobida xato bor.",
+    "D": "2b - a = (0; 3) bo'ladi, chunki (-2;0) dan (2;3) ni ayirishda ishoralar to'g'ri emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi kattaliklardan qaysi biri vektor kattaligiga to'g'ri keladi?",
+    "A": "Jismning ma'lum yo'nalishdagi harakati natijasida yuzaga kelgan siljish hodisasi.",
+    "B": "Berilgan vaqtdagi moddaning miqdorini ifodalaydigan umumiy massa tushunchasi.",
+    "C": "Fazodagi nuqtaning umumiy joylashuvini ko'rsatadigan absolyut balandlik darajasi.",
+    "D": "Ob'ektning tezligini hisoblashda ishlatiladigan umumiy bosim kuchi ta'siri.",
+    "javob": "A"
+  },
+  {
+    "savol": "a⃗ = (x, y, z) vektorini ixtiyoriy λ skalyar songa ko'paytirish natijasi qanday bo'ladi?",
+    "A": "Har bir koordinata λ soniga ko'paytiriladi: (λx, λy, λz) ko'rinishida bo'ladi.",
+    "B": "Faqat birinchi koordinata λ soniga ko'paytiriladi: (λx, y, z) ko'rinishida bo'ladi.",
+    "C": "Vektorning moduli λ ga ko'paytiriladi, yo'nalishi esa butunlay o'zgarmaydi.",
+    "D": "Koordinatalarning yig'indisi λ soniga ko'paytiriladi va bu natija vektorga beriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geometrik nuqtai nazardan, boshi va uchi bir nuqtada boʻlgan yoʻnaltirilgan kesma qanday nomlanadi?",
+    "A": "Boshi va uchi bir nuqtada joylashgan vektor nol vektor deyiladi.",
+    "B": "Moduli birga teng bo'lgan yo'naltirilgan kesma birlik vektor.",
+    "C": "Bir to'g'ri chiziqda yotuvchi ikki xil vektor kollinear vektor.",
+    "D": "Yo'nalishi aniq bo'lmagan, lekin modulga ega vektor yo'nalishsiz.",
+    "javob": "A"
+  },
+  {
+    "savol": "a ≠ 0 boʻlgan holda, a vektorning yoʻnalishini koʻrsatuvchi birlik vektor ả̂ ni topish formulasi qanday?",
+    "A": "ả̂ = ả / |ả| formulasi yordamida aniqlanadi.",
+    "B": "ả̂ = |ả| / ả teskari nisbati bilan ifodalanadi.",
+    "C": "ả̂ = ả ⋅ |ả| koʻpaytmasi orqali hisoblanadi.",
+    "D": "ả̂ = ả + |ả| yigʻindisi bilan topiladigan qiymat.",
+    "javob": "A"
+  },
+  {
+    "savol": "Koordinata oʻqlarining i, j, k ortlari uchun quyidagi munosabatlardan qaysi biri toʻgʻri hisoblanadi?",
+    "A": "i ⋅ i = j ⋅ j = k ⋅ k = 1 va i ⋅ j = i ⋅ k = j ⋅ k = 0 munosabatlari toʻgʻridir.",
+    "B": "i ⋅ i = j ⋅ j = k ⋅ k = 0 va i ⋅ j = i ⋅ k = j ⋅ k = 1 munosabatlari toʻgʻridir.",
+    "C": "i ⋅ i = j ⋅ j = k ⋅ k = -1 va i ⋅ j = i ⋅ k = j ⋅ k = 0 munosabatlari toʻgʻridir.",
+    "D": "i ⋅ i = j ⋅ j = k ⋅ k = 1 va i ⋅ j = i ⋅ k = j ⋅ k = -1 munosabatlari toʻgʻridir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar a = (-2i + 3j) va b = (4i - j) vektorlar berilgan boʻlsa, ularning skalyar koʻpaytmasi a ⋅ b nimaga teng?",
+    "A": "a ⋅ b = (-2) ⋅ 4 + 3 ⋅ (-1) = -8 - 3 = -11 natijaga teng boʻladi.",
+    "B": "a ⋅ b = (-2) ⋅ 4 - 3 ⋅ (-1) = -8 + 3 = -5 natijaga teng boʻladi.",
+    "C": "a ⋅ b = (-2) ⋅ 1 + 3 ⋅ (-1) = -2 - 3 = -5 natijaga teng boʻladi.",
+    "D": "a ⋅ b = (-2) ⋅ (-1) + 3 ⋅ 4 = 2 + 12 = 14 natijaga teng boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "p = (1,2,0) va q = (0,1,3) vektorlar berilgan. Ularning vektor ko'paytmasi modulini |p × q| toping.",
+    "A": "|p × q| = √(6² + (-3)² + 1²) = √(36 + 9 + 1) = √46 natijaga teng.",
+    "B": "|p × q| = √(1² + 2² + 0²) = √5 natijaga teng, bu faqat p ning modulidir.",
+    "C": "|p × q| = √(0² + 1² + 3²) = √10 natijaga teng, bu faqat q ning modulidir.",
+    "D": "|p × q| = √(6² + 3² + 1²) = √(36 + 9 + 1) = √46 natijaga teng.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchta a, b, c vektorlardan tuzilgan parallelepipedning hajmi qanday formula orqali hisoblanadi?",
+    "A": "Parallelepipedning hajmi V = |[a, b, c]| formula orqali hisoblanadi, bu to'g'ri javob.",
+    "B": "Parallelepipedning hajmi V = a + b + c formula orqali hisoblanadi, bu noto'g'ri javob.",
+    "C": "Parallelepipedning hajmi V = |a · b · c| formula orqali hisoblanadi, bu noto'g'ri javob.",
+    "D": "Parallelepipedning hajmi V = [a, b, c] formula orqali hisoblanadi, bu noto'g'ri javob.",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (3, -2,1) va b = (2,0,-1) vektorlar berilgan. Ularning skalyar ko'paytmasi (a · b) ni toping.",
+    "A": "a · b = 3 · 2 + (-2) · 0 + 1 · (-1) = 6 + 0 - 1 = 5 ga teng, bu to'g'ri javob.",
+    "B": "a · b = 3 · 2 - (-2) · 0 + 1 · (-1) = 6 + 0 - 1 = 5 ga teng, bu to'g'ri javob.",
+    "C": "a · b = 3 · (-2) + (-2) · 1 + 2 · 0 = -6 - 2 = -8 ga teng, bu noto'g'ri javob.",
+    "D": "a · b = 3 · 2 + (-2) · (-1) + 1 · 0 = 6 + 2 = 8 ga teng, bu noto'g'ri javob.",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (aₓ, aᵧ, a₂) va b = (bₓ, bᵧ, b₂) vektorlarining komponentlari orqali vektor koʻpaytmasi (a × b) qanday ifodalanadi?",
+    "A": "(aᵧb₂ – a₂bᵧ, a₂bₓ – aₓb₂, aₓbᵧ – aᵧbₓ) ifodasi vektor koʻpaytmasini beradi.",
+    "B": "(aᵧb₂ + a₂bᵧ, a₂bₓ + aₓb₂, aₓbᵧ + aᵧbₓ) ifodasi vektor koʻpaytmasini xato beradi.",
+    "C": "(aₓbₓ + aᵧbᵧ, aᵧbᵧ + a₂b₂, aₓa₂ + bₓb₂) ifodasi vektor koʻpaytmasini notoʻgʻri.",
+    "D": "(aₓbᵧ – aᵧbₓ, aᵧb₂ – a₂bᵧ, a₂bₓ – aₓb₂) ifodasi vektor koʻpaytmasini boshqa tartibda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchta a, b, c vektorlarining koplanar (bir tekislikda yotishi) sharti aralash koʻpaytma orqali qanday ifodalanadi?",
+    "A": "Agar [a, b, c] = 0 boʻlsa, uchala vektor koplanar hisoblanadi.",
+    "B": "Agar [a, b, c] = 1 boʻlsa, uchala vektor koplanar hisoblanadi.",
+    "C": "Agar [a, b, c] &gt; 0 boʻlsa, uchala vektor koplanar hisoblanadi.",
+    "D": "Agar [a, b, c] &lt; 0 boʻlsa, uchala vektor koplanar hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki to‘g‘ri chiziq orasidagi burchak tangensini topish formulasi qaysi javobda to‘g‘ri?",
+    "A": "tgφ = (k₂ - k₁) / (1 + k₁k₂)",
+    "B": "tgφ = (k₂ + k₁) / (1 - k₁k₂)",
+    "C": "tgφ = (k₂ - k₁) / (1 - k₁k₂)",
+    "D": "tgφ = (k₂ + k₁) / (1 + k₁k₂)",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiy tenglamasi 4x - 6y + 3 = 0 bo‘lgan to‘g‘ri chiziqning burchak koeffitsiyenti k nechaga teng?",
+    "A": "k = 2/3 qiymatiga teng bo‘ladi",
+    "B": "k = 3/2 qiymatiga teng bo‘ladi",
+    "C": "k = 4/3 qiymatiga teng bo‘ladi",
+    "D": "k = 1/2 qiymatiga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "A(x₁, y₁) va B(x₂, y₂) nuqtalar orqali o‘tuvchi to‘g‘ri chiziq tenglamasi qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "y - y₁ = ((y₂ - y₁) / (x₂ - x₁))(x - x₁)",
+    "B": "y - y₁ = ((x₂ - x₁) / (y₂ - y₁))(x - x₁)",
+    "C": "y + y₁ = ((y₂ + y₁) / (x₂ + x₁))(x + x₁)",
+    "D": "x - x₁ = ((y₂ - y₁) / (x₂ - x₁))(y - y₁)",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki to‘g‘ri chiziqning o‘zaro perpendikulyar bo‘lish sharti qaysi formulada to‘g‘ri ko‘rsatilgan?",
+    "A": "k₁ · k₂ = -1 tengligi bajarilganda",
+    "B": "k₁ · k₂ = 1 tengligi bajarilganda",
+    "C": "k₁ + k₂ = 0 tengligi bajarilganda",
+    "D": "k₁ - k₂ = 1 tengligi bajarilganda",
+    "javob": "A"
+  },
+  {
+    "savol": "Parametrik ko‘rinishi x = -3 + 4t, y = -1 - 2t bo‘lgan to‘g‘ri chiziqning burchak koeffitsiyentli tenglamasini toping.",
+    "A": "y = -(1/2)x - 5/2 ko‘rinishida",
+    "B": "y = -(1/2)x + 5/2 ko‘rinishida",
+    "C": "y = (1/2)x - 5/2 ko‘rinishida",
+    "D": "y = (1/2)x + 5/2 ko‘rinishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Tekislikda to‘g‘ri chiziqning umumiy tenglamasi qanday ko‘rinishga ega?",
+    "A": "Ax + By + C = 0 ko‘rinishida ifodalanadi",
+    "B": "Ax² + By + C = 0 ko‘rinishida ifodalanadi",
+    "C": "Ax + By² + C = 0 ko‘rinishida ifodalanadi",
+    "D": "A/x + B/y + C = 0 ko‘rinishida ifodalanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "To‘g‘ri chiziqning parametrik ko‘rinishi qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "x = x₀ + at, y = y₀ + bt ko‘rinishida",
+    "B": "x = x₀ - bt, y = y₀ + at ko‘rinishida",
+    "C": "x = a + x₀t, y = b + y₀t ko‘rinishida",
+    "D": "x = x₀t + a, y = y₀t - b ko‘rinishida",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = 4x³ + 2 funksiyasining aniqlanish sohasini aniqlang.",
+    "A": "Barcha haqiqiy sonlar toʻplami, yaʼni D(f) = ℝ.",
+    "B": "Faqat manfiy boʻlmagan haqiqiy sonlar toʻplami.",
+    "C": "Faqat musbat haqiqiy sonlar toʻplami.",
+    "D": "X cheklangan oraliqda, masalan, [-2, 2] oralig'ida aniqlangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = (x-6) / (x²-36) bo‘lsa, f(3) ning qiymati nimaga teng?",
+    "A": "f(3) = 1/9 ga teng, chunki (3-6) / (3²-36) = -3 / (9-36) = -3 / -27 = 1/9.",
+    "B": "f(3) = -1/9 ga teng, chunki kasrni hisoblashda ishora xatosi yuzaga kelgan, natijada qiymat manfiy chiqadi.",
+    "C": "f(3) = -1/12 ga teng, chunki maxrajda 36 soni noto‘g‘ri hisoblangan, bu esa umumiy qiymatni o‘zgartiradi.",
+    "D": "f(3) = 1/6 ga teng, chunki soddalashtirishda xato yuz bergan va noto‘g‘ri qisqarishlar bajarilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = (x+3) / (x²-7) bo‘lsa, f(-5) ning qiymatini aniqlang.",
+    "A": "f(-5) = -1/9 ga teng, chunki (-5+3) / ((-5)²-7) = -2 / (25-7) = -2/18 = -1/9 bo‘ladi.",
+    "B": "f(-5) = 1/9 ga teng, chunki manfiy sonlarning nisbati har doim musbat natija berishi kerak, bu hisobda xato bor.",
+    "C": "f(-5) = -2/17 ga teng, chunki maxrajdagi ayirish amali noto‘g‘ri bajarilgan, bu esa umumiy qiymatga ta'sir qiladi.",
+    "D": "f(-5) = 2/17 ga teng, chunki suratdagi ishora xato qabul qilingan, bu esa natijani butunlay o‘zgartiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = (4x-3) / (x²+5) koʻrinishidagi funksiyaning aniqlanish sohasini aniqlang.",
+    "A": "Ushbu funksiyaning aniqlanish sohasi barcha haqiqiy sonlar toʻplamidan iboratdir (D(f) ∈ ℝ).",
+    "B": "Ushbu funksiyaning aniqlanish sohasi faqatgina x &gt; 0 shartini qanoatlantiradi, yaʼni musbat sonlar.",
+    "C": "Ushbu funksiyaning aniqlanish sohasi maxrajni nolga aylantirmaydigan barcha butun sonlardir.",
+    "D": "Ushbu funksiyaning aniqlanish sohasi maxraj x² ≠ -5 boʻlganligi sababli cheklangan intervaldir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = (x-6) / (x²-36) funksiyasi berilgan boʻlsa, f(3) ning qiymatini hisoblang.",
+    "A": "f(3) = (3-6) / (3²-36) = -3 / (9-36) = -3 / (-27) = 1/9 ga tengdir.",
+    "B": "f(3) = (3-6) / (3-36) = -3 / (-33) = 1/11 ga teng deb xato hisoblangan.",
+    "C": "f(3) = (3-6) / (3+6) = -3 / 9 = -1/3 ga teng, chunki maxraj notoʻgʻri soddalashtirilgan.",
+    "D": "f(3) = (6-3) / (36-3²) = 3 / (36-9) = 3/27 = 1/9 emas, balki 1/3.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = x / (x²+2) funksiyasi berilgan boʻlsa, f(-3) ning qiymatini toping.",
+    "A": "f(-3) = (-3) / ((-3)²+2) = -3 / (9+2) = -3/11 ga teng boʻladi.",
+    "B": "f(-3) = -3 / (3²+2) = -3 / (9+2) = -3/11 emas, balki 3/11.",
+    "C": "f(-3) = -3 / (-3+2) = -3 / (-1) = 3 ga teng deb notoʻgʻri hisoblangan.",
+    "D": "f(-3) = 3 / (3²+2) = 3 / (9+2) = 3/11 ga teng, manfiy ishora eʼtiborga olinmagan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Koordinatalar tekisligining barcha (𝑥, 𝑓(𝑥)) nuqtalari to‘plami qanday nomlanadi?",
+    "A": "Funksiyaning grafigi deb ataladi",
+    "B": "Funksiya aniqlanish sohasi deyiladi",
+    "C": "Funksiyaning qiymatlar sohasi bo‘ladi",
+    "D": "Funksiya koordinata burchagi deyiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning jadval ko‘rinishida berilishi ko‘pincha qaysi jarayonlarda qo‘llaniladi?",
+    "A": "Tajriba natijalarini yozib borishda",
+    "B": "Cheksiz qatorlar yig‘indisini topishda",
+    "C": "Hosilalarni analitik differensiallashda",
+    "D": "Teorema va aksiomalarni isbot qilishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar 𝑓(𝑥) = 2𝑥 + 1 hamda 𝑔(𝑥) = 3𝑥 bo‘lsa, (𝑓 · 𝑔)(𝑥) ko‘paytmasi nimaga teng?",
+    "A": "6𝑥² + 3𝑥 ga teng",
+    "B": "6𝑥² + 1 ga teng",
+    "C": "5𝑥² + 3𝑥 ga teng",
+    "D": "6𝑥² − 3𝑥 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar 𝑓(𝑥) = 5𝑥² + 10𝑥 va 𝑔(𝑥) = −5𝑥 bo‘lsa, 𝑓(𝑥)/𝑔(𝑥) nisbatning ifodasi nimaga teng?",
+    "A": "−𝑥 − 2 ifodasiga teng bo‘ladi",
+    "B": "−𝑥 + 2 ifodasiga teng bo‘ladi",
+    "C": "𝑥 − 2 ifodasiga teng bo‘ladi",
+    "D": "𝑥 + 2 ifodasiga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Jadval usulida berilgan 𝑦 = 2𝑥² − 𝑥 funksiya uchun 𝑥 = −2 bo‘lganda 𝑦 ning qiymatini toping.",
+    "A": "Hosil bo‘lgan qiymat 10 bo‘ladi",
+    "B": "Hosil bo‘lgan qiymat 12 bo‘ladi",
+    "C": "Hosil bo‘lgan qiymat 14 bo‘ladi",
+    "D": "Hosil bo‘lgan qiymat 16 bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkita 𝑓(𝑥) va 𝑔(𝑥) funksiyalarning bo‘linmasi (𝑓/𝑔)(𝑥) aniqlanishi uchun qanday shart zarur?",
+    "A": "Har bir 𝑥 element uchun 𝑔(𝑥) ≠ 0 bo‘lishi",
+    "B": "Har bir 𝑥 element uchun 𝑓(𝑥) ≠ 0 bo‘lishi",
+    "C": "Har bir 𝑥 element uchun 𝑔(𝑥) > 0 bo‘lishi",
+    "D": "Har bir 𝑥 element uchun 𝑓(𝑥) > 0 bo‘lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir to’plam elementlarini boshqa to’plam elementlari bilan ma’lum bir qoida orqali bog’lanishiga nima deyiladi?",
+    "A": "Funksiya",
+    "B": "Argument",
+    "C": "Tenglama",
+    "D": "Diapazon",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar c oʻzgarmas son boʻlsa, lim_{x→a} [c · f(x)] ifodasi qanday xossaga ega boʻladi?",
+    "A": "c · lim_{x→a} f(x)",
+    "B": "c + lim_{x→a} f(x)",
+    "C": "c / lim_{x→a} f(x)",
+    "D": "c − lim_{x→a} f(x)",
+    "javob": "A"
+  },
+  {
+    "savol": "Uzluksiz chiziqli funksiya uchun lim_{x→1} (2x + 3) limitining qiymatini hisoblang.",
+    "A": "Natija 5 ga teng",
+    "B": "Natija 3 ga teng",
+    "C": "Natija 2 ga teng",
+    "D": "Natija 1 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Argument x → 2 ga intilganda lim_{x→2} [(x² − 4) / (x − 2)] limitining qiymatini toping.",
+    "A": "Natija 4 ga teng",
+    "B": "Natija 2 ga teng",
+    "C": "Natija 0 ga teng",
+    "D": "Natija 8 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi ajoyib limit xossasidan foydalanib, lim_{x→0} [tg(3x) / x] limitining qiymatini hisoblang.",
+    "A": "Natija 3 ga teng",
+    "B": "Natija 1 ga teng",
+    "C": "Natija 0 ga teng",
+    "D": "Natija 9 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi ajoyib limit xossasidan foydalanib, lim_{x→0} [tg(6x) / x] limitining qiymatini hisoblang.",
+    "A": "Natija 6 ga teng",
+    "B": "Natija 1 ga teng",
+    "C": "Natija 3 ga teng",
+    "D": "Natija 0 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi ajoyib limit natijalaridan biri boʻlgan lim_{x→0} (arctg x / x) ifodasining qiymati nechaga teng?",
+    "A": "Natija 1 ga teng",
+    "B": "Natija 0 ga teng",
+    "C": "Natija 3 ga teng",
+    "D": "Natija π ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Almashtirish va qisqartirish usulidan foydalanib, lim_{x→0} [(x² − 3x) / x] limitining qiymatini hisoblang.",
+    "A": "Natija −3 ga teng",
+    "B": "Natija +3 ga teng",
+    "C": "Natija −1 ga teng",
+    "D": "Natija +0 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Darajali funksiya uchun hosila qoidasini aniqlang: (xᶜ)' formula qanday ifodalanadi?",
+    "A": "Darajali funksiyaning hosilasi c ⋅ xᶜ⁻¹ formulasiga asosan topiladi va qoʻllaniladi.",
+    "B": "Darajali funksiyaning hosilasi c ⋅ xᶜ⁺¹ formulasiga asosan topiladi va qoʻllaniladi.",
+    "C": "Darajali funksiyaning hosilasi xᶜ ⋅ ln c formulasiga asosan topiladi va qoʻllaniladi.",
+    "D": "Darajali funksiyaning hosilasi c ⋅ x formulasi bilan topiladi, ya'ni daraja kamaytiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Natural logarifm funksiyasining hosilasi (ln x)' hosila jadvalida qanday ifodalanadi?",
+    "A": "Natural logarifm funksiyasining hosilasi 1 / x ga tengdir, ya'ni (ln x)' = 1 / x dir.",
+    "B": "Natural logarifm funksiyasining hosilasi x ga tengdir, ya'ni (ln x)' = x deb berilgan.",
+    "C": "Natural logarifm funksiyasining hosilasi eˣ ga tengdir, ya'ni (ln x)' = eˣ kabi.",
+    "D": "Natural logarifm funksiyasining hosilasi 1 / (x ln a) ga tengdir, ya'ni logₐx uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = 5x⁴ - 2x² + 11 funksiyasining hosilasini to'g'ri toping.",
+    "A": "y = 5x⁴ - 2x² + 11 funksiyasining hosilasi y' = 20x³ - 4x ga teng.",
+    "B": "y = 5x⁴ - 2x² + 11 funksiyasining hosilasi y' = 20x³ - 4x + 11 ga teng.",
+    "C": "y = 5x⁴ - 2x² + 11 funksiyasining hosilasi y' = 4x³ - 2x ga teng.",
+    "D": "y = 5x⁴ - 2x² + 11 funksiyasining hosilasi y' = 20x⁴ - 4x² ga teng.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = 2sinx funksiyasining hosilasini (y') to'g'ri toping.",
+    "A": "y = 2sinx funksiyasining hosilasi y' = 2cosx ga teng qiymatga ega bo'ladi.",
+    "B": "y = 2sinx funksiyasining hosilasi y' = -2cosx ga teng qiymatga ega bo'ladi.",
+    "C": "y = 2sinx funksiyasining hosilasi y' = 2sinx ga teng qiymatga ega bo'ladi.",
+    "D": "y = 2sinx funksiyasining hosilasi y' = cosx ga teng qiymatga ega bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = eˣ - 6x + 14 funksiyasining hosilasini (y') to'g'ri toping.",
+    "A": "y = eˣ - 6x + 14 funksiyasining hosilasi y' = eˣ - 6 ga teng bo'ladi.",
+    "B": "y = eˣ - 6x + 14 funksiyasining hosilasi y' = eˣ + 6 ga teng bo'ladi.",
+    "C": "y = eˣ - 6x + 14 funksiyasining hosilasi y' = eˣ - 6x ga teng bo'ladi.",
+    "D": "y = eˣ - 6x + 14 funksiyasining hosilasi y' = eˣ + 14 ga teng bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko'rsatkichli funksiya y = eˣ ning hosilasi nimaga teng bo'ladi?",
+    "A": "y = eˣ funksiyasining hosilasi yana eˣ ning o'ziga teng bo'ladi.",
+    "B": "y = eˣ funksiyasining hosilasi 0 ga teng bo'ladi.",
+    "C": "y = eˣ funksiyasining hosilasi x ⋅ eˣ⁻¹ ga teng bo'ladi.",
+    "D": "y = eˣ funksiyasining hosilasi eˣ ⋅ ln x ga teng bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = eˣ - 6x + 14 funksiyasining hosilasini to'g'ri toping.",
+    "A": "y = eˣ - 6x + 14 funksiyasining hosilasi y' = eˣ - 6 ga tengdir.",
+    "B": "y = eˣ - 6x + 14 funksiyasining hosilasi y' = eˣ + 6 ga tengdir.",
+    "C": "y = eˣ - 6x + 14 funksiyasining hosilasi y' = x ⋅ eˣ⁻¹ - 6 ga tengdir.",
+    "D": "y = eˣ - 6x + 14 funksiyasining hosilasi y' = eˣ - 6x ga tengdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning ikkinchi tartibli hosilasiga berilgan to‘g‘ri ta’rifni aniqlang.",
+    "A": "Berilgan funksiyaning birinchi tartibli hosilasidan olingan hosila hisoblanadi.",
+    "B": "Berilgan funksiyaning argumenti bo‘yicha olingan boshlang‘ich funksiyasi bo‘ladi.",
+    "C": "Berilgan funksiyaning differensialini argument kvadratiga bo‘lingan nisbatidir.",
+    "D": "Berilgan funksiyaning chekli ayirmalar nisbatining nolga intilgandagi limitidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning n-tartibli hosilasi rekurrent holda qanday ifodalanadi?",
+    "A": "y^(n) = [y^(n−1)]'",
+    "B": "y^(n) = [y^(n+1)]'",
+    "C": "y^(n) = [y^(n−2)]'",
+    "D": "y^(n) = [y^(n)]' · n",
+    "javob": "A"
+  },
+  {
+    "savol": "y = x^n (n ∈ ℕ) darajali funksiyaning n-tartibli hosilasi nimaga teng?",
+    "A": "n!",
+    "B": "0",
+    "C": "1",
+    "D": "n²",
+    "javob": "A"
+  },
+  {
+    "savol": "y = 3x − 4 funksiyasining ikkinchi tartibli hosilasi qiymati nechaga teng?",
+    "A": "0",
+    "B": "3",
+    "C": "−4",
+    "D": "1",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘rsatkichli a^u murakkab funksiyasining hosilasi qaysi qatorda to‘g‘ri keltirilgan?",
+    "A": "(a^u)' = a^u · ln a · u'",
+    "B": "(a^u)' = u · a^(u−1) · u'",
+    "C": "(a^u)' = a^u · u' / ln a",
+    "D": "(a^u)' = a^u · ln u · u'",
+    "javob": "A"
+  },
+  {
+    "savol": "Natural logarifm ln u funksiyasining hosilasi qaysi qatorda to‘g‘ri ifodalangan?",
+    "A": "(ln u)' = (1 / u) · u'",
+    "B": "(ln u)' = (u / 1) · u'",
+    "C": "(ln u)' = ln u · u'",
+    "D": "(ln u)' = −(1 / u)· u'",
+    "javob": "A"
+  },
+  {
+    "savol": "Teskari trigonometrik arcsin u funksiyasining hosilasini ko‘rsating.",
+    "A": "(1 / √(1 − u²)) · u'",
+    "B": "−(1 / √(1 − u²))· u'",
+    "C": "(1 / (1 + u²)) · u'",
+    "D": "(1 / √(u² − 1)) · u'",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya faqat o‘suvchi yoki faqat kamayuvchi bo‘ladigan interval qanday nomlanadi?",
+    "A": "Funksiyaning monotonlik intervali",
+    "B": "Funksiyaning ekstremumi intervali",
+    "C": "Funksiyaning aniqlanish oralig‘i",
+    "D": "Funksiyaning uzilishlar oralig‘i",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya hosilasi nolga teng bo‘ladigan (f′(x) = 0) nuqtalar qanday ataladi?",
+    "A": "Funksiyaning kritik nuqtalari",
+    "B": "Funksiyaning uzilish nuqtalari",
+    "C": "Funksiyaning nolli nuqtalari",
+    "D": "Funksiyaning asimptot nuqtasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning ekstremum nuqtalarida erishgan qiymatlari matematikada nima deb ataladi?",
+    "A": "Funksiyaning ekstremali",
+    "B": "Funksiyaning asimptotasi",
+    "C": "Funksiyaning differensiali",
+    "D": "Funksiyaning boshlang‘ichi",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x² / 2ˣ funksiya argumentning qaysi oralig‘ida o‘suvchi bo‘ladi?",
+    "A": "(0; 2 / ln 2)",
+    "B": "(2 / ln 2; +∞)",
+    "C": "(−∞; 2 / ln 2)",
+    "D": "(−2 / ln 2; 0)",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x² − 2x + 3 funksiyaning kritik nuqtasi qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "A": "x = 1 nuqtada",
+    "B": "x = 2 nuqtada",
+    "C": "x = 0 nuqtada",
+    "D": "x = 3 nuqtada",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = −x³ + 3x funksiyaning kritik nuqtalari qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "A": "x = −1 va x = 1",
+    "B": "x = −3 va x = 3",
+    "C": "x = 0 va x = 3",
+    "D": "x = −2 va x = 2",
+    "javob": "A"
+  },
+  {
+    "savol": "u = 4x² + 14y³ – xyz⁴ funksiyasining y boʻyicha xususiy hosilasini toping.",
+    "A": "∂u/∂y = 42y² - xz⁴ koʻrinishida boʻladi, chunki x va z oʻzgarmasdir.",
+    "B": "∂u/∂y = 8x - yz⁴ koʻrinishida boʻladi, bu x boʻyicha hosila hisoblanadi.",
+    "C": "∂u/∂y = 42y² - xyz³ koʻrinishida boʻladi, bu esa z boʻyicha hosila emasdir.",
+    "D": "∂u/∂y = 14y² - z⁴ koʻrinishida boʻladi, bu toʻgʻri differensiallanish emasdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "z=f(x,y) funksiyasining ta'rifida D va E to'plamlari nima deb ataladi?",
+    "A": "D aniqlanish sohasi, E esa qiymatlar sohasi deyiladi.",
+    "B": "D natijalar to'plami, E kirish qiymatlari to'plami deyiladi.",
+    "C": "D funksiya qoidalari, E funksiya grafiklari to'plami deyiladi.",
+    "D": "D argumentlar majmuasi, E erkin o'zgaruvchilar to'plami deyiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x,y) funksiyasining y bo'yicha xususiy hosilasini hisoblashda qaysi o'zgaruvchi o'zgarmas deb olinadi?",
+    "A": "x o'zgarishsiz qoladi.",
+    "B": "y o'zgarishsiz qoladi.",
+    "C": "Har ikkala o'zgaruvchi bir vaqtda o'zgaradi.",
+    "D": "Faqat funksiya qiymati o'zgarmas deb olinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "z = ln(x² + e⁻ʸ) funksiyasi uchun y boʻyicha xususiy hosila ∂z/∂y ni toping.",
+    "A": "∂z/∂y = -e⁻ʸ / (x² + e⁻ʸ)",
+    "B": "∂z/∂y = 2x / (x² + e⁻ʸ)",
+    "C": "∂z/∂y = (x² + e⁻ʸ) / (-e⁻ʸ)",
+    "D": "∂z/∂y = (2x - e⁻ʸ) / (x² + e⁻ʸ)",
+    "javob": "A"
+  },
+  {
+    "savol": "z = f(x,y) koʻrinishidagi funksiya uchun E toʻplami qanday vazifani bajaradi?",
+    "A": "E toʻplam funksiyaning oʻzgarish sohasi yoki qiymatlar sohasi deb nomlanadi.",
+    "B": "E toʻplam funksiyaning aniqlanish sohasini belgilaydigan barcha (x,y) juftliklaridir.",
+    "C": "E toʻplam funksiyaning hosilalarini hisoblash uchun zarur boʻlgan oʻzgaruvchilardir.",
+    "D": "E toʻplam funksiyaning grafigini tekshirish uchun ishlatiladigan doimiy koeffitsientlardir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Koʻp oʻzgaruvchili funksiyaning xususiy hosilasini hisoblashda y oʻzgaruvchisi qanday qabul qilinadi?",
+    "A": "Y oʻzgaruvchisi oʻzgarmas miqdor sifatida qabul qilinib, doimiy deb hisoblanadi.",
+    "B": "Y oʻzgaruvchisi faqat x oʻzgaruvchisiga bogʻliq funksiya sifatida qaraladi.",
+    "C": "Y oʻzgaruvchisi doimiy ravishda nolga teng deb olinadi va hisobga olinmaydi.",
+    "D": "Y oʻzgaruvchisi xuddi x kabi differensiallanuvchi oʻzgaruvchi deb qaraladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "u = eˣʸᶻ + y³ - 5z⁴ funksiyasining x oʻzgaruvchisi boʻyicha xususiy hosilasini aniqlang.",
+    "A": "∂u/∂x = yzeˣʸᶻ ga tengdir, chunki y³ va -5z⁴ x ga nisbatan doimiy hisoblanadi.",
+    "B": "∂u/∂x = xzeˣʸᶻ + 3y² ga tengdir, bu yerda y ga nisbatan hosilaning bir qismidir.",
+    "C": "∂u/∂x = xyeˣʸᶻ - 20z³ ga tengdir, bu z ga nisbatan hosilaning toʻliq qiymatidir.",
+    "D": "∂u/∂x = eˣʸᶻ + 3y² ga tengdir, bu yerda z omili va konstantalar notoʻgʻri hisoblangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi ta'rif \"satr matritsa\" tushunchasini eng to'g'ri va aniq izohlaydi?",
+    "A": "Yagona satrdan tashkil topgan matritsa jadvalining gorizontal qatorlari satr matritsa deyiladi.",
+    "B": "Faqat bitta ustuni mavjud bo'lgan, ammo ko'plab satrlardan iborat matritsa satr matritsadir.",
+    "C": "Elementlarining yig'indisi nolga teng bo'lgan har qanday o'lchamli matritsa satr matritsadir.",
+    "D": "Barcha elementlari bir xil bo'lgan va faqat bitta gorizontal qatordan iborat matritsadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi ta'rif \"ustun matritsa\" tushunchasini eng to'g'ri va aniq izohlaydi?",
+    "A": "Yagona ustundan tashkil topgan matritsa jadvalining vertikal qatorlari ustun matritsa deyiladi.",
+    "B": "Faqat bitta satri mavjud bo'lgan, ammo ko'plab ustunlardan iborat matritsa ustun matritsadir.",
+    "C": "Elementlarining ko'paytmasi nolga teng bo'lgan har qanday o'lchamli matritsa ustun matritsadir.",
+    "D": "Barcha elementlari bir xil bo'lgan va faqat bitta vertikal qatordan iborat matritsadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri \"birlik matritsa\" ning eng aniq ta'rifini beradi?",
+    "A": "Bosh diagonalidagi barcha elementlari 1 ga teng bo'lgan diagonal matritsa birlik matritsa deb ataladi.",
+    "B": "Barcha elementlari 0 ga teng bo'lgan va har qanday o'lchamga ega bo'lishi mumkin bo'lgan matritsadir.",
+    "C": "Faqat bitta satri va bitta ustuni mavjud bo'lib, uning yagona elementi 1 ga teng bo'lgan matritsadir.",
+    "D": "Ixtiyoriy tartibli kvadrat matritsa bo'lib, uning determinanti har doim 1 ga teng bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi holatda matritsa toʻgʻri burchakli matritsa deb ataladi?",
+    "A": "Agar uning satrlari soni ustunlari soniga teng boʻlmasa, shunday nomlanadi.",
+    "B": "Agar uning barcha elementlari butun sonlardan iborat boʻlsa, shunday ataladi.",
+    "C": "Agar uning barcha elementlari faqat musbat sonlar boʻlsa, shunday deyiladi.",
+    "D": "Agar uning bosh diagonalidagi elementlari nolga teng boʻlsa, shunday nomlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar `A = ([0 2]; [6 -1])` va `B = ([1 3]; [-5 1])` boʻlsa, `A + B` ni toping.",
+    "A": "([1 5]; [1 0])",
+    "B": "([1 5]; [11 0])",
+    "C": "([-1 -1]; [11 -2])",
+    "D": "([0 0]; [0 0])",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsa deb nimaga aytiladi, uning ta'rifini toʻgʻri koʻrsating?",
+    "A": "Ma'lum sonlardan tuzilgan jadvallar matritsa deb ataladi, ular matematik ob'ektlardir.",
+    "B": "Faqat bir ustundan iborat boʻlgan sonlar toʻplami matritsa sifatida ta'riflanadi.",
+    "C": "Toʻgʻri burchakli tartibda joylashgan funksiyalar yigʻindisi matritsa hisoblanadi.",
+    "D": "Sizib chizilgan har qanday figuralar matritsalar deb ataladigan geometrik tasvirlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yagona ustundan tashkil topgan matritsa qaysi turdagi matritsaga kiradi?",
+    "A": "Yagona ustundan tashkil topgan matritsa ustun matritsa deb nomlanadi.",
+    "B": "U satr matritsa deyiladi, sababi uning vertikal joylashuvi satrga oʻxshashdir.",
+    "C": "Bunday matritsa doimo kvadrat matritsa hisoblanadi, chunki u maxsus holat.",
+    "D": "Uning nomi diagonalli matritsa boʻlib, uning elementlari faqat diagonalda joylashgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi |5 2 ; 3 1| ko'rinishidagi ikkinchi tartibli determinantning qiymatini hisoblang.",
+    "A": "|5 2 ; 3 1| determinantining qiymati 5·1 - 3·2 = -1 ga teng.",
+    "B": "|5 2 ; 3 1| determinantining qiymati 5·2 - 3·1 = 7 ga teng.",
+    "C": "|5 2 ; 3 1| determinantining qiymati 5·3 - 2·1 = 13 ga teng.",
+    "D": "|5 2 ; 3 1| determinantining qiymati 5·1 + 3·2 = 11 ga teng.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi 2-tartibli determinant detA = |4 2 ; 1 -1| ning qiymatini to'g'ri hisoblang.",
+    "A": "detA = 4·(-1) - 1·2 = -4 - 2 = -6.",
+    "B": "detA = 4·1 - 2·(-1) = 4 + 2 = 6.",
+    "C": "detA = 2·1 - 4·(-1) = 2 + 4 = 6.",
+    "D": "detA = -1·1 - 4·2 = -1 - 8 = -9.",
+    "javob": "A"
+  },
+  {
+    "savol": "3-tartibli determinantni hisoblash uchun qaysi asosiy usullardan foydalaniladi?",
+    "A": "3-tartibli determinantni \"Uchburchak\" va \"Sarryus\" usullari bilan hisoblash mumkin.",
+    "B": "3-tartibli determinantni faqat \"Uchburchak\" usuli bilan hisoblash mumkin emas.",
+    "C": "3-tartibli determinantni faqat \"Kramer\" usuli bilan hisoblash mumkin emas.",
+    "D": "3-tartibli determinantni \"Induksiya\" usuli yordamida hisoblash mumkin emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsaning determinant tushunchasini matematik jihatdan kiritish uchun qaysi usuldan foydalaniladi?",
+    "A": "Matritsaning determinant tushunchasini kiritish uchun induksiya usulidan foydalaniladi.",
+    "B": "Matritsaning determinant tushunchasini kiritish uchun Kramer usulidan foydalaniladi.",
+    "C": "Matritsaning determinant tushunchasini kiritish uchun Gaus usulidan foydalaniladi.",
+    "D": "Matritsaning determinant tushunchasini kiritish uchun Jordan usulidan foydalaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matritsadan ma'lum qoida asosida hisoblab chiqiladigan son qanday nomlanadi?",
+    "A": "Bu tushuncha kvadrat matritsalar uchun aniqlangan determinant deyiladi.",
+    "B": "Bu tushuncha chiziqli algebraik tenglamalar sistemasining yechimi deyiladi.",
+    "C": "Bu tushuncha matritsaning oʻziga xos qiymatlari yigʻindisi deb ataladi.",
+    "D": "Bu tushuncha faqat toʻrtburchak matritsalar uchun mavjud boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi 2-tartibli determinantni hisoblang: detA = |-7 2 / 11 -7|",
+    "A": "detA = (-7)(-7) - (2)(11) = 49 - 22 = 27 ga teng hisoblanadi.",
+    "B": "detA = (-7)(11) - (2)(-7) = -77 - (-14) = -63 ga teng hisoblanadi.",
+    "C": "detA = (-7)(-7) + (2)(11) = 49 + 22 = 71 ga teng hisoblanadi.",
+    "D": "detA = (2)(11) - (-7)(-7) = 22 - 49 = -27 ga teng hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchinchi tartibli determinantni hisoblang: det A = |2 -3 6 / 3 6 0 / 2 5 1|",
+    "A": "det A = (2⋅6⋅1 + (-3)⋅0⋅2 + 6⋅3⋅5) − (6⋅6⋅2 + (-3)⋅3⋅1 + 2⋅0⋅5) = (12+0+90) − (72-9+0) = 102 − 63 = 39.",
+    "B": "det A = (2⋅6⋅1 + (-3)⋅0⋅2 + 6⋅3⋅5) + (6⋅6⋅2 + (-3)⋅3⋅1 + 2⋅0⋅5) = (12+0+90) + (72-9+0) = 102 + 63 = 165.",
+    "C": "det A = (2⋅0⋅2 + (-3)⋅3⋅1 + 6⋅6⋅5) − (6⋅(-3)⋅2 + 0⋅6⋅1 + 5⋅3⋅2) = (0-9+180) − (-36+0+30) = 171 − (-6) = 177.",
+    "D": "det A = (2⋅6⋅1 - 3⋅0⋅2 + 6⋅3⋅5) - (6⋅6⋅2 + 3⋅3⋅1 + 2⋅0⋅5) = (12+90) - (72+9) = 102 - 81 = 21.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar quyidagi determinantning birinchi va uchinchi satrlari oʻzaro almashtirilsa, uning qiymati 9 dan -9 ga oʻzgarishi qaysi xossani tasdiqlaydi?",
+    "A": "Bu determinantning ikkita satri o'zaro almashtirilganda uning ishorasi teskarisiga o'zgarishini tasdiqlaydi.",
+    "B": "Bu determinantning barcha satrlari ustunlar bilan almashtirilganda qiymati o'zgarmasligini tasdiqlaydi.",
+    "C": "Bu determinantning bir satri elementlari nolga teng bo'lsa, uning qiymati nolga tengligini tasdiqlaydi.",
+    "D": "Bu determinantning bir satri elementlari m≠0 songa ko'paytirilganda qiymati m barobar ortishini tasdiqlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar determinantning birinchi va uchinchi satrlari quyidagicha bir xil boʻlsa: |1 3 2|, |3 -2 0|, |1 3 2|, uning qiymati nimaga teng?",
+    "A": "Determinantning qiymati nolga teng boʻladi, chunki uning ikkita satri bir xil ekanligi aniqlandi.",
+    "B": "Determinantning qiymati 9 ga teng boʻladi, chunki berilgan satrlar boshqa determinantga oʻxshash.",
+    "C": "Determinantning qiymati -9 ga teng boʻladi, chunki uchinchi satr birinchisi bilan almashgan hisoblanadi.",
+    "D": "Determinantning qiymati 18 ga teng boʻladi, bu esa uning elementlari yigʻindisidan hosil boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Laplas teoremasiga koʻra, determinantning tanlab olingan k ta satri boʻyicha barcha k-tartibli minorlarning oʻz algebraik toʻldiruvchilariga koʻpaytmalari yigʻindisi nimaga teng?",
+    "A": "Ushbu yigʻindi determinantning umumiy qiymatiga teng boʻladi, bu teorema asosiy qoidasidir.",
+    "B": "Ushbu yigʻindi doimo nolga teng boʻladi, bu teoremadan kelib chiqadigan muhim natijadir.",
+    "C": "Ushbu yigʻindi faqat tanlab olingan k ta satrning elementlari yigʻindisiga teng boʻladi.",
+    "D": "Ushbu yigʻindi har bir elementning oʻz kvadratining yigʻindisiga teng, boshqa taʼsiri yoʻq.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar determinantning ikkita satri (yoki ikkita ustuni) oʻzaro almashtirilsa, uning qiymati qanday holatga keladi?",
+    "A": "Determinantning kattaligining ishorasi teskarisiga oʻzgaradi, modul qiymati esa bir xil qoladi.",
+    "B": "Determinantning kattaligi umuman oʻzgarmaydi, uning qiymati avvalgidek saqlanib qoladi.",
+    "C": "Determinantning kattaligi har doim nolga teng boʻladi, sababi satrlarning joyi almashgan.",
+    "D": "Determinantning kattaligi har doim ikki barobar ortadi, bu uning muhim xossasini koʻrsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Determinantning ikkita satri (yoki ikkita ustuni) bir xil elementlardan iborat boʻlsa, uning qiymati nimaga teng boʻladi?",
+    "A": "Determinantning kattaligi har doim nolga teng boʻladi, bu uning ajralmas xossasidir.",
+    "B": "Determinantning kattaligi oʻzgarmay qoladi, bu uning satrlari aynan bir xil ekanligidan kelib chiqadi.",
+    "C": "Determinantning kattaligi manfiy qiymatga ega boʻladi, chunki elementlar takrorlanadi.",
+    "D": "Determinantning kattaligi boshqa satrlar yigʻindisiga teng boʻladi, bu esa oʻziga xos holatdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "D = |1  3  2| determinantining Laplas usulida hisoblangan qiymatini toping. |3 -2  0| |2  2  1|",
+    "A": "D = 9, ya'ni 1·(−2) - 3·3 + 2·10 hisobining yakuniy natijasi.",
+    "B": "D = 0, chunki determinant elementlari o'zaro bir xil emasligi sababli.",
+    "C": "D = -11, chunki hisoblashda ishoralar noto'g'ri qo'llanilgan.",
+    "D": "D = 15, chunki bu elementlarning to'g'ri ko'paytmasi yig'indisidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir necha tenglamalar birgalikda qaralib, ularning umumiy yechimini topish masalasi qoʻyilganda nima deyiladi?",
+    "A": "Ular tenglamalar sistemasi deyiladi, matematik modellashtirishning asosi hisoblanadi.",
+    "B": "Ular koeffitsiyentlar majmuasi deyiladi, algebraik ifodalarning yigʻindisi boʻladi.",
+    "C": "Ular nomaʼlumlar toʻplami deyiladi, ozod hadlarni hisoblash uchun zarurdir.",
+    "D": "Ular yechimlar toʻplami deyiladi, faqat birgalikda boʻlmagan holatlarga tegishlidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasidagi x₁, x₂, ..., xₘ kabi belgilar nimani anglatadi?",
+    "A": "Ular sistemaning nomaʼlum sonlari yoki oʻzgaruvchilari boʻlib, ularning qiymati topiladi.",
+    "B": "Ular sistemaning koeffitsiyentlari boʻlib, tenglamadagi maʼlum doimiy qiymatlarni ifodalaydi.",
+    "C": "Ular sistemaning ozod hadlari boʻlib, tenglamaning oʻng tomonida joylashgan qiymatlardir.",
+    "D": "Ular sistemaning daraja koʻrsatkichlari boʻlib, tenglamaning chiziqliligini taʼminlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi sistemalardan qaysi biri bir jinsli chiziqli tenglamalar sistemasiga misol boʻla oladi?",
+    "A": "{ a₁₁x₁ + a₁₂x₂ = 0, a₂₁x₁ + a₂₂x₂ = 0 }",
+    "B": "{ a₁₁x₁ + a₁₂x₂ = b₁, a₂₁x₁ + a₂₂x₂ = 0 }",
+    "C": "{ a₁₁x₁ + a₁₂x₂ = b₁, a₂₁x₁ + a₂₂x₂ = b₂ }",
+    "D": "{ a₁₁x₁ + a₁₂x₂ = 0, a₂₁x₁ + a₂₂x₂ = b₂ }",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasini yechish deganda nimani tushunasiz, bu jarayonning maqsadi nima?",
+    "A": "Sistemaning barcha yechimlarini topish yoki uning yechimga ega emasligini koʻrsatish tushuniladi.",
+    "B": "Faqatgina sistemaning aniq bir yechimini topish va boshqa yechimlarni e'tibordan chetda qoldirish.",
+    "C": "Sistemadagi noma'lumlarning sonini aniqlash va ularning har birining eng kichik qiymatini belgilash.",
+    "D": "Sistemaning barcha koeffitsiyentlarini nolga tenglash orqali uning soddalashtirilgan shaklini topish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teng kuchli (ekvivalent) sistemalar deb qanday sistemalarga aytiladi, ularning asosiy xususiyati nima?",
+    "A": "Aynan teng yechimlar toʻplamiga ega boʻlgan tenglamalar sistemalari teng kuchli deyiladi.",
+    "B": "Faqatgina bitta umumiy koeffitsiyentga ega boʻlgan, ammo ozod hadlari har xil boʻlgan sistemalar.",
+    "C": "Noma'lumlar soni tenglamalar sonidan farq qiladigan, ammo ikkalasi ham birgalikda boʻlmagan sistemalar.",
+    "D": "Birining yechimlari ikkinchisining koeffitsiyentlarini tashkil etadigan har qanday chiziqli sistemalar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Normal chiziqli tenglamalar sistemasidagi bᵢ ifodalari qanday nomlanadi va ularning ahamiyati nimada?",
+    "A": "bᵢ ifodalari sistemaning ozod hadlari deb ataladi va ular haqiqiy sonlarni bildiradi.",
+    "B": "bᵢ ifodalari sistemaning asosiy koeffitsientlari deb ataladi va ular haqiqiy sonlarni bildiradi.",
+    "C": "bᵢ ifodalari sistemaning noma'lum oʻzgaruvchilari deb ataladi va ular haqiqiy sonlarni bildiradi.",
+    "D": "bᵢ ifodalari sistemaning matritsa determinantlari deb ataladi va ular haqiqiy sonlardir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uch noma'lumli chiziqli tenglamalar sistemasini Kramer usulida yechish uchun qancha yordamchi determinant hisoblanadi?",
+    "A": "Uchta yordamchi determinant hisoblanadi (Δ₁, Δ₂, Δ₃), har bir noma'lum uchun alohida.",
+    "B": "Faqat bitta yordamchi determinant hisoblanadi, chunki bu eng murakkab bo'lmagan usuldir.",
+    "C": "Ikkita yordamchi determinant hisoblanadi, asosiy noma'lumlarga mos keladiganlari topiladi.",
+    "D": "Yordamchi determinantlar soni noma'lumlar sonidan doimo bitta kam bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chiziqli tenglamalar sistemasining koeffitsiyentlari Kramer usulida qaysi determinantni tashkil etadi?",
+    "A": "Ular asosiy determinant (Δ) ni tashkil etadi, bu yerda ozod hadlar qatnashmaydi.",
+    "B": "Ular faqat yordamchi determinantlarni tashkil etadi, asosiy determinant esa boshqa ko'rinishda bo'ladi.",
+    "C": "Ular yechim vektorini tashkil etadi, bu determinant hisobiga ta'sir qilmaydigan elementlardir.",
+    "D": "Ular noma'lumlar vektorini tashkil etadi, bu faqat o'zgaruvchilarni ifodalash usulidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki noma'lumli chiziqli tenglamalar sistemasi uchun Δ₁ determinant qanday hosil qilinadi?",
+    "A": "Asosiy determinantning birinchi ustuni ozod hadlar ustuni bilan almashtiriladi.",
+    "B": "Asosiy determinantning ikkinchi ustuni noma'lumlar ustuni bilan o'zgartiriladi.",
+    "C": "Asosiy determinantning barcha elementlari minus birga ko'paytiriladi.",
+    "D": "Asosiy determinantning barcha qatorlari joyini o'zgartirish orqali yasaladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan {4x - y = 10, 8x - 2y = 6 chiziqli tenglamalar sistemasi uchun asosiy determinant Δ qiymatini toping.",
+    "A": "Δ = 0",
+    "B": "Δ = 4",
+    "C": "Δ = -8",
+    "D": "Δ = 2",
+    "javob": "A"
+  },
+  {
+    "savol": "{x + y = 7, 3x - y = 13 chiziqli tenglamalar sistemasida b₁ va b₂ ozod hadlari qanday?",
+    "A": "b₁ = 7 va b₂ = 13 qiymatlari bilan ifodalanadi.",
+    "B": "b₁ = 1 va b₂ = 3 qiymatlari bilan ko'rsatilgan.",
+    "C": "b₁ = 1 va b₂ = -1 qiymatlari bilan belgilangan.",
+    "D": "b₁ = 1 va b₂ = 7 qiymatlari bilan berilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nol vektor 𝐎 ning moduli (uzunligi) qanday qiymatga teng boʻladi?",
+    "A": "Nol vektor 𝐎 ning moduli har doim nolga teng boʻladi: |𝐎| = 0.",
+    "B": "Nol vektor 𝐎 ning moduli birlikka teng boʻladi: |𝐎| = 1.",
+    "C": "Nol vektor 𝐎 ning moduli har doim noldan katta musbat son boʻladi.",
+    "D": "Nol vektor 𝐎 ning moduli har doim noldan kichik manfiy son boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Vektorlar uchun 𝐚 + 𝐛 = 𝐛 + 𝐚 tengligi qanday xossa deb ataladi?",
+    "A": "Vektorlarni qoʻshishda tartibning ahamiyatsizligini koʻrsatuvchi kommutativlik xossasi.",
+    "B": "Vektorlarni uchta yoki undan ortiq holatda qoʻshish tartibini aniqlovchi qoida.",
+    "C": "Skalyar sonni vektorlar yigʻindisiga koʻpaytirish qoidasini belgilovchi xossa.",
+    "D": "Har qanday vektorning oʻziga teng ekanligini tasdiqlovchi matematik xususiyat.",
+    "javob": "A"
+  },
+  {
+    "savol": "\"Skalyar\" deb qanday kattaliklarga aytiladi?",
+    "A": "Faqat sonli qiymati bilan to'liq aniqlanadigan kattaliklarga aytiladi.",
+    "B": "Ham sonli qiymati, ham yo'nalishi bilan aniqlanadigan kattaliklarga aytiladi.",
+    "C": "Faqat yo'nalishga ega bo'lib, sonli qiymati bo'lmagan kattaliklarga aytiladi.",
+    "D": "Uzunligi nolga teng bo'lgan, ammo aniq yo'nalishga ega bo'lgan kattaliklarga aytiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Teorema 1 ga ko'ra, 3D fazodagi a = (x₁, y₁, z₁) va b = (x₂, y₂, z₂) vektorlar teng bo'lishi uchun qanday shart bajarilishi kerak?",
+    "A": "Ularning mos koordinatalari teng bo'lishi zarur, ya'ni x₁=x₂, y₁=y₂, z₁=z₂.",
+    "B": "Ularning uzunliklari teng bo'lishi yetarli, ya'ni |a| = |b| sharti bajarilishi kerak.",
+    "C": "Ularning yo'nalishlari bir xil bo'lishi shart, ammo koordinatalari farq qilishi mumkin.",
+    "D": "Ularning boshlang'ich nuqtalari bir xil bo'lishi, tugash nuqtalari esa farq qilishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar ả = (aₓ, aᵧ, a₂) uch o'lchovli vektor bo'lsa, uning moduli (uzunligi) qaysi formula bilan aniqlanadi?",
+    "A": "|ả| = √(aₓ² + aᵧ² + a₂²) formulasi bilan, bu uch koordinataning kvadratlari yig'indisi.",
+    "B": "|ả| = √(aₓ + aᵧ + a₂) formulasi bilan, bu koordinatalar yig'indisining kvadrat ildizi.",
+    "C": "|ả| = aₓ + aᵧ + a₂ formulasi bilan, bu faqatgina uch koordinataning yig'indisi.",
+    "D": "|ả| = (aₓ² + aᵧ² + a₂²)² formulasi bilan, bu kvadratlar yig'indisining kvadrati.",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (2; 3) va b = (-1; 0) vektorlar berilgan bo'lsa, 2a + b ifodasining qiymatini toping.",
+    "A": "(3; 6) ga teng, chunki 2(2; 3) + (-1; 0) = (4; 6) + (-1; 0) = (3; 6).",
+    "B": "(5; 3) ga teng, chunki 2(2; 3) + (-1; 0) = (4; 6) + (-1; 0) = (3; 6).",
+    "C": "(-4; -3) ga teng, chunki 2(2; 3) + (-1; 0) = (4; 6) + (-1; 0) = (3; 6).",
+    "D": "(4; 6) ga teng, chunki 2(2; 3) + (-1; 0) = (4; 6) + (-1; 0) = (3; 6).",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (2; 3) va b = (-1; 0) vektorlar berilgan bo'lsa, a - 3b ifodasining qiymatini toping.",
+    "A": "(5; 3) ga teng, chunki (2; 3) - 3(-1; 0) = (2; 3) - (-3; 0) = (5; 3).",
+    "B": "(3; 6) ga teng, chunki (2; 3) - 3(-1; 0) = (2; 3) - (-3; 0) = (5; 3).",
+    "C": "(-4; -3) ga teng, chunki (2; 3) - 3(-1; 0) = (2; 3) - (-3; 0) = (5; 3).",
+    "D": "(2; 3) ga teng, chunki (2; 3) - 3(-1; 0) = (2; 3) - (-3; 0) = (5; 3).",
+    "javob": "A"
+  },
+  {
+    "savol": "Geometrik nuqtai-nazardan vektor qanday tushuniladi va nimadan iborat bo'ladi?",
+    "A": "Vektor - bu yoʻnaltirilgan kesma boʻlib, uning boshlangʻich va tugash nuqtasi mavjud.",
+    "B": "Vektor - bu faqat uzunlikka ega boʻlgan, ammo yoʻnalishi boʻlmagan chiziq segmenti.",
+    "C": "Vektor - bu fazoda joylashgan nuqta boʻlib, faqat koordinatalar orqali aniqlanadi.",
+    "D": "Vektor - bu ixtiyoriy shakldagi geometrik obyekt boʻlib, aniq xossalari yoʻq.",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (3, -4) vektorining modulini (uzunligini) hisoblang.",
+    "A": "Modul |a⃗| = √(3² + (-4)²) = √(9 + 16) = √25 = 5 ga teng boʻladi.",
+    "B": "Modul |a⃗| = √(3 + (-4)) = √(-1) boʻlib, bu haqiqiy son emas.",
+    "C": "Modul |a⃗| = 3 + (-4) = -1 ga teng boʻlib, modul manfiy boʻlishi mumkin emas.",
+    "D": "Modul |a⃗| = √(3² - (-4)²) = √(9 - 16) = √(-7) boʻlib, hisoblash notoʻgʻri.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ham sonli qiymati, ham yo'nalishi bilan aniqlanadigan kattaliklarning matematik atamasi qanday?",
+    "A": "Sonli qiymati va aniq yo'nalishga ega bo'lgan kattaliklar matematika doirasida vektorlar deb ataladi.",
+    "B": "Ular skalyar kattaliklar deyiladi, chunki ularning yo'nalishi ularning qiymatiga ta'sir qilmaydi.",
+    "C": "Bu turdagi kattaliklar chiziqli kombinatsiyalar sifatida ma'lumdir va boshqa nom bilan tanilmaydi.",
+    "D": "Ular uzunlikka ega bo'lmagan matematik ob'ektlar sifatida faqatgina nazariyada qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "«Vektor» atamasi lotin tilidan olingan bo'lib, uning lug'aviy ma'nosi qanday?",
+    "A": "«Vektor» so'zi lotin tilidan kelib chiqqan bo'lib, «yo'llovchi» ma'nosini anglatadi, ya'ni yo'nalish beruvchi.",
+    "B": "«Vektor» atamasi aslida «son» ma'nosini beruvchi yunoncha so'zdan olingan bo'lib, faqat sonni ifodalaydi.",
+    "C": "Bu so'z qadimiy fransuz tilidan olingan bo'lib, «tortish» ma'nosini anglatadi, kuch bilan bog'liqdir.",
+    "D": "«Vektor» termini lotin tilida «hajm» degan ma'noni anglatadi, shuning uchun fazoviy miqdorni bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "a = (x₁, y₁, z₁) va b = (x₂, y₂, z₂) vektorlarning yig'indisi yoki ayirmasi qanday hisoblanadi?",
+    "A": "a ± b = (x₁ ± x₂, y₁ ± y₂, z₁ ± z₂) formulasi bilan mos koordinatalar qo'shiladi yoki ayriladi.",
+    "B": "a ± b = (x₁ · x₂, y₁ · y₂, z₁ · z₂) formulasi bilan mos koordinatalar ko'paytiriladi yoki bo'linadi.",
+    "C": "a ± b = (x₁ + y₁ + z₁, x₂ + y₂ + z₂) formulasi bilan barcha koordinatalar yig'indisi olinadi.",
+    "D": "a ± b = (x₁ + x₂ + y₁ + y₂ + z₁ + z₂) formulasi bilan faqat barcha koordinatalar yig'indisi olinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Har qanday a = (x, y, z) vektorning ixtiyoriy λ songa koʻpaytmasi qanday ifodalanadi?",
+    "A": "λa = λ(x, y, z) = (λx, λy, λz) formulasi bilan vektorning har bir koordinatasi songa ko'paytiriladi.",
+    "B": "λa = (λ + x, λ + y, λ + z) formulasi bilan son vektorning har bir koordinatasiga qo'shiladi.",
+    "C": "λa = (x/λ, y/λ, z/λ) formulasi bilan son vektorning har bir koordinatasiga bo'linadi.",
+    "D": "λa = (x, y, z) + λ formulasi bilan faqat oxirgi koordinata songa ko'paytiriladi va boshqalari o'zgaradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'g'ri chiziqning parametrik ko'rinishi qanday shaklda yoziladi?",
+    "A": "x = x₀ + at, y = y₀ + bt, bu yerda (a, b) yo'nalish vektori hisoblanadi.",
+    "B": "x + y = t, bu yerda t parametr sifatida chiziqning uzunligini bildiradi.",
+    "C": "y = kx + b + t, bu yerda t chiziqning siljishini ifodalovchi parametr.",
+    "D": "t = x + y, bu yerda t chiziqning parametrik ko'rinishdagi o'zgaruvchisi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nuqta M(x₀, y₀) dan Ax + By + C = 0 to'g'ri chiziqqacha bo'lgan masofa (d) formulasini toping.",
+    "A": "d = |Ax₀ + By₀ + C| / √(A² + B²), bu yerda absolut qiymat musbat masofani beradi.",
+    "B": "d = Ax₀ + By₀ + C / (A + B), bu yerda masofa faqat koeffitsiyentlar yig'indisiga bog'liq.",
+    "C": "d = √(x₀² + y₀²) / (A + B + C), bu yerda masofa koordinata boshidan hisoblanadi.",
+    "D": "d = (Ax₀ + By₀ + C)² / (A² + B²), bu yerda masofa kvadrat ildizsiz yozilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Toʻgʻri chiziqning umumiy tenglamasi qaysi shaklda ifodalanadi?",
+    "A": "Ax + By + C = 0 koʻrinishida yozilib, har qanday chiziqni ifodalay oladi.",
+    "B": "y = kx + b koʻrinishida boʻlib, bu tenglama faqat burchak koeffitsientini beradi.",
+    "C": "xcosα + ysinα = p koʻrinishida ifodalanib, normal vektor uzunligini aniqlaydi.",
+    "D": "y - y₁ = k(x - x₁) koʻrinishida boʻlib, u faqat bir nuqtadan oʻtuvchi chiziqni beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan ikki nuqtadan N₁(x₁, y₁) va N₂(x₂, y₂) teng uzoqlikda yotgan toʻgʻri chiziq tenglamasi qanday ifodalanadi?",
+    "A": "√((x - x₁)² + (y - y₁)²) = √((x - x₂)² + (y - y₂)²) tenglik asosida.",
+    "B": "(y - y₁) = k(x - x₁) formulasi faqat bir nuqtadan oʻtuvchi chiziqni beradi.",
+    "C": "Ax + By + C = 0 umumiy tenglamasi faqat bitta chiziqning shaklini beradi.",
+    "D": "xcosα + ysinα = p normal shakl masofa va burchakni ifodalaydi xolos.",
+    "javob": "A"
+  },
+  {
+    "savol": "A(x₁, y₁) va B(x₂, y₂) ikki nuqta orqali o'tuvchi to'g'ri chiziq tenglamasi qaysi?",
+    "A": "y - y₁ = ((y₂ - y₁) / (x₂ - x₁)) * (x - x₁) bo'lib, ikkita nuqtadan foydalanadi.",
+    "B": "y = kx + b ko'rinishida bo'lib, k va b parametrlari keyinchalik aniqlanadi.",
+    "C": "Ax + By + C = 0 umumiy shaklida, bu yerda A, B, C koeffitsientlari berilmaydi.",
+    "D": "y - y₂ = k(x - x₂) bo'lib, ikkinchi nuqta va burchak koeffitsiyentiga asoslanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "To'g'ri chiziqning parametrik ko'rinishdagi tenglamasi qaysi formula orqali beriladi?",
+    "A": "x = x₀ + at, y = y₀ + bt bo'lib, t parametrga bog'liq.",
+    "B": "Ax + By + C = 0, bu tenglama to'g'ri chiziqning eng sodda ifodasidir.",
+    "C": "y = kx + b, bu tenglama burchak koeffitsiyenti va ordinata kesmasini o'z ichiga oladi.",
+    "D": "x cosα + y sinα = p, bu tenglamada p chiziqdan koordinata boshigacha masofa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik funksiyaning taʼrifiga koʻra, X va Y toʻplamlari orasidagi qanday moslik funksiya deb ataladi?",
+    "A": "X toʻplamining har bir x ∈ X elementiga Y toʻplamining yagona y ∈ Y elementi mos qoʻyilsa.",
+    "B": "X toʻplamining har bir elementi Y toʻplamining kamida bitta elementiga mos qoʻyilsa.",
+    "C": "X toʻplamining baʼzi elementlariga Y toʻplamining bir nechta elementlari mos kelishidir.",
+    "D": "Y toʻplamining har bir elementi X toʻplamining bitta yoki bir nechta elementiga bogʻlansa.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = 4x³ + 2 funksiyasining aniqlanish sohasini toping.",
+    "A": "D(f) ∈ ℝ, yaʼni barcha haqiqiy sonlar toʻplami.",
+    "B": "D(f) ∈ [0; +∞), yaʼni faqat musbat haqiqiy sonlar.",
+    "C": "D(f) ∈ (-∞; 0], yaʼni faqat manfiy va nol haqiqiy sonlar.",
+    "D": "D(f) ∈ (-∞; 0) ∪ (0; +∞), yaʼni noldan tashqari barcha sonlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = (x+3)/(x²-9) funksiyasining aniqlanish sohasini toping.",
+    "A": "D(f) = (-∞;-3) ∪ (−3; 3) ∪ (3; +∞) dir, chunki x ≠ ±3 boʻlishi kerak.",
+    "B": "D(f) = ℝ  hi {3}, chunki faqat x=3 da aniqlanmagan.",
+    "C": "D(f) = ℝ, chunki bu funksiya barcha haqiqiy sonlar uchun aniqlangan.",
+    "D": "D(f) = (-∞; -3] ∪ [3; +∞), chunki manfiy sonlarda ildiz mavjud emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = (x-3)/(x²-2) boʻlsa, f(4) qiymatini toping.",
+    "A": "f(4) = 1/14, chunki (4-3)/(4²-2) = 1/(16-2) = 1/14.",
+    "B": "f(4) = 1/16, chunki (4-3)/(4*2) = 1/8 (xato hisoblangan).",
+    "C": "f(4) = 3/14, chunki (4+3)/(4²-2) = 7/14 = 1/2 (xato hisoblangan).",
+    "D": "f(4) = 1/2, chunki (4-3)/(4-2) = 1/2.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = x/(x²+2) boʻlsa, f(-3) qiymatini toping.",
+    "A": "f(-3) = -3/11, chunki (-3)/((-3)²+2) = -3/(9+2) = -3/11.",
+    "B": "f(-3) = 3/11, chunki (-3)/((-3)²+2) = 3/11 (xato ishora).",
+    "C": "f(-3) = -3/7, chunki (-3)/((-3)+2) = -3/-1 = 3 (xato hisoblangan).",
+    "D": "f(-3) = 3/7, chunki (3)/(3²+2) = 3/11 (xato hisoblangan).",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = 4x² + 2 bo'lsa, f(-2) ning qiymatini toping.",
+    "A": "18",
+    "B": "14",
+    "C": "-14",
+    "D": "-18",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = (x-3) / (x²-1) funksiyasining aniqlanish sohasi quyidagilardan qaysi biri?",
+    "A": "D(f): (-∞; -1) ∪ (-1; 1) ∪ (1; +∞) ko‘rinishida aniqlanadi.",
+    "B": "D(f): (-∞; -3) ∪ (-3; 3) ∪ (3; +∞) ko‘rinishida aniqlanadi.",
+    "C": "D(f): (-∞; -1) ∪ (1; +∞) kabi oraliqlardan iborat bo‘ladi.",
+    "D": "D(f): (-∞; +∞) butun haqiqiy sonlar to‘plami bo‘lib qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik tahlilda funksiyalar asosan necha xil usulda beriladi?",
+    "A": "3 xil asosiy usulda",
+    "B": "5 xil asosiy usulda",
+    "C": "2 xil asosiy usulda",
+    "D": "4 xil asosiy usulda",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘zgaruvchilar orasidagi bog‘lanish formulalar yordamida ifodalanishi qanday usul deyiladi?",
+    "A": "Analitik berilish usuli",
+    "B": "Geometrik berilish usuli",
+    "C": "Statistik berilish usuli",
+    "D": "Jadvalli berilish usuli",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning jadval ko‘rinishida berilishi amaliyotda asosan qaysi maqsadda keng qo‘llaniladi?",
+    "A": "Tajriba natijalarini yozishda",
+    "B": "Teoremalarni isbot qilishda",
+    "C": "Grafik tenglamani tuzishda",
+    "D": "Hosilalarni tez hisoblashda",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = 5x² + 10x va g(x) = -5x bo‘lsa, (f/g)(x) bo‘linmaning natijasini toping.",
+    "A": "-x - 2 ga teng",
+    "B": "-x + 2 ga teng",
+    "C": "x - 2 ga teng",
+    "D": "x + 2 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi berilgan funksiyalardan qaysi biri juft funksiya hisoblanadi?",
+    "A": "f(x) = x⁴ - 6x² + 7",
+    "B": "f(x) = x⁵ - 10x³ + 2",
+    "C": "f(x) = x³ - 4x² + 1",
+    "D": "f(x) = x⁷ + 2x⁵ - 3",
+    "javob": "A"
+  },
+  {
+    "savol": "y = 2x² + 5x - 1 funksiyaning x = 2 bo‘lgandagi qiymatini toping.",
+    "A": "17 ga teng bo‘ladi",
+    "B": "15 ga teng bo‘ladi",
+    "C": "19 ga teng bo‘ladi",
+    "D": "13 ga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar funksiya uzluksiz boʻlsa, limitni toʻgʻridan-toʻgʻri qoʻshish usuli qanday qoʻllaniladi?",
+    "A": "Limitni topish uchun funksiya argumenti x oʻrniga uning yaqinlashayotgan qiymatini qoʻyamiz.",
+    "B": "Dastlab funksiyani soddalashtirib, keyin argumentning qiymatini qoʻyish orqali hisoblaymiz.",
+    "C": "Ajoyib limitlar formulasidan foydalanib, natijani toʻgʻridan-toʻgʻri yozib qoʻyishni anglatadi.",
+    "D": "Limitni aniqlash uchun L'Hôpital qoidasini bir necha marotaba ketma-ket qoʻllash usuli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Almashtirish (soddalashtirish) usuli limitlarni hisoblashda qanday holatlarda qoʻllaniladi?",
+    "A": "Toʻgʻridan-toʻgʻri qoʻyish natijasida 0/0 kabi aniqlanmaganliklar hosil boʻlganda qoʻllaniladi.",
+    "B": "Funksiya uzluksiz boʻlgan har qanday nuqtada limitni topish uchun asosiy usul hisoblanadi.",
+    "C": "Faqat trigonometrik funksiyalar bilan ishlayotganda va ularni soddalashtirish zarur boʻlganda.",
+    "D": "Agar funksiya grafigi toʻgʻri chiziq boʻlsa va uning burchak koeffitsiyentini aniqlash zarur boʻlsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "lim (x² − 3x) / x limitini hisoblang, bunda x → 0.",
+    "A": "-3",
+    "B": "3",
+    "C": "0",
+    "D": "aniqlanmagan",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning limiti deb nimaga aytiladi, uning matematik ta'rifiga ko'ra?",
+    "A": "Funksiya argumenti biror qiymatga yaqinlashganda, funksiya qiymati chegaraviy songa intilishiga.",
+    "B": "Funksiya grafigining qaysidir nuqtada uzilishga ega bo'lish holatiga nisbatan aytiladi.",
+    "C": "Funksiya qiymatining argumentning ixtiyoriy qiymatida doimiy bo'lishiga ishora qiladi.",
+    "D": "Funksiya argumentining o'zgarmas son bo'lib qolish holatini ifodalashda qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "limₓ→ₐ f(x) yozuvida “x → a” iborasi nimani anglatadi?",
+    "A": "x argumentining qiymati a soniga yaqinlashib kelishini anglatadi.",
+    "B": "x argumentining qiymati a soniga aniq teng ekanligini bildiradi.",
+    "C": "Funksiya grafigining a nuqtasida aniqlanganligini ko'rsatadi.",
+    "D": "x argumentining faqat musbat qiymatlarni qabul qilishini belgilaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Limitni to'g'ridan-to'g'ri qo'shish usuli qachon qo'llaniladi?",
+    "A": "Agar funksiya uzluksiz bo'lsa va limit nuqtasi uning aniqlanish sohasiga kirsa.",
+    "B": "Agar funksiya grafigi keskin burilish nuqtasiga ega bo'lsa va hosila mavjud bo'lmasa.",
+    "C": "Agar limitni hisoblash natijasida 0/0 yoki ∞/∞ ko'rinishidagi aniqmaslik kelib chiqsa.",
+    "D": "Agar funksiyaning aniqlanish sohasi juda murakkab bo'lsa va uning hosilasini topish qiyin bo'lsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Hisoblang: lim sin(5x) / sin(7x)",
+    "A": "Ushbu ifodaning x nolga yaqinlashgandagi limiti 5/7 ga tengdir.",
+    "B": "Ushbu ifodaning x nolga yaqinlashgandagi limiti 7/5 ga tengdir.",
+    "C": "Ushbu ifodaning x nolga yaqinlashgandagi limiti 0 ga tengdir.",
+    "D": "Ushbu ifodaning x nolga yaqinlashgandagi limiti 1 ga tengdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = x funksiyasining hosilasi nimaga teng?",
+    "A": "1",
+    "B": "x",
+    "C": "0",
+    "D": "x²",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik sin x funksiyasining hosilasini toping.",
+    "A": "(sin x)' = cos x",
+    "B": "(sin x)' = -cos x",
+    "C": "(sin x)' = 1/cos x",
+    "D": "(sin x)' = sin x",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik tg x funksiyasining hosilasini toping.",
+    "A": "(tg x)' = 1/cos²x",
+    "B": "(tg x)' = -1/sin²x",
+    "C": "(tg x)' = cos²x",
+    "D": "(tg x)' = sin²x",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik funksiya cos x ning hosilasi qaysi funksiyaga teng boʻladi?",
+    "A": "cos x funksiyasining hosilasi -sin x funksiyasiga tengdir.",
+    "B": "cos x funksiyasining hosilasi sin x funksiyasiga tengdir.",
+    "C": "cos x funksiyasining hosilasi tg x funksiyasiga tengdir.",
+    "D": "cos x funksiyasining hosilasi sec²x funksiyasiga tengdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Asosi a boʻlgan koʻrsatkichli funksiya aˣ ning hosilasi qaysi formula orqali hisoblanadi?",
+    "A": "(aˣ)' hosilasi aˣ ⋅ ln a formula yordamida aniqlanadi.",
+    "B": "(aˣ)' hosilasi x ⋅ aˣ⁻¹ formula yordamida aniqlanadi.",
+    "C": "(aˣ)' hosilasi aˣ / ln a formula yordamida aniqlanadi.",
+    "D": "(aˣ)' hosilasi x ⋅ aˣ formula yordamida aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar y = 2x + 5 funksiyasining hosilasini topish talab qilinsa, natija nimaga teng boʻladi?",
+    "A": "y = 2x + 5 funksiyasining hosilasi 2 ga tengdir.",
+    "B": "y = 2x + 5 funksiyasining hosilasi 2x ga tengdir.",
+    "C": "y = 2x + 5 funksiyasining hosilasi 5 ga tengdir.",
+    "D": "y = 2x + 5 funksiyasining hosilasi 2x + 5 ga tengdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = cosx + 2sinx funksiyasining birinchi tartibli hosilasini toping.",
+    "A": "y' = -sinx + 2cosx ga teng boʻladi.",
+    "B": "y' = sinx - 2cosx ga teng boʻladi.",
+    "C": "y' = -sinx - 2cosx ga teng boʻladi.",
+    "D": "y' = cosx + sinx ga teng boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = f(x) funksiyasining n-tartibli hosilasi nima deb tushuniladi?",
+    "A": "Uning (n-1) tartibli hosilasidan olingan hosilaga aniq aytiladi.",
+    "B": "Funksiyaning n marta ketma-ket hosilasi olingan holatiga toʻgʻri aytiladi.",
+    "C": "Berilgan funksiyaning n-chi darajali polinom hosilasiga mos keladi.",
+    "D": "n sonining f(x) funksiyasiga nisbati orqali topiladigan qiymatdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = f(x) funksiyasining n-tartibli hosilasi qanday formula bilan ifodalanadi?",
+    "A": "y⁽ⁿ⁾ = [y⁽ⁿ⁻¹⁾]' formulasi bilan toʻgʻri tarzda ifodalash mumkin.",
+    "B": "y⁽ⁿ⁾ = (y')ⁿ⁻¹ formulasi bilan toʻgʻri tarzda ifodalash mumkin.",
+    "C": "y⁽ⁿ⁾ = n · y' formulasi bilan toʻgʻri tarzda ifodalash mumkin.",
+    "D": "y⁽ⁿ⁾ = [y⁽ⁿ⁺¹⁾]' formulasi bilan toʻgʻri tarzda ifodalash mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab funksiya (sin u)' ning hosilasi uchun toʻgʻri formula qaysi?",
+    "A": "cos u · u' koʻrinishidagi ifoda berilgan trigonometrik hosila uchun toʻgʻri hisoblanadi.",
+    "B": "-cos u · u' koʻrinishidagi ifoda berilgan trigonometrik hosila uchun toʻgʻri hisoblanadi.",
+    "C": "sin u · u' koʻrinishidagi ifoda berilgan trigonometrik hosila uchun toʻgʻri hisoblanadi.",
+    "D": "1 / cos u · u' koʻrinishidagi ifoda berilgan trigonometrik hosila uchun toʻgʻri hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab funksiya (cos u)' ning hosilasi uchun toʻgʻri formula qaysi?",
+    "A": "-sin u · u' koʻrinishidagi ifoda berilgan trigonometrik hosila uchun toʻgʻri hisoblanadi.",
+    "B": "sin u · u' koʻrinishidagi ifoda berilgan trigonometrik hosila uchun toʻgʻri hisoblanadi.",
+    "C": "cos u · u' koʻrinishidagi ifoda berilgan trigonometrik hosila uchun toʻgʻri hisoblanadi.",
+    "D": "1 / sin u · u' koʻrinishidagi ifoda berilgan trigonometrik hosila uchun toʻgʻri hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab funksiya (arctg u)' ning hosilasi uchun toʻgʻri formula qaysi?",
+    "A": "(1 / (1+u²)) · u' koʻrinishidagi ifoda toʻgʻri invers trigonometrik hosila hisoblanadi.",
+    "B": "-(1 / (1+u²)) · u' koʻrinishidagi ifoda toʻgʻri invers trigonometrik hosila hisoblanadi.",
+    "C": "(1 / √(1-u²)) · u' koʻrinishidagi ifoda toʻgʻri invers trigonometrik hosila hisoblanadi.",
+    "D": "-(1 / √(1-u²)) · u' koʻrinishidagi ifoda toʻgʻri invers trigonometrik hosila hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab funksiya (arcctg u)' ning hosilasi uchun to'g'ri formulani aniqlang.",
+    "A": "-(1 / (1+u²)) · u' formula orqali hisoblanadi.",
+    "B": "(1 / (1+u²)) · u' formula orqali hisoblanadi.",
+    "C": "-(1 / √(1+u²)) · u' formula orqali hisoblanadi.",
+    "D": "-(1 / (1-u²)) · u' formula orqali hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "n! (n faktorial) ning ta'rifi qaysi javobda to'g'ri keltirilgan?",
+    "A": "Bu 1 dan n gacha bo'lgan barcha natural sonlar ko'paytmasining qisqa yozilishi.",
+    "B": "Bu 1 dan n gacha bo'lgan barcha toq sonlar yig'indisining qisqa yozilishi.",
+    "C": "Bu 1 dan n gacha bo'lgan barcha juft sonlar ko'paytmasining qisqa yozilishi.",
+    "D": "Bu n sonining o'zidan olingan hosilasining qisqa ifodalanishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya f(x) ning (a,b) intervalda oʻsuvchi boʻlishi uchun qanday shart bajarilishi zarur va etarli?",
+    "A": "Har bir x∈(a,b) uchun uning hosilasi f'(x) ≥ 0 boʻlishi zarur va etarli.",
+    "B": "Har bir x∈(a,b) uchun uning hosilasi f'(x) ≤ 0 boʻlishi zarur va etarli.",
+    "C": "Har bir x∈(a,b) uchun uning hosilasi f'(x) = 0 boʻlishi zarur va etarli.",
+    "D": "Har bir x∈(a,b) uchun uning hosilasi f'(x) ≠ 0 boʻlishi zarur va etarli.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning ekstremum nuqtalari deganda qanday nuqtalar tushuniladi?",
+    "A": "Funksiya oʻzining eng yuqori yoki eng past qiymatiga erishadigan nuqtalarga aytiladi.",
+    "B": "Funksiyaning hosilasi nolga teng boʻlgan yoki mavjud boʻlmagan barcha nuqtalarga aytiladi.",
+    "C": "Funksiya grafigi egilishga ega boʻlgan yoki qabariqlik yoʻnalishini oʻzgartirgan nuqtalarga aytiladi.",
+    "D": "Funksiya aniqlanish sohasining chekkasida joylashgan chegaraviy nuqtalarga aytiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = x³ – 3x² – 9x + 6 funksiyasining [-2;2] kesmadagi eng katta qiymati (maksimumi) nechaga teng?",
+    "A": "Eng katta qiymat y(-1) = 11 ga teng boʻladi.",
+    "B": "Eng katta qiymat y(2) = -16 ga teng boʻladi.",
+    "C": "Eng katta qiymat y(-2) = 4 ga teng boʻladi.",
+    "D": "Eng katta qiymat y(3) = -21 ga teng boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya hosilasi nolga teng boʻladigan (f'(x)=0) nuqtalarga qanday nom beriladi?",
+    "A": "Ushbu nuqtalar funksiyaning kritik nuqtalari deb yuritiladi, ular muhim ekstremumga.",
+    "B": "Ushbu nuqtalar funksiyaning monotonlik intervali deb ataladi, bu notoʻgʻri tushuncha.",
+    "C": "Ushbu nuqtalar funksiyaning ekstremal qiymatlari deb belgilanadi, bu oʻzgaruvchilar.",
+    "D": "Ushbu nuqtalar funksiyaning aniqlanish sohasi deb hisoblanadi, bu kengroq tushuncha.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning ekstremum nuqtalaridagi qiymatlari qanday ataladi?",
+    "A": "Funksiyaning bu nuqtalardagi qiymatlari funksiyaning ekstremali deyiladi.",
+    "B": "Funksiyaning bu nuqtalardagi qiymatlari kritik qiymatlar deb ataladi aslida.",
+    "C": "Funksiyaning bu nuqtalardagi qiymatlari monoton qiymatlar deb nomlanadi.",
+    "D": "Funksiyaning bu nuqtalardagi qiymatlari aniqlanish qiymatlari deb aytiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x³ – 6x² + 5 funksiyasi (4; +∞) oraliqda qanday xususiyatga ega ekanligini aniqlang.",
+    "A": "Ushbu oraliqda funksiya o'suvchi hisoblanadi.",
+    "B": "Ushbu oraliqda funksiya kamayuvchi hisoblanadi.",
+    "C": "Ushbu oraliqda funksiya kritik nuqtaga ega.",
+    "D": "Ushbu oraliqda funksiya ekstremum nuqtaga ega.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x³ – 6x² + 5 funksiyasi uchun mahalliy minimum nuqta qaysi?",
+    "A": "Funksiya x=4 nuqtada mahalliy minimumga erishadi.",
+    "B": "Funksiya x=0 nuqtada mahalliy minimumga erishadi.",
+    "C": "Funksiya x=1 nuqtada mahalliy minimumga erishadi.",
+    "D": "Funksiya x=-1 nuqtada mahalliy minimumga erishadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "z = 2x³ - y² funksiyasi uchun x=3 va y=-1 qiymatlarida z ning qiymatini toping.",
+    "A": "z = 2(3)³ - (-1)² = 2⋅27 - 1 = 53 ga teng boʻladi.",
+    "B": "z = 2(3)³ + (-1)² = 2⋅27 + 1 = 55 ga teng boʻladi.",
+    "C": "z = 2(3) - (-1) = 6 + 1 = 7 ga teng boʻladi, chunki daraja xato.",
+    "D": "z = (2⋅3)³ - (-1)² = 6³ - 1 = 216 - 1 = 215 boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "z = f(x,y) funksiyaning x oʻzgaruvchi boʻyicha xususiy hosilasi qanday topiladi?",
+    "A": "y ni oʻzgarmas deb hisoblab, funksiyani faqat x boʻyicha differensiallash orqali.",
+    "B": "x ni oʻzgarmas deb hisoblab, funksiyani faqat y boʻyicha differensiallash orqali.",
+    "C": "x va y ni bir vaqtda oʻzgaruvchi deb hisoblab, umumiy hosila topish orqali.",
+    "D": "Yagona oʻzgaruvchili funksiya sifatida differensiallash qoidalari qoʻllanilmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "u = eˣʸᶻ + y³ - 5z⁴ funksiyasining z boʻyicha xususiy hosilasini toping.",
+    "A": "∂u/∂z = xyeˣʸᶻ - 20z³ ga tengdir.",
+    "B": "∂u/∂z = yzeˣʸᶻ ga tengdir.",
+    "C": "∂u/∂z = xzeˣʸᶻ + 3y² ga tengdir.",
+    "D": "∂u/∂z = eˣʸᶻ + 3y² - 20z³ ga tengdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "u = x² + 4y³ - 2xyz⁴ funksiyasining x boʻyicha xususiy hosilasini toping.",
+    "A": "∂u/∂x = 2x - 2yz⁴ ga tengdir.",
+    "B": "∂u/∂x = 12y² - 2xz⁴ ga tengdir.",
+    "C": "∂u/∂x = -8xyz³ ga tengdir.",
+    "D": "∂u/∂x = 2x + 12y² - 8xyz³ ga tengdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "z = 3x² – y³x funksiyasida x=–2 va y=1 qiymatlari uchun xususiy qiymat nechaga teng?",
+    "A": "z = 3(–2)² – (1)³(–2) = 3·4 – (–2) = 12 + 2 = 14 toʻgʻri hisoblangan qiymatdir.",
+    "B": "z = 3(–2)² + (1)³(–2) = 3·4 + (–2) = 10 bu funksiyaning qiymatini xato koʻrsatadi.",
+    "C": "z = (3·(–2))² – (1)³(–2) = 36 + 2 = 38 bu notoʻgʻri qavslarni qoʻllash natijasidir.",
+    "D": "z = 3(–2) – (1)(–2) = –6 + 2 = –4 bu funksiyaning xususiy qiymati emasligini bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdimot rejasiga koʻra, birinchi bandda qaysi mavzu muhokama qilinadi?",
+    "A": "Ko'p o'zgaruvchili funksiya tushunchasi va uning ta'rifini chuqur tahlil qilish.",
+    "B": "Funksiyalarning xususiy hosilalarini hisoblash usullari va misollari.",
+    "C": "Bir o'zgaruvchili funksiyalarning hosilalarini qayta ko'rib chiqish jarayoni.",
+    "D": "Ko'p o'zgaruvchili funksiya ustida asosiy matematik amallar oʻrganilishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "u = x² + 4y³ – 2xyz⁴ funksiyasi uchun ∂u/∂y xususiy hosilasini toping.",
+    "A": "∂u/∂y = 12y² – 2xz⁴, chunki x va z doimiy deb olingan holda hisoblangan.",
+    "B": "∂u/∂y = 2x – 2yz⁴, chunki bu x boʻyicha hosilaning notoʻgʻri natijasi.",
+    "C": "∂u/∂y = -8xyz³, chunki bu z boʻyicha hosilaning notoʻgʻri natijasi.",
+    "D": "∂u/∂y = x² + 12y² – 2xyz⁴, chunki birinchi haddan hosila notoʻgʻri hisoblangan.",
+    "javob": "A"
+  }
+]

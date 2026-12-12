@@ -1,0 +1,1482 @@
+[
+  {
+    "savol": "Quyidagi sonlar ketma-ketliklaridan qaysi biri xₙ = (-1)ⁿ formula bilan to'g'ri ifodalanadi va uning hadlari qanday?",
+    "A": "xₙ = (-1)ⁿ : -1, 1, -1, ..., (-1)ⁿ, ... ko'rinishidagi ketma-ketlikdir.",
+    "B": "xₙ = 1/n : 1, 1/2, 1/3, ..., 1/n, ... ko'rinishidagi ketma-ketlik hisoblanadi.",
+    "C": "xₙ = √n : 1, √2, √3, ..., √n, ... ko'rinishidagi ketma-ketlikdan iboratdir.",
+    "D": "xₙ = 1 : 1, 1, 1, ..., 1, ... ko'rinishidagi barcha hadlari musbat ketma-ketlikdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "xₙ = n / (4 + n²) ketma-ketligi yuqoridan chegaralanganligini isbotlashda qaysi tengsizlik asosiy ahamiyatga ega?",
+    "A": "0 ≤ (n-2)² = n² - 4n + 4 munosabatidan 4n ≤ 4 + n² ga, undan esa n / (4 + n²) ≤ 1/4 ga o'tiladi.",
+    "B": "xₙ &gt; 0 tengsizligi bu ketma-ketlikning musbat ekanligini ko'rsatish uchun xizmat qiladi.",
+    "C": "xₙ hadlari har doim 0 dan katta ekanligini ifodalovchi universal tengsizlikdir.",
+    "D": "Barcha n ∈ N uchun xₙ ning qiymati har doim 1 dan kichik ekanligini tasdiqlovchi shartdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik funksiya umumiy holda qanday akslantirish qoidasi orqali aniqlanadi va belgilanadi?",
+    "A": "X toʻplamdagi har bir x songa Y toʻplamdan bitta y son mos qoʻyuvchi f:x→y qoidasi.",
+    "B": "Y toʻplamdagi har bir y songa X toʻplamdan bitta x son mos qoʻyuvchi teskari akslantirish qoidasi.",
+    "C": "X toʻplam elementlari va Y toʻplam elementlari o'rtasidagi ixtiyoriy munosabat.",
+    "D": "Faqat bir xil qiymatlarni qaytaruvchi o'zgarmas sonlar to'plamidan iborat qoida.",
+    "javob": "A"
+  },
+  {
+    "savol": "`f(x) = (x² - 16) / (x² - 4x)` funksiyasining `x → 4` dagi limiti qanchaga teng bo'ladi?",
+    "A": "Limitning qiymati 2 ga teng.",
+    "B": "Limitning qiymati 0 ga teng.",
+    "C": "Limitning qiymati 4 ga teng.",
+    "D": "Limit mavjud emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "`f(x) = sin(x) / x` funksiyasining `x → 0` dagi limiti qanchaga teng bo'ladi?",
+    "A": "Limitning qiymati 1 ga teng.",
+    "B": "Limitning qiymati 0 ga teng.",
+    "C": "Limitning qiymati cheksizlikka intiladi.",
+    "D": "Limit mavjud emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar {xₙ} ketma-ketligi berilgan boʻlsa, uning yuqoridan chegaralangan deyilishi uchun qanday shart bajarilishi lozim?",
+    "A": "Shunday oʻzgarmas M soni mavjud boʻlsaki, ixtiyoriy xₙ uchun xₙ ≤ M tengsizlik bajarilishi shart.",
+    "B": "Shunday oʻzgarmas m soni mavjud boʻlsaki, ixtiyoriy xₙ uchun xₙ ≥ m tengsizlik bajarilishi shart.",
+    "C": "Har bir ε &gt; 0 uchun shunday N soni mavjud boʻlsaki, n &gt; N uchun |xₙ - a| &lt; ε boʻlishi kerak.",
+    "D": "Ketma-ketlikning barcha hadlari 0 dan katta boʻlishi va cheksiz oʻsishi kerakligi koʻzda tutiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x² / (x² - x) funksiyaning x₀ = 1 nuqtadagi limitini hisoblang.",
+    "A": "Mavjud emas.",
+    "B": "1 ga teng.",
+    "C": "0 ga teng.",
+    "D": "2 ga teng.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = f(x) ifodasida 'y' qaysi turdagi o'zgaruvchini ifodalaydi va uning vazifasi nima?",
+    "A": "Erksiz o'zgaruvchi (funksiya) bo'lib, uning qiymati x ga bog'liqdir doimo.",
+    "B": "Erkli o'zgaruvchi (argument) bo'lib, uning qiymatlari mustaqil ravishda tanlanadi.",
+    "C": "Funksiyani ifodalovchi qoida bo'lib, x va y o'rtasidagi bog'liqlikni aniqlaydi.",
+    "D": "Berilgan funksiyaning aniqlanish sohasi bo'lib, x ning barcha mumkin bo'lgan qiymatlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = (x-1)⁄(x²-1) bo'lsa, f(4) ning qiymati nechaga teng bo'ladi?",
+    "A": "f(4) ning qiymati 1⁄5 ga tengdir, bu to'g'ri hisoblangan kasr natijasidir.",
+    "B": "f(4) ning qiymati 3 ga tengdir, bu kasrni soddalashtirish jarayonidagi xatodir.",
+    "C": "f(4) ning qiymati 4⁄16 ga tengdir, bu noto'g'ri hisoblangan darajadir.",
+    "D": "f(4) ning qiymati 3⁄15 ga tengdir, bu soddalashtirilmagan kasr ko'rinishidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyalar real muammolarni yechishda qaysi amaliy sohalarda keng qo'llaniladi?",
+    "A": "Fizika, iqtisodiyot, texnika hamda boshqa amaliy sohalarda real muammolarni yechishda.",
+    "B": "Falsafa, she'riyat, musiqa nazariyasi hamda gumanitar fanlar doirasida asosan nazariy yechimlarda.",
+    "C": "Tarix, arxeologiya, etnografiya hamda ijtimoiy fanlar bo'yicha ma'lumotlarni tahlil qilishda.",
+    "D": "San'atshunoslik, adabiyotshunoslik, tilshunoslik kabi faqat ijodiy yo'nalishlarda qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = -1/(x²-1) funksiyasi berilgan boʻlsa, f(4) ning qiymatini hisoblang.",
+    "A": "-1/15, chunki x oʻrniga 4 qoʻyilganda -1/(4²-1) = -1/15 natijasi hosil boʻladi.",
+    "B": "1/15, chunki x oʻrniga 4 qoʻyilganda -1/(4²+1) = -1/17 emas, 1/15 boʻlishi kerak.",
+    "C": "-1/16, chunki x oʻrniga 4 qoʻyilganda -1/(4²) = -1/16 natijasi kelib chiqadi.",
+    "D": "1/16, chunki x oʻrniga 4 qoʻyilganda 1/(4²+1) = 1/17 emas, 1/16 boʻlishi kerak.",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi ajoyib limit qaysi asosiy trigonometrik formula orqali ifodalanadi?",
+    "A": "lim_{x→0} (sin x / x) = 1 tengligi orqali",
+    "B": "lim_{x→0} (cos x / x) = 1 tengligi orqali",
+    "C": "lim_{x→0} (tg x / x²) = 1 tengligi orqali",
+    "D": "lim_{x→0} (ctg x / x) = 1 tengligi orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi turdagi ajoyib limit natijasida hosil bo‘ladigan e soni taxminan nechaga teng?",
+    "A": "2.718 ga teng",
+    "B": "3.141 ga teng",
+    "C": "1.414 ga teng",
+    "D": "0.577 ga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematikada e soni qanday nomlanuvchi logarifm asosi sifatida keng ishlatiladi?",
+    "A": "Tabiiy logarifm asosi sifatida",
+    "B": "O‘nli logarifm asosi sifatida",
+    "C": "Ikkilik logarifm asosi sifatida",
+    "D": "Umumiy logarifm asosi sifatida",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar limitni hisoblashda 'Almashtirish (soddalashtirish)' usuli kerak bo'lsa, kasrli funksiyalarda qanday harakat qilish lozim?",
+    "A": "Kasrlarni qisqartirish orqali, ortiqcha ko'paytuvchilarni yo'qotish orqali.",
+    "B": "Argument x ni cheksizlikka intiluvchi deb qabul qilish orqali.",
+    "C": "Funksiyani doimiy songa tenglashtirish va shu sonni javob deb olish.",
+    "D": "Limitni doimo nolga teng deb hisoblash, chunki kasr soddalashadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi ajoyib limitning asosiy formulasi qaysi shaklda yoziladi va uning qiymati nechaga teng?",
+    "A": "limₓ→₀ (sin x / x) = 1 tengligi asosiy formula hisoblanadi.",
+    "B": "limₓ→₀ (cos x / x) = 1 tengligi asosiy formula hisoblanadi.",
+    "C": "limₓ→₀ (tan x / x) = 0 tengligi asosiy formula hisoblanadi.",
+    "D": "limₓ→₀ (arcsin x / x) = 0 tengligi asosiy formula hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik doimiy 'e' sonining taxminiy qiymati va uning matematikadagi ahamiyati nimada?",
+    "A": "e ≈ 2.718, u tabiiy logarifm asosi sifatida keng qo'llaniladi.",
+    "B": "e ≈ 3.141, u doira aylana uzunligini diametriga nisbatini bildiradi.",
+    "C": "e ≈ 1.618, u 'oltin nisbat' deb nomlanuvchi matematik doimiydir.",
+    "D": "e ≈ 0.577, u Eyler-Maskeroni doimiysi bo'lib, faqat nazariy ahamiyatga ega.",
+    "javob": "A"
+  },
+  {
+    "savol": "Lim f(x) = L yozuvida 'L' nimani anglatadi, bu yerda x → a?",
+    "A": "'L' funksiyaning argument x 'a' ga yaqinlashganda qabul qiladigan chegaraviy qiymatini ifodalaydi.",
+    "B": "'L' funksiyaning argument x 'a' ga yaqinlashganda qabul qiladigan boshlang'ich qiymatini ifodalaydi.",
+    "C": "'L' funksiyaning argument x 'a' ga yaqinlashganda qabul qiladigan doimiy sonini ifodalaydi.",
+    "D": "'L' funksiyaning argument x 'a' ga yaqinlashganda qabul qiladigan eng katta qiymatini ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chegaraviy qiymatlarni hisoblashning birinchi usuli qanday nomlanadi va u nimaga asoslanadi?",
+    "A": "Birinchi usul \"To'g'ridan-to'g'ri qo'yish\" deb ataladi va funksiya uzluksiz bo'lsa, x=a ni qo'yishga asoslanadi.",
+    "B": "Birinchi usul \"Kasrlarni qisqartirish\" deb ataladi va faqatgina kasrli funksiyalar uchun soddalashtirishni talab qiladi.",
+    "C": "Birinchi usul \"Ajoyib limitlardan foydalanish\" deb nomlanadi va trigonometrik funksiyalarda qo'llaniladi.",
+    "D": "Birinchi usul \"Bir tomonlama limitlarni hisoblash\" deb nomlanadi va x ning o'ng yoki chapdan yaqinlashishiga qaraydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qaysi holatda funksiyaning limiti to'g'ridan-to'g'ri qo'yish usuli bilan osongina hisoblanadi?",
+    "A": "Funksiya uzluksiz bo'lgan holatda, ya'ni x = a nuqtasida funksiya aniqlangan va uzilishga ega emas.",
+    "B": "Funksiya uzilishga ega bo'lgan holatda, ya'ni x = a nuqtasida funksiya qiymati mavjud emas yoki aniqlanmagan.",
+    "C": "Funksiya trigonometrik ifodalardan tarkib topgan holatda, chunki ular har doim uzluksiz hisoblanadi.",
+    "D": "Funksiya cheksizlikka intilgan holatda, chunki bunday limitlarni har doim bevosita topish mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "2-turdagi ajoyib limitlardan biri bo'lgan lim (1 + 1/x)ˣ formulasi x qaysi qiymatga intilganda qo'llaniladi?",
+    "A": "lim (1 + 1/x)ˣ = e formulasi x cheksizlikka intilganda (x → ∞) qo'llaniladigan ajoyib limitdir.",
+    "B": "lim (1 + 1/x)ˣ = e formulasi x nolga intilganda (x → 0) qo'llaniladigan muhim ajoyib limitdir.",
+    "C": "lim (1 + 1/x)ˣ = e formulasi x birga intilganda (x → 1) qo'llaniladigan muhim ajoyib limitdir.",
+    "D": "lim (1 + 1/x)ˣ = e formulasi x har qanday musbat songa intilganda qo'llaniladigan aniq limitdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) funksiya (a, b) oraliqda differensiallanuvchi bo'lsa, uning qat'iy o'suvchi bo'lishi uchun qanday shart bajarilishi kerak?",
+    "A": "∀x ∈ (a, b) da f'(x) &gt; 0 bo'lishi",
+    "B": "∀x ∈ (a, b) da f'(x) &lt; 0 bo'lishi",
+    "C": "∀x ∈ (a, b) da f'(x) = 0 bo'lishi",
+    "D": "∀x ∈ (a, b) da f'(x) ≥ 0 bo'lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) funksiya (a, b) oraliqda differensiallanuvchi bo'lsa, uning qat'iy kamayuvchi bo'lishi uchun qanday shart bajarilishi kerak?",
+    "A": "∀x ∈ (a, b) da f'(x) &lt; 0 bo'lishi",
+    "B": "∀x ∈ (a, b) da f'(x) &gt; 0 bo'lishi",
+    "C": "∀x ∈ (a, b) da f'(x) = 0 bo'lishi",
+    "D": "∀x ∈ (a, b) da f'(x) ≤ 0 bo'lishi",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x²/10 - ln x funksiyasi qaysi oraliqda kamayuvchi bo'ladi?",
+    "A": "(0, √5] oraliqda",
+    "B": "[√5, +∞) oraliqda",
+    "C": "(-∞, 0) oraliqda",
+    "D": "(√5, +∞) oraliqda",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = -ln x funksiyasining monotonlik oraliqlarini aniqlang.",
+    "A": "(0, +∞) oraliqda qat'iy kamayuvchi",
+    "B": "(0, +∞) oraliqda qat'iy o'suvchi",
+    "C": "(-∞, 0) oraliqda qat'iy kamayuvchi",
+    "D": "(-∞, +∞) oraliqda qat'iy o'suvchi",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x²/10 funksiyasi qaysi oraliqda kamayuvchi bo'ladi?",
+    "A": "(-∞, 0] oraliqda",
+    "B": "[0, +∞) oraliqda",
+    "C": "(-∞, +∞) oraliqda",
+    "D": "Faqat x = 0 nuqtada",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning hosilasi f'(x) ≥ 0 bo'lsa, funksiyaning monotonlik xarakteri qanday bo'ladi?",
+    "A": "F'(x) ≥ 0 bo'lsa, f(x) funksiyasi ko'rsatilgan oraliqda o'suvchi hisoblanadi.",
+    "B": "F'(x) ≥ 0 bo'lsa, f(x) funksiyasi ko'rsatilgan oraliqda kamayuvchi hisoblanadi.",
+    "C": "F'(x) ≥ 0 bo'lsa, f(x) funksiyasi ko'rsatilgan oraliqda qat'iy kamayuvchidir.",
+    "D": "F'(x) ≥ 0 bo'lsa, f(x) funksiyasi ko'rsatilgan oraliqda qat'iy o'suvchidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = 1/x funksiyasi x=0 nuqtada qanday uzilishga ega, uning turi qanday?",
+    "A": "Bu funksiya x=0 nuqtada aniqlanmagan va limiti cheksiz boʻlgan ikkinchi tur uzilish.",
+    "B": "Chap va oʻng limitlar mavjud boʻlib, ular teng emasligi sababli birinchi tur uzilish.",
+    "C": "Funksiya x=0 nuqtada uzluksizdir, chunki uning limiti shu nuqtadagi qiymatiga teng.",
+    "D": "Funksiyaning grafik tasviri uzluksiz davom etadi, ammo nuqtada qiymati aniqlanmagan.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = 1/x + x² + 2x⁴ funksiyasi berilgan boʻlsa, f(1) ning qiymatini hisoblang.",
+    "A": "f(1) ning qiymati 4 ga tengdir, chunki x oʻrniga 1 qoʻyib toʻgʻri hisoblangan.",
+    "B": "f(1) ning qiymati 1 ga tengdir, chunki faqat birinchi hadning oʻzi inobatga olingan.",
+    "C": "f(1) ning qiymati 3 ga tengdir, chunki hadlarning faqat yigʻindisi xatosiz bajarilgan.",
+    "D": "f(1) ning qiymati 0 ga tengdir, chunki x=1 nuqtada funksiya aniqlanmagan deb hisoblangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya y = f(x) nuqtada uzluksiz deyilishi uchun asosiy shart nima, limit tushunchasiga asoslangan ta'rifini ayting?",
+    "A": "Agar funksiyaning x→a dagi limiti f(a) qiymatiga teng boʻlsa, ya'ni lim f(x) = f(a) boʻlsa, u uzluksizdir.",
+    "B": "Agar funksiya x=a nuqtada faqatgina aniqlangan boʻlsa, ammo limit qiymati farqli boʻlsa ham uzluksiz boʻladi.",
+    "C": "Agar funksiyaning x→a dagi oʻng va chap limitlari mavjud boʻlib, ular nolga teng boʻlsa, u uzluksizdir.",
+    "D": "Agar funksiyaning x→a dagi limiti cheksizlikka intilsa, u holda funksiya shu nuqtada har doim uzluksiz deb hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning uzilish nuqtalari deb qanday nuqtalarga aytiladi?",
+    "A": "Funksiya uzluksiz boʻlmagan barcha nuqtalar uzilish nuqtalari deb ta'riflanadi.",
+    "B": "Funksiya hosilasi nolga teng boʻlgan nuqtalar uzilish nuqtalari deb nomlanadi, bu tushuncha notoʻgʻri.",
+    "C": "Funksiya x=0 nuqtada aniqlanmagan nuqtalar uzilish nuqtalari hisoblanadi, boshqa nuqtalar emas.",
+    "D": "Funksiya x oʻqini kesib oʻtgan nuqtalar uzilish nuqtalari deb ataladi, bu tushuncha chegarali emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning uzilish nuqtalari nechta asosiy turga boʻlinadi va ular qanday nomlanadi?",
+    "A": "Uzilish nuqtalari ikki xil boʻladi: birinchi tur uzilish (sakrashli) va ikkinchi tur uzilish (cheksiz/noaniq).",
+    "B": "Uzilish nuqtalari uch xil boʻladi: sodda, murakkab va tasodifiy uzilish turlari mavjuddir.",
+    "C": "Uzilish nuqtalari toʻrt xil boʻladi: analitik, jadval, grafik va kompyuter uzilish turlari mavjuddir.",
+    "D": "Uzilish nuqtalari faqat bir xil boʻladi, ya'ni faqat sakrashli uzilishlar mavjud boʻladi, boshqa tur yoʻq.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x va g(x) = x + 2 funksiyalar berilgan. x = 1 da f(x)g(x) koʻpaytmasining qiymatini toping.",
+    "A": "f(1)g(1) = (1)(1 + 2) = 1⋅3 = 3. Koʻpaytma qiymati 3 ga teng.",
+    "B": "f(1)g(1) = (1)(1 + 2) = 1⋅1 = 1. Koʻpaytma qiymati 1 ga teng.",
+    "C": "f(1)g(1) = (1)(1 + 2) = 0⋅3 = 0. Koʻpaytma qiymati 0 ga teng.",
+    "D": "f(1)g(1) = (1)(1 + 2) = 1⋅0 = 0. Koʻpaytma qiymati 0 ga teng.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematikada hosila funksiya grafigining nimasi sifatida qaraladi?",
+    "A": "teginuvchi chiziqning qiyaligi (burchak koeffitsiyenti) sifatida baholanadi",
+    "B": "kesishuvchi chiziqning uzunligi (masofasi) va yo'nalishini aniqlashda",
+    "C": "normal chiziqning oʻqlar bilan hosil qilgan burchak kattaligini bildiradi",
+    "D": "funksiya grafigining ekstremum nuqtalarini aniq ifodalash vositasi",
+    "javob": "A"
+  },
+  {
+    "savol": "ln x funksiyasining hosilasi nimaga teng?",
+    "A": "ln x funksiyasining hosilasi 1 / x ga teng boʻladi",
+    "B": "ln x funksiyasining hosilasi x ga teng boʻladi",
+    "C": "ln x funksiyasining hosilasi log e ga teng boʻladi",
+    "D": "ln x funksiyasining hosilasi ln x ga teng boʻladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Fizikada hosila yordamida qanday tushunchalar ifodalanadi va tahlil qilinadi?",
+    "A": "Fizikada hosila tezlik, tezlanish kabi harakat tushunchalarini ifodalaydi.",
+    "B": "Fizikada hosila issiqlik sigʻimi va solishtirma qarshilik kabi tushunchalarni ifodalaydi.",
+    "C": "Fizikada hosila kuch va energiya saqlanishi kabi fundamental tushunchalarni ifodalaydi.",
+    "D": "Fizikada hosila modda zichligi va uning agregat holatini aniqlashda qoʻllaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning hosilasi f'(x) uchun quyidagi ta'riflardan qaysi biri toʻgʻri hisoblanadi?",
+    "A": "f'(x) = lim (Δx→0) [f(x + Δx) − f(x)] / Δx",
+    "B": "f'(x) = lim (Δx→∞) [f(x + Δx) + f(x)] / Δx",
+    "C": "f'(x) = lim (Δx→0) [f(x) − f(x + Δx)] / Δx",
+    "D": "f'(x) = lim (Δx→∞) [f(x + Δx) − f(x)] / Δx",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikki funksiya yigʻindisi yoki ayirmasining hosilasi qanday topiladi, ya'ni (f(x) ± g(x))' teng?",
+    "A": "(f(x) ± g(x))' = f'(x) ± g'(x) qoidasiga koʻra topiladi.",
+    "B": "(f(x) ± g(x))' = f'(x) · g'(x) qoidasiga koʻra topiladi.",
+    "C": "(f(x) ± g(x))' = f(x) ± g(x) qoidasiga koʻra topiladi.",
+    "D": "(f(x) ± g(x))' = f(x) · g'(x) ± f'(x) · g(x) qoidasiga koʻra topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik funksiya sin(x) ning hosilasi qaysi funksiyaga teng boʻladi?",
+    "A": "(sin(x))' = cos(x) ga teng boʻladi.",
+    "B": "(sin(x))' = −cos(x) ga teng boʻladi.",
+    "C": "(sin(x))' = tg(x) ga teng boʻladi.",
+    "D": "(sin(x))' = 1/cos(x) ga teng boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Natural logarifm funksiyasi ln(x) ning hosilasi qaysi funksiyaga teng boʻladi?",
+    "A": "(ln(x))' = 1/x ga teng boʻladi.",
+    "B": "(ln(x))' = x ga teng boʻladi.",
+    "C": "(ln(x))' = eˣ ga teng boʻladi.",
+    "D": "(ln(x))' = log₁₀(x) ga teng boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik analizda mustaqil oʻzgaruvchi x ning differensiali qanday belgilanadi va nimani anglatadi?",
+    "A": "Bu dx deb belgilanadi va x oʻzgaruvchisining cheksiz kichik orttirmasiga teng deb qabul qilinadi.",
+    "B": "Bu Δx deb belgilanadi va x oʻzgaruvchisining maʼlum bir chekli oʻzgarishini ifodalaydi, odatda unchalik kichik emas.",
+    "C": "Bu x' deb belgilanadi va x oʻzgaruvchisining hosilasini vaqt boʻyicha hisoblangan tezligini koʻrsatadi.",
+    "D": "Bu dy deb belgilanadi va funksiyaning x oʻzgaruvchisiga nisbatan hosilasini vaqtga bogʻliq ravishda beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Natural logarifmik funksiya d(lnx) differensiali uchun toʻgʻri formula qaysi variantda berilgan?",
+    "A": "d(lnx) = (1 / x) dx, bu natural logarifmik funksiyaning hosilasi 1/x ekanligidan kelib chiqadi.",
+    "B": "d(lnx) = x dx, bu esa x ning differensiali bilan adashishdan kelib chiqqan notoʻgʻri formula hisoblanadi.",
+    "C": "d(lnx) = ln(x) dx, bu yerda funksiya hosilasi emas, balki funksiyaning oʻzi differensialga koʻpaytirilgan.",
+    "D": "d(lnx) = -1/x² dx, bu formula (1/x) ning hosilasiga oʻxshash, ammo lnx ning differensialiga toʻgʻri kelmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiy asosli logarifmik funksiya d(logₐ x) differensiali uchun toʻgʻri formula qaysi variantda berilgan?",
+    "A": "d(logₐ x) = (1 / (xlna)) dx, bu logₐ x funksiyasining hosilasi 1/(xlna) ekanligidan kelib chiqadi.",
+    "B": "d(logₐ x) = (x ∙ lna) dx, bu logarifmik funksiya differensiallash qoidalariga zid boʻlgan ifodadir.",
+    "C": "d(logₐ x) = (1 / x) dx, bu natural logarifm differensiali bilan adashish natijasida kelib chiqqan xato.",
+    "D": "d(logₐ x) = - (1 / (xlna)²) dx, bu esa notoʻgʻri daraja va ishora bilan berilgan, shuning uchun u xato.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = lnx funksiyasi berilgan boʻlsa, uning differensiali dy qanday boʻladi?",
+    "A": "dy = (1/x)dx, chunki lnx ning hosilasi 1/x ga teng boʻlib, dy = f'(x)dx formulasiga asosan shundaydir.",
+    "B": "dy = xdx, chunki lnx ning differensiali x ga teng degan xato tushunchadan kelib chiqqan, bu notoʻgʻri.",
+    "C": "dy = lnx dx, bu yerda funksiyaning oʻzi differensialga koʻpaytirilgan, bu esa toʻgʻri differensiallash emas.",
+    "D": "dy = (-1/x²)dx, bu formula 1/x ning hosilasiga oʻxshash, ammo lnx funksiyasining differensialiga mos kelmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = √x funksiyasining differensialini toping.",
+    "A": "f(x) = √x funksiyasining differensiali dy = (1 / 2√x) dx ga teng bo'ladi.",
+    "B": "f(x) = √x funksiyasining differensiali dy = (1 / √x) dx ga teng bo'ladi.",
+    "C": "f(x) = √x funksiyasining differensiali dy = 2√x dx ga teng bo'ladi.",
+    "D": "f(x) = √x funksiyasining differensiali dy = (x⁻¹/²) dx ga teng bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Differensiallar haqidagi xulosa qismida funksiyaning kichik o'zgarishlari qanday belgilanadi?",
+    "A": "Funksiyaning kichik o'zgarishlari Δy ≈ dy munosabati orqali taxminiy hisoblanadi.",
+    "B": "Funksiyaning kichik o'zgarishlari Δy = ∫dy munosabati orqali aniq hisoblanadi.",
+    "C": "Funksiyaning kichik o'zgarishlari Δy = f'(x) munosabati orqali faqat hosila bilan bog'lanadi.",
+    "D": "Funksiyaning kichik o'zgarishlari Δy = dx munosabati orqali mustaqil o'zgaruvchiga tenglashtiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Lopital qoidasini qo‘llashning ikkinchi muhim sharti nima, limit mavjud bo‘lganda?",
+    "A": "g(x) ning hosilasi, ya'ni g'(x), limit nuqtasida nolga teng bo‘lmasligi zarurdir.",
+    "B": "f(x) ning hosilasi, ya'ni f'(x), albatta birga teng bo‘lishi talab qilinadi, bu shart muhim.",
+    "C": "Har ikkala funksiyaning ikkinchi tartibli hosilasi ham mavjud va doimiy bo‘lishi kerak.",
+    "D": "g(x) funksiyasi nolga yaqinlashganda, f(x) funksiyasi cheksizlikka intilishi shartdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi limitni Lopital qoidasi yordamida hisoblang: lim (5x³ + 2x) / (2x³ − 7) (x → ∞). Natija qanday bo‘ladi?",
+    "A": "Limitni Lopital qoidasi bilan hisoblaganda javob 5/2 ga teng bo‘ladi (15/6 = 5/2).",
+    "B": "Bu limitni hisoblashda javob 0 ga teng bo‘ladi, chunki pastki qism yuqoriga nisbatan tezroq o‘sadi.",
+    "C": "Hisoblashlar natijasida ushbu limitning qiymati ∞ (cheksizlik) ga teng ekanligi kelib chiqadi.",
+    "D": "Limit mavjud emas, chunki funksiyaning xatti-harakati cheksizlikda noaniq bo‘lib qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi limitni Lopital qoidasi yordamida hisoblang: lim (e^(2x) − 1) / x (x → 0). Natija qanday bo‘ladi?",
+    "A": "Limitni Lopital qoidasi bilan hisoblaganda javob 2 ga teng bo‘ladi, chunki 2e⁰ = 2.",
+    "B": "Bu limitni hisoblashda javob 0 ga teng bo‘ladi, chunki e⁰-1 va x ham nolga intiladi.",
+    "C": "Hisoblashlar natijasida ushbu limitning qiymati 1 ga teng ekanligi har doim kelib chiqadi.",
+    "D": "Limit mavjud emas, chunki e^(2x) − 1 ifodasi x=0 da aniqlanmagan qiymat beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Lopital qoidasini qo‘llashda qanday muhim shartni har doim tekshirish zarurligi eslatilgan?",
+    "A": "Funksiyalar derivativga ega ekanligi va g'(x) ≠ 0 ekanligi kabi shartlarni tekshirish muhim.",
+    "B": "Funksiyalarning har ikkisi ham musbat qiymatlarni qabul qilishini doimiy ravishda kuzatish kerak.",
+    "C": "Limitning natijasi har doim butun son bo‘lishini ta'minlash uchun qo‘shimcha hisoblar bajarish.",
+    "D": "Funksiyalarning grafigi to‘g‘ri chiziq bo‘lishini yoki egri chiziqli emasligini aniqlash zarur.",
+    "javob": "A"
+  },
+  {
+    "savol": "lim (5 + 2x) / (2x³ − 7) (x → ∞) limitini hisoblash uchun Lopital qoidasining birinchi qadamida yuqori qismning hosilasi nima bo‘ladi?",
+    "A": "Yuqori qism (5 + 2x) ning hosilasi f'(x) = 2 ga teng bo‘ladi, chunki 5 o‘zgarmas son.",
+    "B": "Yuqori qism (5 + 2x) ning hosilasi f'(x) = 2x ga teng bo‘ladi, chunki 5 ning hosilasi 0.",
+    "C": "Yuqori qism (5 + 2x) ning hosilasi f'(x) = 5 ga teng bo‘ladi, chunki 2x ning hosilasi 0.",
+    "D": "Yuqori qism (5 + 2x) ning hosilasi f'(x) = 5 + 2 = 7 ga teng bo‘ladi, bu noto‘g‘ri hisob.",
+    "javob": "A"
+  },
+  {
+    "savol": "Lopital qoidasini qoʻllash uchun f(x) va g(x) funksiyalari qanday asosiy shartga ega boʻlishi kerak?",
+    "A": "Ikkala funksiya ham, ya'ni f(x) va g(x) derivativga ega bo'lishi shartdir.",
+    "B": "Faqat g(x) funksiyasi derivativga ega bo'lishi kifoya, f(x) uchun bu talab qilinmaydi.",
+    "C": "Bu qoida faqat to'g'ri chiziqli funksiyalar uchun qo'llaniladi, derivativ shart emas.",
+    "D": "Funksiyalar uzluksiz bo'lishi shart, lekin derivativga ega bo'lishi majburiy emasdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi hosila yordamida f''(x) &lt; 0 sharti funksiya grafigi haqida qanday ma'lumot beradi?",
+    "A": "Funksiya grafigining yuqoriga qavariq bo'lishini ko'rsatadi",
+    "B": "Funksiya grafigining pastga qavariq holatini aniqlab beradi",
+    "C": "Funksiya grafigining mutlaq minimum nuqtasini aniqlab beradi",
+    "D": "Funksiya grafigining o'zgarmas to'g'ri chiziq ekanini bildiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x³ - 3x² + 2 funksiyasining kamayish oralig'i to'g'ri ko'rsatilgan javobni toping.",
+    "A": "(0, 2) oralig'ida",
+    "B": "(-2, 0) oralig'ida",
+    "C": "(2, ∞) oralig'ida",
+    "D": "(-∞, 0) oralig'ida",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x³ - 3x² + 2 funksiyasining ikkinchi tartibli hosilasi f''(x) qanday ifodalanadi?",
+    "A": "f''(x) = 6x - 6",
+    "B": "f''(x) = 3x - 6",
+    "C": "f''(x) = 6x + 6",
+    "D": "f''(x) = 3x² - 6",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x⁴ - 4x² funksiyasining birinchi hosilasi f'(x) = 0 tenglamasining ildizlari qaysilar?",
+    "A": "x = 0 va x = ±√2",
+    "B": "x = 1 va x = ±2",
+    "C": "x = 0 va x = ±2",
+    "D": "x = 2 va x = -√2",
+    "javob": "A"
+  },
+  {
+    "savol": "Muhandislik amaliyotida hosila va funksiya grafiklari qaysi vazifani bajarishda kerak bo'ladi?",
+    "A": "Inshootlardagi yuklama va deformatsiya grafiklarini chizishda",
+    "B": "Materiallarning faqat kimyoviy tarkibini tahlil qilish ishida",
+    "C": "Konstruksiya detallarining umumiy sonini hisoblab chiqishda",
+    "D": "Binolarning tashqi rang dizayni parametrlarini rejalashtirishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Mustaqil bajarish uchun berilgan f(x) = x² funksiyasining ekstremumi haqidagi to'g'ri tasdiq qaysi?",
+    "A": "f'(x) = 2x bo'lib, x = 0 nuqtada funksiya minimumga ega",
+    "B": "f'(x) = 2x bo'lib, x = 0 nuqtada funksiya maksimumga ega",
+    "C": "f'(x) = x bo'lib, x = 0 nuqtada funksiya infleksiyaga ega",
+    "D": "f'(x) = 2 bo'lib, funksiyada hech qanday ekstremum mavjud emas",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar F'(x) = f(x) tenglik o‘rinli bo‘lsa, F(x) funksiya f(x) ga nisbatan qanday ataladi?",
+    "A": "f(x) funksiyaning boshlang‘ich funksiyasi",
+    "B": "f(x) funksiyaning birinchi tartibli hosilasi",
+    "C": "f(x) funksiyaning cheksiz kichik differensiali",
+    "D": "f(x) funksiyaning aniqlangan chegaraviy qiymati",
+    "javob": "A"
+  },
+  {
+    "savol": "Darajali funksiyani integrallashda (μ ≠ -1 bo‘lganda) ∫ x^μ dx ifodasi nimaga teng?",
+    "A": "(x^(μ+1))/(μ+1) + C",
+    "B": "(x^(μ-1))/(μ-1) + C",
+    "C": "(x^(μ+1))/(μ-1) + C",
+    "D": "(x^(μ-1))/(μ+1) + C",
+    "javob": "A"
+  },
+  {
+    "savol": "Asosiy integrallar jadvaliga muvofiq ∫ 1/√(1 - x²) dx integrali nimaga teng?",
+    "A": "arcsin x + C",
+    "B": "arccos x + C",
+    "C": "arctgx x + C",
+    "D": "arcctg x + C",
+    "javob": "A"
+  },
+  {
+    "savol": "a &gt; 0 va a ≠ 1 shartida ko‘rsatkichli funksiya uchun ∫ aˣ dx integrali nimaga teng?",
+    "A": "(aˣ)/(ln a) + C",
+    "B": "(aˣ)·(ln a) + C",
+    "C": "(aˣ)/(a + 1) + C",
+    "D": "(aˣ)/(x + 1) + C",
+    "javob": "A"
+  },
+  {
+    "savol": "Asosiy integrallar jadvaliga binoan ∫ 1/(cos²x) dx integralining qiymati nimaga teng?",
+    "A": "tg x + C natijasiga teng",
+    "B": "ctg x + C natijasiga teng",
+    "C": "-tg x + C natijasiga teng",
+    "D": "-ctg x + C natijasiga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar y = f(u) va u = g(x) boʻlsa, oʻzgaruvchilarni almashtirib integrallash formulasini toping.",
+    "A": "∫ f(g(x)) ⋅ g'(x) dx = ∫ f(u) du tenglik oʻrinli hisoblanadi.",
+    "B": "∫ f(g(x)) ⋅ f'(x) dx = ∫ g(u) du tenglikni ifodalaydi.",
+    "C": "∫ u(x)v'(x) dx = u(x)v(x) - ∫ v(x)u'(x) dx koʻrinishida boʻladi.",
+    "D": "∫ f(x)g(x) dx = f(x)g'(x) - ∫ f'(x)g(x) dx shaklida yoziladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "U = x va dv = sin(x) dx tanlangan holda, du va v qiymatlari nimaga teng boʻladi?",
+    "A": "du = dx va v = -cos(x) qiymatlari topiladi.",
+    "B": "du = sin(x) dx va v = -cos(x) qiymatlari topiladi.",
+    "C": "du = x dx va v = cos(x) qiymatlari topiladi.",
+    "D": "du = dx va v = cos(x) qiymatlari topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Integrallash tushunchasi fizikada qanday amaliy masalalarda qoʻllaniladi?",
+    "A": "Elektr maydon va potentsialni hisoblashda keng qoʻllaniladi.",
+    "B": "Tezlik va tezlanishni differensiallashda muhim ahamiyatga ega.",
+    "C": "Harakat qonunlarining hosilalarini aniqlash uchun ishlatiladi.",
+    "D": "Geometrik shakllarning perimetrini topishda yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar t = x² boʻlsa, ∫2xcos(x²)dx integralida dt qanday ifodalanadi?",
+    "A": "dt = 2x dx tengligi oʻzgaruvchini toʻgʻri almashtirish uchun zarurdir.",
+    "B": "dt = x dx tengligi hisoblashda notoʻgʻri natijaga olib kelishi mumkin.",
+    "C": "dt = 2 dx tengligi differensiallashning asosiy qoidalariga mos kelmaydi.",
+    "D": "dt = x² dx tengligi differensial tenglamalarni yechishda qoʻllanilmaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boʻlaklab integrallash usuli qanday differensiallash qoidasi asosida kelib chiqqan?",
+    "A": "Ikki funksiyaning koʻpaytmasini differensiallash qoidasi asosida shakllangan.",
+    "B": "Murakkab funksiyani differensiallash qoidasiga bevosita bogʻliqdir.",
+    "C": "Teskari funksiyaning hosilasini topish qoidasi bilan uzviy bogʻlangan.",
+    "D": "Funksiya boʻlinmasini differensiallash qoidasining aksidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boʻlaklab integrallashning umumiy formulasi qaysi variantda toʻgʻri koʻrsatilgan?",
+    "A": "∫udv = uv - ∫vdu koʻrinishida boʻlib, u va v funksiyalar hisoblanadi.",
+    "B": "∫uvdu = u + v - ∫vdu koʻrinishida boʻlib, u va v funksiyalar hisoblanadi.",
+    "C": "∫uv = uv - ∫vdu koʻrinishida boʻlib, u va v funksiyalar hisoblanadi.",
+    "D": "∫udv = uv + ∫vdu koʻrinishida boʻlib, u va v funksiyalar hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kengaytirilgan trigonometrik integral formulalariga koʻra, ∫ sin²xdx ning yechimi qaysi ifodaga teng?",
+    "A": "x/2 − sin(2x)/4 + C",
+    "B": "x/2 + sin(2x)/4 + C",
+    "C": "x/2 − cos(2x)/4 + C",
+    "D": "x/2 + cos(2x)/4 + C",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik integrallashning kengaytirilgan formulalariga asosan, ∫ cos²xdx qaysi ifodaga teng?",
+    "A": "x/2 + sin(2x)/4 + C",
+    "B": "x/2 − sin(2x)/4 + C",
+    "C": "x/2 + cos(2x)/4 + C",
+    "D": "x/2 − cos(2x)/4 + C",
+    "javob": "A"
+  },
+  {
+    "savol": "Trigonometrik funksiyalarni integrallash fizikada asosan qanday jarayonlarni tahlil qilish uchun ishlatiladi?",
+    "A": "Toʻlqinlar va tebranishlar (sinusoidal signallar) integrallarini hisoblash.",
+    "B": "Termodinamik issiqlik almashinuv qonunlarini tadqiq qilishda.",
+    "C": "Gravitatsion maydon kuchlanishi va taʼsirini aniqlashda.",
+    "D": "Yadro reaksiyalari kinetikasini matematik modellashtirishda.",
+    "javob": "A"
+  },
+  {
+    "savol": "∫ (tgx + sinx)dx integralini hisoblang, bunda tgx ning integrali −ln|cosx| ga teng.",
+    "A": "−ln|cosx| − cosx + C",
+    "B": "ln|cosx| − cosx + C",
+    "C": "−ln|cosx| + cosx + C",
+    "D": "ln|cosx| + cosx + C",
+    "javob": "A"
+  },
+  {
+    "savol": "sin²x funksiyasining kengaytirilgan aniqmas integral formulasi qaysi?",
+    "A": "x/2 − sin(2x)/4 + C",
+    "B": "x/2 + sin(2x)/4 + C",
+    "C": "−cos(2x)/2 + C",
+    "D": "sin(2x)/2 + C",
+    "javob": "A"
+  },
+  {
+    "savol": "Bo'laklab integrallash formulasining to'g'ri ko'rinishi qaysi?",
+    "A": "∫ udv = uv − ∫ vdu",
+    "B": "∫ udv = vu − ∫ duv",
+    "C": "∫ vdu = uv − ∫ udv",
+    "D": "∫ uvdu = u − ∫ dv",
+    "javob": "A"
+  },
+  {
+    "savol": "∫ dx / (3 + sinx) integralini oʻrin almashtirish usuli bilan yechishda 't' uchun qaysi oʻrniga qoʻyish qoʻllaniladi?",
+    "A": "t = tg(x/2) (yarim burchak formulasi)",
+    "B": "t = sinx (oddiy almashtirish)",
+    "C": "t = cosx (qoʻshimcha funksiya)",
+    "D": "t = x (oʻzgaruvchisiz almashtirish)",
+    "javob": "A"
+  },
+  {
+    "savol": "Riman yig'indisi yordamida aniq integral ta'riflanganda bo'linish parametri Δ qanday aniqlanadi?",
+    "A": "Barcha oraliqlar ichida eng katta uzunlikka ega bo'lgan oraliq qiymati sifatida",
+    "B": "Oraliq chetki chegaralarining yig'indisini oraliqlar soniga bo'lish orqali",
+    "C": "Har bir oraliqdagi funksiya qiymatlarining o'rta arifmetik ko'rsatkichi sifatida",
+    "D": "Bo'lingan kichik oraliqlar uzunliklarining umumiy yig'indisini olish orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniq integralning chiziqlilik xossasini ifodalovchi to'g'ri tenglikni aniqlang.",
+    "A": "∫ₐᵇ [αf(x) + βg(x)]dx = α∫ₐᵇ f(x)dx + β∫ₐᵇ g(x)dx",
+    "B": "∫ₐᵇ [αf(x) + βg(x)]dx = α∫ₐᵇ f(x)dx · β∫ₐᵇ g(x)dx",
+    "C": "∫ₐᵇ [αf(x) + βg(x)]dx = [α + β] · ∫ₐᵇ [f(x) + g(x)]dx",
+    "D": "∫ₐᵇ [αf(x) + βg(x)]dx = α∫ₐᵇ g(x)dx - β∫ₐᵇ f(x)dx",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniq integralda integrallash chegaralarining o'rni almashtirilsa, integral qiymati qanday o'zgaradi?",
+    "A": "Integralning ishorasi qarama-qarshisiga o'zgaradi",
+    "B": "Integralning qiymati o'zgarishsiz o'z holicha qoladi",
+    "C": "Integralning qiymati aynan nolga aylanib qoladi",
+    "D": "Integralning qiymati teskari miqdorga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Oraliq bo'yicha qo'shish (additivlik) xossasiga ko'ra, ∫ₐᵇ f(x)dx ifoda qaysi tenglikka teng bo'ladi?",
+    "A": "∫ₐᶜ f(x)dx + ∫_{c}^{b} f(x)dx",
+    "B": "∫ₐᶜ f(x)dx - ∫_{c}^{b} f(x)dx",
+    "C": "∫ₐᶜ f(x)dx · ∫_{c}^{b} f(x)dx",
+    "D": "∫ₐᶜ f(x)dx / ∫_{c}^{b} f(x)dx",
+    "javob": "A"
+  },
+  {
+    "savol": "∫₀¹ (x⁴ + 1)dx aniq integralining qiymatini hisoblang.",
+    "A": "6/5",
+    "B": "4/5",
+    "C": "7/5",
+    "D": "8/5",
+    "javob": "A"
+  },
+  {
+    "savol": "∫₀¹ x⁴ dx aniq integralining qiymatini hisoblang.",
+    "A": "1/5",
+    "B": "2/5",
+    "C": "1/4",
+    "D": "3/5",
+    "javob": "A"
+  },
+  {
+    "savol": "∫₋₁¹ (x² - x)dx aniq integralining qiymatini hisoblang.",
+    "A": "2/3",
+    "B": "4/3",
+    "C": "1/3",
+    "D": "5/3",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniq integral yordamida qanday asosiy geometrik va fizik kattaliklar hisoblanadi?",
+    "A": "Yuza, egri chiziq uzunligi va aylanish jismlarining hajmi hisoblanadi.",
+    "B": "Faqat sirt yuzasi va aylanish jismlarining sirt maydoni topiladi.",
+    "C": "Faqat egri chiziq uzunligi hamda funksiyaning maksimal nuqtasi.",
+    "D": "Faqat grafiklar kesishish nuqtasi va funksiyaning integral qiymati.",
+    "javob": "A"
+  },
+  {
+    "savol": "Grafigi ostidagi yoki ikki grafik orasidagi sohaning yuzasini topish formulasini ko'rsating.",
+    "A": "S = ∫ₐᵇ |f(x)|dx shaklidagi aniq integral yordamida hisoblanadi.",
+    "B": "L = ∫ₐᵇ √1 + [y'(x)]²dx formulasi orqali egri chiziq uzunligi.",
+    "C": "V = π ∫ₐᵇ [R(x)]²dx formulasi bilan aylanma jism hajmi belgilanadi.",
+    "D": "V = π ∫ₐᵇ xh(x)dx formulasi bilan silindrik qobiq hajmi aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Egri chiziqning uzunligini hisoblash uchun qaysi asosiy formula qo'llaniladi?",
+    "A": "L = ∫ₐᵇ √1 + [y'(x)]²dx formulasi egri chiziq uzunligini beradi.",
+    "B": "S = ∫ₐᵇ |f(x)|dx formulasi soha yuzasini hisoblash uchun ishlatiladi.",
+    "C": "V = π ∫ₐᵇ [R(x)]²dx formulasi aylanish jismlari hajmini ifodalaydi.",
+    "D": "V = π ∫ₐᵇ (Rₜₐₛₕ² - Rᵢᶜₕ²)dx formulasi halqalar usulini ta'riflaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniq integral yordamida aylanish jismlarining hajmini topishda qanday usullar qo'llaniladi?",
+    "A": "Disklar, halqalar va silindrik qobiq usullari kabi asosiy metodlar qo'llaniladi.",
+    "B": "Faqatgina egri chiziq uzunligini topish formulasi bilan hisoblash mumkin.",
+    "C": "Grafigi ostidagi soha yuzasini aniqlashga qaratilgan usullar tatbiq etiladi.",
+    "D": "Statistik taqsimot funksiyalarini integral yordamida baholashdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Egri chiziq uzunligini aniq integral yordamida topish uchun qaysi formuladan foydalaniladi?",
+    "A": "L = ∫ₐᵇ √1 + [y'(x)]²dx — bu egri chiziq uzunligini aniqlaydi.",
+    "B": "L = ∫ₐᵇ |y(x)|dx — bu funksiya qiymatlarining mutlaq integrali.",
+    "C": "L = π ∫ₐᵇ [y(x)]²dx — bu aylanma jism hajmini topish usuli.",
+    "D": "L = ∫ₐᵇ [y'(x)]dx — bu funksiyaning umumiy o'zgarishini ko'rsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniq integral geometriyada murakkab shakllar yuzasini hisoblashda qanday ahamiyatga ega?",
+    "A": "Bu murakkab shakllarning yuzasini hisoblashda muhim vosita hisoblanadi.",
+    "B": "U uchburchaklar va doiralarning perimetrini aniqlashga xizmat qiladi.",
+    "C": "U faqat to'g'ri chiziqli segmentlarning uzunliklarini o'lchaydi.",
+    "D": "Bu ikki o'lchovli figuralarning ichki burchaklarini o'lchash uchun.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniq integral nazariy va amaliy masalalarni yechishda qaysi hisoblashlarda asosiy vosita hisoblanadi?",
+    "A": "Murakkab shakllar yuzasi, jismlar hajmi va egri chiziq uzunligi hisoblashda.",
+    "B": "To'g'ri chiziqli harakat tezligini va yo'lini aniqlash masalalarida.",
+    "C": "Differensial tenglamalarning xususiy yechimlarini topish usullarida.",
+    "D": "Ehtimollar nazariyasida tasodifiy hodisalarning natijalarini bashorat qilishda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Matematik analizda sonlar ketma-ketligiga berilgan to'g'ri ta'rif qaysi javobda ko'rsatilgan?",
+    "A": "Natural sonlar to'plamini haqiqiy sonlar to'plamiga akslantirish natijasidagi akslar to'plamidir.",
+    "B": "Haqiqiy sonlar to'plamini natural sonlar to'plamiga akslantirish natijasidagi akslar to'plamidir.",
+    "C": "Butun sonlar to'plamini ratsional sonlar to'plamiga mos qo'yuvchi barcha elementlar to'plamidir.",
+    "D": "Musbat ratsional sonlarni haqiqiy sonlar to'plamiga tartibsiz akslantiruvchi sonlar to'plamidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi shartlardan qaysi biri ketma-ketlikning quyidan chegaralanganligini ifodalaydi?",
+    "A": "Shunday o'zgarmas m soni mavjud bo'lib, barcha natural n larda xₙ ≥ m tengsizlik o'rinli bo'ladi.",
+    "B": "Shunday o'zgarmas M soni mavjud bo'lib, barcha natural n larda xₙ ≤ M tengsizlik o'rinli bo'ladi.",
+    "C": "Ixtiyoriy o'zgarmas m soni uchun kamida bitta nomer topilib xₙ &lt; m tengsizlik o'rinli bo'ladi.",
+    "D": "Barcha natural n larda hadlar manfiy bo'lib, ularning absolyut qiymati doim kamayib boradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Berilgan {xₙ} ketma-ketlik qachon chegaralangan ketma-ketlik deb ataladi?",
+    "A": "Agar ketma-ketlik bir vaqtning o'zida ham quyidan, ham yuqoridan aniq chegaralangan bo'lsa.",
+    "B": "Agar ketma-ketlik hadlari faqat musbat sonlardan iborat bo'lib, monoton kamayuvchi bo'lsa.",
+    "C": "Agar ketma-ketlik hadlarining barchasi o'zaro teng bo'lgan o'zgarmas sonlardan iborat bo'lsa.",
+    "D": "Agar ketma-ketlik faqat quyidan chegaralangan bo'lib, yuqoridan chegaralanmagan holatda bo'lsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Haqiqiy a sonining ε-atrofi ta'rifi qaysi javobda to'g'ri ko'rsatilgan?",
+    "A": "U_ε(a) = {x ∈ R | a - ε &lt; x &lt; a + ε} = (a - ε, a + ε) ko'rinishidagi ochiq oraliq to'plamdir.",
+    "B": "U_ε(a) = {x ∈ R | a - ε ≤ x ≤ a + ε} = [a - ε, a + ε] ko'rinishidagi yopiq kesma to'plamdir.",
+    "C": "U_ε(a) = {x ∈ R | x &lt; a - ε yoki x &gt; a + ε} ko'rinishidagi cheksiz oraliqlar birlashmasidir.",
+    "D": "U_ε(a) = {x ∈ R | 0 &lt; |x - a| ≤ ε} ko'rinishidagi markazi chiqarib tashlangan sohadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi formulalardan qaysi biri ketma-ketlikning yuqoridan chegaralanmaganligini ifodalaydi?",
+    "A": "∀M ∈ R uchun shunday n₀ ∈ N natural soni topiladiki, x_{n₀} &gt; M tengsizlik bajariladi.",
+    "B": "∃M ∈ R uchun shunday n₀ ∈ N natural soni topiladiki, x_{n₀} &lt; M tengsizlik bajariladi.",
+    "C": "∀M ∈ R va barcha natural n sonlari uchun har doim xₙ ≤ M sharti to'liq ta'minlanadi.",
+    "D": "∃M ∈ R mavjud bo'lib, barcha natural sonlar n uchun xₙ ≥ M tengsizlik qanoatlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Birinchi ajoyib limitni (lim_{x→0} (sin x)/x = 1) asoslashda qaysi qo'shtengsizlikdan foydalaniladi?",
+    "A": "Oraliq 0 &lt; |x| &lt; π/2 bo'lganda cos x &lt; (sin x) / x &lt; 1 qo'shtengsizlik munosabatidan.",
+    "B": "Oraliq 0 &lt; |x| &lt; π/2 bo'lganda sin x &lt; (sin x) / x &lt; tg x qo'shtengsizlik munosabatidan.",
+    "C": "Oraliq 0 &lt; |x| &lt; π/2 bo'lganda 1 &lt; (sin x) / x &lt; 1/cos x qo'shtengsizlik munosabatidan.",
+    "D": "Oraliq 0 &lt; |x| &lt; π/2 bo'lganda -1 &lt; (sin x) / x &lt; cos x qo'shtengsizlik munosabatidan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning aniqlanish sohasi D(f) deganda nimani tushunasiz?",
+    "A": "Aniqlanish sohasi - argument x ning funksiya ma'noga ega bo'ladigan qiymatlar to'plamidir.",
+    "B": "Aniqlanish sohasi - funksiyaning y qiymatlari o'zgarishiga ko'ra qabul qilishi mumkin bo'lgan barcha qiymatlardir.",
+    "C": "Aniqlanish sohasi - funksiya grafigi x o'qi bilan kesishgan nuqtalarning to'plami bo'lib xizmat qiladi.",
+    "D": "Aniqlanish sohasi - funksiyaning maksimal va minimal qiymatlari orasidagi intervalni aks ettiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning qiymatlar sohasi E(f) qanday ta'riflanadi?",
+    "A": "Qiymatlar sohasi - x ning o'zgarishiga ko'ra y ning qabul qilishi mumkin bo'lgan qiymatlar to'plamidir.",
+    "B": "Qiymatlar sohasi - funksiyaning argumenti x qabul qilishi mumkin bo'lgan barcha haqiqiy sonlardir.",
+    "C": "Qiymatlar sohasi - funksiya grafigining y o'qi bilan kesishgan nuqtalari to'plami bo'lib hisoblanadi.",
+    "D": "Qiymatlar sohasi - funksiyaning uzilish nuqtalari yoki aniqlanmagan joylarining barchasini o'z ichiga oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = (2x-3)/(x²+2) funksiyasining aniqlanish sohasini toping.",
+    "A": "Aniqlanish sohasi barcha haqiqiy sonlar to'plami ℝ dan iborat, chunki x²+2 ≠ 0 doimo o'rinli.",
+    "B": "Aniqlanish sohasi bo'sh to'plam ∅, chunki maxraj x²+2 hech qachon nolga teng bo'la olmaydi.",
+    "C": "Aniqlanish sohasi faqat x ≠ 0 bo'lgan qiymatlarni o'z ichiga oladi, nol nuqtada uzilish mavjud.",
+    "D": "Aniqlanish sohasi x &gt; 0 bo'lgan musbat haqiqiy sonlardan iborat bo'lib, manfiy qiymatlar cheklangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = f(x) koʻrinishidagi funksiyada 'f' belgisi qanday maʼnoni anglatadi?",
+    "A": "Bu 'f' x ni y ga mos qoʻyuvchi qoida, yaʼni funksional bogʻlanishni koʻrsatadi.",
+    "B": "Bu 'f' funksiyaning grafik tasvirini belgilab, uning vizual koʻrinishini ifodalaydi.",
+    "C": "Bu 'f' funksiyaning chegaralanishini, yaʼni uning ekstremal nuqtalarini koʻrsatadi.",
+    "D": "Bu 'f' funksiyaning oʻsish yoki kamayish intervallarini aniq ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = (2x-3)/(x²+2) funksiyaning aniqlanish sohasini toping.",
+    "A": "D(f) = ℝ, chunki maxraj x²+2 hech qachon nolga teng boʻlmaydi (x² ≠ -2).",
+    "B": "D(f) = (-∞; -√2) ∪ (√2; +∞), chunki x² ≠ -2 shartidan kelib chiqadi.",
+    "C": "D(f) = ℝ \\ {3/2}, chunki faqat surat nolga aylanadigan nuqta istisno qilinadi.",
+    "D": "D(f) = ∅ (boʻsh toʻplam), chunki maxrajning nolga teng boʻlish sharti yoʻqdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyalar matematikaning qaysi sohalarida asosiy tushuncha hisoblanadi?",
+    "A": "Algebra, analiz, geometriya va boshqa koʻplab sohalarda markaziy oʻrin tutadi.",
+    "B": "Faqat kombinatorika va ehtimollar nazariyasida eng muhim element boʻlib xizmat qiladi.",
+    "C": "Asosan sonlar nazariyasi va topologiyada, boshqa sohalarda esa ikkinchi darajali.",
+    "D": "Faqat differensial tenglamalar va vektor analizida qoʻllaniladigan cheklangan tushunchadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ikkinchi ajoyib limitning standart formulasini koʻrsating.",
+    "A": "limₓ→₀ (1 + x)¹/ˣ = e",
+    "B": "limₓ→₀ sin(x)/x = 1",
+    "C": "limₓ→∞ (1 + x)¹/ˣ = e",
+    "D": "limₓ→₀ (1 - 1/x)ˣ = e",
+    "javob": "A"
+  },
+  {
+    "savol": "limₓ→₀ arcsin(3x)/x limitning qiymatini hisoblang.",
+    "A": "3",
+    "B": "1/3",
+    "C": "1",
+    "D": "∞",
+    "javob": "A"
+  },
+  {
+    "savol": "limₓ→₀ tan(6x)/(3x) limitning qiymatini hisoblang.",
+    "A": "2",
+    "B": "1/2",
+    "C": "6",
+    "D": "3",
+    "javob": "A"
+  },
+  {
+    "savol": "2-turdagi ajoyib limitning asosiy formulasini (1+1/x)^x ko‘rinishida to‘g‘ri ifodalovchi variantni tanlang, bu yerda x nolga intiladi.",
+    "A": "limₓ→₀ (1 + 1/x)ˣ = e bo‘ladi, ushbu limit matematikaning asosiy tamoyilidir.",
+    "B": "limₓ→₀ (1 + x)¹/ˣ = e bo‘ladi, bu esa boshqa turdagi ikkinchi ajoyib limitdir.",
+    "C": "limₓ→∞ (1 + 1/x)ˣ = 1 bo‘ladi, bu oddiy bir darajali ifodaning limitidir.",
+    "D": "limₓ→₀ (1 + 1/x)ˣ = 0 bo‘ladi, chunki kasr ichida nolga yaqin qiymat bor.",
+    "javob": "A"
+  },
+  {
+    "savol": "Limitni hisoblang: limₓ→₀ (1 + 1/x)ˣ",
+    "A": "limₓ→₀ (1 + 1/x)ˣ = e, bu 2-turdagi ajoyib limitning asosiy ko‘rinishidir.",
+    "B": "limₓ→₀ (1 + 1/x)ˣ = 1, chunki ichki ifoda cheksizlikka, daraja nolga intiladi.",
+    "C": "limₓ→₀ (1 + 1/x)ˣ = 0, funksiya qiymati nolga intiladi deb taxmin qilish noto‘g‘ri.",
+    "D": "limₓ→₀ (1 + 1/x)ˣ = ∞, limit qiymati cheksizlikka qarab o‘sishi kuzatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Limitni hisoblang: limₓ→₀ (1 + 3/x)ˣ",
+    "A": "limₓ→₀ (1 + 3/x)ˣ = e³, bu 2-turdagi ajoyib limitning yana bir hosilasidir.",
+    "B": "limₓ→₀ (1 + 3/x)ˣ = e, chunki koeffitsiyent limit qiymatiga ta'sir qilmaydi hech.",
+    "C": "limₓ→₀ (1 + 3/x)ˣ = 1, bu asosiy shaklga to‘g‘ri kelmaydigan javobdir mutlaqo.",
+    "D": "limₓ→₀ (1 + 3/x)ˣ = 3e, koeffitsiyent limitning asosiy qiymatini ko‘paytiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aytaylik, biror X ⊂ R toʻplam va x₀ ∈ R nuqta berilgan boʻlsin. Qaysi ta'rifga ko'ra x₀ nuqta X toʻplamning limit nuqtasi deyiladi?",
+    "A": "Agar ∀𝜀 &gt; 0 son uchun x₀ atrofining U𝜀(x₀) = (x₀ - 𝜀, x₀ + 𝜀) qismida X dan x₀ dan farqli kamida bitta nuqta mavjud boʻlsa, u limit nuqta deyiladi.",
+    "B": "Agar X toʻplamning barcha nuqtalari x₀ ga juda yaqin joylashgan boʻlsa, x₀ X toʻplamning limit nuqtasi deb hisoblanadi, shunda ularning farqi nolga intiladi.",
+    "C": "Agar x₀ nuqta X toʻplamning eng kichik elementi boʻlib, unga qadar boshqa elementlar mavjud boʻlmasa, u holda x₀ limit nuqta sifatida qaraladi.",
+    "D": "Agar x₀ nuqta X toʻplamga tegishli boʻlsa va uning har qanday atrofida cheksiz ko'p X elementlari mavjud boʻlsa, u limit nuqta boʻladi, aks holda emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "2-teoremaga asosan, agar x₀ nuqta X ⊂ R toʻplamning limit nuqtasi boʻlsa, shunday {xₙ} sonlar ketma-ketligi topiladiki, uning barcha elementlari qanday shartga javob berishi kerak?",
+    "A": "∀n ∈ N uchun xₙ ∈ X boʻladi va xₙ hech qachon x₀ ga teng boʻlmaydi (xₙ ≠ x₀).",
+    "B": "xₙ ketma-ketlikning har bir elementi X toʻplamga tegishli boʻlishi shart emas.",
+    "C": "xₙ ketma-ketlikning barcha elementlari doim x₀ nuqtasiga teng boʻlishi kerak.",
+    "D": "xₙ ketma-ketlikning elementlari X toʻplamda tartibsiz joylashgan boʻlishi lozim.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = (x² - 16) / (x² - 4x) funksiyasining x₀ = 4 nuqtadagi limiti nechaga teng?",
+    "A": "limₓ→₄ (x² - 16) / (x² - 4x) = limₓ→₄ ((x - 4)(x + 4)) / (x(x - 4)) = limₓ→₄ (x + 4) / x = (4 + 4) / 4 = 8 / 4 = 2.",
+    "B": "limₓ→₄ (x² - 16) / (x² - 4x) = limₓ→₄ (x - 4) / x = (4 - 4) / 4 = 0 / 4 = 0.",
+    "C": "limₓ→₄ (x² - 16) / (x² - 4x) = 4, chunki x ning qiymati 4 ga yaqinlashmoqda.",
+    "D": "limₓ→₄ (x² - 16) / (x² - 4x) funksiyaning x₀ = 4 nuqtasida limiti mavjud emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geyne ta'rifiga (3-ta'rif) koʻra, funksiya f(x) ning x₀ nuqtadagi limiti b boʻlishining asosiy gʻoyasi nimadan iborat?",
+    "A": "x₀ ga intiluvchi har qanday {xₙ} ketma-ketlik uchun f(xₙ) → b boʻlishi talab qilinadi.",
+    "B": "Har qanday ε &gt; 0 uchun δ &gt; 0 mavjud boʻlib, |f(x) - b| &lt; ε tengsizligi bajariladi.",
+    "C": "Faqatgina kamida bitta {xₙ} ketma-ketlik uchun f(xₙ) → b boʻlishi kifoya qiladi.",
+    "D": "Funksiya qiymatlari toʻplamining x₀ nuqtada b ga teng boʻlishini talab etadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "2-ta'rifga koʻra, x₀ nuqta X toʻplamining chap limit nuqtasi deb qachon ataladi?",
+    "A": "Agar har qanday ε &gt; 0 uchun U⁻ε(x₀) = (x₀ - ε, x₀) atrofida kamida bitta x ∈ X mavjud boʻlsa.",
+    "B": "Agar har qanday ε &gt; 0 uchun U⁺ε(x₀) = (x₀, x₀ + ε) atrofida kamida bitta x ∈ X mavjud boʻlsa.",
+    "C": "Agar Uε(x₀) atrofida x₀ dan farqli kamida bitta x ∈ X mavjud boʻlsa, chap limit nuqta deyiladi.",
+    "D": "Agar faqatgina x₀ ∈ X boʻlsa, u holda x₀ toʻplamning chap limit nuqtasi deb aytiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya ta'rifida keltirilgan y = f(x) ifodasidagi 'y' qanday oʻzgaruvchi hisoblanadi?",
+    "A": "U erksiz oʻzgaruvchi (funksiya) boʻlib, argumentga bogʻliq holda oʻzgaradi.",
+    "B": "U erkli oʻzgaruvchi (argument) boʻlib, funksiya qiymatlarini erkin tanlaydi.",
+    "C": "U funksiya domenini cheklovchi oʻzgarmas miqdor sifatida talqin etiladi.",
+    "D": "U funksiya grafigini gorizontal siljituvchi skalyar parametrni anglatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = x²/10 - lnx funksiyasining hosilasi f'(x) qanday ifodalanadi?",
+    "A": "f'(x) = x/5 - 1/x ifodasi berilgan funksiya uchun hosila hisoblanadi.",
+    "B": "f'(x) = x/10 - 1/x ifodasi berilgan funksiya uchun hosila hisoblanadi.",
+    "C": "f'(x) = x/5 + 1/x ifodasi berilgan funksiya uchun hosila hisoblanadi.",
+    "D": "f'(x) = 2x/10 - x ifodasi berilgan funksiya uchun hosila hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar ma'lum bir oraliqda funksiyaning hosilasi f'(x) ≤ 0 shartni qanoatlantirsa, funksiya qanday xususiyatga ega bo'ladi?",
+    "A": "Funksiya ushbu oraliqda kamayuvchi bo'ladi.",
+    "B": "Funksiya ushbu oraliqda o'suvchi bo'ladi.",
+    "C": "Funksiya ushbu oraliqda doimiy bo'ladi.",
+    "D": "Funksiya ushbu oraliqda uzluksiz bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = cos(π/x) funksiyasi qaysi oraliqlarda qat'iy kamayuvchi bo'ladi? (n ∈ ℕ)",
+    "A": "(1/(2n), 1/(2n-1)) oraliqlarida.",
+    "B": "(1/(2n+1), 1/(2n)) oraliqlarida.",
+    "C": "(2nπ, π + 2nπ) oraliqlarida.",
+    "D": "(π + 2nπ, 2π + 2nπ) oraliqlarida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyida keltirilgan usullardan qaysilari funksiyani berishning asosiy 3 xil holatiga kirmaydi?",
+    "A": "Optimal usul funksiyani berishning umumiy qabul qilingan usullaridan biri hisoblanmaydi.",
+    "B": "Analitik usul funksiyani ifodalashning eng muhim va keng tarqalgan usullaridan biri sanaladi.",
+    "C": "Grafik usul funksiyaning xususiyatlarini vizual tarzda tasvirlash imkonini beruvchi usuldir.",
+    "D": "Jadval usuli funksiyaning aniq nuqtalardagi qiymatlarini ko'rsatuvchi muhim ifodalash usulidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "2-teoremaga binoan, f(x) funksiya (a, b) oraliqda kamayuvchi bo'lishi uchun uning f'(x) hosilasi qanday shartni qanoatlantirishi kerak?",
+    "A": "∀x ∈ (a, b) oraliqda f'(x) ≤ 0 bo'lishi kamayuvchanlik uchun zarur va yetarlidir.",
+    "B": "∀x ∈ (a, b) oraliqda f'(x) &lt; 0 bo'lishi kamayuvchanlikning zaruriy, ammo yetarli sharti emas.",
+    "C": "∀x ∈ (a, b) oraliqda f'(x) ≥ 0 bo'lishi funksiyaning o'suvchi ekanligini ko'rsatadi.",
+    "D": "∀x ∈ (a, b) oraliqda f'(x) = 0 bo'lishi funksiyaning doimiy bo'lishini bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qat'iy o'suvchi funksiya uchun hosila f'(x) qanday shartni qanoatlantirishi lozim?",
+    "A": "Qat'iy o'suvchi funksiya uchun f'(x) &gt; 0 sharti har doim bajarilishi kerak.",
+    "B": "Qat'iy o'suvchi funksiya uchun f'(x) ≥ 0 sharti har doim to'g'ri bo'lishi zarur.",
+    "C": "Qat'iy o'suvchi funksiya uchun f'(x) &lt; 0 bo'lishi ham mumkin bo'lgan holatlar mavjud.",
+    "D": "Qat'iy o'suvchi funksiya uchun f'(x) ≤ 0 sharti uning xususiyatlariga zid keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "4-ta’rifga koʻra, f(x) funksiyasi x₀ nuqtada oʻngdan uzluksiz boʻlishi nimani anglatadi?",
+    "A": "lim f(x) = f(x₀) (x→x₀⁺) sharti bajarilganida funksiya oʻngdan uzluksizdir.",
+    "B": "f(x) funksiyasining x₀ nuqtada faqat chap limiti mavjud va u f(x₀) ga teng.",
+    "C": "f(x) funksiyasining x₀ nuqtada hosilasi mavjud boʻlib, u musbat qiymatga ega.",
+    "D": "f(x) funksiyasi x₀ nuqtada aniqlangan boʻlib, oʻng tomondagi qiymatlari monoton.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uzluksiz funksiyalar toʻplami qanday belgilanishi bilan tanilgan?",
+    "A": "Uzluksiz funksiyalar toʻplami odatda C(X) kabi belgilanadi, bu yerda X — toʻplam.",
+    "B": "Uzluksiz funksiyalar toʻplami koʻpincha D(X) kabi belgilanadi, bu yerda X — toʻplam.",
+    "C": "Uzluksiz funksiyalar toʻplami ∑(X) kabi belgilanadi, bu yerda X — toʻplam.",
+    "D": "Uzluksiz funksiyalar toʻplami lim(X) kabi belgilanadi, bu yerda X — toʻplam.",
+    "javob": "A"
+  },
+  {
+    "savol": "1-teoremaga koʻra, murakkab funksiyaning uzluksizligi haqida nima deyish mumkin?",
+    "A": "Agar y=f(x) x₀ da, u=F(y) y₀=f(x₀) da uzluksiz boʻlsa, F(f(x)) x₀ da uzluksizdir.",
+    "B": "Agar y=f(x) x₀ da uzluksiz boʻlsa, har qanday F(y) uchun F(f(x)) x₀ da uzluksiz.",
+    "C": "F(f(x)) murakkab funksiyasi x₀ nuqtada doim uzluksiz boʻladi, shartlardan qatʼi nazar.",
+    "D": "Agar y=f(x) x₀ da uzilishga ega boʻlsa, F(f(x)) ham x₀ da albatta uzilishga ega.",
+    "javob": "A"
+  },
+  {
+    "savol": "2-teoremaga koʻra, [a, b] ⊂ ℝ segmentida monoton funksiya f(x) uchun qanday xarakteristikalar xos?",
+    "A": "Monoton funksiya [a, b] ning istalgan nuqtasida yoki uzluksiz, yoki birinchi tur uzilishga ega boʻladi.",
+    "B": "Monoton funksiya [a, b] segmentida har doim uzluksiz boʻlishi kerak, uzilishlar boʻlmaydi.",
+    "C": "Monoton funksiya [a, b] da faqat ikkinchi tur uzilishlarga ega boʻlishi mumkin, birinchi tur emas.",
+    "D": "Monoton funksiya [a, b] da uzilishga ega boʻlsa, u nuqtalarda hosilasi mavjud boʻlishi shart.",
+    "javob": "A"
+  },
+  {
+    "savol": "1-ta'rifga koʻra, f(x) funksiyaning x₀ nuqtada uzluksiz boʻlishi uchun qaysi shart bajarilishi kerak?",
+    "A": "limₓ→ₓ₀ f(x) = f(x₀) tenglik oʻrinli boʻlishi shart, bu limit mavjud boʻlishi kerakdir.",
+    "B": "limₓ→ₓ₀ f(x) ning mavjudligi va uning chekli boʻlishi yetarli, f(x₀) qiyoslanmasdir.",
+    "C": "f(x₀) qimmatining mavjudligi har doim funksiyaning uzluksizligini kafolatlaydi.",
+    "D": "Funksiya x₀ nuqtada cheksizlikka intilishi uzluksizlikni ifodalaydi, bu notoʻgʻri tushunchadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) = (signx)² funksiyasi x₀ = 0 nuqtada nega uzluksiz boʻlmaydi?",
+    "A": "Chunki limₓ→₀ f(x) = 1, ammo f(0) = 0 boʻlib, limit funksiya qiymatiga teng emas.",
+    "B": "Bu funksiya monotonik emasligi uchun x₀ = 0 nuqtada uzluksiz boʻlishi mumkin emasdir.",
+    "C": "Funksiyaning oʻng limiti 1 ga, chap limiti esa -1 ga teng boʻlganligi sababli uzluksiz emas.",
+    "D": "Ushbu funksiyaning hosilasi x₀ = 0 nuqtada mavjud emasligi sababli uzluksizlik buziladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Koshi taʼrifiga koʻra (3-taʼrif) funksiyaning x₀ nuqtada uzluksizligi qanday ifodalanadi?",
+    "A": "∀ε&gt;0 soni uchun shunday δ=δ(ε)&gt;0 topilsaki, ∀x ∈ X∩Uδ(x₀) uchun |f(x)-f(x₀)|&lt;ε tengsizlik bajarilsa.",
+    "B": "Har qanday ε&gt;0 uchun, δ&gt;0 shunday topilsaki, |x-x₀|&lt;δ boʻlganda |f(x)|&lt;ε tengsizlik oʻrinli boʻlsa.",
+    "C": "Agar funksiyaning x₀ nuqtadagi limiti mavjud va chekli boʻlsa, bu uning Koshi boʻyicha uzluksizligidir.",
+    "D": "Agar f(x) faqatgina x₀ nuqtada aniqlangan boʻlsa, u avtomatik ravishda uzluksiz hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ma'lumki, f(x) funksiyaning x₀ nuqtadagi orttirmasi Δf(x₀) ushbu tenglik bilan beriladi. Qaysi javob uni toʻgʻri ifodalaydi?",
+    "A": "Δf(x₀) = f(x₀ + Δx) - f(x₀) formula bilan aniq belgilanadi va ifodalanadi.",
+    "B": "Δf(x₀) = f(x₀ + Δx) + f(x₀) formula bilan notoʻgʻri tarzda ifodalanadi.",
+    "C": "Δf(x₀) = f(x₀) - f(x₀ + Δx) formula bilan teskari shaklda yoziladi.",
+    "D": "Δf(x₀) = Δx / f(x₀ + Δx) formula bilan xato shaklda koʻrsatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "3-ta'rifga koʻra, f(x) funksiyaning x₀ nuqtadagi oʻng hosilasi qanday aniqlanadi?",
+    "A": "U lim_{x→x₀+0} (f(x) - f(x₀)) / (x - x₀) limiti mavjud va chekli boʻlsa aniqlanadi.",
+    "B": "U lim_{x→x₀-0} (f(x) - f(x₀)) / (x - x₀) limiti mavjud va chekli boʻlsa aniqlanadi.",
+    "C": "U lim_{Δx→0} (f(x₀ + Δx) + f(x₀)) / Δx limiti mavjud va chekli boʻlsa aniqlanadi.",
+    "D": "U funksiyaning shu nuqtadagi chap hosilasiga teng boʻlganida aniqlanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) funksiya uchun lim (Δx→0) [f(x₀ + Δx) - f(x₀)] / Δx limiti mavjud va chekli boʻlsa, u nimani anglatadi?",
+    "A": "Ushbu limit f(x) funksiyaning x₀ nuqtadagi hosilasini ifodalaydi va u f'(x₀) deb belgilanadi.",
+    "B": "Ushbu limit f(x) funksiyaning x₀ nuqtadagi oʻrtacha oʻzgarish tezligini koʻrsatadi.",
+    "C": "Ushbu limit f(x) funksiyaning x₀ nuqtadagi uzluksizligini taʼminlaydi va u uzluksizdir.",
+    "D": "Ushbu limit f(x) funksiyaning x₀ nuqtadagi cheksiz orttirmasini ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) funksiyaning x₀ nuqtadagi chap hosilasi qanday aniqlanadi?",
+    "A": "f'(x₀ - 0) = lim (x→x₀⁻⁰) [f(x) - f(x₀)] / (x - x₀) limiti bilan aniqlanadi.",
+    "B": "f'(x₀ - 0) = lim (x→x₀⁺⁰) [f(x) - f(x₀)] / (x - x₀) limiti bilan aniqlanadi.",
+    "C": "f'(x₀ - 0) = lim (Δx→0) [f(x₀ + Δx) - f(x₀)] / Δx limiti bilan aniqlanadi.",
+    "D": "f'(x₀ - 0) = f(x₀) - f(x) limiti bilan aniqlanadi, bu toʻgʻri emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) funksiyaning grafigiga x₀ nuqtada oʻtkazilgan urinma tenglamasi qanday koʻrinishda boʻladi?",
+    "A": "Urinma tenglamasi y = f(x₀) + f'(x₀)(x - x₀) koʻrinishida ifodalanadi.",
+    "B": "Urinma tenglamasi y = f'(x₀)x + f(x₀) koʻrinishida ifodalanadi.",
+    "C": "Urinma tenglamasi y - y₀ = m(x - x₀) koʻrinishida ifodalanadi, m = f(x₀).",
+    "D": "Urinma tenglamasi y = x₀ + f(x₀)(x - f'(x₀)) koʻrinishida ifodalanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Δx kattaligi hosila ta'rifida nimani ifodalaydi?",
+    "A": "Δx argumentning orttirmasini, ya'ni x nuqtadagi oʻzgarishni ifodalaydi.",
+    "B": "Δx funksiya qiymatining orttirmasini, ya'ni y nuqtadagi oʻzgarishni ifodalaydi.",
+    "C": "Δx funksiya hosilasining qiymatini, ya'ni uning tezligini ifodalaydi.",
+    "D": "Δx vaqtning orttirmasini, ya'ni jarayon davomiyligini ifodalaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar P nuqta s = s(t) qonuni bilan harakat qilsa, [t₁, t₂] vaqt oraligʻidagi oʻrtacha tezlik qanday ifodalanadi?",
+    "A": "Oʻrtacha tezlik [s(t₂) - s(t₁)] / (t₂ - t₁) nisbati bilan ifodalanadi, bu toʻgʻri.",
+    "B": "Oʻrtacha tezlik [s(t₂) + s(t₁)] / (t₂ + t₁) yigʻindisi bilan ifodalanadi, bu xato.",
+    "C": "Oʻrtacha tezlik s(t₂) - s(t₁) ayirmasi bilan ifodalanadi, bu notoʻgʻri.",
+    "D": "Oʻrtacha tezlik (t₂ - t₁) / [s(t₂) - s(t₁)] nisbati bilan ifodalanadi, bu xato.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya f(x) ning x ∈ (a, b) nuqtada differensiallanuvchi boʻlishi uchun qanday shart bajarilishi zarur va yetarli?",
+    "A": "Uning shu nuqtada chekli f'(x) hosilaga ega boʻlishi zarur va yetarli shartdir.",
+    "B": "Uning shu nuqtada faqat uzluksiz boʻlishi zarur va yetarli shart hisoblanadi.",
+    "C": "Uning shu nuqtada hosilasi nolga teng boʻlishi zarur va yetarli shartdir.",
+    "D": "Uning shu nuqtada faqat chekli limitga ega boʻlishi zarur va yetarli shartdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Geometrik nuqtai nazardan, funksiyaning differensiali df(x) nimani ifodalar ekan?",
+    "A": "U funksiya grafigiga (x, f(x)) nuqtada oʻtkazilgan urinma orttirmasini ifodalar.",
+    "B": "U funksiya grafigining egri chiziq uzunligini ifodalar ekan.",
+    "C": "U funksiya grafigi ostidagi yuzani ifodalar ekan.",
+    "D": "U funksiya grafigi va absissa oʻqi orasidagi masofani ifodalar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi differensial qoidalaridan qaysi biri d(f(x) + g(x)) formulasi uchun toʻgʻri berilgan?",
+    "A": "Yigʻindining differensiali d(f(x) + g(x)) = df(x) + dg(x) formulasiga teng.",
+    "B": "Yigʻindining differensiali d(f(x) + g(x)) = df(x) ⋅ dg(x) formulasiga teng.",
+    "C": "Yigʻindining differensiali d(f(x) + g(x)) = f(x)dx + g(x)dx formulasiga teng.",
+    "D": "Yigʻindining differensiali d(f(x) + g(x)) = (f(x) + g(x))dx formulasiga teng.",
+    "javob": "A"
+  },
+  {
+    "savol": "F(x) funksiyaning differensiali d(xᵃ) ni toping, bunda x &gt; 0.",
+    "A": "d(xᵃ) = αxᵃ⁻¹dx, bu yerda x &gt; 0 sharti bajarilishi lozimdir.",
+    "B": "d(xᵃ) = xᵃ⁻¹dx, bu yerda x &gt; 0 sharti bajarilishi lozimdir.",
+    "C": "d(xᵃ) = αxᵃdx, bu yerda x &gt; 0 sharti bajarilishi lozimdir.",
+    "D": "d(xᵃ) = xᵃlnx dx, bu yerda x &gt; 0 sharti bajarilishi lozimdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "F(x) funksiyaning differensiali d(aˣ) ni toping, bunda a &gt; 0 va a ≠ 1.",
+    "A": "d(aˣ) = aˣln a ⋅ dx, bu yerda a &gt; 0 va a ≠ 1 sharti berilgan.",
+    "B": "d(aˣ) = x ⋅ aˣ⁻¹dx, bu yerda a &gt; 0 va a ≠ 1 sharti berilgan.",
+    "C": "d(aˣ) = (1/x) ⋅ dx, bu yerda a &gt; 0 va a ≠ 1 sharti berilgan.",
+    "D": "d(aˣ) = aˣ ⋅ dx, bu yerda a &gt; 0 va a ≠ 1 sharti berilgan.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) funksiyasi x₀ nuqtada differensiallanuvchi bo'lishining ta'rifi qaysi ifodaga asoslanadi?",
+    "A": "Δf(x₀) = A ⋅ Δx + α ⋅ Δx, bunda A = const va α → 0 (Δx → 0)",
+    "B": "Δf(x₀) = f'(x₀) ⋅ Δx + α ⋅ Δx, bunda α → 0 (Δx → 0) deb hisoblanadi",
+    "C": "Δf(x₀) = A ⋅ Δx + f'(x₀), bunda A funksiyaning doimiy koeffitsiyentidir",
+    "D": "Δf(x₀) = f(x₀ + Δx) - f(x₀), bunda Δx ning kichik o'zgarishi muhimdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Murakkab funksiya d(g(f(x))) ning differensiali qanday ifodalanadi?",
+    "A": "d(g(f(x))) = g'(f(x)) ⋅ df(x) murakkab funksiya differensialini beradi",
+    "B": "d(g(f(x))) = g'(f(x)) ⋅ f'(x) murakkab funksiya differensialini beradi",
+    "C": "d(g(f(x))) = g(f(x)) ⋅ df(x) murakkab funksiya differensialini beradi",
+    "D": "d(g(f(x))) = df(x) / g'(f(x)) murakkab funksiya differensialini beradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Lopital qoidalarining maqsadi aniqmasliklarni bartaraf etishda qaysi matematik asbobga asoslanadi?",
+    "A": "U funksiyalarning hosilalariga (derivativlariga) asoslanadi, aniqmasliklarni hisoblash uchun.",
+    "B": "U funksiyalarning integrallariga asoslanadi, ayniqsa cheksiz chegarali integrallarga tayanadi.",
+    "C": "U funksiyalarning oʻzini toʻgʻridan-toʻgʻri qiymatiga asoslanadi, hosilalar muhim emasdir.",
+    "D": "U funksiyalarning grafiklarini chizish orqali aniqmasliklarning qiymatini taxmin qilishga asoslanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "1-teoremaga asosan, agar shartlar bajarilsa, u holda lim_(x→b⁻⁰) (f(x))/(g(x)) qaysi qiymatga teng boʻladi?",
+    "A": "lim_(x→b⁻⁰) (f′(x))/(g′(x)) = l (bu yerda l∈R) qiymatiga teng boʻlishi isbotlangan.",
+    "B": "Doim nolga teng boʻladi, chunki surat va maxraj ham nolga intiladi, bu esa standart natijadir.",
+    "C": "Cheksizlikka intiladi, chunki funksiyalar tezlik bilan kamayib boradi, aniqmaslik yuqori boʻladi.",
+    "D": "Limit mavjud boʻlmaydi, chunki f(x) va g(x) bir-biridan mustaqil ravishda nolga yaqinlashadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "2-teoremadan kelib chiqib, agar shartlar bajarilsa, u holda lim_(x→+∞) (f(x))/(g(x)) limiti qanday aniqlanadi?",
+    "A": "Ushbu limit lim_(x→+∞) (f′(x))/(g′(x)) = l (bu yerda l∈R) ga teng boʻladi, agar u mavjud boʻlsa.",
+    "B": "Har doim 1 ga teng boʻladi, chunki cheksizlikda funksiyalarning nisbati oʻzaro kompensatsiyalanadi.",
+    "C": "Aniqlash mumkin emas, chunki cheksizlikdagi xatti-harakatlari haqida yetarli maʼlumot yoʻq.",
+    "D": "Faqatgina funksiyalarning oʻz qiymatlaridan kelib chiqqan holda bevosita hisoblash mumkin.",
+    "javob": "A"
+  },
+  {
+    "savol": "4-teoremadan kelib chiqib, agar shartlar bajarilsa, u holda lim_(x→+∞) (f(x))/(g(x)) limiti qanday aniqlanadi?",
+    "A": "Bu limit lim_(x→+∞) (f′(x))/(g′(x)) = l (bu yerda l∈R) ga teng boʻladi, agar u mavjud boʻlsa.",
+    "B": "Har doim aniqlanmagan, chunki cheksizlikning cheksizlikka nisbati belgilanmagan qiymatdir.",
+    "C": "Nolga teng, sababi bitta cheksizlikning boshqa cheksizlikka nisbati doimo nolga intiladi.",
+    "D": "Cheksizlikka intiladi, chunki ikkala funksiya ham cheksizlikka intilmoqda, bu esa oshib boradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "∞-∞ koʻrinishidagi aniqmaslikni Lopital qoidasini qoʻllash uchun qaysi shaklga keltirish tavsiya etiladi?",
+    "A": "f(x) - g(x) = (1/g(x) - 1/f(x))/(1/(f(x)g(x))) shakliga keltirib, 0/0 ga oʻtkaziladi.",
+    "B": "Ikki cheksizlikning ayirmasi doim aniqlanmagan qoladi, Lopital qoidasi yordam bera olmaydi.",
+    "C": "Har doim oddiy arifmetik ayirma sifatida hisoblanadi va natijada nol yoki cheksizlik chiqadi.",
+    "D": "Boshqa funksiya orqali ifodalash talab qilinmaydi, chunki bu turdagi aniqmasliklar mavjud emas.",
+    "javob": "A"
+  },
+  {
+    "savol": "1^∞, 0^0, ∞^0 (funksiya darajasidagi funksiya) koʻrinishidagi aniqmasliklar qanday hisoblanadi?",
+    "A": "y = (f(x))^(g(x)) funksiyasini logarifmlash orqali 0·∞ yoki ∞·0 shakliga keltiriladi.",
+    "B": "Toʻgʻridan-toʻgʻri Lopital qoidasini qoʻllash orqali, darajalarni differensiallash orqali hal etiladi.",
+    "C": "Ushbu turdagi aniqmasliklar mavjud emas, chunki darajali funksiyalar har doim aniq qiymatga ega.",
+    "D": "Faqatgina darajani nolga tenglashtirish orqali limitni hisoblash mumkin boʻlgan xususiy holatlardir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar lim_(x→x₀) f(x) = ∞ va lim_(x→x₀) g(x) = 0 boʻlsa, Lopital qoidasini qoʻllashdan oldin bu aniqmaslik qaysi shaklga keltiriladi?",
+    "A": "f(x)·g(x) shaklidagi ifoda f(x) / (1/g(x)) yoki g(x) / (1/f(x)) kabi 0/0 yoki ∞/∞ ga oʻtkaziladi.",
+    "B": "Bu turdagi aniqmaslikni bevosita Lopital qoidasiga qoʻllash mumkin, oʻzgartirish talab etilmaydi.",
+    "C": "Funksiyalarning ayirmasi koʻrinishiga keltirilib, ∞-∞ shakliga oʻtkaziladi va keyin hisoblanadi.",
+    "D": "Darajali funksiya y = (f(x))^(g(x)) koʻrinishiga oʻtkazilib, keyin logarifmlash orqali hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya grafigini yasash bosqichlarining birinchisi nimadan iborat?",
+    "A": "Funksiyaning aniqlanish sohasini to'liq va aniq bir tarzda belgilash va topish.",
+    "B": "Funksiya hosilasini topish va uning nollarini aniqlash kabi jarayonlarni o'z ichiga oladi.",
+    "C": "Ekstremum nuqtalarini hisoblash va ularning turini (maksimum/minimum) aniqlash.",
+    "D": "Asosiy nuqtalarni koordinata tekisligiga qo'yish va grafigini taxminan chizish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiya grafigini yasash bosqichlarining ikkinchisida qaysi amallar bajariladi?",
+    "A": "Hosilasini topib, funksiyaning o'sish va kamayish oraliqlarini belgilash kerak.",
+    "B": "Ikkinchi hosila yordamida funksiyaning qavariqlik yo'nalishini aniqlash zarurdir.",
+    "C": "Infleksiya nuqtalarini topish va ularni grafikda aniq belgilash ishlari olib boriladi.",
+    "D": "Funksiyaning chegaralarini tahlil qilish va asimptotalarni topish ham muhimdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x)=x³-3x²+2 funksiyasi qaysi oraliqda kamayuvchi bo'ladi, misolga ko'ra?",
+    "A": "Funksiya (0,2) oraliqda kamayuvchi hisoblanadi, bu yerda qiymatlari pasayadi.",
+    "B": "Funksiya (-∞,0) oraliqda kamayuvchi bo'ladi, shu oraliqda qiymatlar kamayadi.",
+    "C": "Funksiya (2,∞) oraliqda kamayuvchi, uning qiymatlari ushbu intervalda pasayadi.",
+    "D": "Funksiya butun aniqlanish sohasida doimiy ravishda kamayuvchi bo'lib qoladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning oʻsish oraliqlari qanday shart asosida aniqlanadi?",
+    "A": "Agar funksiyaning birinchi hosilasi musbat, ya'ni f'(x) &gt; 0 boʻlsa, funksiya oʻsish oraliqlariga ega boʻladi.",
+    "B": "Agar funksiyaning birinchi hosilasi manfiy, ya'ni f'(x) &lt; 0 boʻlsa, funksiya oʻsish oraliqlariga ega boʻladi.",
+    "C": "Agar funksiyaning birinchi hosilasi nolga teng, ya'ni f'(x) = 0 boʻlsa, funksiya oʻsish oraliqlariga ega boʻladi.",
+    "D": "Agar funksiyaning ikkinchi hosilasi manfiy, ya'ni f''(x) &lt; 0 boʻlsa, funksiya oʻsish oraliqlariga ega boʻladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Funksiyaning kamayish oraliqlari qanday aniqlanadi?",
+    "A": "Funksiyaning birinchi hosilasi manfiy, ya'ni f'(x) &lt; 0 boʻlgan oraliqlarda funksiya doimiy ravishda kamayadi.",
+    "B": "Funksiyaning birinchi hosilasi musbat, ya'ni f'(x) &gt; 0 boʻlgan oraliqlarda funksiya doimiy ravishda kamayadi.",
+    "C": "Funksiyaning ikkinchi hosilasi musbat, ya'ni f''(x) &gt; 0 boʻlgan oraliqlarda funksiya doimiy ravishda kamayadi.",
+    "D": "Funksiyaning ikkinchi hosilasi nolga teng, ya'ni f''(x) = 0 boʻlgan oraliqlarda funksiya doimiy ravishda kamayadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Biologiyada hosilaning qoʻllanilishiga mos misolni toping.",
+    "A": "Biologiyada hosila populyatsiya oʻsishi modellarini yaratish va biologik jarayonlarni tahlil qilishda.",
+    "B": "Biologiyada hosila inson DNK zanjirining tuzilishini oʻrganish va genetik mutatsiyalarni aniqlashda.",
+    "C": "Biologiyada hosila mikrobial hujayralarning oʻlchamini mikroskopik darajada aniqlashda yordam beradi.",
+    "D": "Biologiyada hosila oʻsimliklarning fotosintez tezligini oʻlchash usullarini ishlab chiqishda qoʻllaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x)=ln(x) funksiyasi uchun f'(x)=1/x ifodasi nimani anglatadi?",
+    "A": "f'(x)=1/x ifodasi funksiya x&gt;0 oraliqda doim oʻsuvchi ekanligini anglatadi.",
+    "B": "f'(x)=1/x ifodasi funksiya x&lt;0 oraliqda doim kamayuvchi ekanligini anglatadi.",
+    "C": "f'(x)=1/x ifodasi funksiyaning x=1 nuqtasida ekstremumga egaligini koʻrsatadi.",
+    "D": "f'(x)=1/x ifodasi funksiyaning infleksiya nuqtasi x=0 da joylashganligini bildiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi aniqmas integralni hisoblang: ∫(1/(1+x²))dx.",
+    "A": "arctan x + C, bu teskari trigonometrik funksiyaning aniqmas integrali formulasidir.",
+    "B": "arcsin x + C, bu 1/√(1-x²) ko'rinishidagi integral uchun to'g'ri formuladir.",
+    "C": "ln|1+x²| + C, bu 1/(1+x) yoki shunga o'xshash funksiyalar uchun integraldir.",
+    "D": "-1/(1+x) + C, bu faqat 1/(1+x)² kabi funksiyaning integrali uchun to'g'ri bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar f(x) = x² funksiyasining aniqlanish sohasi R = (-∞,+∞) bo'lsa, uning boshlang'ich funksiyasi F(x) quyidagilardan qaysi biri bo'ladi?",
+    "A": "F(x) = (1/3)x³ bo'ladi, chunki F'(x) = x² = f(x) sharti bajariladi.",
+    "B": "F(x) = 2x bo'ladi, chunki F'(x) = 2 ga teng emas va bu hosilasidir.",
+    "C": "F(x) = x³ bo'ladi, chunki F'(x) = 3x² = f(x) sharti bajarilmaydi.",
+    "D": "F(x) = x²/2 bo'ladi, chunki F'(x) = x ga teng emas, bu noto'g'ri javobdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) funksiyasining aniqmas integrali matematik jihatdan qanday belgi bilan ifodalanadi?",
+    "A": "∫f(x)dx",
+    "B": "d(f(x))",
+    "C": "F'(x)",
+    "D": "lim(x→a) f(x)",
+    "javob": "A"
+  },
+  {
+    "savol": "1-teoremaga binoan, X oraliqda f(x) funksiyasining har doim boshlang'ich funksiyaga ega bo'lishining asosiy sharti nima?",
+    "A": "Agar f(x) funksiyasi X oraliqda uzluksiz bo'lsa.",
+    "B": "Agar f(x) funksiyasi X oraliqda differensiallanuvchi bo'lsa.",
+    "C": "Agar f(x) funksiyasi X oraliqda chegaralangan bo'lsa.",
+    "D": "Agar f(x) funksiyasi X oraliqda monoton funksiya bo'lsa.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar F(x) va Φ(x) bir xil f(x) funksiyasining boshlang'ich funksiyalari bo'lsa, ular orasida qanday bog'liqlik mavjud?",
+    "A": "F(x) = Φ(x) + C, bu yerda C – ixtiyoriy o'zgarmas son hisoblanadi.",
+    "B": "F(x) = Φ(x) ∙ C, bu yerda C – ixtiyoriy o'zgarmas son hisoblanadi.",
+    "C": "F(x) = Φ'(x) bo'ladi, x oraliqning har bir nuqtasida aniqlanadi.",
+    "D": "F(x) = ∫Φ(x)dx, bu yerda C – ixtiyoriy o'zgarmas son hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "x ≠ 0 bo'lganda, ∫dx/x aniqmas integrali uchun to'g'ri formula qaysi variantda keltirilgan?",
+    "A": "ln|x| + C",
+    "B": "x⁻¹ + C",
+    "C": "-1/x² + C",
+    "D": "eˣ + C",
+    "javob": "A"
+  },
+  {
+    "savol": "∫dx/ch²x aniqmas integrali uchun to'g'ri formula qaysi variantda keltirilgan?",
+    "A": "thx + C",
+    "B": "shx + C",
+    "C": "cthx + C",
+    "D": "ln|chx| + C",
+    "javob": "A"
+  },
+  {
+    "savol": "∫(xdx / (x² + a²)) integralini hisoblashda qanday o'zgaruvchini almashtirish tavsiya etiladi?",
+    "A": "x² + a² = t almashtirishidan foydalanish integralni soddalashtiradi.",
+    "B": "x = a·tan(t) almashtirishidan foydalanish integralni trigonometrik shaklga o'tkazadi.",
+    "C": "x = t² almashtirishini qo'llash natijasida integralning murakkabligi oshadi.",
+    "D": "xdx = dt almashtirishidan foydalanish integralni tezkor yechishga yordam beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bo'laklab integrallash usuli qanday turdagi funksiyalar uchun samarali qo'llaniladi?",
+    "A": "Ikkita funksiyaning ko'paytmasi shaklida berilgan integrallarni yechishda samarali.",
+    "B": "Faqa bir funksiyaning hosilasini o'z ichiga olgan integrallarni hisoblashda ishlatiladi.",
+    "C": "Uzluksiz bo'lmagan funksiyalarning aniqmas integrallarini topishda qo'llaniladi.",
+    "D": "Irratsional funksiyalarning faqat ma'lum bir turlarini integrallash uchun xosdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bx+C / (x²+px+q) ko'rinishidagi sodda kasrni integrallashda maxraj qanday xususiyatga ega bo'lishi kerak?",
+    "A": "Maxrajda joylashgan x² + px + q kvadrat uchhad haqiqiy ildizga ega emas bo'lishi kerak.",
+    "B": "Maxrajdagi x² + px + q kvadrat uchhad faqat bitta haqiqiy ildizga ega bo'lishi lozim.",
+    "C": "Maxrajdagi x² + px + q kvadrat uchhad doimo ikkita haqiqiy va har xil ildizga ega.",
+    "D": "Maxrajda joylashgan x² + px + q kvadrat uchhadning ildizlari faqat kompleks bo'lishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bo‘laklab integrallash formulasini qo‘llash uchun u(x) va v(x) funksiyalariga nisbatan qanday shartlar bajarilishi lozim?",
+    "A": "u(x) va v(x) funksiyalar uzluksiz, shuningdek ularning hosilalari ham mavjud bo‘lishi shartdir.",
+    "B": "u(x) funksiyasi uzluksiz, ammo v(x) funksiyasining hosilasi mavjud bo‘lmasligi ham mumkin.",
+    "C": "Har ikkala funksiya ham diskret bo‘lishi va bitta nuqtada differensiallanuvchi bo‘lishi yetarlidir.",
+    "D": "u(x) funksiya doimiy, v(x) funksiya esa monoton bo‘lishi lozimligi asosiy shart hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "x² + px + q ifodasining haqiqiy ildizlari mavjud bo‘lmaganda, ∫((Bx+C)/(x²+px+q))dx integralining natijasidagi logarifmik qism qaysi javobda to‘g‘ri keltirilgan?",
+    "A": "Logarifmik qism (B/2)ln(x² + px + q) ko‘rinishida bo‘ladi, bu integralning asosiy qismidir.",
+    "B": "Logarifmik qism B·ln|x+p/2| ko‘rinishida bo‘ladi, bu esa noto‘g‘ri formula hisoblanadi.",
+    "C": "Logarifmik qism C·ln(q-p²/4) ko‘rinishida bo‘ladi, bu integralning qismiga mos kelmaydi.",
+    "D": "Logarifmik qism Bx·ln(x² + px + q) ko‘rinishida bo‘ladi, bu yerda x ko‘paytuvchisi ortiqchadir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Bo'laklab integrallash formulasini qo'llashda, integral ostidagi ifodani u(x) va dv(x) ko'paytmasi ko'rinishida yozib olishda nimaga e'tibor berish kerak?",
+    "A": "dv(x) hamda v(x)du ifodalarning integrallari oson hisoblanishi zarurligini e'tiborga olish kerak.",
+    "B": "u(x) va dv(x) ning faqat birinchi tartibli hosilalari mavjudligini e'tiborga olish kerak.",
+    "C": "dv(x) ning hosilasi u(x) ga teng bo'lishi zarurligini e'tiborga olish kerak.",
+    "D": "u(x) ning integrali v(x) ga teng bo'lishi zarurligini e'tiborga olish kerak.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdim etilgan materialning asosiy mazmuni nimadan iborat bo'lib, u asosan qanday turdagi funksiyalarni integrallashga bag'ishlangan?",
+    "A": "U ratsional funksiyalarni, binom differensiallarni va trigonometrik funksiyalarni integrallashni o'z ichiga oladi.",
+    "B": "U faqatgina darajali funksiyalarni va ularning differensiallash qoidalarini batafsil tahlil qilishga qaratilgan.",
+    "C": "U faqat polinom funksiyalarning hosilalarini hisoblash usullarini va ularning xossalarini tekshiradi.",
+    "D": "U asosan murakkab logarifmik funksiyalarni grafik usulda integrallash yo'llarini ko'rsatib beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Chebishevning birinchi shartiga ko'ra, ∫xᵐ(a + bxⁿ)ᵖdx integrali qachon elementary funksiyalar orqali ifodalanadi?",
+    "A": "Agar p butun son bo'lsa, integral ratsional funksiyaga keltirilib hisoblanadi.",
+    "B": "Agar m+1/n kasr son bo'lsa, integral har doim maxsus funksiyalar orqali ifodalanadi, elementary emas.",
+    "C": "Agar n butun son bo'lsa, integral trigonometrik almashtirishlar yordamida hisoblanishi shartdir.",
+    "D": "Agar a yoki b noldan farqli bo'lmasa, integralning elementary yechimi mavjud emas deb hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar y(x) funksiya x ning ratsional funksiyasi bo'lmasa, integralni ratsional funksiyaga keltirish uchun qanday almashtirish qo'llaniladi?",
+    "A": "x = φ(t) ko'rinishidagi o'zgaruvchini almashtirish usuli qo'llaniladi.",
+    "B": "Qismlab integrallash formulasi ketma-ket bir necha bor bajariladi.",
+    "C": "Integrallashning qat'iy chegaralari hisoblashdan oldin o'zgartiriladi.",
+    "D": "Yangi o'zgaruvchini funksiyaning ikkinchi hosilasi orqali topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "∫R(x, √(ax+b)/(cx+d)ⁿ)dx ko'rinishidagi integrallar uchun qaysi almashtirish qo'llaniladi?",
+    "A": "t = √(ax+b)/(cx+d)ⁿ almashtirish ratsionalizatsiya qilish imkonini beradi.",
+    "B": "t = (cx+d)/(ax+b)ⁿ almashtirishni qo'llash soddalashuvga olib keladi.",
+    "C": "t = √((ax+b)(cx+d))ⁿ almashtirish murakkablikni pasaytiradi.",
+    "D": "t = (cx+d)/(ax+b)¹/ⁿ almashtirish yangi ratsional funksiyani yaratadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "√ax²+bx+c ishtirok etgan integrallarda a &gt; 0 bo'lsa, qaysi Eyler almashtirishi qo'llaniladi?",
+    "A": "t = √ax + √ax²+bx+c almashtirishi integralni ratsional funksiyaga aylantiradi.",
+    "B": "t = x + √ax²+bx+c almashtirishi har doim ratsional funksiyani bermaydi.",
+    "C": "t = √cx + √ax²+bx+c almashtirishi aniq integrallar uchun mos keladi.",
+    "D": "t = √a + √ax²+bx+c almashtirishi asosan cheksiz integrallar uchun mo'ljallangan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Binomial differensial integralining standart umumiy ko'rinishi qaysi ifoda bilan belgilanadi?",
+    "A": "∫xᵐ(a+bxⁿ)ᵖdx ko'rinishi binomial differensial integralini tasvirlaydi.",
+    "B": "∫xᵐ(a-bxⁿ)ᵖdx ko'rinishi logarifmik differensial integralini ko'rsatadi.",
+    "C": "∫xᵖ(a+bxⁿ)ᵐdx ko'rinishi trigonometrik differensial integralini belgilaydi.",
+    "D": "∫(ax+b)ᵐ(cx+d)ⁿdx ko'rinishi ratsional kasr integralini namoyish etadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "∫xᵐ(a+bxⁿ)ᵖdx integrali Chebyshevning uchinchi shartiga muvofiq qachon ratsionallashtiriladi?",
+    "A": "Agar (m+1)/n + p butun son bo'lsa, integral ratsional funksiyaga aylantiriladi.",
+    "B": "Agar (m+1)/p + n butun son bo'lsa, integral qismiy kasrlar yig'indisi ko'rinishiga keladi.",
+    "C": "Agar m+n+p butun son bo'lsa, integralning yechimi doimiy koeffitsientlarga bog'liq bo'ladi.",
+    "D": "Agar (n+1)/m + p butun son bo'lsa, integralning yakuniy shakli murakkablikni saqlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Oraliq bo'yicha integrallash xossasiga ko'ra c nuqta [a, b] oraliqda bo'lsa, integral qanday yoziladi?",
+    "A": "∫[a,b] f(x)dx = ∫[a,c] f(x)dx + ∫[c,b] f(x)dx",
+    "B": "∫[a,b] f(x)dx = ∫[a,c] f(x)dx − ∫[c,b] f(x)dx",
+    "C": "∫[a,b] f(x)dx = ∫[a,c] f(x)dx · ∫[c,b] f(x)dx",
+    "D": "∫[a,b] f(x)dx = ∫[c,b] f(x)dx − ∫[a,c] f(x)dx",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar oraliqda f(x) ≡ 0 ayniyat bajarilsa, aniq integral qanday qiymatga ega bo'ladi?",
+    "A": "∫[a,b] f(x)dx = 0 ga teng bo'ladi",
+    "B": "∫[a,b] f(x)dx = 1 ga teng bo'ladi",
+    "C": "∫[a,b] f(x)dx = b−a ga teng bo'ladi",
+    "D": "∫[a,b] f(x)dx = ∞ ga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi berilgan integralning qiymatini hisoblang: ∫[1,2] (2x + 3x²)dx",
+    "A": "10 ga teng bo'ladi",
+    "B": "12 ga teng bo'ladi",
+    "C": "14 ga teng bo'ladi",
+    "D": "16 ga teng bo'ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Fizikada aniq integralning qo'llanilishiga qaysi misollar kiradi?",
+    "A": "Ish, energiya, issiqlik va elektr zaryadi kabi fizik kattaliklarning hisob-kitoblari.",
+    "B": "Mexanik sistema turg'unligini tekshirish hamda tebranish chastotasini aniqlash.",
+    "C": "Zarrachalar tezligining eng yuqori nuqtasini belgilash va ularning yo'nalishini ko'rsatish.",
+    "D": "Yorug'likning sinishi burchaklarini o'lchash va optik linzalarning fokus masofasini aniqlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Muhandislik sohasida aniq integral qanday vazifalarni bajarishda yordam beradi?",
+    "A": "Aylanish jismlari hajmini topish (masalan, idishlar va turli detallarning hajmini).",
+    "B": "Mexanik qismlarning yuzasini silliqlash hamda ularning qattiqligini tekshirish.",
+    "C": "Elektron sxemalarning tok kuchini o'lchash va elektr qarshiligini hisoblash.",
+    "D": "Binolarning poydevori uchun beton miqdorini aniqlash va materiallar xususiyatini o'rganish.",
+    "javob": "A"
+  },
+  {
+    "savol": "y = √x va y = x² egri chiziqlari orasidagi [0, 1] oraliqdagi soha yuzini toping.",
+    "A": "S = ∫₀¹ (√x - x²)dx = 1/3",
+    "B": "S = ∫₀¹ (x² - √x)dx = -1/3",
+    "C": "S = ∫₀¹ (√x + x²)dx = 1",
+    "D": "S = ∫₀¹ (x - x²)dx = 1/6",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniq integralning geometrik talqini nimalarni oʻlchashni anglatadi?",
+    "A": "Grafigi ostidagi yoki grafiklar orasidagi sohani oʻlchashni ifodalaydi.",
+    "B": "Uch oʻlchamli fazodagi chiziqlarning egilish darajasini aniqlashni bildiradi.",
+    "C": "Yassi shaklning ogʻirlik markazini topishga xizmat qiluvchi jarayonni tushuntiradi.",
+    "D": "Murakkab geometrik jismning sirt yuzasini hisoblash metodikasini koʻrsatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "f(x) egri chizigʻining [a, b] oraliq ostidagi yuzasini hisoblash formulasini aniqlang.",
+    "A": "S = ∫ₐᵇ |f(x)|dx ifodasi bilan belgilangan yuza formulasi qoʻllaniladi.",
+    "B": "S = ∫ₐᵇ f'(x)dx ifodasi orqali eğrilik tezligini hisoblash usuli taqdim etilgan.",
+    "C": "S = ∫ₐᵇ [f(x)]²dx ifodasi yordamida aylanish jismining hajmi aniqlanadi.",
+    "D": "S = ∫ₐᵇ √[1 + (f'(x))²]dx ifodasi bilan egri chiziq uzunligi hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Transport sohasida aniq integral qanday miqdorlarni aniqlashda yordam beradi?",
+    "A": "Masofa, oʻrtacha tezlik va yoqilgʻi sarfi kabi koʻrsatkichlarni hisoblashda.",
+    "B": "Avtomobilning tormozlanish masofasi va uning tezlanishini aniqlashda.",
+    "C": "Yoʻl qoplamasining ishqalanish koeffitsientini baholashda asosiy vositadir.",
+    "D": "Transport vositalarining yuk koʻtarish qobiliyatini optimal baholashda.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aniq integral yordamida qanday murakkab geometrik hisob-kitoblar amalga oshiriladi?",
+    "A": "Murakkab shakllar yuzasi, jismlar hajmi va egri chiziq uzunligi hisoblanadi.",
+    "B": "Koʻp oʻlchovli fazodagi vektor maydonlarining divergensiyasini aniqlash.",
+    "C": "Geometrik obʼyektlarning fraktal oʻlchamini aniq hisoblab chiqish.",
+    "D": "Topologik sirtlarning genetik strukturasini tahlil qilishda yordam beradi.",
+    "javob": "A"
+  }
+]

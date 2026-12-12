@@ -1,0 +1,1578 @@
+[
+  {
+    "savol": "Yer resurslarini boshqarish tizimida \"Iqtisodiyot nazariyasi\" qanday tushunchalar bilan bog'liq?",
+    "A": "Yer renta, kadastr qiymati, yer solig'i va ijara to'lovi kabi muhim iqtisodiy atamalar shu fandan olinadi.",
+    "B": "Tuproq unumdorligi, bonitet bali va sifat baholash ko'rsatkichlari kabi agronomik tushunchalar bilan bog'liq.",
+    "C": "Yer uchastkalarining chegarasi, maydoni va koordinatalari kabi geodezik ko'rsatkichlar bilan uzviy bog'liq.",
+    "D": "Yer ajratish, olib qo'yish, ro'yxatga olish kabi huquqiy harakatlarning normalari bilan bevosita bog'liq.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv nuqtayi nazaridan yerning \"Tabiiy jism\" sifatidagi qirrasi qanday ifodalanadi?",
+    "A": "Yerlarni muhofaza qilish, meliorativ tadbirlar, monitoring, eroziya va sho'rlanishga qarshi kurash.",
+    "B": "Yer unumdorligini oshirish, almashlab ekish va hosildorlikni rejalashtirishga qaratilgan vazifalar.",
+    "C": "Davlat ro'yxatidan o'tkazish, kadastr hujjatlari va auksion savdolari kabi huquqiy mexanizmlar.",
+    "D": "Yer solig'i va ijara to'lovi tushunchalarini joriy etish, kadastr qiymatini belgilash jarayoni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv nuqtayi nazaridan yerning \"Mulk va huquq obyekti\" sifatidagi qirrasi qanday ifodalanadi?",
+    "A": "Davlat ro'yxatidan o'tkazish, kadastr hujjatlari, yer solig'i va ijara to'lovi, auksion savdolari.",
+    "B": "Tuproq qoplami, relyef, suv va o'simlik olami bilan bog'liq yaxlit tabiiy tizimni muhofaza qilish.",
+    "C": "Yer unumdorligini oshirish, almashlab ekish va hosildorlikni rejalashtirishga qaratilgan harakatlar.",
+    "D": "Yer uchastkasining chegarasi, maydoni va koordinatalarini aniqlash bo'yicha geodezik tadbirlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer fondi tushunchasining mazmuni qanday izohlanadi?",
+    "A": "Davlat chegarasi doirasidagi barcha yerlarning yig'indisi bo'lib, foydalanilishidan qat'i nazar hisobga olinadi.",
+    "B": "Faqatgina qishloq xo'jaligida faol foydalaniladigan unumdor yer maydonlari majmui deb qaraladi.",
+    "C": "Aholi punktlari va sanoat zonalarida joylashgan, qurilish uchun ajratilgan er maydonlarining yig'indisi.",
+    "D": "Tabiatni muhofaza qilish, rekreatsiya va suv xo'jaligi uchun ajratilgan maxsus himoyalanadigan hududlar.",
+    "javob": "A"
+  },
+  {
+    "savol": "Maxsus vakolatli organlar (Kadastr agentligi) yer resurslarini boshqarishda qanday asosiy vazifalarga ega?",
+    "A": "Davlat kadastrini yuritish, huquqlarni ro'yxatdan o'tkazish, yer hisobi va balansi, geodezik ishlar va nazorat.",
+    "B": "Yer qonunchiligini qabul qilish, yer siyosati yo'nalishlarini belgilash va yer toifalarini o'zgartirish qarorlari.",
+    "C": "Qishloq va o'rmon xo'jaligida yer unumdorligini oshirish bo'yicha agrotexnik tadbirlarni rejalashtirish.",
+    "D": "Fermer xo'jaliklarining ichki yer tashkilotini boshqarish, ekin joylashtirish, almashlab ekish choralarini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer resurslarini boshqarishda \"ekologik mezon\" qanday talablarni o'z ichiga oladi?",
+    "A": "Yer unumdorligi saqlanishi yoki oshishi, sho'rlanish va eroziya kabi salbiy holatlarning kuchaymasligi.",
+    "B": "Har bir yer uchastkasining egasi, chegarasi va maqsadli vazifasi hujjat bilan aniq belgilanishi shart.",
+    "C": "Yerdan olinadigan daromad va byudjetga tushum yer sifatiga mos bo'lishi, bo'sh yer qolmasligi zarur.",
+    "D": "Yerga bo'lgan huquqlar himoyalanganligi, bahs va nizolar sonining kamayishi ijtimoiy barqarorlikni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer resurslarini kompleks (yaxlit) boshqarish tamoyilining amaliy ifodasi to'g'ri ko'rsatilgan javobni aniqlang.",
+    "A": "Yer tuzish loyihasida sug'orish, melioratsiya, ihota daraxtzori va yo'llar birga yechiladi",
+    "B": "Faqatgina kadastr ma'lumotlar bazasi orqali barcha yer uchastkalarining qiymati baholanadi",
+    "C": "Har bir hududiy yer maydoni bo'yicha mustaqil tarmoq idorasi alohida qaror ishlab chiqadi",
+    "D": "Yer resurslaridan tushadigan barcha moliyaviy tushumlar faqat yagona davlat byudjetiga yo'naltiriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliyotda yer boshqaruvi tamoyillari o'zaro ziddiyatga kirganda qanday yo'l tutiladi?",
+    "A": "Qaror komissiya tarkibida, iqtisodiy va oziq-ovqat xavfsizligi hisob-kitoblariga tayangan holda qabul qilinadi",
+    "B": "Qaror hududiy hokimiyat rahbari tomonidan yakka tartibda, shaharsozlik bosh rejasiga to'liq asosan chiqariladi",
+    "C": "Qaror faqat qishloq xo'jaligi yerlari daxlsizligi qonuniga tayanib, qurilish talablari butunlay rad etiladi",
+    "D": "Qaror barcha manfaatdor tomonlar o'rtasida o'tkaziladigan ommaviy ijtimoiy so'rovnomalar asosida qabul qilinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruvning 'Tartibga solish' funksiyasi amaliyotda qanday yakuniy hujjatlar orqali amalga oshiriladi?",
+    "A": "Normativ hujjatlar, tegishli ruxsatnomalar, ijara shartnomalari hamda soliq bildirgisi",
+    "B": "Yer tuzish loyihasi, yer ajratish bo'yicha hokim qarori hamda yer uchastkasi chegara akti",
+    "C": "Yer balansi, kadastr hisoboti, oylik monitoring bayonnomasi va aerokosmik fotojadval",
+    "D": "Nazorat tekshiruvi dalolatnomasi, ma'muriy bayonnoma va ijro ko'rsatmasi hujjatlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Iqtisodiy boshqaruv usuli yer munosabatlariga qaysi mexanizm orqali bevosita ta'sir ko'rsatadi?",
+    "A": "Manfaat orqali ta'sir qilish: soliq stavkalarini tabaqalashtirish, subsidiyalar va imtiyozlar",
+    "B": "To'g'ridan-to'g'ri buyruqlar, davlat taqiqlari, qat'iy majburiy ko'rsatmalar berish mexanizmi",
+    "C": "Jamiyatda huquqiy me'yorlar qabul qilish hamda nizolarni sud tartibida hal etish tizimi",
+    "D": "Aholining ekologik ongini oshirish, tushuntirish va ommaviy axborot vositalari targ'iboti",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv tizimida 'pastdan yuqoriga' yo'nalgan oqim buzilsa (ma'lumot kech yoki noaniq bo'lsa), qanday oqibat kelib chiqadi?",
+    "A": "Tizimning yuqori boshqaruv darajasi asossiz va noto'g'ri boshqaruv qarorlarini qabul qiladi",
+    "B": "Pastki bo'g'indagi fermer xo'jaliklari o'z yerlarini tasarruf etish huquqini butunlay yo'qotadi",
+    "C": "Davlat kadastr agentligi o'zining barcha hududiy bo'linmalari ustidan nazoratni to'xtatadi",
+    "D": "Hududlarda yer uchastkalariga belgilangan soliq stavkalari avtomatik tarzda bekor qilinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv qarorini tayyorlashda xatoliklarning oldini olish uchun qaysi muhim tekshiruv qoidasi amal qiladi?",
+    "A": "Ma'lumotni kamida ikki mustaqil manbadan (kadastr va sun'iy yo'ldosh tasviri) solishtirib tekshirish",
+    "B": "Yer uchastkasiga tegishli barcha arxiv hujjatlarini faqat sud organlari ishtirokida qayta ko'rish",
+    "C": "Qaror qabul qilish jarayonini barcha qo'shni yer egalari bilan ommaviy tarzda kelishib chiqish",
+    "D": "Axborot yig'ish bosqichida tuman hokimining shaxsiy yozma roziligi va ko'rsatmasini talab qilish",
+    "javob": "A"
+  },
+  {
+    "savol": "Aholi punktlari yerlaridan foydalanish qaysi me'yoriy hujjatlar asosida amalga oshiriladi?",
+    "A": "Bosh reja va batafsil rejalashtirish loyihalarini o'z ichiga oluvchi shaharsozlik hujjatlari asosida.",
+    "B": "Davlat o'rmon xo'jaligi organlari tomonidan tasdiqlanadigan agrotexnik qoidalar va rejalar asosida.",
+    "C": "Sanitariya-epidemiologiya xizmati tomonidan tasdiqlangan vaqtinchalik gigiyenik me'yorlar asosida.",
+    "D": "Suv xo'jaligi havza boshqarmalari ishlab chiqqan suvdan maxsus foydalanish yo'riqnomalari asosida.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'zbekiston Respublikasi yer fondi tarkibida eng katta ulushni egallagan toifa qaysi?",
+    "A": "Qishloq xo'jaligiga mo'ljallangan yerlar toifasi (taxminan 20,2 mln gektar yoki 45,0 foiz).",
+    "B": "O'rmon fondi yerlari toifasi (taxminan 15,4 mln gektar yoki 35,5 foiz hissasini egallaydi).",
+    "C": "Davlat zaxira yerlari toifasi (taxminan 12,8 mln gektar yoki 29,2 foiz maydonni qoplaydi).",
+    "D": "Aholi punktlari yerlari toifasi (taxminan 8,6 mln gektar yoki 19,0 foiz ko'rsatkichni beradi).",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer fondining 60 foizdan ortig'i qaysi ikki hudud hissasiga to'g'ri keladi?",
+    "A": "Qoraqalpog'iston Respublikasi (37,2%) hamda Navoiy viloyati (24,7%) hududlariga.",
+    "B": "Qashqadaryo viloyati (25,0%) hamda Surxondaryo viloyati (35,0%) ma'muriy maydonlariga.",
+    "C": "Buxoro viloyati (30,5%) hamda Jizzax viloyati (29,5%) yer maydonlarining jami ulushiga.",
+    "D": "Samarqand viloyati (32,0%) hamda Toshkent viloyati (28,0%) chegaralangan hududlariga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo'jaligi yer turlari orasida maydoni jihatidan eng kattasi va degradatsiya xavfi yuqori bo'lgan tur qaysi?",
+    "A": "Chorva mollarini boqish uchun foydalaniladigan tabiiy o'tloqlardan iborat yaylovlar.",
+    "B": "Oziq-ovqat xavfsizligining asosiy bazasi bo'lgan muntazam haydaladigan maydonlar.",
+    "C": "Yuqori kadastr qiymatiga ega bo'lgan bog' va tokzorlardan iborat daraxtzorlar.",
+    "D": "Fuqarolarning shaxsiy yordamchi xo'jaligi tasarrufiga berilgan tomorqa yerlari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo'jaligi va o'rmon fondi yerlari toifasini o'zgartirishda qaysi muhim shart talab qilinadi?",
+    "A": "Muqobil (unumdorligi past bo'lgan) maydonlardan foydalanish imkoniyati yo'qligi tasdiqlanishi.",
+    "B": "Qo'shni yer foydalanuvchilarining barchasidan yakdillik bilan yozma rozilik xatlari olinishi.",
+    "C": "Ushbu yer maydonidagi mavjud tuproq qatlamining to'liq olib chiqib ketilganligi aniqlanishi.",
+    "D": "Yer uchastkasida so'nggi besh yil davomida hech qanday qishloq xo'jalik ekini yetishtirilmaganligi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer balansi hisobot hujjatining mohiyati qaysi ta'rifda to'liq aks ettirilgan?",
+    "A": "Maydonlarning toifalar, yer turlari va foydalanuvchilar bo'yicha yil boshiga va oxiriga holatini ko'rsatish.",
+    "B": "Faqat bir yilda olingan qishloq xo'jalik ekinlari hosildorligi va sotilgan mahsulot summasini aks ettirish.",
+    "C": "Hududdagi barcha yer egalarining to'lagan yer solig'i miqdori hamda soliq qarzlarini jamlab hisoblash.",
+    "D": "Faqat meliorativ holati og'ir bo'lgan sho'rlangan yerlarning yillik dinamikasini nazorat qilib borish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer balansida 'haydalganlik darajasi' ko'rsatkichi qanday hisoblanadi?",
+    "A": "Haydaladigan yerlar maydonining qishloq xo'jaligiga yaroqli bo'lgan umumiy yerlar maydoniga nisbati.",
+    "B": "Muntazam haydaladigan yerlarning viloyat yoki tumanning umumiy ma'muriy hududi maydoniga nisbati.",
+    "C": "Chorva mollarini boqishga mo'ljallangan yaylovlarning jami tabiiy o'tloqlar maydoniga bo'lgan nisbati.",
+    "D": "Sug'oriladigan yer maydonining hududda istiqomat qiluvchi jami aholi soniga to'g'ri keluvchi nisbati.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yerga oid normativ-huquqiy hujjatlar ierarxiyasida kolliziya yuz berganda qaysi hujjatga ustuvorlik beriladi?",
+    "A": "Yuridik kuchi bo'yicha yuqoriroq darajada turuvchi me'yoriy-huquqiy hujjatga ustuvorlik beriladi",
+    "B": "Vaqt jihatidan eng oxirgi sanada rasman e'lon qilingan idoraviy nizomga ustuvorlik beriladi",
+    "C": "Mahalliy ijroiya hokimiyati tomonidan hudud uchun qabul qilingan qarorga ustuvorlik beriladi",
+    "D": "Tegishli soha mutaxassislari uchun maxsus tasdiqlangan yo'riqnomalarga ustuvorlik beriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "O'zbekiston Respublikasi Konstitutsiyasida belgilangan yer munosabatlariga oid ikki tayanch qoidaning asosiy vazifasi nima?",
+    "A": "Davlatning boshqaruv vakolati bilan xususiy mulkdor huquqi o'rtasida muvozanat o'rnatishdan iborat",
+    "B": "Barcha toifadagi yerlarni to'liq xususiylashtirish jarayonini jadallashtirish choralarini ko'rish",
+    "C": "Yer uchastkalarini faqat davlat organlari ixtiyorida qoldirish tartibini qat'iy belgilab qo'yish",
+    "D": "Qishloq xo'jaligi yerlaridan foydalanish ustidan jazo va jarima mexanizmlarini kengaytirishdir",
+    "javob": "A"
+  },
+  {
+    "savol": "Vazirlik va idoralarning yer munosabatlariga oid hujjatlari qanday shart bajarilgandan so'ng yuridik kuchga ega bo'ladi?",
+    "A": "Adliya vazirligida rasmiy davlat ro'yxatidan o'tkazilgandan keyingina qonuniy kuchga ega bo'ladi",
+    "B": "Mahalliy davlat hokimiyati organlari bilan to'liq kelishib olingandan keyin kuchga kirgan hisoblanadi",
+    "C": "Kadastr agentligining maxsus ilmiy kengashida ma'qullanganidan so'ng kuchga kirgan deb topiladi",
+    "D": "Hujjat loyihasi faqat vazirlikning rasmiy veb-saytida e'lon qilingan kundan boshlab kuchga kiradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliyotda yer nizolarini hal etish qaysi ikki asosiy huquqiy tartibda amalga oshiriladi?",
+    "A": "Ma'muriy tartibda (vakolatli organga murojaat orqali) va sud tartibida ko'rib chiqish orqali hal etiladi",
+    "B": "Faqat mahalliy mahalla fuqarolar yig'ini kengashida yoki notarius idorasida kelishuv tuzish yo'li bilan",
+    "C": "Faqat Kadastr agentligining markaziy apparatida tuzilgan nizolarni ko'rish bo'yicha hay'ati orqali",
+    "D": "Faqat ichki ishlar organlarining profilaktika inspektori tomonidan individual ko'rib chiqilishi bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Sanitariya-himoya zonalarida qonunchilikka muvofiq qanday asosiy huquqiy cheklovlar o'rnatiladi?",
+    "A": "Hududda turar joy binolarini qurish hamda oziq-ovqat mahsulotlarini ishlab chiqarish taqiqlanadi",
+    "B": "Qo'shni yer uchastkalari orqali muhandislik-kommunikatsiya quvurlarini o'tkazish butunlay to'xtatiladi",
+    "C": "Faqat ko'p qavatli sanoat korxonalari va yuqori kuchlanishli elektr tarmoqlarini qurishga ruxsat etiladi",
+    "D": "Qishloq xo'jaligi ekinlarini sug'orish uchun suv omborlaridan suv olish faoliyati qat'iyan cheklanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasiga nisbatan o'rnatiladigan servitut cheklovining yuridik mohiyati nimadan iborat?",
+    "A": "Yer egasining huquqi saqlangan holda, boshqa shaxsga yerning ma'lum qismidan cheklangan foydalanish huquqi beriladi",
+    "B": "Yer egasining barcha huquqlari bekor qilinib, yer uchastkasi butunlay davlat zaxirasiga qaytarib olinadi",
+    "C": "Yer uchastkasi bank kreditining ta'minoti sifatida garovga qo'yilib, uning oldi-sotdisi to'liq taqiqlanadi",
+    "D": "Yerdan faqat ma'lum bir mavsumda qishloq xo'jaligi mahsulotlarini yetishtirish majburiyati yuklatiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasiga qo'yilgan huquqiy cheklovlarning (obremeneniyalarning) reyestrda qayd etilishi investor uchun qanday ahamiyatga ega?",
+    "A": "Bitim tuzishdan oldin yerning huquqiy tozaligini tekshirish hamda kutilmagan da'volardan himoyalanish imkonini beradi",
+    "B": "Investitsiya kiritilgan obyekt bo'yicha to'lanishi lozim bo'lgan barcha yer soliqlarini bekor qilishga xizmat qiladi",
+    "C": "Davlat organlarining ruxsatisiz yerning toifasini o'zboshimchalik bilan o'zgartirish huquqini taqdim etadi",
+    "D": "Hududdagi barcha qo'shni yer uchastkalarini auksionsiz arzon narxlarda sotib olish kafolatini yaratadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr agentligi faoliyatining to'rtta asosiy ustuvor yo'nalishlaridan biri to'g'ri ko'rsatilgan javobni aniqlang.",
+    "A": "Ko'chmas mulkka bo'lgan huquqlarni davlat ro'yxatidan o'tkazish, tegishli reyestrni yuritish va ko'chirmalar berishdir.",
+    "B": "Qishloq xo'jaligi ekinlarini joylashtirish sxemasini belgilash hamda hosildorlik darajasi bo'yicha reja tayyorlashdir.",
+    "C": "Magistral sug'orish va zovur tarmoqlarini tozalash ishlarini tashkil etish hamda suv resurslarini mustaqil taqsimlashdir.",
+    "D": "Yer solig'ini hisoblash, uni to'lovchilardan to'liq undirib olish hamda soliq imtiyozlarini bir tomonlama joriy qilishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr agentligi tizimidagi Davlat kadastrlari palatasining asosiy xizmat vazifasi nimadan iborat?",
+    "A": "Kadastr ishlarini bajarish, kadastr hujjatlarini tayyorlash hamda tegishli ma'lumotlar bazasini yuritishdan iborat.",
+    "B": "Aerofotosuratga olish ishlarini bajarish va kosmik monitoring orqali yer fondi hisobotlarini mustaqil tasdiqlashdir.",
+    "C": "Topografik va tematik o'quv xaritalarini tayyorlash, ularning ommaviy nashrini chop etish ishlarini muvofiqlashtirishdir.",
+    "D": "Barcha yer uchastkalarining bozor va soliq to'lash qiymatini yagona ommaviy usulda belgilab, o'zgartirish kiritishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr agentligi tuzilmasiga kiruvchi 'Geoinnovatsiya markazi' zimmasiga qanday muhim vazifalar yuklatilgan?",
+    "A": "Masofadan zondlash ishlarini yuritish, raqamli xaritalash hamda yangi ilg'or texnologiyalarni amaliyotga joriy etishdir.",
+    "B": "Davlat kartografiya-geodeziya jamg'armasidagi arxiv qog'oz materiallarini to'liq saqlash va ularni yo'q qilishdan iborat.",
+    "C": "Tumanlar darajasida o'zboshimchalik bilan egallangan barcha yer uchastkalariga ma'muriy jarimalar rasmiylashtirishdir.",
+    "D": "Ko'chmas mulk obyektlarining ijara shartnomalarini ro'yxatdan o'tkazish va notarial tasdiqlash faoliyatini boshqarishdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr sohasidagi davlat xizmatlarini DXM va Yagona portal orqali ko'rsatish boshqaruv nuqtayi nazaridan nimani ta'minlaydi?",
+    "A": "Jarayon reglamentlashadi, muddat va hujjatlar ro'yxati qat'iylashadi hamda mansabdor shaxsning ixtiyoriyligi torayadi.",
+    "B": "Davlat byudjetiga tushadigan yig'imlar miqdori pasayadi va barcha auksion savdolari o'tkazilishi bekor qilinadi.",
+    "C": "Ko'chmas mulk bo'yicha vujudga kelishi mumkin bo'lgan har qanday sud nizolarini ko'rib chiqish butunlay to'xtatiladi.",
+    "D": "Mahalliy hokimiyatlarga yerlarni o'z xohishiga ko'ra tanlovsiz to'g'ridan to'g'ri korxonalarga berish imkonini yaratadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "So'nggi yillardagi islohotlar doirasida mahalliy hokimiyatlarning yer berishdagi ixtiyoriy vakolatlari nima maqsadda qisqartirildi?",
+    "A": "Korrupsiya xavfini jiddiy kamaytirish hamda yerning haqiqiy bozor qiymatini shaffof tarzda aniqlash maqsadida qilindi.",
+    "B": "Yer resurslarini boshqarishda barcha raqamli axborot tizimlaridan bosqichma-bosqich butunlay voz kechish maqsadida qilindi.",
+    "C": "Kadastr agentligining tuman bo'limlari faoliyatini butunlay tugatib, ularni hokimliklar tarkibiga kiritish maqsadida qilindi.",
+    "D": "Barcha yer uchastkalarini faqat chet ellik xorijiy investorlarga imtiyozli shartlar asosida tekinga berish maqsadida qilindi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nazorat tizimida masofaviy monitoring bosqichining amaliyotda eng samarali bo'g'in hisoblanishi sababi nima?",
+    "A": "Qonunbuzarlikni erta bosqichda aniqlash va uning keng ko'lamli yirik zararga aylanishidan oldin to'xtatish imkonini beradi.",
+    "B": "Joyiga chiqib o'lchov ishlarini bajarish hamda fuqarolar bilan profilaktik suhbatlar o'tkazish talabini butunlay bekor qiladi.",
+    "C": "Ma'muriy jarimalar miqdorini avtomatik tarzda bir necha baravarga oshirib, tushumlarni keskin ko'paytirishga xizmat qiladi.",
+    "D": "Barcha ko'chmas mulk turlarini bitta xususiy tashkilot hisobiga o'tkazish uchun yuridik asoslarni tayyorlab beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "UZKAD integratsiyalashgan axborot tizimining joriy etilishi yer boshqaruviga qanday asosiy ijobiy o'zgarish olib kirdi?",
+    "A": "Yer uchastkasiga oid barcha kadastr va huquqiy ma'lumotlar yagona tizimda birlashib, ma'lumot tafovutlariga barham berildi.",
+    "B": "Faqat qishloq xo'jaligi yerlarining tuproq bonitirovkasi ballarini aniqlash jarayonlarini soddalashtirishga imkon berdi.",
+    "C": "Mahalliy hokimlarga yerlarni auksionsiz to'g'ridan to'g'ri qaror bilan ijaraga berish huquqini qayta tiklab berdi.",
+    "D": "Yagona interaktiv davlat xizmatlari portali orqali kadastr pasportini tayyorlash amaliyotini butunlay tugatdi.",
+    "javob": "A"
+  },
+  {
+    "savol": "O'zbekiston Respublikasi Yer kodeksining 17-moddasiga binoan jismoniy shaxslar yerga qanday huquq asosida ega bo'lishlari mumkin?",
+    "A": "Meros qilib qoldiriladigan umrbod egalik, doimiy va muddatli foydalanish, ijara hamda mulk huquqi asosida.",
+    "B": "Faqat xususiy mulk huquqi, davlat korxonalari boshqaruvi va o'zboshimchalik bilan tasarruf etish huquqi asosida.",
+    "C": "Cheklanmagan meros huquqi, beg'araz vaqtinchalik foydalanish va qishloq xo'jaligi monopol mulki huquqi asosida.",
+    "D": "Muddatsiz beg'araz foydalanish, to'liq boshqaruv konsessiyasi va subarenda shartnomasi vakolatlari asosida.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasidan doimiy foydalanish huquqi qaysi subyektlarga va qanday muddatga berilishi belgilangan?",
+    "A": "Davlat va jamoat tashkilotlari hamda korxonalari bo'lgan yuridik shaxslarga muddatsiz asosda beriladi.",
+    "B": "Yakka tartibdagi tadbirkorlik faoliyati bilan shug'ullanuvchi barcha fuqarolarga uch yil muddatga beriladi.",
+    "C": "Qishloq xo'jaligi mahsulotlarini yetishtiruvchi fermer va dehqon xo'jaliklariga o'n yil muddatga beriladi.",
+    "D": "Chet el investitsiyasi ishtirokidagi qo'shma korxonalarga qirq to'qqiz yilgacha bo'lgan muddatga beriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo'jaligiga mo'ljallangan yerlarning xususiylashtirilmasligi qanday asosiy maqsadga qaratilgan?",
+    "A": "Oziq-ovqat xavfsizligini ta'minlash va unumdor yerlarning spekulyativ muomalaga tushishining oldini olishga.",
+    "B": "Fermer xo'jaliklarining barcha moliyaviy xarajatlarini qisqartirish hamda ularga soliq imtiyozi berishga.",
+    "C": "Ushbu yerlarni bosqichma-bosqich yirik xorijiy agrosanoat korxonalari boshqaruviga o'tkazib berishga.",
+    "D": "Qishloq xo'jaligi infratuzilmasiga davlat byudjetidan sarflanadigan investitsiyalar hajmini oshirishga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasiga bo'lgan huquqni davlat ro'yxatidan o'tkazishning asosiy uchta vazifasi qaysi javobda to'g'ri ifodalangan?",
+    "A": "Huquqni e'tirof etish, uchinchi shaxslar uchun oshkoralik va bitimlarning ishonchliligini ta'minlash.",
+    "B": "Yer solig'ini undirish, davlat monopoliyasini kuchaytirish va bozor narxlarini majburiy belgilash.",
+    "C": "Yer maydonini cheklash, fermerlarni majburiy ro'yxatga olish va ijara to'lovlarini oshirib borish.",
+    "D": "Kadastr xizmatini kengaytirish, xususiy mulkni tugatish va barcha nizolarni sudsiz hal etib berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat va jamoat ehtiyojlari uchun yer uchastkasi olib qo'yilganda tovon tarkibiga qaysi to'lovlar kiritiladi?",
+    "A": "Yer, bino va daraxtzorlar qiymati, ko'chish xarajatlari hamda boy berilgan foyda summasi kiradi.",
+    "B": "Faqatgina davlat kadastr qiymati, jarimalar summasi hamda so'nggi bir yillik yer solig'i kiradi.",
+    "C": "Faqat bino qurilishiga ketgan xarajatlar va o'tgan davrdagi ijara haqi badallari kiritiladi.",
+    "D": "Ko'chmas mulkning ma'muriy bahosi hamda kelgusidagi soliq imtiyozlarining umumiy miqdori kiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Doimiy foydalanish huquqi xususiylashtirilgan mulk huquqidan investitsiya jozibadorligi bo'yicha qanday farqlanadi?",
+    "A": "Doimiy foydalanishda aktiv qiymati baholanmaydi, xususiylashtirilganda esa yer korxona balansida aktiv bo'ladi.",
+    "B": "Doimiy foydalanishda aktiv yuqori baholanadi, mulk huquqida esa yer korxona aktivlari tarkibiga olinmaydi.",
+    "C": "Doimiy foydalanishda investitsiya xavfi past bo'ladi, xususiy mulkda esa xorijiy investitsiya taqiqlanadi.",
+    "D": "Doimiy foydalanishda yer erkin kredit garoviga qo'yiladi, xususiy mulkda esa ipoteka ta'minoti cheklanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliy keys tahliliga ko'ra, tadbirkor boshlang'ich kapitali cheklangan qisqa muddatli loyiha uchun qaysi shaklni tanlashi maqbul?",
+    "A": "Yer uchastkasini elektron auksion orqali ijaraga olish variantini tanlash iqtisodiy jihatdan eng maqbuldir.",
+    "B": "Yer uchastkasini to'liq qiymatini to'lab, darhol xususiylashtirib olish varianti eng maqbul yo'l hisoblanadi.",
+    "C": "Yerni doimiy foydalanish huquqi bilan davlat tashkilotidan beg'araz qabul qilib olish talab etiladi.",
+    "D": "Yerga nisbatan cheklangan servitut huquqini rasmiylashtirish orqali faoliyatni boshlash afzalroqdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkalarini ajratish jarayonida amaldagi qonunchilikka ko'ra qanday asosiy mexanizm qo'llaniladi?",
+    "A": "Elektron onlayn-auksion orqali ochiq savdolar vositasida ajratish mexanizmi qo'llaniladi",
+    "B": "Mahalliy hokim qarori bilan arizachiga to'g'ridan to'g'ri biriktirish uslubi qo'llaniladi",
+    "C": "Idoralararo maxsus kollegial komissiyaning yopiq konsensusi orqali berish belgilanadi",
+    "D": "Vakolatli davlat organining yakka tartibdagi ko'rsatmasiga asosan taqsimlash yuritiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasini ajratish jarayonida eng ko'p muammolar amaliyotda qaysi bosqichlarda yuzaga keladi?",
+    "A": "Joyni tanlash hamda chegaralash ishlarini amalga oshirish bosqichlarida",
+    "B": "Auksion savdosini o'tkazish va boshlang'ich narxni tasdiqlash davrlarida",
+    "C": "Ehtiyojni asoslash va arizani onlayn shaklda qabul qilish jarayonlarida",
+    "D": "Shartnoma tuzish va huquqni davlat reyestridan o'tkazish bosqichlarida",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo'jaligi nobudgarchiligini hisoblashda unumdorlik o'rtachadan yuqori bo'lsa nima sodir bo'ladi?",
+    "A": "Bonitet koeffitsiyenti ortishi sababli davlatga qoplanadigan yakuniy to'lov miqdori oshadi",
+    "B": "Bazaviy normativ pasayishi evaziga to'lanishi lozim bo'lgan umumiy to'lov kamayadi",
+    "C": "Yer toifasini o'zgartirish bo'yicha to'lov summasi o'zgarmasdan bazaviy hajmda qoladi",
+    "D": "Ajratiladigan maydon qisqarishi sababli hisoblangan tovon to'lovi bekor qilinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasining chegaralari joyida aniq o'rnatilganligini tasdiqlovchi asosiy hujjat qaysi?",
+    "A": "Joyda chegara belgilarini o'rnatish natijasida tuzilgan chegaralash dalolatnomasi",
+    "B": "Savdo yakunlari yuzasidan rasmiylashtirilgan ochiq elektron auksion bayonnomasi",
+    "C": "Tanlangan hududning maqsadga muvofiqligi to'g'risidagi joy tanlash xulosasi",
+    "D": "Kadastr agentligi tomonidan berilgan ko'chmas mulk davlat reyestri ko'chirmasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Chegaralash akti amaliyotda to'liq rasmiylashtirilmaganda qanday salbiy oqibat kelib chiqadi?",
+    "A": "Chegaralar faqat qog'ozda qolib, qo'shni yer egalari bilan sud tartibidagi nizolar tug'iladi",
+    "B": "Yer uchastkasi zaxiraga qaytarilib, auksion savdolari butunlay haqiqiy emas deb topiladi",
+    "C": "Davlat ro'yxatidan o'tkazilgan yer solig'i stavkasi ikki baravar miqdorda oshiriladi",
+    "D": "Tadbirkorlik subyekti barcha investitsiyaviy imtiyozlardan to'liq mahrum etiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Lotni auksionga chiqarishdan avval cheklovlar tekshirilmaganligi amaliyotda nimalarga sabab bo'ladi?",
+    "A": "Elektr liniyasi muhofaza zonasiga tushib, qurilish taqiqlanishi va nizolar chiqishiga",
+    "B": "Tadbirkorga yer solig'i hisoblanmasdan, uning faoliyati noqonuniy deb baholanishiga",
+    "C": "Yer maydonining bonitet bali pasayib, sug'orish tizimi ishdan chiqish holatlariga",
+    "D": "Ko'chmas mulk reyestridan ma'lumotlarning butunlay yo'qolib ketishi holatlariga",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer ajratish jarayonini raqamlashtirishning boshqaruv nazariyasi nuqtai nazaridan eng muhim yutug'i nima?",
+    "A": "Jarayonning har bir qadami tizimda iz qoldirib, kuzatiluvchanlikning ta'minlanishi",
+    "B": "Faqatgina arizalarni qabul qilish va ularni ko'rib chiqish tezligining keskin ortishi",
+    "C": "Barcha toifadagi yerlarni qishloq xo'jaligi aylanmasidan butunlay chiqarib yuborish",
+    "D": "Qog'oz hujjat aylanmasini qisqartirish orqali faqat idoraviy xarajatlarni tejash",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer tuzish loyihasini ishlab chiqishning dastlabki tayyorgarlik bosqichida qanday ishlar amalga oshiriladi?",
+    "A": "Topshiriq olish, mavjud xarita, kadastr va tuproqqa oid zarur materiallarni to'plash",
+    "B": "Joyning o'zida geodezik asboblar yordamida to'liq chegara o'lchov ishlarini bajarish",
+    "C": "Almashlab ekish tizimining muqobil chizmalarini va eksplikatsiya jadvallarini tuzish",
+    "D": "Tayyor bo'lgan loyiha hujjatlarini tasdiqlab, belgilarni naturaga to'liq ko'chirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer massivini yiriklashtirilgan dalalarga (50 ga) bo'lishning mayda dalalarga nisbatan asosiy ustunligi nimada?",
+    "A": "Dala yo'llari maydoni qisqaradi, texnikaning bo'sh yurishi kamayadi va ish unumi sezilarli ortadi",
+    "B": "Har xil turdagi ekinlarni bir vaqtda yetishtirish va ularni boshqarish ancha qulaylashadi",
+    "C": "Qo'l mehnatidan foydalanish ko'lami kengayadi va suv resurslarini taqsimlash soddalashadi",
+    "D": "Tuproqning shamol eroziyasiga chidamliligi oshadi va ihota daraxtlariga talab butunlay yo'qoladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer tuzish loyihasi tarkibidagi maydonlar eksplikatsiyasining asosiy qoidasi nima hisoblanadi?",
+    "A": "Loyihagacha va loyihadan keyingi umumiy maydonlar yig'indisi o'zaro teng bo'lishi shart",
+    "B": "Haydaladigan yerlar ulushi loyihadan keyin kamida ikki barobarga kengaytirilishi zarur",
+    "C": "Yo'llar egallagan maydon xo'jalik umumiy hududining yarmidan ko'p bo'lmasligi lozim",
+    "D": "Foydalanilmaydigan yerlar hajmi barcha ekin maydonlari yig'indisidan yuqori bo'lishi shart",
+    "javob": "A"
+  },
+  {
+    "savol": "Tayyorlangan yer tuzish ishi hujjatlarining grafik qismiga qaysi materiallar to'plami kiritiladi?",
+    "A": "Mavjud holat va loyiha chizmalari, chegara rejasi, kartogrammalar hamda koordinatalar katalogi",
+    "B": "Tushuntirish xati, maydonlar eksplikatsiyasi, tadbirlar rejasi va tegishli kelishuv bayonnomalari",
+    "C": "Texnik-iqtisodiy asoslash hisoblari, ekspertiza xulosalari hamda ichki buyruqlarning nusxalari",
+    "D": "Yer solig'i hisobotlari, suvdan foydalanish jadvallari va xo'jalikning yillik moliyaviy hisoboti",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer resurslarini boshqarish zanjirida yer tuzish loyihasi natijalari keyinchalik qaysi tizimga kiritiladi?",
+    "A": "Yer kadastri tizimiga to'liq yuklanadi va monitoring orqali ijrosi kuzatib boriladi",
+    "B": "Faqat soliq inspeksiyasining ichki ma'lumotlar bazasiga ma'lumot uchun topshiriladi",
+    "C": "Banklarning kredit ta'minoti reyestriga garov sifatida vaqtincha kiritib qo'yiladi",
+    "D": "Qishloq xo'jaligi texnikalarini ro'yxatga oluvchi davlat inspeksiyasiga yo'llanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Loyihani naturaga ko'chirish ish turida qaysi texnik vositalar va natijaviy hujjat qo'llaniladi?",
+    "A": "GNSS apparati va chegara belgilari qo'llanilib, chegaralash akti hamda dala chizmasi tuziladi",
+    "B": "Elektron taxeometr ishlatilib, texnik-iqtisodiy ko'rsatkichlar jadvali va hisobot tayyorlanadi",
+    "C": "Planimetr va xaritalar qo'llanilib, yer turlari eksplikatsiyasi hamda tushuntirish xati olinadi",
+    "D": "Dala kompyuteri ishlatilib, yillik monitoring xulosasi va ekin hosildorligi jadvallari tuziladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer tuzish loyihasini ishlab chiqishning 'Baholash va tanlov' bosqichida nimalar amalga oshiriladi?",
+    "A": "Variantlar xarajat, hosildorlik, transport masofasi va ekologik ta'sir bo'yicha qiyoslanadi",
+    "B": "Chizilgan loyihaning barcha chegaralari darhol naturaga ko'chirilib mejevoy belgilar o'rnatiladi",
+    "C": "Kadastr bazasiga yangi ma'lumotlar qo'lda kiritilib yer egalariga mulkiy guvohnomalar beriladi",
+    "D": "Tuproq qatlamidan namunalar olinib laboratoriyada ularning kimyoviy tarkibi tahlil qilinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer kadastrining 'Sifat jihatidan baholash (bonitirovka)' bosqichida qaysi ko'rsatkich aniqlanadi?",
+    "A": "Tuproqning tabiiy unumdorlik darajasi va bonitet bali",
+    "B": "Yer uchastkasining bozor qiymati hamda soliq bazasi",
+    "C": "Yer maydonining aniq chegaralari va burilish burchagi",
+    "D": "Egalik huquqining muddati hamda yuridik cheklov turlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Notarius, tijorat banki yoki xaridor uchun yerga oid mavjud taqiq va cheklovlarni tasdiqlovchi asosiy hujjat qaysi?",
+    "A": "Davlat reyestridan taqdim etilgan elektron ko'chiruv",
+    "B": "Dala chegaralash jarayonida tuzilgan kelishuv dalolatnomasi",
+    "C": "Yer tuzuvchi muhandis tomonidan chizilgan dastlabki loyiha",
+    "D": "Tuproq bonitirovkasi bo'yicha agrokimyoviy tahlil xulosasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr amaliyotida eng ko'p nizolar va xatoliklar qaysi jarayonda yuzaga keladi?",
+    "A": "Qo'shni yer egalari bilan chegaralarni kelishish jarayonida",
+    "B": "Koordinatalarni elektron dasturda matematik hisoblash paytida",
+    "C": "Arxivdan dastlabki qog'oz hujjatlarni qidirib topish vaqtida",
+    "D": "Tayyor kadastr pasportini davlat xizmatlari orqali berishda",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr pasporti ma'lumotlarini tekshirishning 'oltin qoidasi' qaysi uchta manbani solishtirishni talab qiladi?",
+    "A": "Hujjatdagi yozuv, xaritadagi holat va joydagi haqiqiy vaziyatni",
+    "B": "Egalik guvohnomasi, notarial shartnoma va to'langan soliq chekini",
+    "C": "Arxiv ma'lumotnomasi, geodezik dalolatnoma va mahalla xatini",
+    "D": "Tuproq xaritasi, ekin turlari sxemasi va meliorativ xulosani",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy ko'p maqsadli kadastr tizimining asosiy afzalligi nimada aks etadi?",
+    "A": "Turli sohalar boshqaruvi uchun keng qamrovli integratsiyalashgan axborot berishida",
+    "B": "Faqatgina yer solig'i stavkalarini tezkor va qat'iy undirish imkonini taqdim etishida",
+    "C": "Faqat shahar chegarasi ichidagi xususiy noturar binolarni to'liq ro'yxatga olishida",
+    "D": "Qishloq xo'jaligi yerlarining ekin maydonlarini yillik qog'oz kitoblarda jamlashida",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr tizimini zamonaviy rivojlantirishning umumiy mantiqi va yakuniy maqsadi nimadan iborat?",
+    "A": "Kadastrni hisobot hujjatidan doimiy faol axborot xizmatiga aylantirish",
+    "B": "Barcha yer turlari bo'yicha qog'oz shaklidagi arxivlarni kengaytirish",
+    "C": "Ko'chmas mulk soliqlarini maksimal darajada oshirish tizimini yaratish",
+    "D": "Kadastr ma'lumotlarini faqat davlat organlari uchun yopiq saqlab turish",
+    "javob": "A"
+  },
+  {
+    "savol": "Monitoring tizimida bazaviy monitoring qanday asosiy vazifani amalga oshirish uchun xizmat qiladi?",
+    "A": "Keyingi barcha taqqoslashlar uchun boshlang'ich tayanch nuqtani to'liq yaratadi",
+    "B": "Favqulodda yuz bergan tabiiy ofatlarning oqibatlarini tezkorlik bilan o'rganadi",
+    "C": "Agrotexnik tadbirlarning yakuniy iqtisodiy foydasini qisqa vaqtda baholab beradi",
+    "D": "Har yili takrorlanadigan ekin hosildorligining o'rtacha miqdorini aniqlab boradi",
+    "javob": "A"
+  },
+  {
+    "savol": "Masofadan zondlashga nisbatan dala kuzatuvi usulining asosiy ustun jihati nimadan iborat?",
+    "A": "Muammoni joyida bevosita tekshirish, tasdiqlash va o'lchash aniqligining yuqoriligida",
+    "B": "Katta maydonlarni bir vaqtning o'zida arzon xarajatlar evaziga to'liq o'rgana olishida",
+    "C": "Inson omili, transport va vaqt sarfini deyarli talab qilmasdan muntazam bajarilishida",
+    "D": "O'simlik indekslaridagi mavsumiy o'zgarishlarni har kuni uzluksiz tarzda aks ettirishida",
+    "javob": "A"
+  },
+  {
+    "savol": "Zamonaviy monitoring tizimida masofadan zondlash va dala tadqiqotining eng maqbul kombinatsiyasi qanday?",
+    "A": "Masofadan zondlash shubhali joylarni aniqlaydi, dala guruhi faqat o'sha joyni tekshiradi",
+    "B": "Dala guruhi barcha maydonlarni o'rganib chiqadi, aerofotosurat faqat hisobotga ilova qilinadi",
+    "C": "Ikkala usul bir-biriga bog'liq bo'lmagan holda mustaqil va turli vaqtlarda sinovdan o'tkaziladi",
+    "D": "Dala kuzatuvlari faqat shahar hududlarida, masofadan zondlash esa qishloqlarda qo'llaniladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer monitoringi tizimining ishonchliligiga putur yetkazuvchi eng zaif jihati nima hisoblanadi?",
+    "A": "Kuzatuv qatorining uzilib qolishi va davriy dinamikani baholash imkoniyati yo'qolishi",
+    "B": "Laboratoriya uskunalarining qimmatligi sababli barcha ko'rsatkichlar to'liq o'rganilmasligi",
+    "C": "Yer egalarining monitoring jarayonida bevosita ishtirok etishdan bosh tortib turishi",
+    "D": "Elektron kartalarning an'anaviy qog'oz xaritalarga nisbatan tez-tez yangilanib turishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Shamol eroziyasi (deflyatsiya) jarayonini baholashda monitoringning qaysi ko'rsatkichlari o'rganiladi?",
+    "A": "Yalang yer maydoni hajmi hamda ihota daraxtzorlari bilan qoplanish darajasi",
+    "B": "Tuproq kesimidagi tuz miqdori hamda sizot suvlarining minerallashuv darajasi",
+    "C": "Yer rel'efining qiyalik burchagi hamda vujudga kelgan jarliklar soni va chuqurligi",
+    "D": "Ekin maydonlaridagi gumus miqdori hamda umumiy tuproq boniteti ko'rsatkichlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Meliorativ monitoring natijalari asosida hududlar holatiga ko'ra qanday guruhlarga tasniflanadi?",
+    "A": "Yaxshi, qoniqarli va qoniqarsiz deb nomlangan guruhlarga ajratiladi",
+    "B": "O'ta xavfli, xavfli, o'rtacha xavfli va barqaror guruhlarga ajratiladi",
+    "C": "Ekin ekiladigan, zaxira qilingan va foydalanishdan chiqqan guruhlarga bo'linadi",
+    "D": "Yuqori bonitetli, o'rtacha bonitetli hamda past bonitetli guruhlarga toifalanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer monitoringi ma'lumotlaridan yer solig'i va ijara to'lovlarini belgilashda qanday maqsadda foydalaniladi?",
+    "A": "Yer sifatidagi real o'zgarishlarni hisobga olib, to'lovlarni tabaqalashtirish uchun",
+    "B": "Barcha toifadagi yer egalari uchun yagona va o'zgarmas soliq stavkasini joriy etish uchun",
+    "C": "Salbiy jarayonlar aniqlangan barcha yer uchastkalarini soliqlardan butunlay ozod qilish uchun",
+    "D": "Monitoring tadbirlariga sarflangan barcha davlat xarajatlarini fermerlardan undirish uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuproq bonitirovkasi shkalasida 100 ball qanday yer holatiga mos ravishda belgilanadi?",
+    "A": "Mintaqadagi eng yuqori tabiiy unumdorlikka ega bo'lgan etalon tuproqqa",
+    "B": "Shahar infratuzilmasiga eng yaqin joylashgan qimmatli yer maydonlariga",
+    "C": "To'liq o'g'itlangan va meliorativ holati sun'iy yaxshilangan maydonlarga",
+    "D": "Yillik sof moliyaviy daromadi eng yuqori bo'lgan dehqonchilik yerlariga",
+    "javob": "A"
+  },
+  {
+    "savol": "Gumus miqdori 1,05% bo'lib, etalonda 1,50% bo'lsa, yerning dastlabki bonitet bali nechaga teng bo'ladi?",
+    "A": "70 ball",
+    "B": "63 ball",
+    "C": "75 ball",
+    "D": "80 ball",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuproq boniteti teng bo'lgan ikki yerning iqtisodiy qiymatida farq keltirib chiqaruvchi asosiy omil nima?",
+    "A": "Bozorlar, yo'l tarmoqlari va qayta ishlash obyektlariga nisbatan joylashuvi",
+    "B": "Yer maydonidagi tabiiy gumus qatlamining chuqurligi hamda qalinlik darajasi",
+    "C": "Tuproqning qumoq yoki og'ir qumoqli mexanik zarrachalar tarkibi xususiyati",
+    "D": "Hududdagi grunt suvlarining minerallashuv darajasi va zaxlanish ko'rsatkichi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bozor qiymatining kadastr qiymatidan asosiy farqlovchi jihati nimada namoyon bo'ladi?",
+    "A": "Aniq bir bitim sharoitida erkin bozor omillari asosida uzluksiz shakllanishi",
+    "B": "Belgilangan davriy muddatlarda yagona matematik model asosida yangilanishi",
+    "C": "Faqat davlat idoralari tomonidan rasmiy to'lovlarni hisoblashda ishlatilishi",
+    "D": "Aniqlik darajasi nisbatan o'rtacha bo'lib, statistik guruhlarga tayanishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuproq tadqiqotlari natijalari o'nlab yillar davomida yangilanmasa, qanday salbiy oqibat yuzaga keladi?",
+    "A": "Bonitet bali bugungi haqiqiy holatni aks ettirmaydi va boshqaruv xatosi ortadi",
+    "B": "Yerning erkin bozor narxi keskin oshadi va investitsion jozibadorlik kamayadi",
+    "C": "Qishloq xo'jaligi korxonalari yer solig'ini to'lashdan batamom ozod qilinadi",
+    "D": "Yer maydonining geografik chegaralari va relyef xususiyatlari yo'qolib ketadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Baholashning daromad yondashuvi bo'yicha qiymat bozor qiymatidan sezilarli past chiqsa, bu nimani anglatadi?",
+    "A": "Hozirgi vaqtda mazkur yer uchastkasidan samarasiz foydalanilayotgan bo'lishi mumkinligini",
+    "B": "Yerning tabiiy unumdorligi va bonitet bali mutlaqo nol darajaga tushib qolganligini",
+    "C": "Ommaviy baholash statistik modelida hisoblash xatoliklari mavjud emasligini",
+    "D": "Ushbu yer maydonini zudlik bilan sanoat zonasi toifasiga o'tkazish lozimligini",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo'jaligi yerlarining normativ qiymati asosan qaysi ko'rsatkichga bog'liq holda belgilanadi?",
+    "A": "Yerning bonitet baliga bog'liq ravishda",
+    "B": "Ekin maydonining umumiy hajmiga qarab",
+    "C": "Faqat yo'l tarmog'ining sifatiga qarab",
+    "D": "Yillik elektr energiyasi sarfiga asosan",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo'jaligi yerlari uchun yer solig'i stavkasi qanday tartibda belgilanadi?",
+    "A": "Yer maydonining normativ baholangan qiymatiga nisbatan belgilangan foizda",
+    "B": "Aholi punktining toifasi va joylashuv zonasiga qarab qat'iy belgilangan summada",
+    "C": "Elektron onlayn-auksion savdolarida shakllangan eng yuqori boshlang'ich narxda",
+    "D": "Yer uchastkasining har bir kvadrat metri uchun o'rnatilgan bazaviy hisob stavkada",
+    "javob": "A"
+  },
+  {
+    "savol": "To'lovlar tizimi iqtisodiy boshqaruvda bajaradigan uchta asosiy vazifaga qaysilar kiradi?",
+    "A": "Fiskal vazifa, tartibga soluvchi vazifa hamda axborot beruvchi vazifa",
+    "B": "Taqsimlovchi vazifa, nazorat qiluvchi vazifa hamda jazolovchi vazifa",
+    "C": "Kreditlash vazifasi, investitsiya jalb etish hamda sug'urtalash vazifasi",
+    "D": "Monopoliyani saqlash, narxni erkinlashtirish hamda standartlashtirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Agar bir hududda tuproq boniteti 60 ball, boshqasida 30 ball bo'lsa, ularning yer solig'i qanday farqlanadi?",
+    "A": "60 balli yer 30 balli yerga nisbatan taxminan ikki barobar ko'proq soliq to'laydi",
+    "B": "Har ikkala yer maydoni uchun ham mutlaqo bir xil miqdorda soliq summasi undiriladi",
+    "C": "30 balli yer maydoni past unumdorligi sababli soliq to'lashdan butunlay ozod qilinadi",
+    "D": "60 balli yer maydoni uchun yer solig'i stavkasi ikki barobar kamaytirib hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer bozorining shakllanish bosqichlaridan biri bo'lgan 'Hisobga olish bosqichi'da davlatning asosiy vazifasi nima?",
+    "A": "Kadastr va ro'yxatga olish tizimini hamda aniq chegaralar bazasini qurish",
+    "B": "Soliq va cheklovlar vositasida bozordagi chayqovchilik xatti-harakatlarini jilovlash",
+    "C": "Elektron platformalar orqali barcha yerlarni ipoteka va kredit garoviga qo'yish",
+    "D": "Har bir yer uchastkasi bo'yicha mustaqil baholovchilar reytingini tasdiqlash",
+    "javob": "A"
+  },
+  {
+    "savol": "Hozirgi paytda O'zbekiston yer bozorining rivojlanish bosqichlaridan aynan qaysinisida turibdi?",
+    "A": "Yer uchastkalarini muomalaga kiritish deb nomlanuvchi uchinchi bosqichda",
+    "B": "Kadastr tizimini shakllantiruvchi hisobga olish deb ataluvchi birinchi bosqichda",
+    "C": "Mulkchilik huquqlarini belgilovchi huquqlarni aniqlash bo'lgan ikkinchi bosqichda",
+    "D": "Ipoteka va moliya aktivlari to'liq rivojlangan yetuk bozor bo'lgan beshinchi bosqichda",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko'plab xorijiy davlatlarda qishloq xo'jaligi yerlariga nisbatan qat'iy cheklovlar o'rnatilishining tub sababi nima?",
+    "A": "Yerning spekulyativ aktivga aylanib, oziq-ovqat ishlab chiqarishdan chiqib ketishini to'xtatish",
+    "B": "Qishloq hududlarida yashovchi barcha aholini shahar markazlariga ko'chib o'tishga majburlash",
+    "C": "Elektron auksion tizimida davlat byudjetiga tushadigan to'lovlar miqdorini doimiy oshirib borish",
+    "D": "Xususiy tijorat banklarining ipoteka kreditlari portfelidagi xatarli ulushini kengaytirish",
+    "javob": "A"
+  },
+  {
+    "savol": "Yerdan foydalanish samaradorligini baholashda rentabellik darajasi qaysi formula orqali hisoblab chiqariladi?",
+    "A": "(Daromad − xarajat) / xarajat × 100 % ko'rinishidagi formula orqali nisbiy iqtisodiy samara hisoblanadi.",
+    "B": "(Yalpi hosil + sof foyda) / maydon × 100 % ko'rinishidagi formula orqali mutlaq daromad hajmi hisoblanadi.",
+    "C": "(Daromad + soliq xarajatlari) / 100 % ko'rinishidagi formula orqali sof foydaning umumiy miqdori aniqlanadi.",
+    "D": "(Haydaladigan yer / ekilgan maydon) × 100 % ko'rinishidagi formula orqali ekologik ko'rsatkich topiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yerdan foydalanish darajasini baholash guruhi qaysi asosiy ko'rsatkichlarni o'z ichiga oladi?",
+    "A": "Ekin ekilgan maydon ulushi hamda takroriy ekin koeffitsiyentini o'zaro hisoblash orqali baholanadi.",
+    "B": "Tuproqdagi chirindi miqdori hamda sho'rlangan yerlarning umumiy bonitet balini qiyoslash orqali olinadi.",
+    "C": "Bir gektardan olingan yalpi va sof daromad hamda ishlab chiqarish rentabelligi darajasi bilan topiladi.",
+    "D": "Faqatgina joriy yilda sotilgan tovar mahsulotining umumiy puldagi qiymati va xarajatlari bilan o'lchanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababli qishloq xo'jaligi samaradorligini baholashda iqtisodiy ko'rsatkichlar ekologik ko'rsatkichlar bilan birga tahlil qilinadi?",
+    "A": "Chunki tuproq unumdorligini yo'qotish hisobiga olingan yuqori hosil samaradorlik emas, zaxirani sarflashdir.",
+    "B": "Chunki faqat sof daromad orqaligina yerning meliorativ holati va sho'rlanish darajasini aniq belgilash mumkin.",
+    "C": "Chunki ekologik talablar qo'yilmasa fermerlar agrotexnik qoidalarni bajarishdan to'liq bosh tortishadi.",
+    "D": "Chunki davlat soliq idoralari iqtisodiy ko'rsatkichlarni tekshirishda faqat bonitet xaritasiga tayanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Almashlab ekish tizimida dukkakli ekinlarning (beda, mosh, soya) asosiy agrotexnik afzalligi nimada?",
+    "A": "Ular tuproqni tabiiy biologik azot bilan boyitadi va keyingi ekinlar uchun unumdor zamin yaratadi.",
+    "B": "Ular yer osti sizot suvlarini butunlay quritib, tuproqdagi barcha turdagi zararli tuzlarni yuvib ketadi.",
+    "C": "Ular tuproqning unumdor qatlamini qattiqlashtirib, begona o'tlar o'sishini mexanik to'sib qo'yadi.",
+    "D": "Ular eng kam hosil beruvchi ekin turi bo'lib, yerni faqat dam oldirish va zaxiraga kiritishga xizmat qiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Almashlab ekish tizimi amalda samarali ishlashi uchun yer tuzish loyihasida qanday shart bajarilishi kerak?",
+    "A": "Dalalar soni rotatsiya sxemasiga mos kelishi va maydonlari o'lchami bir-biriga yaqin bo'lishi kerak.",
+    "B": "Barcha dalalar faqat bitta konturda joylashishi va unga bitta sug'orish nasosi o'rnatilishi shart.",
+    "C": "Har bir dalaga faqat bir xil qishloq xo'jaligi texnikasi doimiy ravishda biriktirilgan bo'lishi lozim.",
+    "D": "Dalalarning maydoni har yili qayta o'lchanib, o'lchamlari 50 foizgacha o'zgartirib borilishi zarur.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yaylovlarni boshqarishda 'sig'im' (yuklama normasi) deganda nimani tushunish lozim?",
+    "A": "Muayyan maydonda o'simlik qoplamiga zarar yetkazmasdan boqilishi mumkin bo'lgan chorva mollari sonini.",
+    "B": "Yaylov hududidan bir yilda yig'ib olinishi mumkin bo'lgan jami xashak va pichanning eng ko'p tonnasini.",
+    "C": "Yaylovda bir kunda iste'mol qilinadigan suv miqdori va qurilishi kerak bo'lgan suv havzalari sonini.",
+    "D": "Chorvachilik fermalari tomonidan ijaraga olinishi mumkin bo'lgan maksimal yer maydoni o'lchamini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Foydalanilmayotgan yerlar muammosida ob'ektiv sabablar mavjud bo'lganda davlat nega darhol jarima qo'llamasligi kerak?",
+    "A": "Chunki suv yo'qligi yoki sho'rlanish kabi omillarda jazo masalani hal qilmay, yer bo'sh qolaveradi.",
+    "B": "Chunki qonunchilikda barcha toifadagi foydalanilmayotgan yerlar uchun jarima qo'llash taqiqlangan.",
+    "C": "Chunki jarima to'langan taqdirda tuproq unumdorligi inson aralashuvisiz o'z-o'zidan tiklanib boradi.",
+    "D": "Chunki ijarachi yer solig'ini oshirilgan koeffitsiyentda to'lashga doimo rozilik bildirishi aniq.",
+    "javob": "A"
+  },
+  {
+    "savol": "Batafsil rejalashtirish loyihasi shahar yerlarini boshqarishda nimani belgilash uchun xizmat qiladi?",
+    "A": "Kvartal darajasida ko'chalar, qurilish chiziqlari hamda jamoat maydonlarini aniq belgilaydi.",
+    "B": "Shaharning ma'muriy chegaralarini hamda umumiy uzoq muddatli rivojlanish yo'nalishlarini ochadi.",
+    "C": "Alohida mulkdorga tegishli yer uchastkasining aniq kadastr raqami va narxini shakllantiradi.",
+    "D": "Faqatgina sanoat korxonalari atrofidagi sanitariya-himoya mintaqalarining maydonini belgilaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ishlab chiqarish zonasini rejalashtirish va boshqarishda qaysi omillar birlamchi hisoblanadi?",
+    "A": "Sanitariya-himoya zonasi talablari, sanoat chiqindilarini boshqarish hamda yuk transporti yo'nalishi.",
+    "B": "Bolalar bog'chalari soni, ko'p qavatli uylar oralig'i hamda aholi sayr qiladigan yashil bog'lar maydoni.",
+    "C": "Piyodalar yo'laklarining kengligi, do'konlar vitrinalari dizayni va jamoat transporti bekatlari soni.",
+    "D": "Faqatgina ma'muriy binolar balandligi va me'moriy yodgorliklar atrofidagi ko'rinish talablari tizimi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Rekreatsiya zonalarini samarali boshqarishda qaysi ko'rsatkichlar ustuvor mezon sifatida ko'riladi?",
+    "A": "Ko'kalamzorlashtirish me'yorlariga qat'iy rioya etish va hududni asossiz qurilishlardan muhofaza qilish.",
+    "B": "Yer osti transport yo'laklarini kengaytirish va ko'p qavatli savdo majmualarini zich qilib joylashtirish.",
+    "C": "Og'ir sanoat korxonalari logistikasini ta'minlash hamda yuk tushirish omborlarini ko'paytirish choralari.",
+    "D": "Yakka tartibdagi uy-joy qurilishiga keng ruxsat berish orqali aholi zichligini keskin oshirish yo'li.",
+    "javob": "A"
+  },
+  {
+    "savol": "Sug'oriladigan qishloq xo'jaligi yerlarini shahar qurilishiga berishning iqtisodiy mantiqi qanday izohlanadi?",
+    "A": "Bir martalik tushum olinadi, biroq har yili olinishi mumkin bo'lgan mahsulotdan abadiy voz kechiladi.",
+    "B": "Doimiy qishloq xo'jaligi daromadlari ortadi, biroq shahar infratuzilmasini ta'mirlash xarajatlari kamayadi.",
+    "C": "Yerning kadastr qiymati pasayadi, ammo shahar ichidagi sanoat obyektlari rentabelligi birdan oshadi.",
+    "D": "Qurilishdan tushgan foyda oziq-ovqat xavfsizligini ta'minlash xarajatlarini butunlay qoplab bera oladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Aholi punkti hududini baholash zonalariga ajratish qanday asosiy maqsadlarga xizmat qiladi?",
+    "A": "Soliq va ijara to'lovini adolatli tabaqalashtirish hamda auksion boshlang'ich narxini to'g'ri asoslashga.",
+    "B": "Shahar chegaralarini kengaytirishni to'xtatish va sanoat chiqindilarini markaziy hududlarga joylashtirishga.",
+    "C": "Barcha tumanlarda bir xil ko'chmas mulk narxlarini belgilash va hududiy farqlarni butunlay yo'qotishga.",
+    "D": "Faqatgina jamoat transporti qatnov jadvalini tuzish va piyodalar oqimini sun'iy cheklash ishlariga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababdan shahar yerlarida an'anaviy ikki o'lchovli kadastr yetarli bo'lmay, 3D yondashuv zarur bo'ladi?",
+    "A": "Chunki yer osti va yer usti obyektlari bir vertikalda qatlam bo'lib zich joylashgan bo'ladi.",
+    "B": "Chunki shahar yerlarining chegaralari faqat bir necha metr xatolik bilan o'lchanishi ruxsat etiladi.",
+    "C": "Chunki shahar hududida yer uchastkalarining auksiondagi boshlang'ich narxi doimiy ravishda o'zgaradi.",
+    "D": "Chunki shahar kadastrida manzil tizimi raqamli xaritalar bilan hech qachon bog'lanmagan bo'ladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yerlarni muhofaza qilish to'g'risidagi qonunchilik talablariga ko'ra, muhofaza majburiyati kimlarga yuklatiladi?",
+    "A": "Mulkchilik huquqi shaklidan qat'i nazar, barcha yer egalari, foydalanuvchilar va ijarachilarga yuklatiladi.",
+    "B": "Faqatgina davlat tasarrufidagi qishloq xo'jaligi korxonalari va klaster tizimi tashkilotlariga yuklatiladi.",
+    "C": "Yerdan xususiy mulk huquqi asosida foydalanayotgan yirik fermer xo'jaliklari va shirkatlarga yuklatiladi.",
+    "D": "Faqat meliorativ holati og'ir va sho'rlangan toifadagi yer maydonlarini ijaraga olgan shaxslarga yuklatiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuproqni muhofaza qilishning agrotexnik tadbirlari guruhiga quyidagilarning qaysilari kiritiladi?",
+    "A": "Almashlab ekish, nishablik bo'ylab haydash, o'simlik qoldiqlarini saqlash va organik o'g'itlash.",
+    "B": "Zovur tarmoqlarini tozalash, yerni kapital tekislash, yer osti drenaj tizimlarini to'liq barpo etish.",
+    "C": "Ihota daraxtzorlari barpo etish, qumlarni kimyoviy mustahkamlash hamda qiya yerlarga o'rmon ekish.",
+    "D": "Maqsadli foydalanish nazoratini olib borish, muhofaza zonalarini belgilash va javobgarlik choralari.",
+    "javob": "A"
+  },
+  {
+    "savol": "Rekultivatsiya ishlarining dastlabki bosqichi hisoblangan texnik rekultivatsiya qanday vazifalarni o'z ichiga oladi?",
+    "A": "Yer yuzini tekislash, chuqurlarni to'ldirish, qiyaliklarni mustahkamlash va unumdor qatlamni yoyish.",
+    "B": "Maydonga organik o'g'itlar solish, ko'p yillik o'tlarni ekish va tuproq mikrobiologiyasini oshirish.",
+    "C": "Hududni kosmik suratlarga olish, tuproq bonitirovkasi tahlilini yuritish va soliq hisobini yangilash.",
+    "D": "Qurilish obyektlari perimetri bo'ylab ihota daraxtzorlarini ekish va yer maydonini to'liq o'rash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Amaliyotda rekultivatsiyaning muvaffaqiyatini ta'minlovchi eng asosiy dastlabki omil nima hisoblanadi?",
+    "A": "Ish boshlanishidan avval unumdor qatlamni ehtiyotkorlik bilan olib qo'yish va alohida saqlash.",
+    "B": "Yer ishlari to'liq yakunlangach hududga yuqori dozali kimyoviy o'g'itlarni tezkor ravishda solish.",
+    "C": "Buzilgan maydonni o'z holiga qoldirib, uning tabiiy o'simliklar bilan qoplanishini kutish.",
+    "D": "Chuqurliklarni qurilish chiqindilari va tog' jinslari bilan qatlamlararo qorishmasiz to'ldirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Raqamlashtirish natijasida yer boshqaruvidagi nazorat funksiyasida qanday sifat o'zgarishi yuz beradi?",
+    "A": "Tasodifiy tanlov asosidagi tekshiruvlardan tafovutga yo'naltirilgan (risk tahliliga asoslangan) nazoratga.",
+    "B": "Muntazam dalada o'lchov ishlarini olib borishdan to'liq subyektiv qog'oz hisobotlariga tayanish shakliga.",
+    "C": "Barcha yer egalari faoliyatini istisnosiz ravishda har oyda bir marta joyiga chiqqan holda tekshirishga.",
+    "D": "Nazorat vakolatini faqatgina jamoatchilik vakillari va fuqarolik jamiyati institutlariga topshirishga.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer boshqaruvida 3D kadastr istiqbolli yo'nalishi nimalarni hisobga olishga imkon yaratadi?",
+    "A": "Ko'p qavatli binolar, yer osti muhandislik inshootlari va kommunikatsiyalarini hajmda qayd etishni.",
+    "B": "Faqat bir qavatli xususiy turar joylar va ularga tutash ekin maydonlarining yuzasini o'lchashni.",
+    "C": "Qishloq xo'jaligida sug'orish kanallarining faqat uzunligi va suv oqimi tezligini monitoring qilishni.",
+    "D": "Yaylov maydonlaridagi mavjud chorva mollari sonini sun'iy yo'ldosh orqali avtomatik ro'yxatga olishni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer qonunchiligi tizimida yuridik kuchi bo‘yicha eng oliy o‘rinda turuvchi hujjat qaysi?",
+    "A": "O‘zbekiston Respublikasi Konstitutsiyasi hisoblanadi",
+    "B": "O‘zbekiston Respublikasining Yer kodeksi hisoblanadi",
+    "C": "Prezidentning sohaviy farmon va qarorlari hisoblanadi",
+    "D": "Vazirlar Mahkamasining amaldagi qarorlari hisoblanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer qonunchiligi ierarxiyasida kodekslar va qonunlarni qaysi vakolatli organ qabul qiladi?",
+    "A": "Oliy Majlis palatalari tomonidan muhokama qilinib qabul qilinadi",
+    "B": "Vazirlar Mahkamasi tomonidan ishlab chiqilib amaliyotga kiritiladi",
+    "C": "Adliya vazirligi tomonidan tasdiqlanib davlat ro‘yxatiga olinadi",
+    "D": "Prezident Administratsiyasi tomonidan bevosita tasdiqlab beriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Dehqon xo‘jaligi o‘ziga qarashli ekin yerida do‘kon qurmoqchi bo‘lsa, qanday qonuniy tartibdan o‘tishi shart?",
+    "A": "Avval yer uchastkasining maqsadli vazifasini o‘zgartirish tartibidan o‘tishi kerak",
+    "B": "Shartnoma tuzmasdan to‘g‘ridan-to‘g‘ri qurilish ishlarini mustaqil boshlashi kerak",
+    "C": "Faqatgina qo‘shni yer egalarining yozma rozilik xatini olib qo‘yishi yetarli bo‘ladi",
+    "D": "Yer uchastkasini darhol o‘rmon fondi yerlari tasarrufiga o‘tkazib berishi kerak",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir xil masala yuzasidan tuman hokimi qarori bilan Vazirlar Mahkamasi qarori zid kelsa, qaysi biri qo‘llaniladi?",
+    "A": "Yuridik kuchi yuqori bo‘lgan Vazirlar Mahkamasi qarori qo‘llaniladi",
+    "B": "Hududiy jihatdan yaqinroq bo‘lgan tuman hokimining qarori qo‘llaniladi",
+    "C": "Ikkala hujjat ham o‘z-o‘zidan birdaniga to‘liq bekor qilingan hisoblanadi",
+    "D": "Yer tuzuvchi mutaxassisning o‘z xohishiga ko‘ra tanlangan hujjat qo‘llanadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Normativ hujjat bilan ishlashning ikkinchi bosqichida qanday muhim harakat amalga oshiriladi?",
+    "A": "Hujjatning amalda ekani va oxirgi tahrir sanasi rasmiy manbadan tekshiriladi",
+    "B": "Hujjat matni ijtimoiy tarmoqlardagi turli fikr-mulohazalar bilan solishtiriladi",
+    "C": "Tegishli bo‘lim va moddalar darhol boshqa qonunlar bilan qiyosiy taqqoslanadi",
+    "D": "Hujjat talablari bo‘yicha tuman sudiga oldindan tushuntirish xati yuboriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qonun hujjatlari bilan ishlashda “amaldagi tahrir” iborasi qanday ma’noni ifodalaydi?",
+    "A": "Barcha o‘zgartirishlar kiritilgan va ayni paytda kuchda bo‘lgan rasmiy matnni",
+    "B": "Kelgusida qabul qilinishi kutilayotgan qonun loyihasining dastlabki loyihasini",
+    "C": "O‘z yuridik kuchini butunlay yo‘qotgan eski tarixiy hujjatlarning nusxalarini",
+    "D": "Faqat birgina sud ishi jarayonida foydalanish uchun tayyorlangan qaror matnini",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer sohasidagi boshqaruv qarorlari qaysi tamoyil asosida ilmiy tekshiruv natijalariga tayanadi?",
+    "A": "Ilmiy asoslilik tamoyili",
+    "B": "Barqaror rivoj tamoyili",
+    "C": "Iqtisodiy tejam tamoyili",
+    "D": "Doimiy nazorat tamoyili",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘zbekistonda yer munosabatlarini tartibga soluvchi asosiy sohaviy qonun hujjati qaysi?",
+    "A": "O‘zbekiston Respublikasining Yer kodeksi",
+    "B": "O‘zbekiston Respublikasi Fuqarolik kodeksi",
+    "C": "Davlat kadastrlari to‘g‘risidagi qonuni",
+    "D": "Geodeziya va kartografiya sohasi qonuni",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasini ajratish to‘g‘risida rasmiy qaror qabul qilish qaysi organning vakolatiga kiradi?",
+    "A": "Mahalliy darajadagi hokimliklar",
+    "B": "Ixtisoslashgan kadastr xizmati",
+    "C": "Fuqarolarning o‘zini o‘zi boshqarishi",
+    "D": "Viloyat qishloq xo‘jalik boshqarmasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Respublika darajasidagi vakolatli davlat organi o‘z faoliyatini nechta asosiy yo‘nalishda amalga oshiradi?",
+    "A": "Oltita asosiy faoliyat yo‘nalishida",
+    "B": "Uchta asosiy faoliyat yo‘nalishida",
+    "C": "To‘rtta asosiy faoliyat yo‘nalishida",
+    "D": "Sakkizta asosiy faoliyat yo‘nalishida",
+    "javob": "A"
+  },
+  {
+    "savol": "«Yer fondi hisobi» vakolatini amalga oshirish natijasida qanday rasmiy hujjat tayyorlanadi?",
+    "A": "Yillik hisobot va yer balansi hujjati",
+    "B": "Dalolatnoma va majburiy ko‘rsatmalari",
+    "C": "Tasdiqlangan maxsus yer tuzish loyihasi",
+    "D": "Tuproq sifatining bonitet balli jadvali",
+    "javob": "A"
+  },
+  {
+    "savol": "Boshqaruv organi ichidagi xodimlar ish sifatini baholash qaysi nazorat turi orqali ta’minlanadi?",
+    "A": "Idoraviy ichki nazorat tizimi orqali",
+    "B": "Davlat yer nazorati tekshiruvida",
+    "C": "Jamoatchilik nazorati va arizalari",
+    "D": "Sud va notariat nazorati jarayonida",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat yer kadastri ma’lumotlaridan foydalanishda yagona axborot tizimining asosiy afzalligi nima?",
+    "A": "Vaqtni tejaydi va ma’lumotlar bir xilligini ta’minlaydi",
+    "B": "Qog‘oz hujjatlar aylanishini ikki baravarga oshiradi",
+    "C": "Nazorat tadbirlarini butunlay bekor qilishga xizmat qiladi",
+    "D": "Faqat xususiy yer egalari manfaatlarini himoya qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Qo'riqxonalar, milliy bog'lar va buyurtmaxonalar qaysi yer fondi toifasiga kiradi?",
+    "A": "Tabiatni muhofaza qilish maqsadlariga ajratilgan yerlar",
+    "B": "Tarixiy-madaniy meros va arxeologik ahamiyatdagi yerlar",
+    "C": "O'rmon fondining daraxtzorlar bilan qoplangan maydoni",
+    "D": "Zaxira fondining maxsus muhofazadagi ochiq hududlari",
+    "javob": "A"
+  },
+  {
+    "savol": "Zaxira yerlar toifasiga qanday yer maydonlari kiritiladi?",
+    "A": "Foydalanishga berilmagan va alohida toifaga kirmagan yerlar",
+    "B": "Qishloq xo'jaligida muntazam ishlov beriladigan yer maydoni",
+    "C": "Sanoat korxonalari va transport tarmoqlari egallagan yer",
+    "D": "Shahar hamda qishloq aholi punktlari chegarasidagi maydon",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiy maydoni 120 000 ga, aholisi 95 000 kishi bo'lgan tumanda aholi jon boshiga qancha yer to'g'ri keladi?",
+    "A": "1,26 ga",
+    "B": "0,79 ga",
+    "C": "1,55 ga",
+    "D": "2,10 ga",
+    "javob": "A"
+  },
+  {
+    "savol": "Shartli tumanda qishloq xo'jaligi yerlari 78 000 ga bo'lsa, umumiy 120 000 ga maydondagi ulushi qancha?",
+    "A": "65,00%",
+    "B": "55,00%",
+    "C": "72,50%",
+    "D": "60,00%",
+    "javob": "A"
+  },
+  {
+    "savol": "Shartli tumanda haydalma yer 32 000 ga bo'lib, sug'oriladigan yer 24 000 ga bo'lsa, sug'oriladigan yer ulushi qancha?",
+    "A": "75,00%",
+    "B": "68,00%",
+    "C": "80,00%",
+    "D": "62,50%",
+    "javob": "A"
+  },
+  {
+    "savol": "Tahlil bosqichlarining to'g'ri ketma-ketligi qaysi qatorda keltirilgan?",
+    "A": "Ma'lumot yig'ish, tekshirish, hisoblash, guruhlash, taqqoslash, xulosa",
+    "B": "Hisoblash, ma'lumot yig'ish, tekshirish, guruhlash, taqqoslash, xulosa",
+    "C": "Ma'lumot yig'ish, guruhlash, tekshirish, hisoblash, xulosa, taqqoslash",
+    "D": "Tekshirish, hisoblash, ma'lumot yig'ish, taqqoslash, guruhlash, xulosa",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasining chegaralari va burilish nuqtalari koordinatalarini aniq aks ettiruvchi hujjat qaysi?",
+    "A": "Belgilangan shakldagi yer uchastkasi rejasi",
+    "B": "Davlat ro‘yxatidan o‘tkazilganlik guvohnomasi",
+    "C": "Tomonlar o‘rtasida tuzilgan ijara shartnomasi",
+    "D": "Tuman hokimining ajratish to‘g‘risidagi qarori",
+    "javob": "A"
+  },
+  {
+    "savol": "Yerga bo‘lgan huquqni davlat ro‘yxatidan o‘tkazish uchun taqdim etiladigan to‘plamda asos hujjat nima?",
+    "A": "Hokim qarori yoki oldi-sotdi shartnomasi",
+    "B": "To‘lov kvitansiyasi va arizaning nusxasi",
+    "C": "Muhandislik xizmatlari bilan kelishuv hujjati",
+    "D": "Yer uchastkasining topografik ishchi rejasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasiga bo‘lgan huquq qonunan qaysi paytdan boshlab rasman vujudga kelgan va kuchga kirgan hisoblanadi?",
+    "A": "Reyestrga tegishli yozuv kiritilgan paytdan boshlab",
+    "B": "Vakolatli hokimning ajratish qarori imzolangan paytdan",
+    "C": "Arizachi tomonidan barcha davlat bojlari to‘langan kundan",
+    "D": "Uchastka amalda o‘ralib, qurilish ishlari boshlangan vaqtdan",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagi holatlarning qaysi biri arizani ko‘rib chiqishni rad etish uchun asos bo‘la olmaydi?",
+    "A": "Uchastkani shoshilinch tartibda rasmiylashtirish talab etilishi",
+    "B": "Taqdim etilgan hujjatlar to‘plamining to‘liq emasligi aniqlanishi",
+    "C": "Chegaraning aniq emasligi yoxud qo‘shnilar bilan nizoli bo‘lishi",
+    "D": "Hujjatlardagi ma’lumotlarning bir-biriga zid ekanligi ko‘rinishi",
+    "javob": "A"
+  },
+  {
+    "savol": "Hujjatda yer maydoni 0,12 ga, uchastka rejasida esa 0,15 ga ko‘rsatilsa, qanday chora ko‘riladi?",
+    "A": "Hujjat nomuvofiqlik tufayli majburiy qayta rasmiylashtiriladi",
+    "B": "Qo‘shimcha 0,03 ga maydon uchun jarima undirilib qoldiriladi",
+    "C": "Hujjatdagi raqam asos olinib, rejadagi ma’lumot bekor qilinadi",
+    "D": "Ortiqcha maydon avtomatik tarzda qo‘shni yer egasiga beriladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Fermer xo‘jaligi qishloq xo‘jaligi yerini ijaraga olganda unga qaysi hujjatlar to‘plami rasmiylashtiriladi?",
+    "A": "Ijara shartnomasi hamda unga ilova qilingan reja va kadastr pasporti",
+    "B": "Egalik guvohnomasi hamda unga ilova qilingan davlat akti hujjati",
+    "C": "Doimiy foydalanish guvohnomasi va qisqa muddatli shartnoma blankasi",
+    "D": "Faqat tuman hokimining qarori hamda to‘lov kvitansiyasining nusxasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Auksion yakunida g‘olib bo‘la olmagan boshqa ishtirokchilarning kafolat to‘lovi qanday hal etiladi?",
+    "A": "Taqdimotda belgilangan tartib va muddatlarga asosan ishtirokchilarga to‘liq qaytariladi.",
+    "B": "Elektron savdo platformasining texnik fondiga doimiy foydalanish uchun o‘tkaziladi.",
+    "C": "Davlat byudjetiga jarima sifatida musodara qilinadi va qayta tiklab berilmaydi.",
+    "D": "Keyingi o‘tkaziladigan auksionlarda majburiy ishtirok etish uchun saqlab qolinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Savdo jarayonidagi \"savdo qadami\" tushunchasi amalda qanday vazifani bajaradi?",
+    "A": "Har bir navbatdagi narx taklifi qancha miqdorga oshirilishini belgilab beradi.",
+    "B": "Auksion savdosining boshlanishi va tugashi oralig‘idagi umumiy vaqt ko‘rsatkichi.",
+    "C": "Talabgorning platformada ro‘yxatdan o‘tishidan boshlab qatnashishigacha bo‘lgan bosqich.",
+    "D": "Ishtirokchiga yer uchastkasini natura holatida topshirish rejasining belgilangan muddati.",
+    "javob": "A"
+  },
+  {
+    "savol": "Elektron auksion savdosi natijasida qaysi ishtirokchi savdo g‘olibi deb e’lon qilinadi?",
+    "A": "Savdo jarayoni davomida eng yuqori narx taklifini elektron tizimga kiritgan ishtirokchi.",
+    "B": "Auksionda qatnashish uchun barcha talabgorlar ichida birinchi bo‘lib ariza topshirgan shaxs.",
+    "C": "Eng ko‘p kafolat to‘lovi to‘lagan hamda korxonasida eng ko‘p ishchi o‘rni mavjud tadbirkor.",
+    "D": "Shaharsozlik kengashi tomonidan loyihasi eng istiqbolli deb topilgan yuridik vakil.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tadbirda berilgan misolga ko‘ra: boshlang‘ich narx 120 mln so‘m, qadam 5 mln so‘m bo‘lsa, keyingi narx qanday bo‘ladi?",
+    "A": "Ishtirokchilar tomonidan taklif etiladigan navbatdagi narx 125 million so‘mni tashkil etadi.",
+    "B": "Qadam ikki barobar oshirilib, navbatdagi narx darhol 130 million so‘mdan boshlab beriladi.",
+    "C": "Savdo qoidalariga muvofiq dastlabki taklif 122,5 million so‘m qilib belgilanishi mumkin.",
+    "D": "Boshlang‘ich narxdan kamayish tartibida 115 million so‘mlik yangi taklif shakllantiriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Talaba yer uchastkasining o‘zi bilan unga bo‘lgan huquq tushunchasini nega aniq farqlashi lozim?",
+    "A": "Auksionda lot shartiga qarab mulk huquqi emas, muayyan muddatli ijara huquqi berilishi mumkin.",
+    "B": "Yer maydoni davlat mulki bo‘lganligi sababli unga hech qanday huquq turi rasmiylashtirilmaydi.",
+    "C": "Auksionda faqat yer ustidagi bino va inshootlar sotilib, yerning o‘zi savdoga qo‘yilmaydi.",
+    "D": "Huquq faqat auksionda yutgan fuqarolarga beriladi, yuridik shaxslarga esa faqat yer beriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Auksion yakunida yer uchastkasini \"natura holda topshirish\" deganda nima tushuniladi?",
+    "A": "Yer uchastkasi chegaralarini joyida (amalda) ko‘rsatib, g‘olib tasarrufiga berish jarayoni.",
+    "B": "Uchastkada mavjud barcha qishloq xo‘jaligi ekinlarini dalolatnoma orqali topshirish.",
+    "C": "Yerning faqat elektron kadastr ma’lumotlar bazasidagi kod raqamini taqdim qilish.",
+    "D": "Yer sathidagi foydali qazilmalar qatlamini davlat ekspertizasidan o‘tkazib berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Quyidagilardan qaysi biri yer tuzish loyihasining asosiy vazifalaridan biri hisoblanadi?",
+    "A": "Yer uchastkasining aniq chegarasini, maydonini, foydalanish maqsadini hamda mavjud cheklovlarni to‘liq belgilash.",
+    "B": "Yer maydonida yetishtiriladigan qishloq xo‘jaligi ekinlarining bozor narxlarini oldindan belgilab ro‘yxatga olish.",
+    "C": "Fermer xo‘jaliklarining yillik daromadlari va ularning ishchilariga to‘lanadigan oylik maoshlarini hisoblab chiqish.",
+    "D": "Qo‘shni korxonalar o‘rtasida texnika vositalari va yoqilg‘i taqsimoti bo‘yicha shartnomalar tuzilishini ta’minlash.",
+    "javob": "A"
+  },
+  {
+    "savol": "O‘quv materialiga ko‘ra, chegaralar noto‘g‘ri aniqlanishi qanday to‘g‘ridan-to‘g‘ri oqibatga olib keladi?",
+    "A": "Hisob-kitob qismida yer maydonining noto‘g‘ri chiqishiga va nomuvofiqlik yuzaga kelishiga sabab bo‘ladi.",
+    "B": "Tuproqning unumdor qatlamidagi gumus miqdorining kamayishiga va yerning sho‘rlanishiga olib keladi.",
+    "C": "Korxonaning soliq to‘lovlaridan butunlay ozod qilinishiga va yangi subsidiya ajratilishiga sabab bo‘ladi.",
+    "D": "Davlat kadastr idoralari tomonidan barcha arxiv hujjatlarining to‘liq yo‘q qilinishiga olib keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Xo‘jalik ichida yer tuzish loyihasining bosh maqsadi qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "A": "Muayyan xo‘jalik yoki korxona tasarrufidagi yerlarni tashkil qilish va ulardan foydalanishni tartibga solish.",
+    "B": "Respublika bo‘yicha barcha yer toifalarining ma’muriy-hududiy chegaralarini qaytadan belgilab chiqish.",
+    "C": "Yer uchastkalarining bozor qiymatini aniqlash va ularni elektron savdolar orqali auksionga chiqarish.",
+    "D": "Suv havzalari va daryolar bo‘yidagi muhofaza zonalarining umumiy maydonini sun’iy ravishda kengaytirish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer tuzish tizimida rekultivatsiya loyihasining asosiy vazifasi nimadan iborat?",
+    "A": "Buzilgan yoki foydalanish imkoniyati pasaygan yer maydonlarini texnik va biologik qayta tiklashdan iborat.",
+    "B": "Yangi tashkil etilgan tumanlarning ma’muriy chegaralarini topografik xaritalarda qayta chizib chiqishdan iborat.",
+    "C": "Qishloq xo‘jaligiga mo‘ljallangan yerlarni to‘liq sanoat va shaharsozlik toifasiga o‘tkazib berishdan iborat.",
+    "D": "Yer uchastkasidagi burilish nuqtalarining geografik koordinatalarini sun’iy yo‘ldosh orqali o‘lchashdan iborat.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kelishuv varaqasi yer tuzish loyihasida qanday vazifani bajaradi?",
+    "A": "Loyihaning barcha manfaatdor tomonlar hamda tegishli tashkilotlar bilan kelishilganini tasdiqlaydi.",
+    "B": "Dala geodezik o‘lchash ishlari natijasida olingan dastlabki hisob-kitoblar to‘g‘riligini tasdiqlaydi.",
+    "C": "Yer uchastkasining oldingi kadastr chizmalari yangi chizmalar bilan solishtirilganini tasdiqlaydi.",
+    "D": "Loyihani davlat arxivida saqlash muddatini va uning maxfiylik darajasini rasman tasdiqlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer tuzish loyihasi tayyor bo‘lgach, u asosan qaysi idora va tomonlar bilan kelishiladi?",
+    "A": "Yer egasi/ijarachi, mahalliy hokimlik, shaharsozlik va ekologiya tashkilotlari hamda tarmoq egalari bilan.",
+    "B": "Faqat tuman statistika bo‘limi va soliq inspeksiyasining daromadlarni tahlil qilish bo‘limi mutaxassislari bilan.",
+    "C": "Faqat hududiy bank muassasalari hamda tijorat sug‘urta kompaniyalarining mas’ul vakillari bilan.",
+    "D": "Ichki ishlar organlari hamda favqulodda vaziyatlar boshqarmasining tuman bo‘limi komissiyasi bilan.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer tuzish loyihasini tayyorlashda uchraydigan tipik xatolarga qaysi holat misol bo‘ladi?",
+    "A": "Hisoblangan maydon bilan chizmadagi maydonning mos kelmasligi hamda eskirgan asosdan foydalanish.",
+    "B": "Koordinatalar katalogidagi har bir burilish nuqtasi fazoviy o‘rnining o‘ta aniq belgilab qo‘yilishi.",
+    "C": "Loyiha chizmasi bilan eksplikatsiya jadvallari o‘rtasida to‘liq o‘zaro uyg‘unlikning mavjud bo‘lishi.",
+    "D": "Loyihaning barcha manfaatdor shaxslar va davlat ekologiya qo‘mitasi bilan o‘z vaqtida kelishilishi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Uchastka chegaralarining burilish nuqtalari koordinatalari ma’lum bo‘lganda qaysi hisoblash usuli qo‘llaniladi?",
+    "A": "Gauss formulalariga asoslangan analitik hisoblash usuli",
+    "B": "Planimetr yordamida aylanib chiqishga asoslangan mexanik usul",
+    "C": "Geometrik figuralarga bo‘lib tomonlarni o‘lchash usuli",
+    "D": "Faqat qog‘oz plandagi ko‘rsatkichlarga asoslangan grafik usul",
+    "javob": "A"
+  },
+  {
+    "savol": "Maydoni 600 m × 400 m to‘g‘ri to‘rtburchak va asoslari 400 m, 250 m hamda balandligi 200 m trapetsiyadan iborat yer necha gektar?",
+    "A": "30,5 ga maydonni tashkil etadi",
+    "B": "32,0 ga maydonni tashkil etadi",
+    "C": "28,5 ga maydonni tashkil etadi",
+    "D": "34,0 ga maydonni tashkil etadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Almashlab ekishdagi dalalar soni nimaga teng bo‘ladi?",
+    "A": "Belgilangan rotatsiya davrining yillar soniga teng bo‘ladi",
+    "B": "Ihota daraxtzorlarining himoya qatorlari soniga teng bo‘ladi",
+    "C": "Xo‘jalikdagi mavjud traktor brigadalari soniga teng bo‘ladi",
+    "D": "Magistral sug‘orish kanallarining umumiy soniga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Almashlab ekish tizimida alohida dalalar maydonlari orasidagi farq qancha foizdan oshmasligi lozim?",
+    "A": "3–5 % oralig‘idan aslo oshmasligi lozim",
+    "B": "7–10 % oralig‘idan aslo oshmasligi lozim",
+    "C": "1–2 % oralig‘idan aslo oshmasligi lozim",
+    "D": "12–15 % oralig‘idan aslo oshmasligi lozim",
+    "javob": "A"
+  },
+  {
+    "savol": "Umumiy maydoni 420 ga bo‘lib, yo‘llar 18 ga, ihota 12 ga, markaz 10 ga bo‘lgan xo‘jalikda sof ekin maydoni qancha?",
+    "A": "380 ga yer maydoniga teng bo‘ladi",
+    "B": "390 ga yer maydoniga teng bo‘ladi",
+    "C": "370 ga yer maydoniga teng bo‘ladi",
+    "D": "360 ga yer maydoniga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Hisoblashda yo‘l, kanal va ihotani hisobga olmaslik qanday jiddiy oqibatga olib keladi?",
+    "A": "Ekin maydoni haqiqiydan ancha ortiq chiqadi",
+    "B": "Dala chegaralarining nishabligi keskin buziladi",
+    "C": "Rotatsiya davrining yillar soni o‘zgarib ketadi",
+    "D": "Gauss formulalarining aniqlik darajasi yo‘qoladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr bo‘linishidagi «Kesishmaslik» talabi amaliyotda qanday vazifani bajarishga xizmat qiladi?",
+    "A": "Bitta yer bo‘lagining ikki xil kvartal hududiga bir vaqtda tegishli bo‘lib qolishini bartaraf etadi.",
+    "B": "Yondosh uchastkalar o‘rtasidagi huquqiy me’yorlarning bir-biriga mos kelishini nazorat qiladi.",
+    "C": "Ma’muriy-hududiy chegaralarning tabiiy daryo tarmoqlari ustidan o‘tishiga butunlay yo‘l qo‘ymaydi.",
+    "D": "Har bir hududiy birlik uchun alohida raqamlar zaxirasi oldindan yaratilishini to‘liq ta’minlaydi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr hududiy birliklari ierarxiyasida «Kadastr okrugi» qaysi ma’muriy darajaga to‘g‘ri keladi?",
+    "A": "Viloyat yoki yirik hudud darajasidagi kadastr hisobini yuritish birligiga to‘g‘ri keladi.",
+    "B": "Tuman yoki shahar tasarrufidagi muayyan sanoat zonalari darajasidagi hisob birligiga tegishli.",
+    "C": "Mahalla, yirik aholi massivi yoxud alohida ajratilgan shahar bloklari darajasiga to‘g‘ri keladi.",
+    "D": "Alohida ajratilgan xo‘jalik yurituvchi subyektlarning yer uchastkalari darajasiga mos keladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr kvartali ichidagi yer uchastkalarini raqamlashda qaysi asosiy qoidaga qat’iy amal qilinadi?",
+    "A": "Ilgari bekor qilingan raqam yangi tashkil etilgan obyektlarga mutlaqo qayta berilmaydi.",
+    "B": "Har bir uchastka raqami mulkdorning xohishiga ko‘ra navbatdan tashqari tarzda tanlanadi.",
+    "C": "Bo‘shab qolgan raqamlar zaxirada saqlanmasdan avtomatik tarzda butunlay o‘chirib yuboriladi.",
+    "D": "Kvartal chegarasidagi barcha obyektlar faqat harflar vositasida alohida indekslanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer uchastkasi kadastr raqamining umumiy tuzilishi qaysi ketma-ketlikda shakllantiriladi?",
+    "A": "Okrug : tuman : kvartal : massiv : uchastka ko‘rinishidagi ketma-ketlik asosida shakllantiriladi.",
+    "B": "Kvartal : okrug : tuman : bino : uchastka tartibidagi bosqichma-bosqich yondashuvga asoslanadi.",
+    "C": "Tuman : okrug : massiv : xonadon : bino ko‘rinishida ierarxik tizim asosida shakllantiriladi.",
+    "D": "Massiv : uchastka : kvartal : tuman : okrug tartibidagi kaskadli model orqali shakllanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulk raqamining kaskadli (qo‘shimchali) tamoyilga egaligi qanday ifodalanadi?",
+    "A": "Yer uchastkasi raqami asos bo‘lib, unga bino, so‘ngra xonadon bo‘g‘ini izchil qo‘shib boriladi.",
+    "B": "Har bir xonadon uchun okrug va tuman kodlaridan mustaqil bo‘lgan yangi raqamlar yaratiladi.",
+    "C": "Bino raqami dastlab belgilanib, yer uchastkasi kodi uning tarkibiy qismi sifatida kiritiladi.",
+    "D": "Har bir yangi inshoot uchun avvalgi kadastr bo‘linishi bekor qilinib, qaytadan kod beriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr raqamini berish jarayonidagi 6-bosqich – «Bazaga kiritish» nima uchun hal qiluvchi hisoblanadi?",
+    "A": "Raqam rasmiy ro‘yxatga olinadi, chunki reyestrga kiritilmagan raqam huquqiy kuchga ega bo‘lmaydi.",
+    "B": "Mulkdorning yer uchastkasiga nisbatan ijara to‘lovlari avtomatik tarzda to‘xtatilishiga erishiladi.",
+    "C": "Uchastkaning topografik xaritalardagi chegaralari mutlaqo o‘zgarmas maqomga ega bo‘lib qoladi.",
+    "D": "Kvartal ichidagi barcha bo‘sh yer maydonlari yangi auksion savdolariga zudlik bilan chiqariladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Davlat kadastrlari palatasining asosiy maqomi va vazifasi qaysi javobda to‘g‘ri ifodalangan?",
+    "A": "Kadastrlarni yuritish, ma’lumotlar bazasini yaratish va xizmat ko‘rsatish tashkilotidir.",
+    "B": "Faqat yer monitoringini o‘tkazish, loyihalash hamda soliq undirishga mas’ul muassasadir.",
+    "C": "Shaharsozlik hujjatlarini tasdiqlash, ekologik nazorat va litsenziya beruvchi idoradir.",
+    "D": "Ko‘chmas mulkni xususiylashtirish, baholash va auksion savdolarini boshqarish organidir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Palataning quyi bo‘g‘ini hisoblangan Xizmat ko‘rsatish markazlarining asosiy vazifasi nima?",
+    "A": "Fuqarolar va yuridik shaxslardan xizmatlar bo‘yicha arizalarni qabul qilish.",
+    "B": "Kadastr axborot bazasining xavfsizligini ta’minlash va himoyasini kuchaytirish.",
+    "C": "Respublika bo‘yicha barcha kadastr jildlarini yagona arxivda doimiy saqlash.",
+    "D": "Hududiy o‘lchov natijalari asosida yangi soliq stavkalarini ishlab chiqish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer kadastri o‘z ichiga qaysi obyektlarni qamrab oladi?",
+    "A": "Yer uchastkalari hamda davlatning butun yer fondini.",
+    "B": "Faqat ko‘p qavatli turar joy binolari va inshootlarni.",
+    "C": "Shaharsozlik infratuzilmasi va magistral yo‘llarini.",
+    "D": "Yer osti foydali qazilmalari va kon qatlamlarini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘chmas mulk kadastri qaysi obyektlarni hisobga olishga ixtisoslashgan?",
+    "A": "Binolar, muhandislik inshootlari va alohida xonadonlarni.",
+    "B": "Faqat qishloq xo‘jaligi ekin maydonlari va yaylovlarini.",
+    "C": "Daryolar, ko‘llar, suv omborlari va kanal tarmoqlarini.",
+    "D": "Shaharsozlik hududiy zonalari va transport yo‘laklarini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma’lumotlar bazasining grafik qismi qanday axborotni o‘zida aks ettiradi?",
+    "A": "Obyektning elektron xaritadagi aniq chegarasi va fazoviy o‘rnini.",
+    "B": "Obyekt egasining familiyasi, ismi va uning pasport ma’lumotlarini.",
+    "C": "Yer uchastkasining toifasi, bonitet bali va hisoblangan qiymatini.",
+    "D": "Ko‘chmas mulk bo‘yicha to‘langan davlat bojlari to‘g‘risidagi chekni.",
+    "javob": "A"
+  },
+  {
+    "savol": "Kadastr ma’lumotlar bazasining atributiv qismi qanday ma’lumotlarni o‘z ichiga oladi?",
+    "A": "Obyektning matnli tavsifi: maydoni, toifasi, egasi, bali va bahosi.",
+    "B": "Obyektning kosmik surati hamda kartografik chizmasi detallarini.",
+    "C": "Yer maydonining geografik koordinatalari va burchak nuqtalarini.",
+    "D": "Hududning umumiy fazoviy modeli hamda uning relyef balandligini.",
+    "javob": "A"
+  },
+  {
+    "savol": "Palata ko‘rsatadigan xizmatlar ichida 'Kadastr pasporti berish' xizmatining mazmuni nima?",
+    "A": "Obyekt to‘g‘risidagi rasmiy, yaxlit kadastr hujjatini tayyorlab taqdim etish.",
+    "B": "Reyestrdagi bitta yozuvning rasmiy tasdiqlangan nusxasini berish bilan cheklanish.",
+    "C": "Faqat yer maydonining chegaraviy o‘lchamlari chizilgan xaritasini taqdim etish.",
+    "D": "Obyektning faqatgina bozor qiymatini belgilovchi maxsus ekspert xulosasini berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuproq bonitirovkasi tushunchasiga berilgan to'g'ri ta'rif qaysi javobda keltirilgan?",
+    "A": "Tuproqning tabiiy unumdorligini ob'ektiv ko'rsatkichlar asosida solishtirma baholash",
+    "B": "Tuproq tarkibidagi barcha kimyoviy elementlarni faqat sifat jihatidan aniqlab ko'rish",
+    "C": "Tuproqdagi mikrobiologik faollik darajasini umumiy hosil miqdori bilan taqqoslash",
+    "D": "Tuproq qatlamining umumiy qalinligini relyef sharoitlariga qarab tahlil qilish usuli",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuproq bonitirovkasi tizimida etalon tuproq deb qanday tuproqqa aytiladi?",
+    "A": "Eng yaxshi xossalarga ega bo'lgan va shkalada yuz ball bilan baholanadigan tuproq",
+    "B": "Muayyan hududda eng keng tarqalgan hamda o'rtacha ballga ega bo'lgan bo'z tuproq",
+    "C": "Sho'rlanish va eroziya asoratlari kuzatilmagan har qanday past unumdor tuproq turi",
+    "D": "Sun'iy ravishda mineral o'g'itlar bilan boyitilgan hamda maxsus tajriba maydoni",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuproqdagi oziq zaxirasi hajmini qaysi diagnostik belgi belgilaydi?",
+    "A": "Gumusli qatlam qalinligi (sm)",
+    "B": "Mexanik tarkibdagi fizik gil",
+    "C": "Sho'rlanishning umumiy darajasi",
+    "D": "Haydalma qatlamning zichligi",
+    "javob": "A"
+  },
+  {
+    "savol": "Mexanik tarkib (fizik gil, %) tuproqda qanday asosiy vazifani bajaradi yoki nimaga ta'sir qiladi?",
+    "A": "Tuproqning suv-havo va oziq rejimiga bevosita ta'sir ko'rsatadi",
+    "B": "Faqat tuproqdagi chirindi moddalarning to'planish tezligiga ta'sir qiladi",
+    "C": "Faqat tuproqning sho'rlanish darajasini tushirish uchun xizmat qiladi",
+    "D": "Ekinlarni sug'orish muddatlarini oldindan belgilashni ta'minlaydi",
+    "javob": "A"
+  },
+  {
+    "savol": "Bonitet bali 41–60 oralig'ida bo'lgan tuproqlarning unumdorlik tavsifi qanday ifodalanadi?",
+    "A": "O'rtacha unumdor — yuqori hosil olish uchun qo'shimcha agrotexnika talab qiladi",
+    "B": "Unumsiz tuproq — qishloq xo'jaligi maqsadlarida foydalanishga deyarli yaroqsiz",
+    "C": "Kam unumdor — zudlik bilan keng qamrovli qimmat meliorativ tadbirlar zarur",
+    "D": "Juda unumdor — tabiiy holatida har qanday ekin turidan mo'l hosil beradigan",
+    "javob": "A"
+  },
+  {
+    "savol": "21–40 ball to'plagan tuproqlar qaysi sifat guruhiga tegishli?",
+    "A": "Past",
+    "B": "O'rta",
+    "C": "Yuqori",
+    "D": "Juda past",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuproqshunoslikda fizik gil tushunchasiga qanday ta'rif berilgan?",
+    "A": "O'lchami 0,01 mm dan kichik bo'lgan tuproq zarrachalari yig'indisi (%)",
+    "B": "O'lchami 0,05 mm dan yirik bo'lgan qum zarrachalarining umumiy ulushi (%)",
+    "C": "Gumusli qatlam tarkibidagi barcha chirindi moddalar konsentratsiyasi",
+    "D": "Suvda oson eriydigan mineral tuzlarning umumiy quruq qoldiq miqdori (%)",
+    "javob": "A"
+  },
+  {
+    "savol": "Balansning asosiy vazifalaridan biri bo'lgan 'Rejalashtirish' vazifasining amaliy mazmuni nima?",
+    "A": "Hududlarda istiqbolli yer tuzish loyihalari va chora-tadbirlar rejalarini ishlab chiqish uchun asos bo'lish.",
+    "B": "Barcha yer fondi maydonlarini to'liq qamrab olgan holda birlamchi ma'lumotlar reyestrini shakllantirish.",
+    "C": "Yil davomida sodir bo'lgan barcha tabiiy va ma'muriy o'zgarishlarni muntazam monitoring qilib borish.",
+    "D": "Yer solig'i hamda ijara to'lovlari hajmini to'g'ri hisoblash maqsadida moliya organlariga axborot berish.",
+    "javob": "A"
+  },
+  {
+    "savol": "Balansdagi 'o'zgarish sababi' ustuniga ma'lumot kiritishning eng muhim huquqiy talabi nimadan iborat?",
+    "A": "O'zgarish hokim qarori yoki yer tuzish loyihasi kabi rasmiy me'yoriy hujjatga asoslangan bo'lishi shart.",
+    "B": "O'zgarish faqatgina yer foydalanuvchisining og'zaki murojaati va arizasi asosida kiritilishi lozim.",
+    "C": "O'zgarish faqat qo'shni yer egalarining o'zaro kelishuvi va o'zboshimchalik bayonnomasi bilan tasdiqlanadi.",
+    "D": "O'zgarish sababi sifatida faqatgina tabiiy ofatlar va iqlimiy omillar qayd etilishi majburiy hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Balansni tekshirishning 'Gorizontal' yo'nalishi qanday amalga oshiriladi?",
+    "A": "Har bir toifa qatori bo'yicha boshlang'ich qoldiq, kirim, chiqim va oxirgi qoldiq tenglamasi tekshiriladi.",
+    "B": "Jadvaldagi barcha ustunlarning yakuniy yig'indilari o'zaro vertikal holda qo'shilib umumiy taqqoslanadi.",
+    "C": "Hisobot yilidagi ko'rsatkichlar o'tgan yilgi balans ma'lumotlari bilan qiyoslanib dinamikasi aniqlanadi.",
+    "D": "Faqat qishloq xo'jaligi toifasidagi yerlarning maydoni boshqa toifalarga nisbatan foizlarda hisoblanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Balansni tekshirishning 'Dinamik' yo'nalishi o'z ichiga qanday jarayonni oladi?",
+    "A": "Olingan yakuniy natijalarni to'g'ridan-to'g'ri oldingi yilgi hisobot balansi ma'lumotlari bilan solishtirish.",
+    "B": "Har bir ustundagi raqamlar yig'indisini pastga qarab qo'shib chiqish va umumiy tenglikni nazorat qilish.",
+    "C": "Yer toifalari chegaralarini sun'iy yo'ldosh xaritalari yordamida qayta aniqlab chiqish va tekshirish.",
+    "D": "Faqat bir toifadan boshqa toifaga o'tgan yer maydonlarining foiz nisbatini davrlar bo'yicha baholash.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer fondi balansini shakllantirishda oldingi yil balansining asosiy vazifasi nimadan iborat?",
+    "A": "Boshlang'ich nuqta bo'lib xizmat qiladi: joriy yil boshiga qoldiq o'tgan yil oxiriga qoldiqqa teng bo'ladi.",
+    "B": "Faqatgina yakuniy soliq summasini oldingi yil bilan taqqoslash uchun statistik ma'lumotnoma vazifasini o'taydi.",
+    "C": "Kelgusi yil uchun chiqib ketadigan barcha yer maydonlarining rejaviy kvotasini belgilab beradi.",
+    "D": "Faqat zaxira yer fondidagi o'zgarishlarni hisobdan chiqarish uchun qo'shimcha asos sifatida qo'llaniladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Turli manbalardan (kadastr, reyestr, loyihalar) olingan ma'lumotlarda nomuvofiqlik aniqlanganda nima qilinadi?",
+    "A": "Avval nomuvofiqlik sababi puxta aniqlanadi, shundan so'nggina to'g'ri raqam balansga kiritiladi.",
+    "B": "Ma'lumotlar o'rtacha arifmetik qiymat asosida hisoblanib, darhol rasmiy balans jadvaliga kiritiladi.",
+    "C": "Nomuvofiq bo'lgan barcha ko'rsatkichlar hisobotdan chiqarib tashlanadi va hisobga olinmay qoldiriladi.",
+    "D": "Eng oxirgi kiritilgan sanadagi hujjat avtomatik ravishda tekshiruvsiz yagona to'g'ri raqam deb olinadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Balans ma'lumotlarining 'Dinamika tahlili' nima uchun eng qimmatli tahliliy natijani beradi?",
+    "A": "Bir necha yillik ma'lumotlar orqali yer fondi o'zgarishining umumiy tendensiyasi va yo'nalishini ochib beradi.",
+    "B": "Faqat bir yil ichidagi toifalar nisbati va yerlarning joriy taqsimotini aniq foizlarda ko'rsatadi.",
+    "C": "Faqat tumanlararo chegaralarning to'g'ri o'rnatilganligini tekshirish imkoniyatini taqdim etadi.",
+    "D": "Yerdan foydalanganlik uchun to'lanadigan yillik soliq stavkalarini avtomatik qayta hisoblab beradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer resurslaridan foydalanish samaradorligi tushunchasining asosiy mohiyati nima?",
+    "A": "Birlik maydondan olingan mahsulotning sarflangan resurslarga nisbati",
+    "B": "Mavjud yer maydonida yetishtirilgan umumiy yalpi mahsulotning miqdori",
+    "C": "Barcha moddiy xarajatlarni to'liq qoplagan sof foydaning umumiy summasi",
+    "D": "Ekin maydonlaridan yig'ib olingan bir yillik natural hosilning salmog'i",
+    "javob": "A"
+  },
+  {
+    "savol": "Qishloq xo'jaligi amaliyotida ekologik samaradorlik qaysi jihat orqali baholanadi?",
+    "A": "Tuproq unumdorligining saqlanishi hamda gumus zaxirasining holati bilan",
+    "B": "Yetishtirilgan qishloq xo'jalik tovar mahsulotlarining puldagi bahosi bilan",
+    "C": "Aholi bandligining ta'minlanganlik darajasi va oylik ish haqi hajmi bilan",
+    "D": "Bir gektar ekin maydonidan olingan natural mahsulotning umumiy vazni bilan",
+    "javob": "A"
+  },
+  {
+    "savol": "Olingan iqtisodiy natijalarni to'g'ri tahlil qilish uchun kamida qaysi asoslar kerak?",
+    "A": "Reja ko'rsatkichlari hamda xo'jalikning o'tgan yilgi haqiqiy natijalari olinadi",
+    "B": "Faqat qo'shni tumanlarning umumiy xarajatlari va ularning yillik sof foydasi",
+    "C": "Bozordagi mahsulot narxining dinamikasi va amaldagi soliq imtiyozlari me'yori",
+    "D": "Xo'jalikning texnik quvvati hamda ishchilar sonining yillik o'zgarish darajasi",
+    "javob": "A"
+  },
+  {
+    "savol": "Samaradorlikka ta'sir etuvchi omillar ichida tuproq boniteti nimani belgilab beradi?",
+    "A": "Yerning tabiiy unumdorlik darajasini va kutiladigan obyektiv hosil me'yorini",
+    "B": "Faqatgina yer uchun to'lanadigan davlat solig'ining yakuniy foiz stavkasini",
+    "C": "Ishlab chiqarish jarayonida foydalaniladigan zamonaviy texnikalar sarfini",
+    "D": "Ishchilarning malaka toifasi va ularga beriladigan rag'batlantirish miqdorini",
+    "javob": "A"
+  },
+  {
+    "savol": "Samaradorlikni oshirish yo'llaridan qaysi biri hisob formulasining maxrajini kamaytiradi?",
+    "A": "Ishlab chiqarish jarayonidagi barcha ortiqcha sarf-xarajatlarni qisqartirish",
+    "B": "Tuproq unumdorligini oshirib, hosildorlik ko'rsatkichini yuqori darajaga olib chiqish",
+    "C": "Foydalanilmay bo'sh yotgan qo'shimcha yer maydonlarini to'liq ekin ostiga kiritish",
+    "D": "Yangi serhosil ekin navlarini tanlash va almashlab ekish tizimini keng qo'llash",
+    "javob": "A"
+  },
+  {
+    "savol": "Hisob-kitob jarayonida uchraydigan «birlik xatosi» qanday jiddiy oqibatga olib keladi?",
+    "A": "Sentner va tonna adashtirilganda natija o'n barobar ortib, tahlil mohiyatini buzadi",
+    "B": "Hisoblangan sof daromad miqdori haqiqatdagiga nisbatan ikki barobarga kamayadi",
+    "C": "Foydalanish koeffitsiyenti o'zgarib, umumiy ekin maydoni noto'g'ri taqsimlanadi",
+    "D": "Bozor narxlarining o'zgarishi hisobga olinmay qolib, rentabellik past ko'rinadi",
+    "javob": "A"
+  },
+  {
+    "savol": "Meliorativ holatni baholashda suv minerallashuvi ko‘rsatkichi orqali nima aniqlanadi?",
+    "A": "Sizot suvining kimyoviy tarkibidagi barcha erigan tuzlarning miqdori",
+    "B": "Sizot suvining yer yuzasidan pastda joylashgan chuqurlik parametrlari",
+    "C": "Tuproq qatlamining zichlanish darajasi va tabiiy nam sig‘imi miqdori",
+    "D": "Zovur kollektorlarining suv o‘tkazish va oqizish bo‘yicha texnik holati",
+    "javob": "A"
+  },
+  {
+    "savol": "Tuproq sho‘rlanish darajasini laboratoriya tahlilida aniqlash uchun qanday ko‘rsatkich o‘lchanadi?",
+    "A": "Tuproqdan tayyorlangan suvli so‘rimdagi quruq qoldiq (umumiy tuzlar) miqdori",
+    "B": "Tuproq qatlamidagi umumiy chirindi (gumus) moddasi va biologik faollik darajasi",
+    "C": "Namuna tarkibidagi o‘simlik o‘zlashtira oladigan sof azot va fosfor birikmalari",
+    "D": "Tuproqning mexanik zarrachalari hamda kapillyar nam sig‘imining umumiy hajmi",
+    "javob": "A"
+  },
+  {
+    "savol": "Nima sababli sho‘rlanish darajasi chegaralarini baholashda tuzlarning tarkibi hisobga olinadi?",
+    "A": "Sho‘rlanish darajasi chegaralari tuzlarning kimyoviy tipiga qarab biroz farq qiladi",
+    "B": "Xloridli tuzlar tuproq unumdorligiga umuman zarar yetkazmasdan o‘tishi sababli",
+    "C": "Sulfatli tuzlar yer yuzasiga sizot suvlari orqali hech qachon ko‘tarilmasligi sababli",
+    "D": "Faqat bir xil turdagi tuzlargina tuproqda quruq qoldiq miqdorini shakllantirishi sababli",
+    "javob": "A"
+  },
+  {
+    "savol": "Kritik chuqurlik tushunchasiga berilgan eng to‘g‘ri ta’rif qaysi javobda keltirilgan?",
+    "A": "Sizot suv sathining tuz ko‘tarilishiga yo‘l qo‘ymaydigan eng kam chuqurligi",
+    "B": "Drenaj quvurlarining yer ostiga yotqizilishi mumkin bo‘lgan eng chuqur satxi",
+    "C": "O‘simlik ildizlari namlikni erkin o‘zlashtirishi mumkin bo‘lgan maksimal masofa",
+    "D": "Tuproqning haydalma qatlami ostida joylashgan suv o‘tkazmaydigan qalin qatlami",
+    "javob": "A"
+  },
+  {
+    "savol": "Bir xil sath chuqurligida ham sho‘rlanish xavfi turlicha bo‘lishi qaysi omilga bog‘liq?",
+    "A": "Sizot suvining minerallashuv darajasiga",
+    "B": "Hududdagi zovurlarning umumiy uzunligiga",
+    "C": "Yer maydonining xaritadagi kontur shakliga",
+    "D": "Almashlab ekiladigan ekinlarning ildiz turiga",
+    "javob": "A"
+  },
+  {
+    "savol": "Meliorativ holatni baholash bosqichlarining beshinchisi (karta tuzish) nima uchun muhim?",
+    "A": "Qaysi dalada qanday holat borligini ko‘rib tadbirlarni joyiga qarab rejalash uchun",
+    "B": "Faqat oldingi yillarda amalga oshirilgan barcha xarajatlarni to‘liq hisoblash uchun",
+    "C": "Tuproq namunalaridagi quruq qoldiq miqdorini qayta laboratoriya tahlilidan o‘tkazish uchun",
+    "D": "Xo‘jalikdagi zovur tarmoqlarini tozalash muddatlarini bekor qilish masalasini yechish uchun",
+    "javob": "A"
+  },
+  {
+    "savol": "Yaxshilash tadbirlarini amalga oshirishda qanday ketma-ketlikka qat’iy rioya qilinadi?",
+    "A": "Avval zovur tozalanadi, keyin sho‘r yuviladi, so‘ngra agrotexnik choralar qo‘llaniladi",
+    "B": "Avval sho‘r yuviladi, keyin agrotexnika qo‘llaniladi, eng oxirida zovur tozalanadi",
+    "C": "Avval organik o‘g‘it solinadi, so‘ngra sug‘orish qilinadi, oxirida zovur qaziladi",
+    "D": "Avval daraxtzor barpo etiladi, keyin sho‘r yuviladi, oxirida zovurlar yopiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Nishab yerlarda suv oqimini samarali boshqarish uchun egatlar uzunligini qanday oraliqda qisqartirish tavsiya etiladi?",
+    "A": "Egatlar uzunligini 80 metrdan 120 metrgacha qisqartirish tavsiya etiladi.",
+    "B": "Egatlar uzunligini 30 metrdan 50 metrgacha qisqartirish tavsiya etiladi.",
+    "C": "Egatlar uzunligini 150 metrdan 200 metrgacha qisqartirish tavsiya etiladi.",
+    "D": "Egatlar uzunligini 250 metrdan 300 metrgacha qisqartirish tavsiya etiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yuvilgan va eroziyaga uchragan sug‘oriladigan bo‘z tuproqlarga gektariga qancha organik o‘g‘it solish tavsiya qilinadi?",
+    "A": "Maydonga gektariga 20–40 tonna chirigan go‘ng yoki kompost solish talab etiladi.",
+    "B": "Maydonga gektariga 05–10 tonna chirigan go‘ng yoki kompost solish talab etiladi.",
+    "C": "Maydonga gektariga 50–70 tonna chirigan go‘ng yoki kompost solish talab etiladi.",
+    "D": "Maydonga gektariga 80–90 tonna chirigan go‘ng yoki kompost solish talab etiladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "G‘o‘za-beda almashlab ekish tizimida uch yillik beda tuproq unumdorligiga qanday ijobiy hissa qo‘shadi?",
+    "A": "Gumus miqdorini 0,2–0,3 % ga oshiradi va azot zaxirasini sezilarli boyitadi.",
+    "B": "Gumus miqdorini 1,5–2,0 % ga oshiradi va fosfor zaxirasini sezilarli boyitadi.",
+    "C": "Gumus miqdorini 3,0–4,0 % ga oshiradi va kaliy zaxirasini sezilarli boyitadi.",
+    "D": "Gumus miqdorini 0,01–0,05 % ga oshiradi va sho‘rlanish darajasini pasaytiradi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Ko‘ndalang sug‘orish usulining mohiyati va uning eroziyaga qarshi ta’siri qanday ifodalanadi?",
+    "A": "Egatlar nishablikka ko‘ndalang ochilib, suvning pastga tez oqishi kamayadi.",
+    "B": "Egatlar nishablik bo‘ylab tik ochilib, suvning tez chiqib ketishi ta’minlanadi.",
+    "C": "Egatlar yer relyefiga parallel ochilib, tuproqning to‘liq sho‘ri yuvib ketiladi.",
+    "D": "Egatlar butunlay ochilmasdan, suv doimiy yuzaga ko‘llatib bostirib yuboriladi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Eroziyaga chalingan yerlarda chuqur yumshatish tadbirini qo‘llashdan ko‘zlangan asosiy maqsad nima?",
+    "A": "Haydov osti zichligini kamaytirib, suvning shimilishini yaxshilashdan iborat.",
+    "B": "Haydov ustki qatlamini qotirib, suvning yer yuzidan oqishini tezlatishdan iborat.",
+    "C": "Tuproqdagi begona o‘t ildizini quritib, maydon nishabligini oshirishdan iborat.",
+    "D": "Quyi qatlamdagi sho‘r tuzlarni yuqoriga chiqarib, tekis yuvishdan iboratdir.",
+    "javob": "A"
+  },
+  {
+    "savol": "Dala chetlarida ixota daraxtzorlari (polosalar) tashkil etish qanday agromeliorativ ahamiyatga ega?",
+    "A": "Shamol va suv eroziyasi ta’sirini kamaytiradi hamda mikroiqlimni yaxshilaydi.",
+    "B": "Grunt suvlar sathini tez ko‘taradi hamda ekinlarni to‘liq sovuqdan to‘sadi.",
+    "C": "Sug‘orish suvining sarfini oshiradi va yerning nishablik burchagini pasaytiradi.",
+    "D": "Tuproqdagi gumus zaxirasini kamaytiradi va begona o‘tlar ko‘payishini to‘xtatadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Taqdimot xulosasiga binoan, tavsiya etilgan tadbirlar kompleks qo‘llanganda unumdorlik qancha muddatda tiklanadi?",
+    "A": "Tavsiya etilgan agrotadbirlar orqali unumdorlik 3–5 yil ichida sezilarli tiklanadi.",
+    "B": "Tavsiya etilgan agrotadbirlar orqali unumdorlik 10–15 yil ichida to‘liq tiklanadi.",
+    "C": "Tavsiya etilgan agrotadbirlar orqali unumdorlik 1–2 oy ichida to‘liq o‘z holiga keladi.",
+    "D": "Tavsiya etilgan agrotadbirlar orqali unumdorlik 20–25 yil ichida qisman tiklanadi.",
+    "javob": "A"
+  },
+  {
+    "savol": "Yer solig‘ini hisoblash tizimida soliq solish bazasi sifatida nima qabul qilinadi?",
+    "A": "Gektarlarda ifodalangan yer uchastkasi umumiy maydoni",
+    "B": "Qonunda ko‘rsatilgan bir gektar yerning bazaviy narxi",
+    "C": "Ballarda ifodalangan hudud tuprog‘ining sifat darajasi",
+    "D": "Kadastr baholashida belgilangan yerning bozor qiymati",
+    "javob": "A"
+  },
+  {
+    "savol": "Koeffitsiyentlar hisobga olinmagan holatda asosiy soliq summasi qaysi formula bilan topiladi?",
+    "A": "S = M × St ifodasi orqali",
+    "B": "S = M / St ifodasi orqali",
+    "C": "S = M + St ifodasi orqali",
+    "D": "S = M − St ifodasi orqali",
+    "javob": "A"
+  },
+  {
+    "savol": "Buzilgan yoki sifati pasaygan yer maydonlari uchun qaysi turdagi koeffitsiyent tatbiq etiladi?",
+    "A": "Soliq yukini yengillatuvchi kamaytiruvchi koeffitsiyent",
+    "B": "Soliq miqdorini oshiruvchi jazolovchi koeffitsiyent",
+    "C": "Yer unumdorligini ko‘rsatuvchi bonitet koeffitsiyenti",
+    "D": "Ekin maydonini kengaytiruvchi hududiy koeffitsiyent",
+    "javob": "A"
+  },
+  {
+    "savol": "Maydoni 4,5 ga va bir gektar uchun stavkasi 1 200 000 so‘m bo‘lgan yerning asosiy summasi qancha?",
+    "A": "5 400 000 so‘mga teng",
+    "B": "4 800 000 so‘mga teng",
+    "C": "6 000 000 so‘mga teng",
+    "D": "5 200 000 so‘mga teng",
+    "javob": "A"
+  },
+  {
+    "savol": "Hududiy koeffitsiyent 1,2 va bonitet koeffitsiyenti 0,9 bo‘lganda umumiy koeffitsiyent nechaga teng bo‘ladi?",
+    "A": "1,08 qiymatiga teng bo‘ladi",
+    "B": "2,10 qiymatiga teng bo‘ladi",
+    "C": "0,30 qiymatiga teng bo‘ladi",
+    "D": "1,33 qiymatiga teng bo‘ladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Yillik soliq 5 832 000 so‘m bo‘lib, imtiyoz 1 832 000 so‘m bo‘lsa, to‘lanadigan summa qancha?",
+    "A": "4 000 000 so‘mni tashkil qiladi",
+    "B": "4 500 000 so‘mni tashkil qiladi",
+    "C": "3 800 000 so‘mni tashkil qiladi",
+    "D": "4 200 000 so‘mni tashkil qiladi",
+    "javob": "A"
+  },
+  {
+    "savol": "Hisoblashda tuzatish koeffitsiyentlarini ko‘paytirish o‘rniga qo‘shish qanday oqibatga olib keladi?",
+    "A": "Yakuniy soliq summasi asossiz ravishda deyarli ikki barobar ko‘payib ketadi",
+    "B": "Yakuniy soliq summasi amaldagi miqdoridan bir necha barobar kamayib ketadi",
+    "C": "Yakuniy soliq summasida hech qanday jiddiy matematik o‘zgarish yuz bermaydi",
+    "D": "Yakuniy to‘lov summasi faqat choraklar bo‘yicha teng taqsimlanmay qoladi",
+    "javob": "A"
+  }
+]
