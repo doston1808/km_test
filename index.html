@@ -723,6 +723,80 @@
             }
         ];
 
+        // ===== Statistika (Google Sheets) =====
+        // Apps Script "Web app" manzili (…/exec). Bo'sh bo'lsa, statistika yuborilmaydi.
+        const STATS_URL = '';
+
+        let attemptId = '';
+        let attemptStartedAt = 0;
+        let attemptFinished = false;
+
+        function getDeviceId() {
+            try {
+                let id = localStorage.getItem('km_device_id');
+                if (!id) {
+                    id = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() :
+                        'd' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+                    localStorage.setItem('km_device_id', id);
+                }
+                return id;
+            } catch (e) { return 'nomalum'; }
+        }
+
+        function sendStats(payload) {
+            if (!STATS_URL) return;
+            try {
+                fetch(STATS_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    keepalive: true,
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: JSON.stringify(payload)
+                }).catch(() => {});
+            } catch (e) {}
+        }
+
+        function attemptContext() {
+            const ctx = { year: currentYear, degree: navPath[0] || '', form: '', course: '', direction: '', semester: '' };
+            navPath.forEach((key, i) => {
+                const lvl = getLevelName(i);
+                if (lvl === "Ta'lim shakli") ctx.form = key;
+                else if (lvl === 'Kurs') ctx.course = key;
+                else if (lvl === "Yo'nalishlar") ctx.direction = key;
+                else if (lvl === 'Semestr') ctx.semester = key;
+            });
+            return ctx;
+        }
+
+        function trackAttemptStart() {
+            attemptId = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() :
+                'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+            attemptStartedAt = Date.now();
+            attemptFinished = false;
+            sendStats(Object.assign({
+                event: 'start',
+                attemptId,
+                deviceId: getDeviceId(),
+                subject: currentSubject,
+                mode: quizMode === 'variant' ? `Variant (${currentPartIndex + 1}-variant)` : 'Imtihon',
+                total: quizQuestions.length
+            }, attemptContext()));
+        }
+
+        function trackAttemptFinish(total, correct, wrong, unanswered, percent) {
+            if (!attemptId || attemptFinished) return;
+            attemptFinished = true;
+            sendStats(Object.assign({
+                event: 'finish',
+                attemptId,
+                deviceId: getDeviceId(),
+                subject: currentSubject,
+                mode: quizMode === 'variant' ? `Variant (${currentPartIndex + 1}-variant)` : 'Imtihon',
+                total, correct, wrong, unanswered, percent,
+                durationSec: Math.round((Date.now() - attemptStartedAt) / 1000)
+            }, attemptContext()));
+        }
+
         const levelInfo = {
             "Ta'lim darajasi": { desc: "O'qish bosqichini tanlang", icon: "icon-graduation-cap", item: "icon-graduation-cap" },
             "Ta'lim shakli": { desc: "Ta'lim shaklini tanlang", icon: "icon-layers", item: "icon-layers" },
@@ -1330,6 +1404,7 @@
 
             renderNavDots();
             showQuestion();
+            trackAttemptStart();
             showToast(`${quizQuestions.length} ta savol yuklandi (${partIndex + 1}-variant)`, 'success');
         }
 
@@ -1379,6 +1454,7 @@
                 updateHeader(true, goBackToSubjects, fixUzbekChars(subjectName).toUpperCase(), true, showTimer);
                 document.getElementById('current-badge').innerText = '1';
                 document.getElementById('total-badge').innerText = quizQuestions.length;
+                trackAttemptStart();
                 if (showTimer) startTimer();
                 else {
                     const timerBox = document.getElementById('timer-box');
@@ -1661,6 +1737,7 @@
                 .length;
             const unanswered = userAnswers.filter(a => a === null).length;
             const scorePercent = quizQuestions.length ? Math.round((correctTotal / quizQuestions.length) * 100) : 0;
+            trackAttemptFinish(quizQuestions.length, correctTotal, wrongTotal, unanswered, scorePercent);
             const ring = document.getElementById('result-ring');
             const circumference = 2 * Math.PI * 58;
             ring.style.strokeDasharray = circumference;
