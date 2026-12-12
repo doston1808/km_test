@@ -112,7 +112,45 @@ function ensureSheets_() {
   return sh;
 }
 
+/**
+ * Jadval tili (masalan, rus yoki o'zbek) formulalarda vergul o'rniga nuqtali vergul talab qilishi mumkin.
+ * Shu sababli ajratuvchi belgi avval sinab aniqlanadi.
+ */
+function argSep_(ss) {
+  const sh = ss.insertSheet('__sinov__');
+  try {
+    const c = sh.getRange('A1');
+    c.setFormula('=SUM(1,2)');
+    SpreadsheetApp.flush();
+    return c.getValue() === 3 ? ',' : ';';
+  } catch (e) {
+    return ';';
+  } finally {
+    ss.deleteSheet(sh);
+  }
+}
+
+/** Formuladagi vergullarni (qo'shtirnoq ichidagilaridan tashqari) kerakli ajratuvchiga almashtiradi. */
+function fx_(f, sep) {
+  if (sep === ',') return f;
+  let out = '', inStr = false;
+  for (const ch of f) {
+    if (ch === '"') inStr = !inStr;
+    out += (!inStr && ch === ',') ? sep : ch;
+  }
+  return out;
+}
+
+/** "Hisobot" varag'ini o'chirib, qaytadan quradi. Muharrirda tanlab "Run" bosing. */
+function hisobotniQaytaQurish() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const old = ss.getSheetByName(SHEET_REPORT);
+  if (old) ss.deleteSheet(old);
+  buildReport_(ss);
+}
+
 function buildReport_(ss) {
+  const sep = argSep_(ss);
   const r = ss.insertSheet(SHEET_REPORT, 0);
   const U = SHEET_ATTEMPTS;
   r.getRange('A1').setValue("Test urinishlari — umumiy hisobot").setFontSize(14).setFontWeight('bold');
@@ -126,17 +164,20 @@ function buildReport_(ss) {
     ['Oxirgi 7 kun urinishlari', `=COUNTIFS(${U}!A2:A,">="&(TODAY()-6))`],
     ["O'rtacha natija (%)", `=IFERROR(ROUND(AVERAGEIF(${U}!B2:B,"Yakunlangan",${U}!O2:O),1),0)`]
   ];
-  r.getRange(3, 1, kpis.length, 2).setValues(kpis);
+  kpis.forEach((row, i) => {
+    r.getRange(3 + i, 1).setValue(row[0]);
+    r.getRange(3 + i, 2).setFormula(fx_(row[1], sep));
+  });
   r.getRange(3, 1, kpis.length, 1).setFontWeight('bold');
 
   r.getRange('D2').setValue("Kunlar bo'yicha").setFontWeight('bold');
-  r.getRange('D3').setFormula(`=IFERROR(QUERY(${U}!A2:S,"select toDate(A), count(S), avg(O) where S is not null group by toDate(A) order by toDate(A) desc label toDate(A) 'Sana', count(S) 'Urinishlar', avg(O) 'O''rtacha %'",0),"Hozircha ma'lumot yo'q")`);
+  r.getRange('D3').setFormula(fx_(`=IFERROR(QUERY(${U}!A2:S,"select toDate(A), count(S), avg(O) where S is not null group by toDate(A) order by toDate(A) desc label toDate(A) 'Sana', count(S) 'Urinishlar', avg(O) 'O''rtacha %'",0),"Hozircha ma'lumot yo'q")`, sep));
 
   r.getRange('H2').setValue("Fanlar bo'yicha").setFontWeight('bold');
-  r.getRange('H3').setFormula(`=IFERROR(QUERY(${U}!A2:S,"select G, I, count(S), avg(O) where S is not null group by G, I order by count(S) desc label G 'Yo''nalish', I 'Fan', count(S) 'Urinishlar', avg(O) 'O''rtacha %'",0),"Hozircha ma'lumot yo'q")`);
+  r.getRange('H3').setFormula(fx_(`=IFERROR(QUERY(${U}!A2:S,"select G, I, count(S), avg(O) where S is not null group by G, I order by count(S) desc label G 'Yo''nalish', I 'Fan', count(S) 'Urinishlar', avg(O) 'O''rtacha %'",0),"Hozircha ma'lumot yo'q")`, sep));
 
   r.getRange('M2').setValue("Yo'nalishlar bo'yicha").setFontWeight('bold');
-  r.getRange('M3').setFormula(`=IFERROR(QUERY(${U}!A2:S,"select C, E, F, G, count(S) where S is not null group by C, E, F, G order by count(S) desc label C 'O''quv yili', E 'Shakl', F 'Kurs', G 'Yo''nalish', count(S) 'Urinishlar'",0),"Hozircha ma'lumot yo'q")`);
+  r.getRange('M3').setFormula(fx_(`=IFERROR(QUERY(${U}!A2:S,"select C, E, F, G, count(S) where S is not null group by C, E, F, G order by count(S) desc label C 'O''quv yili', E 'Shakl', F 'Kurs', G 'Yo''nalish', count(S) 'Urinishlar'",0),"Hozircha ma'lumot yo'q")`, sep));
 
   r.setColumnWidth(1, 300);
   r.setColumnWidth(9, 260);
